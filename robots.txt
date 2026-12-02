@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phossam1983.github.io/tasleemly/sitemap.xml
