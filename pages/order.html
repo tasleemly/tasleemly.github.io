@@ -68,6 +68,7 @@
 <script>
 (function(){
   var PROMOS=[{"code": "WELCOME10", "type": "percent", "value": 10, "note": "خصم إطلاق 10% — استخدام واحد فقط"}, {"code": "REF10", "type": "percent", "value": 10, "note": "خصم إحالة 10% — يُفعَّل بعد تأكيد المحيل"}, {"code": "GULF10", "type": "percent", "value": 10, "gulf": true, "note": "خصم 10% لمنشآت الخليج — استخدام واحد فقط"}, {"code": "EARLY10", "type": "percent", "value": 10, "note": "خصم حجز مبكر 10% — استخدام واحد فقط"}], ENDPOINT="https://script.google.com/macros/s/AKfycbwWFRf37HuV6BM8vjqBzjRyc0hoenHpAbX9SGPdyB1uOUM6y98e7QHlTJof-D_q7JGg/exec", TOKEN="N8w-a6SgUGEmaiqDuqZHNp-E";
+  var T0=Date.now();
   var svc=document.getElementById('svc'), nm=document.getElementById('nm'), em=document.getElementById('em'),
       dt=document.getElementById('dt'), pin=document.getElementById('promo'), pmsg=document.getElementById('pmsg'),
       apply=document.getElementById('apply'), sum=document.getElementById('sum'), err=document.getElementById('err'),
@@ -119,7 +120,7 @@
       name:nm.value.trim(), email:em.value.trim(), details:dt.value.trim(),
       service:o?o.dataset.name:'', service_id:svc.value, promo:(active?active.code:pin.value.trim().toUpperCase()),
       country:cty.selectedOptions[0].textContent, price_value:(p&&CUR[p.c])?p.n:0, price_currency:CUR[p?p.c:'']||'',
-      token:TOKEN, website:document.getElementById('hp_xq28').value,
+      token:TOKEN, website:document.getElementById('hp_xq28').value, t0:T0,
       page:location.href
     };
   }
@@ -154,7 +155,7 @@
       .then(function(j){
         send.disabled=false; send.textContent='أرسل الطلب';
         if(j && j.ok){ ok.style.display='block'; ok.textContent='تم استلام طلبك. الرد يصلك على '+payload().email+' خلال يوم عمل.'; }
-        else { err.textContent='تعذّر الإرسال. انسخ الطلب وأرسله لنا.'; offerCopy(); }
+        else { if(j && j.message){ err.textContent=j.message; } else { err.textContent='تعذّر الإرسال. انسخ الطلب وأرسله لنا.'; offerCopy(); } }
       })
       .catch(function(){ send.disabled=false; send.textContent='أرسل الطلب'; err.textContent='تعذّر الاتصال. انسخ الطلب وأرسله لنا.'; offerCopy(); });
   });
