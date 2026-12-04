@@ -47,7 +47,6 @@
 <script>
 (function(){
   var PROMOS=[{"code": "WELCOME10", "type": "percent", "value": 10, "note": "10% launch discount — single use only"}, {"code": "REF10", "type": "percent", "value": 10, "note": "10% referral discount — activated after the referrer confirms"}, {"code": "GULF10", "type": "percent", "value": 10, "gulf": true, "note": "10% for Gulf facilities — single use only"}, {"code": "EARLY10", "type": "percent", "value": 10, "note": "10% early-booking discount — single use only"}], ENDPOINT="https://script.google.com/macros/s/AKfycbwWFRf37HuV6BM8vjqBzjRyc0hoenHpAbX9SGPdyB1uOUM6y98e7QHlTJof-D_q7JGg/exec", TOKEN="N8w-a6SgUGEmaiqDuqZHNp-E";
-  var T0=Date.now();
   var svc=document.getElementById('svc'),nm=document.getElementById('nm'),em=document.getElementById('em'),dt=document.getElementById('dt'),
       pin=document.getElementById('promo'),pmsg=document.getElementById('pmsg'),apply=document.getElementById('apply'),sum=document.getElementById('sum'),
       err=document.getElementById('err'),ok=document.getElementById('ok'),send=document.getElementById('send'),copy=document.getElementById('copy'),
@@ -79,7 +78,7 @@
   function payload(){var o=svc.selectedOptions[0],p=pr();
     return {name:nm.value.trim(),email:em.value.trim(),details:dt.value.trim(),service:o?o.dataset.name:'',service_id:svc.value,
       country:cty.selectedOptions[0].textContent,promo:(active?active.code:pin.value.trim().toUpperCase()),price_value:(p&&CUR[p.c])?p.n:0,price_currency:CUR[p?p.c:'']||'',
-      token:TOKEN,website:document.getElementById('hp_xq28').value,t0:T0,page:location.href};}
+      token:TOKEN,website:document.getElementById('hp_xq28').value,page:location.href};}
   function text(){var d=payload();return ['Service request — Tasleemly','Name: '+d.name,'Email: '+d.email,'Service: '+d.service,
     'Country: '+d.country,'Quoted: '+(d.price_value?('from '+fmt(d.price_value)+' '+d.price_currency):'after the free preliminary assessment')+(d.promo?' — code '+d.promo:''),'Details: '+d.details].join(String.fromCharCode(10));}
   function validate(){var d=payload();
@@ -96,7 +95,7 @@
     fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload())})
       .then(function(r){return r.json();}).then(function(j){send.disabled=false;send.textContent='Send request';
         if(j&&j.ok){ok.style.display='block';ok.textContent='Request received. We reply to '+payload().email+' within one business day.';}
-        else{if(j&&j.message_en){err.textContent=j.message_en;}else{err.textContent='Could not send. Copy the request and send it to us.';offerCopy();}}})
+        else{err.textContent='Could not send. Copy the request and send it to us.';offerCopy();}})
       .catch(function(){send.disabled=false;send.textContent='Send request';err.textContent='Connection failed. Copy the request and send it to us.';offerCopy();});});
   copy.addEventListener('click',function(){if(validate())offerCopy();});
   apply.addEventListener('click',function(){tryApply(pin.value);});
