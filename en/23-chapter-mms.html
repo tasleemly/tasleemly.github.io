@@ -1,0 +1,98 @@
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Chapter MMS — Medication Management | Tasleemly</title>
+
+<link rel="canonical" href="https://tasleemly.github.io/en/chapter-mms.html">
+<link rel="alternate" hreflang="en" href="https://tasleemly.github.io/en/chapter-mms.html">
+<link rel="alternate" hreflang="ar" href="https://tasleemly.github.io/chapter-mms.html">
+<link rel="alternate" hreflang="x-default" href="https://tasleemly.github.io/en/chapter-mms.html">
+<link rel="icon" href="../assets/favicon-heart.png">
+<meta name="description" content="GAHAR chapter MMS — Medication Management: the intent, a worked example, implementation steps and the mistakes that cost points.">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Tasleemly">
+<meta property="og:title" content="Chapter MMS — Medication Management | Tasleemly">
+<meta property="og:description" content="GAHAR chapter MMS — Medication Management: the intent, a worked example, implementation steps and the mistakes that cost points.">
+<meta property="og:url" content="https://tasleemly.github.io/en/chapter-mms.html">
+<meta property="og:image" content="https://tasleemly.github.io/assets/og-lockup.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--primary:#0D6B94;--dark:#09486B;--accent:#E9A13B;--ink:#12242E;--sand:#F5F1EA;--line:#E4DCCF;--muted:#5C6B68;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",system-ui,sans-serif;font-size:17px;line-height:1.8}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;flex-wrap:wrap}
+.brand{font-weight:800;font-size:21px;color:var(--dark);text-decoration:none}
+nav.links{display:flex;gap:16px;flex-wrap:wrap}
+nav.links a{text-decoration:none;color:var(--ink);font-size:15.5px;font-weight:600}
+nav.links a:hover{color:var(--primary)}
+.lang{border:1px solid var(--line);border-radius:10px;padding:5px 12px;text-decoration:none;color:var(--primary);font-weight:700;font-size:14px}
+.hero{padding:56px 0 30px}
+.hero h1{font-size:38px;line-height:1.4;margin:0 0 14px;color:var(--dark);font-weight:800;max-width:820px}
+.hero p{font-size:19px;color:#33413F;max-width:760px;margin:0 0 26px}
+.btn{display:inline-block;text-decoration:none;padding:13px 24px;border-radius:12px;font-weight:700;font-size:16.5px;background:var(--primary);color:#fff}
+.btn.ghost{background:#fff;color:var(--dark);border:1.5px solid var(--dark)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.stat b{font-size:34px;color:var(--primary);display:block;line-height:1.1}
+.stat span{font-weight:700;display:block;margin:6px 0 2px}
+.stat small{color:var(--muted);font-size:13px}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:20px 0 8px}
+.step{background:#fff;border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:12px;padding:14px;font-size:14.5px}
+.step b{display:block;color:var(--dark);margin-bottom:4px}
+.step .n{display:inline-block;background:var(--dark);color:#fff;border-radius:50%;width:24px;height:24px;text-align:center;line-height:24px;font-size:13px;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}
+.chapter{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.chapter .code{display:inline-block;background:var(--primary);color:#fff;border-radius:8px;padding:2px 10px;font-weight:800;font-size:14px;letter-spacing:1px}
+.chapter b{display:block;margin:8px 0 4px;color:var(--dark)}
+.chapter p{margin:0;font-size:14.5px;color:#33413F}
+h2.sec{font-size:27px;color:var(--dark);margin:44px 0 6px}
+p.sub{color:var(--muted);margin:0 0 8px;max-width:780px}
+.aud{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}
+.aud span{background:#EAF3F8;border:1px solid #CFE3EE;border-radius:10px;padding:8px 14px;font-size:14.5px;font-weight:600;color:var(--dark)}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;margin:14px 0}
+th{background:var(--dark);color:#fff;padding:11px 12px;font-size:14.5px;text-align:start}
+td{padding:11px 12px;border-top:1px solid var(--line);font-size:15px;vertical-align:top}
+.free{background:linear-gradient(135deg,#0D6B94,#09486B);color:#fff;border-radius:16px;padding:22px;margin:16px 0}
+.free b{font-size:20px}
+.free .tagf{background:var(--accent);color:#12242E;border-radius:8px;padding:2px 12px;font-weight:800;font-size:14px;margin-inline-start:10px}
+.small{font-size:13.5px;color:var(--muted)}
+.gauge{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;margin:18px 0}
+.q{margin:14px 0;padding:12px;border:1px solid var(--line);border-radius:12px}
+.q b{display:block;margin-bottom:6px;font-size:15.5px}
+.q label{margin-inline-end:16px;font-size:15px;cursor:pointer}
+#result{border-radius:14px;padding:18px;margin-top:14px;display:none}
+.vidnote{border:1.5px dashed var(--line);border-radius:14px;padding:18px;text-align:center;color:var(--muted);margin:26px 0}
+.dash{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px 10px;margin:22px auto;max-width:980px}
+.tabs{margin:22px 0;max-width:900px}
+.tabs>input{position:absolute;opacity:0;pointer-events:none}
+.tabs .tnav{display:flex;flex-wrap:wrap;gap:6px;border-bottom:2px solid var(--line);margin-bottom:20px}
+.tabs .tnav label{padding:10px 16px;font-weight:700;color:var(--muted);cursor:pointer;font-size:15px;border-radius:10px 10px 0 0;border:1px solid transparent;border-bottom:none}
+.tpanel{display:none;padding:4px 2px}
+#t1:checked~.p1,#t2:checked~.p2,#t3:checked~.p3,#t4:checked~.p4,#t5:checked~.p5{display:block}
+#t1:checked~.tnav label[for=t1],#t2:checked~.tnav label[for=t2],#t3:checked~.tnav label[for=t3],#t4:checked~.tnav label[for=t4],#t5:checked~.tnav label[for=t5]{background:#fff;color:var(--dark);border-color:var(--line)}
+.viz{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
+.viz figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:8px}
+.mistake{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-inline-start:4px solid #C0504D;border-radius:12px;padding:12px 16px;margin:10px 0}
+.mistake svg{flex:0 0 auto;margin-top:2px}
+
+.tl{margin:26px 0;max-width:760px}
+.tl .trow{display:flex;gap:18px;align-items:flex-start;margin:0 0 26px}
+.tl .tn{flex:0 0 52px;height:52px;border-radius:50%;background:var(--dark);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px}
+.tl .tb{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;flex:1}
+.tl .tb b{display:block;color:var(--dark);font-size:17px}
+.tl .tb span{font-size:15px;color:#33413F}
+.feature{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;max-width:760px}
+.feature .code{display:inline-block;background:var(--primary);color:#fff;border-radius:8px;padding:3px 14px;font-weight:800;letter-spacing:1px}
+
+
+footer{border-top:1px solid var(--line);margin-top:50px;padding:22px 0;color:var(--muted);font-size:14px}
+@media(max-width:860px){.stats,.grid{grid-template-columns:repeat(2,1fr)}.flow{grid-template-columns:1fr 1fr}}
+</style></head><body><header class="site"><div class="wrap nav">
+<a class="brand" href="../index.html"><img src="../assets/logo-lockup.png" alt="Tasleemly" width="153" height="50"></a>
+<nav class="links"><a href="../index.html">Home</a><a href="../chapters.html">Chapters</a><a href="../pages/products.html">Services</a><a href="../pages/pricing.html">Prices</a><a href="../pages/order.html">Request</a><a href="../pages/faq.html">FAQ</a><a href="../pages/about.html">About</a><a href="../pages/contact.html">Contact</a><a href="../chapters.html" style="font-weight:700">العربية</a></nav>
+</div></header><main class="wrap"><h2 class="sec">Chapter MMS — Medication Management</h2>
+<p style="max-width:820px">Medication management means every step from selection to dispensing is governed by a documented process: no medication error reaches the patient because the system catches it first.</p>
+<div class="gauge"><b>On the ground</b><p>Double review before dispensing: one pharmacist checks, a second verifies, so no drug is swapped for another and no concentration is confused. And safe storage: labeled medications with expiry dates, monitored and recorded temperatures, and stock managed by first-to-expire, so waste is measured and falls, and resources are used efficiently.</p></div>
+<h3>Implementation steps</h3><ol><li>A documented double-check policy for high-alert medications before dispensing</li><li>Safe storage: classification, dates, recorded temperature monitoring</li><li>Expiry-first stock management to cut waste</li><li>Medication errors reported and analyzed within the patient-safety system</li><li>Evidence: review logs, temperature readings, inventory and waste reports</li></ol><h3>Mistakes that cost points</h3><ul><li>A verbal double-check with no record: the surveyor cannot count it</li><li>Expired drugs discovered during the tour</li><li>Medication errors disconnected from the reporting and analysis system</li></ul><div class="aud"><span>For facilities: documented review + monitored safe storage + waste managed with numbers.</span><span>For pharmacy and nursing: the double check is never skipped, however busy it gets, and it is recorded on the spot.</span></div></main><footer style='border-top:1px solid var(--line);background:transparent'><div class='wrap' style='color:var(--muted)'>Tasleemly © 2026 — GAHAR accreditation readiness. Standards content is educational, from official published sources.</div></footer></body></html>
