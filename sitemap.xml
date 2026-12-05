@@ -19,4 +19,5 @@
   <url><loc>https://tasleemly.github.io/pages/contact.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://tasleemly.github.io/pages/contact.html"/><xhtml:link rel="alternate" hreflang="en" href="https://tasleemly.github.io/en/pages/contact.html"/></url>
   <url><loc>https://tasleemly.github.io/phc.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tasleemly.github.io/phc-pcc.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tasleemly.github.io/phc-apc.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
