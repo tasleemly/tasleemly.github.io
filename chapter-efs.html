@@ -20,7 +20,7 @@
 :root{--primary:#0D6B94;--dark:#09486B;--accent:#E9A13B;--ink:#12242E;--sand:#F5F1EA;--line:#E4DCCF;--muted:#5C6B68;--card:#fff}
 *{box-sizing:border-box}
 body{margin:0;background:var(--sand);color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",system-ui,sans-serif;font-size:17px;line-height:1.8}
-.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.wrap{max-width:none;margin:0;padding:0 clamp(16px,4vw,72px)}
 header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;flex-wrap:wrap}
 .brand{font-weight:800;font-size:21px;color:var(--dark);text-decoration:none}
