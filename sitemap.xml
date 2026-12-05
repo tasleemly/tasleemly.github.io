@@ -20,4 +20,5 @@
   <url><loc>https://tasleemly.github.io/phc-efs.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://tasleemly.github.io/hosp.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tasleemly.github.io/hosp-apc.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tasleemly.github.io/hosp-gsr.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
