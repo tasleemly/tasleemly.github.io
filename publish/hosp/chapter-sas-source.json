@@ -1,0 +1,3478 @@
+[
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Generally, surgery and invasive procedures refer to a technology consisting of a physical intervention on human tissues. This definition includes those procedures that investigate and/or treat diseases and disorders of the human body to:",
+  "ar": "بوجه عام، تشير الجراحة والإجراءات الباضعة إلى تقنية تقوم على تدخّل مادي في أنسجة جسم الإنسان. ويشمل هذا التعريف الإجراءات التي تفحص و/أو تعالج أمراض واضطرابات جسم الإنسان، من أجل:",
+  "n": 1
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Take out or eliminate all or a portion of a body part through excision, resection, extraction, destruction, or detachment.",
+  "ar": "استئصال كل جزء من أجزاء الجسم أو إزالته، أو جزء منه، عن طريق القطع أو الاستئصال الجراحي أو النزع أو الإتلاف أو الفصل.",
+  "n": 2
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Putting in or on, putting back, or moving living body parts through transplantation, reattachment, repositioning, or transfer.",
+  "ar": "إدخال أجزاء حيّة من الجسم أو وضعها عليه، أو إعادتها، أو نقلها، عن طريق الزرع أو إعادة الوصل أو إعادة التموضع أو النقل.",
+  "n": 3
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Remove or eliminate solid matter, fluids, or gases from body parts.",
+  "ar": "إزالة المواد الصلبة أو السوائل أو الغازات من أجزاء الجسم أو التخلص منها.",
+  "n": 4
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Bypass, dilation, occlusion, or restriction of a tubular body part.",
+  "ar": "إجراء تحويلة أو توسيع أو سدّ أو تضييق في أي جزء أنبوبي من الجسم.",
+  "n": 5
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Insertion, replacement, supplementation, removal, change, or revision of a device attached to the body.",
+  "ar": "إدخال جهاز متصل بالجسم أو استبداله أو دعمه أو إزالته أو تغييره أو مراجعته.",
+  "n": 6
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Cutting, revising, releasing, altering, creating, or fusing a body part.",
+  "ar": "قطع جزء من الجسم أو مراجعته أو تحريره أو تعديله أو إنشائه أو دمجُه.",
+  "n": 7
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Stopping or attempting to stop post-procedural bleeding.",
+  "ar": "إيقاف النزف بعد الإجراء أو محاولة إيقافه.",
+  "n": 8
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Restoring a body part to its normal anatomic structure and function.",
+  "ar": "إعادة جزء من الجسم إلى بنيته التشريحية ووظيفته الطبيعيتين.",
+  "n": 9
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Cutting, removing, altering, or insertion of diagnostic/therapeutic scopes.",
+  "ar": "قطع المناظير التشخيصية/العلاجية أو إزالتها أو تعديلها أو إدخالها.",
+  "n": 10
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "The scope of this chapter covers any surgical or invasive procedure performed in any of the following services/places:",
+  "ar": "ويغطي نطاق هذا الفصل أي إجراء جراحي أو باضع يُنفَّذ في أي من الخدمات/الأماكن التالية:",
+  "n": 11
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Operation Rooms (OR), whether used for hospitalized patients, outpatients, or emergency patients.",
+  "ar": "غرف العمليات، سواء كانت مخصصة للمرضى المنوّمين أو العيادات الخارجية أو مرضى الطوارئ.",
+  "n": 12
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Endoscopy unit.",
+  "ar": "وحدة المناظير.",
+  "n": 13
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Catheterization laboratory.",
+  "ar": "معمل القسطرة.",
+  "n": 14
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Emergency rooms.",
+  "ar": "غرف الطوارئ.",
+  "n": 15
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Interventional radiology.",
+  "ar": "الأشعة التداخلية.",
+  "n": 16
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Outpatient rooms.",
+  "ar": "غرف العيادات الخارجية.",
+  "n": 17
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Any other unit in the hospital, either with or without anesthesia or sedation, including local anesthesia.",
+  "ar": "أي وحدة أخرى في المستشفى، سواء مع تخدير أو تهدئة أو بدونهما، بما في ذلك التخدير الموضعي.",
+  "n": 18
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Surgical and invasive procedures include an approach to the human body that may be:",
+  "ar": "وتشمل الجراحة والإجراءات الباضعة أي وصول إلى جسم الإنسان قد يكون:",
+  "n": 19
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Through skin or mucous membrane, whether through an open cut or percutaneous or percutaneous endoscopic.",
+  "ar": "عبر الجلد أو الغشاء المخاطي، سواء بفتح جراحي مفتوح أو عن طريق الجلد أو عن طريق الجلد بالمنظار.",
+  "n": 20
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Through an orifice via an opening, endoscopic opening, or opening with percutaneous endoscopic assistance.",
+  "ar": "عبر فتحة طبيعية، من خلال فتح أو فتح بالمنظار أو فتح بمساعدة المنظار عن طريق الجلد.",
+  "n": 21
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Procedural sedation is defined as the technique of administering sedatives or dissociative agents with or without analgesics to induce an altered state of consciousness that allows the patient to tolerate painful or unpleasant procedures while preserving cardiorespiratory function.",
+  "ar": "تُعرَّف التهدئة أثناء الإجراء بأنها تقنية إعطاء مهدئات أو مواد تفارقية، مع مسكنات أو بدونها، لإحداث حالة وعي مغايرة تُمكّن المريض من تحمّل الإجراءات المؤلمة أو غير المريحة مع الحفاظ على وظائف القلب والتنفس.",
+  "n": 22
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "GAHAR surveyor shall survey all areas where surgery, invasive procedures, anesthesia, or sedation are taking place to ensure patient safety, staff competency, and effective utilization of these areas.",
+  "ar": "ويتولى مراجع الهيئة تقييم جميع المناطق التي تُجرى فيها الجراحة أو الإجراءات الباضعة أو التخدير أو التهدئة، للتأكد من سلامة المرضى وكفاءة العاملين والاستخدام الفعّال لهذه المناطق.",
+  "n": 23
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Chapter purpose:",
+  "ar": "الغرض من الفصل:",
+  "n": 24
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Safe and effective surgical and invasive procedures care.",
+  "ar": "رعاية جراحية ورعاية للإجراءات الباضعة آمنة وفعّالة.",
+  "n": 25
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Safe and effective anesthesia care.",
+  "ar": "رعاية تخدير آمنة وفعّالة.",
+  "n": 26
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 162,
+  "en": "Safe and patient-centered sedation services.",
+  "ar": "خدمات تهدئة آمنة ومتمحورة حول المريض.",
+  "n": 27
+ },
+ {
+  "code": "SAS.01",
+  "type": "عنوان",
+  "page": 169,
+  "en": "Provision of surgical and invasive procedure services follows applicable laws, regulations, and professional practice guidelines.",
+  "ar": "يتبع تقديم خدمات الجراحة والإجراءات الباضعة القوانين واللوائح والإرشادات المهنية المعمول بها.",
+  "n": 28
+ },
+ {
+  "code": "SAS.01",
+  "type": "الغرض",
+  "page": 169,
+  "en": "The laws, regulations, and professional practice guidelines control the provision of surgery and invasive procedure services by determining the appropriate spaces, infrastructure, patient flow, clean and waste flow, and minimum required equipment and staffing.",
+  "ar": "تضبط القوانين واللوائح والإرشادات المهنية تقديم خدمات الجراحة والإجراءات الباضعة من خلال تحديد المساحات المناسبة والبنية التحتية وحركة المرضى وحركة النظيف والنفايات والحد الأدنى المطلوب من المعدات والكوادر.",
+  "n": 29
+ },
+ {
+  "code": "SAS.01",
+  "type": "الغرض",
+  "page": 169,
+  "en": "The hospital is required to provide surgery and invasive procedure services all over the hospital safely by providing the required resources as obliged by national laws and regulations.",
+  "ar": "ويُطلب من المستشفى تقديم خدمات الجراحة والإجراءات الباضعة في كل أنحاء المستشفى بصورة آمنة، عبر توفير الموارد المطلوبة على النحو الذي تُلزم به القوانين واللوائح الوطنية.",
+  "n": 30
+ },
+ {
+  "code": "SAS.01",
+  "type": "دليل عملية المراجعة",
+  "page": 169,
+  "en": "GAHAR surveyor may observe the place, infrastructure supplies, medications, and equipment available by visiting the operating room department, endoscopy unit, cardiac catheterization unit, and any special unit where surgery or invasive procedures are performed.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ المكان والمستلزمات والبنية التحتية والأدوية والمعدات المتاحة، من خلال زيارة قسم غرف العمليات ووحدة المناظير ووحدة قسطرة القلب وأي وحدة خاصة تُجرى فيها الجراحة أو الإجراءات الباضعة.",
+  "n": 31
+ },
+ {
+  "code": "SAS.01",
+  "type": "دليل عملية المراجعة",
+  "page": 169,
+  "en": "GAHAR surveyor may interview staff members to ask about patient flow and clean and waste flow.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل العاملين ويسألهم عن حركة المرضى وحركة النظيف والنفايات.",
+  "n": 32
+ },
+ {
+  "code": "SAS.01",
+  "type": "دليل عملية المراجعة",
+  "page": 169,
+  "en": "GAHAR surveyor may review the corresponding staff files for those who performed surgeries and invasive procedures to check their qualifications and competencies.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على ملفات العاملين الذين نفّذوا جراحات وإجراءات باضعة للتحقق من مؤهلاتهم وكفاءاتهم.",
+  "n": 33
+ },
+ {
+  "code": "SAS.01",
+  "type": "دليل التطابق",
+  "page": 169,
+  "en": "All units providing surgery and invasive procedure services have appropriate spacing, ventilation, and infrastructure, including medical gases, and are well maintained.",
+  "ar": "جميع الوحدات التي تقدّم خدمات الجراحة والإجراءات الباضعة لديها مساحات وتهوية وبنية تحتية مناسبة، بما فيها الغازات الطبية، وهي مصانة جيدًا.",
+  "n": 34
+ },
+ {
+  "code": "SAS.01",
+  "type": "دليل التطابق",
+  "page": 169,
+  "en": "All units providing surgical and invasive procedure services have appropriate equipment, medical supplies, and medication.",
+  "ar": "جميع الوحدات التي تقدّم خدمات الجراحة والإجراءات الباضعة لديها معدات ومستلزمات طبية وأدوية مناسبة.",
+  "n": 35
+ },
+ {
+  "code": "SAS.01",
+  "type": "دليل التطابق",
+  "page": 169,
+  "en": "All surgical and invasive procedure staff are qualified and competent.",
+  "ar": "جميع العاملين في الجراحة والإجراءات الباضعة مؤهلون وأكفّاء.",
+  "n": 36
+ },
+ {
+  "code": "SAS.01",
+  "type": "دليل التطابق",
+  "page": 169,
+  "en": "There are professional practice guidelines in place to guide the proper provision of surgical and invasive procedures.",
+  "ar": "توجد إرشادات ممارسة مهنية توجّه التقديم السليم للجراحات والإجراءات الباضعة.",
+  "n": 37
+ },
+ {
+  "code": "SAS.01",
+  "type": "معايير مرتبطة",
+  "page": 169,
+  "en": "EFS.01 Hospital environment and facility safety management, WFM.12 Clinical Privileges, IMT. 08 Patient’s Medical record Management, ICD.04 Emergency Care Guidelines.",
+  "ar": "EFS.01 إدارة سلامة بيئة المستشفى ومنشآته؛ WFM.12 الامتيازات السريرية؛ IMT.08 إدارة السجل الطبي للمريض؛ ICD.04 إرشادات رعاية الطوارئ.",
+  "n": 38
+ },
+ {
+  "code": "SAS.02",
+  "type": "عنوان",
+  "page": 169,
+  "en": "The hospital has a process in place for booking surgical and invasive procedures.",
+  "ar": "لدى المستشفى عملية معتمدة لحجز الجراحات والإجراءات الباضعة.",
+  "n": 39
+ },
+ {
+  "code": "SAS.02",
+  "type": "الغرض",
+  "page": 169,
+  "en": "The process of booking the elective procedures is a critical step in running the operating rooms and all other units where surgeries and invasive procedures are performed.",
+  "ar": "تُعدّ عملية حجز الإجراءات الاختيارية خطوة حاسمة في تشغيل غرف العمليات وجميع الوحدات الأخرى التي تُجرى فيها الجراحات والإجراءات الباضعة.",
+  "n": 40
+ },
+ {
+  "code": "SAS.02",
+  "type": "الغرض",
+  "page": 169,
+  "en": "Applying proper booking, while taking into consideration the allowed elective time, staffing level, and clinical privileges of physicians, should be taken into consideration to ensure effective utilization of the unit as well as patient safety.",
+  "ar": "وينبغي تطبيق الحجز السليم مع مراعاة الوقت الاختياري المتاح ومستوى الكوادر والامتيازات السريرية للأطباء، بما يضمن الاستخدام الفعّال للوحدة وسلامة المرضى.",
+  "n": 41
+ },
+ {
+  "code": "SAS.02",
+  "type": "الغرض",
+  "page": 169,
+  "en": "The hospital shall develop and implement a policy and procedures for booking surgical and invasive procedures that address at least the following:",
+  "ar": "وعلى المستشفى أن تضع وتنفّذ سياسة وإجراءات لحجز الجراحات والإجراءات الباضعة تتناول على الأقل ما يلي:",
+  "n": 42
+ },
+ {
+  "code": "SAS.02",
+  "type": "الغرض (بند حرفي)",
+  "page": 170,
+  "en": "Surgeries and invasive procedures are booked according to granted clinical privileges.",
+  "ar": "تُحجز الجراحات والإجراءات الباضعة وفقًا للامتيازات السريرية الممنوحة.",
+  "label": "أ",
+  "n": 43
+ },
+ {
+  "code": "SAS.02",
+  "type": "الغرض (بند حرفي)",
+  "page": 170,
+  "en": "The booking should specify the start time and end time for surgery based on the international surgery times.",
+  "ar": "ينبغي أن يحدد الحجز وقت بدء الجراحة ووقت انتهائها استنادًا إلى أوقات الجراحة المعتمدة دوليًا.",
+  "label": "ب",
+  "n": 44
+ },
+ {
+  "code": "SAS.02",
+  "type": "الغرض (بند حرفي)",
+  "page": 170,
+  "en": "The hospital records surgeries and invasive procedures, whether they are scheduled, performed, or canceled.",
+  "ar": "تسجّل المستشفى الجراحات والإجراءات الباضعة، سواء كانت مجدولة أو منفَّذة أو ملغاة.",
+  "label": "ج",
+  "n": 45
+ },
+ {
+  "code": "SAS.02",
+  "type": "الغرض (بند حرفي)",
+  "page": 170,
+  "en": "Clear and safe mechanism to identify patients in the records.",
+  "ar": "آلية واضحة وآمنة للتعرّف على المرضى في السجلات.",
+  "label": "د",
+  "n": 46
+ },
+ {
+  "code": "SAS.02",
+  "type": "الغرض (بند حرفي)",
+  "page": 170,
+  "en": "A clear and safe mechanism to call patients for surgeries or invasive procedures.",
+  "ar": "آلية واضحة وآمنة لاستدعاء المرضى للجراحات أو الإجراءات الباضعة.",
+  "label": "هـ",
+  "n": 47
+ },
+ {
+  "code": "SAS.02",
+  "type": "الغرض",
+  "page": 170,
+  "en": "Analysis of the postponed and canceled surgeries and invasive procedures supports the hospital with reliable data for better management and utilization of the available resources.",
+  "ar": "ويوفّر تحليل الجراحات والإجراءات الباضعة المؤجلة والملغاة للمستشفى بيانات موثوقة لإدارة الموارد المتاحة واستخدامها على نحو أفضل.",
+  "n": 48
+ },
+ {
+  "code": "SAS.02",
+  "type": "دليل عملية المراجعة",
+  "page": 170,
+  "en": "GAHAR surveyor may review the hospital policy guiding the booking process for surgeries and invasive procedures, followed by interviewing involved staff members to check their awareness.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على سياسة المستشفى التي توجّه عملية حجز الجراحات والإجراءات الباضعة، ثم يقابل العاملين المعنيين للتحقق من إلمامهم بها.",
+  "n": 49
+ },
+ {
+  "code": "SAS.02",
+  "type": "دليل عملية المراجعة",
+  "page": 170,
+  "en": "GAHAR surveyor may review the recorded documents of the booking process to ensure ongoing accuracy and consistency of the process and analyze the causes of postponing and/or canceling surgeries or invasive procedures.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على المستندات المسجلة لعملية الحجز للتأكد من دقة العملية واتساقها بصورة مستمرة، ولتحليل أسباب تأجيل و/أو إلغاء الجراحات أو الإجراءات الباضعة.",
+  "n": 50
+ },
+ {
+  "code": "SAS.02",
+  "type": "دليل عملية المراجعة",
+  "page": 170,
+  "en": "GAHAR surveyor may review the related documents to check the recorded timing of all patient flow steps inside the unit and analyze this punctuality.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على المستندات ذات الصلة للتحقق من تسجيل توقيتات جميع خطوات حركة المريض داخل الوحدة، وتحليل الالتزام بهذه التوقيتات.",
+  "n": 51
+ },
+ {
+  "code": "SAS.02",
+  "type": "دليل عملية المراجعة",
+  "page": 170,
+  "en": "GAHAR surveyor may review staff files of physicians requesting booking or performing surgical and invasive procedures to ensure that their clinical privileges are appropriate to/matched with those types of surgeries and invasive procedures.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على ملفات الأطباء الذين يطلبون الحجز أو ينفّذون جراحات وإجراءات باضعة، للتأكد من أن امتيازاتهم السريرية مناسبة لهذه الأنواع من الجراحات والإجراءات الباضعة ومتوافقة معها.",
+  "n": 52
+ },
+ {
+  "code": "SAS.02",
+  "type": "دليل التطابق",
+  "page": 170,
+  "en": "The hospital has an approved policy and procedures guiding the booking process that addresses all elements mentioned in the intent from a) through e).",
+  "ar": "لدى المستشفى سياسة وإجراءات معتمدة توجّه عملية الحجز وتتناول جميع العناصر المذكورة في الغرض من (أ) إلى (هـ).",
+  "n": 53
+ },
+ {
+  "code": "SAS.02",
+  "type": "دليل التطابق",
+  "page": 170,
+  "en": "There is an ongoing process to ensure that booked procedures match the clinical privileges of the booking physicians.",
+  "ar": "توجد عملية مستمرة للتأكد من توافق الإجراءات المحجوزة مع الامتيازات السريرية للأطباء الحاجزين.",
+  "n": 54
+ },
+ {
+  "code": "SAS.02",
+  "type": "دليل التطابق",
+  "page": 170,
+  "en": "There is an ongoing process for booking all elective procedures and determining the needed time for each procedure.",
+  "ar": "توجد عملية مستمرة لحجز جميع الإجراءات الاختيارية وتحديد الوقت اللازم لكل إجراء.",
+  "n": 55
+ },
+ {
+  "code": "SAS.02",
+  "type": "دليل التطابق",
+  "page": 170,
+  "en": "There is a process for analyzing postponed and canceled procedures, and action is taken to improve them.",
+  "ar": "توجد عملية لتحليل الإجراءات المؤجلة والملغاة، ويُتخذ إجراء بشأنها لتحسينها.",
+  "n": 56
+ },
+ {
+  "code": "SAS.02",
+  "type": "دليل التطابق",
+  "page": 170,
+  "en": "Punctuality (timekeeping) of procedures in the operating room is maintained and recorded, starting with the patient's call and ending with the room being cleaned after the procedure.",
+  "ar": "يُحافظ على الالتزام بتوقيت الإجراءات في غرفة العمليات ويُسجَّل، بدءًا من استدعاء المريض وانتهاءً بتنظيف الغرفة بعد الإجراء.",
+  "n": 57
+ },
+ {
+  "code": "SAS.02",
+  "type": "معايير مرتبطة",
+  "page": 170,
+  "en": "WFM.12 Clinical Privileges, QPI.06 Clinical Performance Measures, ICD.15 Plan of care.",
+  "ar": "WFM.12 الامتيازات السريرية؛ QPI.06 مقاييس الأداء السريري؛ ICD.15 خطة الرعاية.",
+  "n": 58
+ },
+ {
+  "code": "SAS.03",
+  "type": "عنوان",
+  "page": 170,
+  "en": "Comprehensive medical and nursing assessment is performed before surgical and invasive procedures.",
+  "ar": "يُجرى تقييم طبي وتمريضي شامل قبل الجراحات والإجراءات الباضعة.",
+  "n": 59
+ },
+ {
+  "code": "SAS.03",
+  "type": "الغرض",
+  "page": 170,
+  "en": "Completed patient assessment before surgery by requesting the needed investigations to ensure the diagnosis, reveal risk factors, assess patient medical condition, or determine baseline patient condition, followed by proper management of all identified diagnoses and risk factors.",
+  "ar": "يُستكمل تقييم المريض قبل الجراحة بطلب الفحوص اللازمة لتأكيد التشخيص وكشف عوامل الخطورة وتقييم الحالة الطبية للمريض أو تحديد حالته الأساسية، ويتبع ذلك الإدارة السليمة لجميع التشخيصات وعوامل الخطورة المحددة.",
+  "n": 60
+ },
+ {
+  "code": "SAS.03",
+  "type": "الغرض",
+  "page": 170,
+  "en": "Accordingly, risk assessment of the patient's condition is needed for all surgeries to determine the necessary precautions and inform the patient and family about the expected outcome of the surgery.",
+  "ar": "وبناءً على ذلك، يلزم تقييم خطورة حالة المريض في جميع الجراحات لتحديد الاحتياطات اللازمة وإبلاغ المريض وأسرته بالنتيجة المتوقعة للجراحة.",
+  "n": 61
+ },
+ {
+  "code": "SAS.03",
+  "type": "الغرض",
+  "page": 171,
+  "en": "Patient assessment should be reviewed and repeated if a surgery/invasive procedure is postponed or canceled to maintain the validity of the patient assessment.",
+  "ar": "وينبغي مراجعة تقييم المريض وإعادة إجرائه إذا تأجلت أو أُلغيت جراحة أو إجراء باضع، للحفاظ على صلاحية التقييم.",
+  "n": 62
+ },
+ {
+  "code": "SAS.03",
+  "type": "الغرض",
+  "page": 171,
+  "en": "The hospital must perform a complete patient assessment before any elective surgery, supported by the results of the required investigations, followed by a risk evaluation for the surgery.",
+  "ar": "وعلى المستشفى إجراء تقييم كامل للمريض قبل أي جراحة اختيارية، مدعومًا بنتائج الفحوص المطلوبة، ويتبعه تقييم لخطورة الجراحة.",
+  "n": 63
+ },
+ {
+  "code": "SAS.03",
+  "type": "دليل عملية المراجعة",
+  "page": 171,
+  "en": "GAHAR surveyor may review a sample of medical records of patients who underwent surgery or invasive procedure to ensure compliance with a complete assessment of the patient, availability of results of requested investigations, risk classification before surgery or invasive procedure, informed consent, and appropriate management of the risk factors.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على عيّنة من السجلات الطبية لمرضى خضعوا لجراحة أو إجراء باضع، للتأكد من استكمال تقييم المريض وتوافر نتائج الفحوص المطلوبة وتصنيف الخطورة قبل الجراحة أو الإجراء الباضع والموافقة المستنيرة والإدارة السليمة لعوامل الخطورة.",
+  "n": 64
+ },
+ {
+  "code": "SAS.03",
+  "type": "دليل عملية المراجعة",
+  "page": 171,
+  "en": "GAHAR surveyor may interview involved medical and nursing staff members to check their awareness.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل أعضاء الفريق الطبي والتمريضي المعنيين للتحقق من إلمامهم.",
+  "n": 65
+ },
+ {
+  "code": "SAS.03",
+  "type": "دليل التطابق",
+  "page": 171,
+  "en": "A complete preoperative medical assessment is performed for all patients undergoing surgery or invasive procedure.",
+  "ar": "يُجرى تقييم طبي كامل قبل الجراحة لجميع المرضى الذين يخضعون لجراحة أو إجراء باضع.",
+  "n": 66
+ },
+ {
+  "code": "SAS.03",
+  "type": "دليل التطابق",
+  "page": 171,
+  "en": "A complete preoperative nursing assessment is performed for all patients undergoing surgery or invasive procedure.",
+  "ar": "يُجرى تقييم تمريضي كامل قبل الجراحة لجميع المرضى الذين يخضعون لجراحة أو إجراء باضع.",
+  "n": 67
+ },
+ {
+  "code": "SAS.03",
+  "type": "دليل التطابق",
+  "page": 171,
+  "en": "Results of investigations are available for healthcare professionals before the surgery or invasive procedure.",
+  "ar": "نتائج الفحوص متاحة للمهنيين الصحيين قبل الجراحة أو الإجراء الباضع.",
+  "n": 68
+ },
+ {
+  "code": "SAS.03",
+  "type": "دليل التطابق",
+  "page": 171,
+  "en": "The identified risks of the patient’s conditions are documented in the patient’s medical record before surgery or invasive procedure.",
+  "ar": "عوامل الخطورة المحددة لحالة المريض موثقة في سجله الطبي قبل الجراحة أو الإجراء الباضع.",
+  "n": 69
+ },
+ {
+  "code": "SAS.03",
+  "type": "دليل التطابق",
+  "page": 171,
+  "en": "Action is taken to manage the risk factors before the surgery or invasive procedure.",
+  "ar": "يُتخذ إجراء لإدارة عوامل الخطورة قبل الجراحة أو الإجراء الباضع.",
+  "n": 70
+ },
+ {
+  "code": "SAS.03",
+  "type": "معايير مرتبطة",
+  "page": 171,
+  "en": "ICD.15 Plan of care, MT. 08 Patient’s Medical record Management, SAS.02 Booking of surgeries and invasive procedures, WFM.15 Nursing laws and regulations, WFM.05 Verifying credentials, SAS.16 Anesthesia Plan.",
+  "ar": "ICD.15 خطة الرعاية؛ IMT.08 إدارة السجل الطبي للمريض؛ SAS.02 حجز الجراحات والإجراءات الباضعة؛ WFM.15 قوانين ولوائح التمريض؛ WFM.05 التحقق من المؤهلات؛ SAS.16 خطة التخدير.",
+  "n": 71,
+  "note": "طُبع في الدليل MT. 08، والمقصود IMT.08 إدارة السجل الطبي للمريض، وأُبقي المعنى كما هو مطبوعًا.",
+  "note_en": "Printed in the manual as MT. 08; the intended standard is IMT.08 Patient’s Medical record Management. The meaning is kept as printed."
+ },
+ {
+  "code": "SAS.04",
+  "type": "عنوان",
+  "page": 171,
+  "en": "In life-threatening emergencies, a brief medical assessment and planning are performed.",
+  "ar": "في حالات الطوارئ المهددة للحياة، يُجرى تقييم طبي موجز وتخطيط للرعاية.",
+  "n": 72
+ },
+ {
+  "code": "SAS.04",
+  "type": "الغرض",
+  "page": 171,
+  "en": "Life-threatening emergencies require immediate intervention to save the patient’s life. In such situations, a complete patient assessment could be time-consuming and compromise the patient's condition.",
+  "ar": "تتطلب حالات الطوارئ المهددة للحياة تدخّلًا فوريًا لإنقاذ حياة المريض. وفي هذه الحالات قد يستغرق التقييم الكامل للمريض وقتًا يضرّ بحالته.",
+  "n": 73
+ },
+ {
+  "code": "SAS.04",
+  "type": "الغرض",
+  "page": 171,
+  "en": "The hospital is required to perform a focused patient assessment, which should be documented in the patient’s medical record for the medicolegal issues and proper communication between staff, followed by determining the patient’s plan of care and immediate intervention. The focused patient assessment shall include at least the following:",
+  "ar": "ويُطلب من المستشفى إجراء تقييم مركّز للمريض، يُوثَّق في سجله الطبي لأغراض المسؤولية الطبية والقانونية وللتواصل السليم بين العاملين، ويتبعه تحديد خطة رعاية المريض والتدخل الفوري. ويشمل التقييم المركّز للمريض على الأقل ما يلي:",
+  "n": 74
+ },
+ {
+  "code": "SAS.04",
+  "type": "الغرض (بند حرفي)",
+  "page": 171,
+  "en": "Patient needs and condition.",
+  "ar": "احتياجات المريض وحالته.",
+  "label": "أ",
+  "n": 75
+ },
+ {
+  "code": "SAS.04",
+  "type": "الغرض (بند حرفي)",
+  "page": 171,
+  "en": "Preoperative diagnosis.",
+  "ar": "التشخيص قبل الجراحة.",
+  "label": "ب",
+  "n": 76
+ },
+ {
+  "code": "SAS.04",
+  "type": "الغرض (بند حرفي)",
+  "page": 171,
+  "en": "Plan for surgery / invasive procedure.",
+  "ar": "خطة الجراحة/الإجراء الباضع.",
+  "label": "ج",
+  "n": 77
+ },
+ {
+  "code": "SAS.04",
+  "type": "دليل عملية المراجعة",
+  "page": 171,
+  "en": "GAHAR surveyor may review a sample of patients' medical records for those who underwent emergency surgery to check the focused patient's assessment related to the patient's medical condition.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على عيّنة من السجلات الطبية لمرضى خضعوا لجراحة طارئة، للتحقق من التقييم المركّز للمريض المتصل بحالته الطبية.",
+  "n": 78
+ },
+ {
+  "code": "SAS.04",
+  "type": "دليل عملية المراجعة",
+  "page": 172,
+  "en": "GAHAR surveyor may review a sample of patients' medical records for those who underwent emergency surgery to ensure an anesthesia risk assessment is determined before surgery and risk classification is completed by the time of intervention.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على عيّنة من السجلات الطبية لمرضى خضعوا لجراحة طارئة، للتأكد من تحديد تقييم خطورة التخدير قبل الجراحة واستكمال تصنيف الخطورة بحلول وقت التدخل.",
+  "n": 79
+ },
+ {
+  "code": "SAS.04",
+  "type": "دليل عملية المراجعة",
+  "page": 172,
+  "en": "GAHAR surveyor may interview involved staff members to ensure their awareness.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل العاملين المعنيين للتأكد من إلمامهم.",
+  "n": 80
+ },
+ {
+  "code": "SAS.04",
+  "type": "دليل التطابق",
+  "page": 172,
+  "en": "A focused medical assessment is performed for patients undergoing life-threatening surgery.",
+  "ar": "يُجرى تقييم طبي مركّز للمرضى الذين يخضعون لجراحة مهددة للحياة.",
+  "n": 81
+ },
+ {
+  "code": "SAS.04",
+  "type": "دليل التطابق",
+  "page": 172,
+  "en": "Anesthesia risk assessment of the patient's condition is determined before surgery.",
+  "ar": "يُحدَّد تقييم خطورة التخدير لحالة المريض قبل الجراحة.",
+  "n": 82
+ },
+ {
+  "code": "SAS.04",
+  "type": "دليل التطابق",
+  "page": 172,
+  "en": "The focused assessment is documented in the patient’s medical record.",
+  "ar": "التقييم المركّز موثَّق في السجل الطبي للمريض.",
+  "n": 83
+ },
+ {
+  "code": "SAS.04",
+  "type": "دليل التطابق",
+  "page": 172,
+  "en": "The plan of care is performed on time for those patients.",
+  "ar": "تُنفَّذ خطة الرعاية في وقتها لهؤلاء المرضى.",
+  "n": 84
+ },
+ {
+  "code": "SAS.04",
+  "type": "معايير مرتبطة",
+  "page": 172,
+  "en": "ICD.04 Emergency Care Guidelines, SAS.16 Anesthesia Plan, WFM.12 Clinical Privileges, IMT. 08 Patient’s Medical record Management,",
+  "ar": "ICD.04 إرشادات رعاية الطوارئ؛ SAS.16 خطة التخدير؛ WFM.12 الامتيازات السريرية؛ IMT.08 إدارة السجل الطبي للمريض.",
+  "n": 85
+ },
+ {
+  "code": "SAS.05",
+  "type": "عنوان",
+  "page": 172,
+  "en": "GSR.14 The precise site where surgery or invasive procedure shall be performed is clearly marked by the physician, along with the patient and/or family involvement.",
+  "ar": "GSR.14 يوضّح الطبيب الموضع الدقيق الذي ستُجرى فيه الجراحة أو الإجراء الباضع بعلامة واضحة، بمشاركة المريض و/أو أسرته.",
+  "n": 86
+ },
+ {
+  "code": "SAS.05",
+  "type": "الغرض",
+  "page": 172,
+  "en": "Performing the right surgery on the right patient and the right side without any retained instrument is the main objective of surgical safety. Surgical Site Marking is an error reduction strategy. Establishing related policies and procedures, known as the universal protocol, is the initial step for offering safe surgery. The hospital shall develop and implement a policy and procedures for the site marking process that includes at least the following:",
+  "ar": "إن إجراء الجراحة الصحيحة للمريض الصحيح وفي الجانب الصحيح، دون أي أداة متروكة، هو الهدف الرئيسي لسلامة الجراحة. وتعدّ علامة موضع الجراحة استراتيجية لتقليل الأخطاء، ويُعدّ وضع سياسات وإجراءات ذات صلة، المعروفة بالبروتوكول الشامل، الخطوة الأولى لتقديم جراحة آمنة. وعلى المستشفى أن تضع وتنفّذ سياسة وإجراءات لعملية وضع علامة الموضع تشمل على الأقل ما يلي:",
+  "n": 87
+ },
+ {
+  "code": "SAS.05",
+  "type": "الغرض (بند حرفي)",
+  "page": 172,
+  "en": "Unified mark on the nearest surgical site.",
+  "ar": "علامة موحّدة على أقرب نقطة إلى موضع الجراحة.",
+  "label": "أ",
+  "n": 88
+ },
+ {
+  "code": "SAS.05",
+  "type": "الغرض (بند حرفي)",
+  "page": 172,
+  "en": "Indication of site marking.",
+  "ar": "بيان دواعي وضع علامة الموضع.",
+  "label": "ب",
+  "n": 89
+ },
+ {
+  "code": "SAS.05",
+  "type": "الغرض (بند حرفي)",
+  "page": 172,
+  "en": "The physician who will perform the surgery / invasive procedure is responsible for site marking.",
+  "ar": "الطبيب الذي سينفّذ الجراحة/الإجراء الباضع هو المسؤول عن وضع علامة الموضع.",
+  "label": "ج",
+  "n": 90
+ },
+ {
+  "code": "SAS.05",
+  "type": "الغرض (بند حرفي)",
+  "page": 172,
+  "en": "Involvement of the patient.",
+  "ar": "مشاركة المريض.",
+  "label": "د",
+  "n": 91
+ },
+ {
+  "code": "SAS.05",
+  "type": "الغرض (بند حرفي)",
+  "page": 172,
+  "en": "Surgeries and procedures exempted from site marking.",
+  "ar": "الجراحات والإجراءات المستثناة من وضع علامة الموضع.",
+  "label": "هـ",
+  "n": 92
+ },
+ {
+  "code": "SAS.05",
+  "type": "الغرض (بند حرفي)",
+  "page": 172,
+  "en": "Appropriate time for surgical site marking before surgery.",
+  "ar": "التوقيت المناسب لوضع علامة موضع الجراحة قبل الجراحة.",
+  "label": "و",
+  "n": 93
+ },
+ {
+  "code": "SAS.05",
+  "type": "الغرض (بند حرفي)",
+  "page": 172,
+  "en": "Monitoring compliance with the process.",
+  "ar": "متابعة الالتزام بهذه العملية.",
+  "label": "ز",
+  "n": 94
+ },
+ {
+  "code": "SAS.05",
+  "type": "دليل عملية المراجعة",
+  "page": 172,
+  "en": "GAHAR surveyor may review the hospital policy guiding the site marking process.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على سياسة المستشفى التي توجّه عملية وضع علامة الموضع.",
+  "n": 95
+ },
+ {
+  "code": "SAS.05",
+  "type": "دليل عملية المراجعة",
+  "page": 172,
+  "en": "GAHAR surveyor may interview involved staff members to check their awareness of the hospital policy.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل العاملين المعنيين للتحقق من إلمامهم بسياسة المستشفى.",
+  "n": 96
+ },
+ {
+  "code": "SAS.05",
+  "type": "دليل عملية المراجعة",
+  "page": 172,
+  "en": "GAHAR surveyor may observe to check the presence of a clear, approved, non-washable mark on the surgery / invasive procedure site (when applicable)",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ وجود علامة واضحة معتمدة لا تزول بالغسل على موضع الجراحة/الإجراء الباضع (عند انطباق ذلك).",
+  "n": 97
+ },
+ {
+  "code": "SAS.05",
+  "type": "دليل التطابق",
+  "page": 172,
+  "en": "The hospital has an approved policy guiding the site marking process that includes at least elements from a) through g) mentioned in the intent.",
+  "ar": "لدى المستشفى سياسة معتمدة توجّه عملية وضع علامة الموضع وتشمل على الأقل العناصر من (أ) إلى (ز) المذكورة في الغرض.",
+  "n": 98
+ },
+ {
+  "code": "SAS.05",
+  "type": "دليل التطابق",
+  "page": 172,
+  "en": "Involved staff are aware of the implementation of site marking.",
+  "ar": "العاملون المعنيون على علم بتطبيق وضع علامة الموضع.",
+  "n": 99
+ },
+ {
+  "code": "SAS.05",
+  "type": "دليل التطابق",
+  "page": 172,
+  "en": "Site marking is a unified mark throughout the hospital and is performed by the physician responsible for the surgery or invasive procedure.",
+  "ar": "علامة الموضع موحّدة في كل أنحاء المستشفى، ويضعها الطبيب المسؤول عن الجراحة أو الإجراء الباضع.",
+  "n": 100
+ },
+ {
+  "code": "SAS.05",
+  "type": "دليل التطابق",
+  "page": 172,
+  "en": "Site marking is performed before sending the patient to the operating room, involving the patient and the patient’s family.",
+  "ar": "تُوضع علامة الموضع قبل إرسال المريض إلى غرفة العمليات، بمشاركة المريض وأسرته.",
+  "n": 101
+ },
+ {
+  "code": "SAS.05",
+  "type": "دليل التطابق",
+  "page": 173,
+  "en": "The hospital monitors the reported data regarding the site marking process and takes actions to control or improve the process as appropriate.",
+  "ar": "تتابع المستشفى البيانات المبلَّغ عنها بشأن عملية وضع علامة الموضع، وتتخذ إجراءات للضبط أو التحسين حسب الاقتضاء.",
+  "n": 102
+ },
+ {
+  "code": "SAS.05",
+  "type": "معايير مرتبطة",
+  "page": 173,
+  "en": "ACT.03 Patient identification, SAS.07 Time-out/sign-out, WFM.12 Clinical Privileges, PCC.07 Patient and family education process, SAS.03 Assessment before surgery and invasive procedures.",
+  "ar": "ACT.03 التعرّف على المريض؛ SAS.07 التوقف التحققي/التسجيل الختامي؛ WFM.12 الامتيازات السريرية؛ PCC.07 عملية تثقيف المريض وأسرته؛ SAS.03 التقييم قبل الجراحة والإجراءات الباضعة.",
+  "n": 103
+ },
+ {
+  "code": "SAS.06",
+  "type": "عنوان",
+  "page": 173,
+  "en": "GSR.15 Documents and equipment needed for procedures, anesthesia, or sedation are verified to be on hand, correct, and properly functioning before calling for the patient.",
+  "ar": "GSR.15 يُتحقَّق من توافر المستندات والمعدات اللازمة للإجراءات أو التخدير أو التهدئة، ومن كونها صحيحة وتعمل بصورة سليمة، قبل استدعاء المريض.",
+  "n": 104
+ },
+ {
+  "code": "SAS.06",
+  "type": "الغرض",
+  "page": 173,
+  "en": "Ensuring the availability of all needed items, such as blood booking, the results of the requested investigation, or a special prosthesis, should be done as a preoperative verification process to ensure patient safety and appropriateness of care.",
+  "ar": "ينبغي التأكد من توافر جميع العناصر اللازمة، مثل حجز الدم أو نتائج الفحوص المطلوبة أو طَرْف اصطناعي خاص، من خلال عملية تحقق قبل الجراحة تضمن سلامة المريض وملاءمة الرعاية.",
+  "n": 105
+ },
+ {
+  "code": "SAS.06",
+  "type": "الغرض",
+  "page": 173,
+  "en": "Ensuring the availability and functioning of needed equipment minimizes the risk of errors by preventing the use of malfunctioning equipment or the cancellation of surgery and invasive procedures after the patient goes to the operating rooms or invasive procedure unit. Implementing regular checkups is a quality improvement process that should be guided by designed checklists and performed by trained staff.",
+  "ar": "ويقلّل التأكد من توافر المعدات اللازمة وعملها من مخاطر الأخطاء، بمنع استخدام معدات معطّلة أو إلغاء الجراحات والإجراءات الباضعة بعد انتقال المريض إلى غرف العمليات أو وحدة الإجراءات الباضعة. وتنفيذ فحوص دورية عملية تحسين جودة ينبغي أن توجّهها قوائم تحقق مصممة وينفّذها عاملون مدرَّبون.",
+  "n": 106
+ },
+ {
+  "code": "SAS.06",
+  "type": "الغرض",
+  "page": 173,
+  "en": "The hospital is required to ensure the availability and functioning of equipment needed for the surgery and invasive procedure before calling for the patient. This equipment and tools could differ according to the type of surgery and invasive procedure or the use of anesthesia and sedation.",
+  "ar": "ويُطلب من المستشفى التأكد من توافر المعدات اللازمة للجراحة والإجراء الباضع وعملها قبل استدعاء المريض. وقد تختلف هذه المعدات والأدوات حسب نوع الجراحة والإجراء الباضع أو استخدام التخدير والتهدئة.",
+  "n": 107
+ },
+ {
+  "code": "SAS.06",
+  "type": "الغرض",
+  "page": 173,
+  "en": "Also, the hospital is required to have a process for preoperative verification of the availability of all needed or requested documents and other items before the patient goes for surgery or an invasive procedure. The preoperative verification process shall include the following:",
+  "ar": "كما يُطلب من المستشفى وجود عملية تحقق قبل الجراحة من توافر جميع المستندات والعناصر الأخرى اللازمة أو المطلوبة قبل انتقال المريض للجراحة أو الإجراء الباضع. وتشمل عملية التحقق قبل الجراحة ما يلي:",
+  "n": 108
+ },
+ {
+  "code": "SAS.06",
+  "type": "الغرض",
+  "page": 173,
+  "en": "The identification of the patient and the planned procedure with the involvement of the patient/family.",
+  "ar": "التعرّف على المريض والإجراء المخطط له بمشاركة المريض/الأسرة.",
+  "n": 109
+ },
+ {
+  "code": "SAS.06",
+  "type": "الغرض",
+  "page": 173,
+  "en": "The availability and functioning of needed equipment.",
+  "ar": "توافر المعدات اللازمة وعملها.",
+  "n": 110
+ },
+ {
+  "code": "SAS.06",
+  "type": "الغرض",
+  "page": 173,
+  "en": "Informed consent and related education to the patient",
+  "ar": "الموافقة المستنيرة والتثقيف المرتبط بها للمريض.",
+  "n": 111
+ },
+ {
+  "code": "SAS.06",
+  "type": "الغرض",
+  "page": 173,
+  "en": "Precise site marking",
+  "ar": "وضع علامة الموضع بدقة.",
+  "n": 112
+ },
+ {
+  "code": "SAS.06",
+  "type": "الغرض",
+  "page": 173,
+  "en": "Results of requested investigations and diagnostic imaging",
+  "ar": "نتائج الفحوص المطلوبة والتصوير التشخيصي.",
+  "n": 113
+ },
+ {
+  "code": "SAS.06",
+  "type": "الغرض",
+  "page": 173,
+  "en": "Blood booking and ensuring blood availability.",
+  "ar": "حجز الدم والتأكد من توافره.",
+  "n": 114
+ },
+ {
+  "code": "SAS.06",
+  "type": "الغرض",
+  "page": 173,
+  "en": "Implantable devices and special prostheses.",
+  "ar": "الأجهزة القابلة للزرع والأطراف الاصطناعية الخاصة.",
+  "n": 115
+ },
+ {
+  "code": "SAS.06",
+  "type": "الغرض",
+  "page": 173,
+  "en": "Special precautions for infection control preparation.",
+  "ar": "احتياطات خاصة لتحضير مكافحة العدوى.",
+  "n": 116
+ },
+ {
+  "code": "SAS.06",
+  "type": "دليل عملية المراجعة",
+  "page": 173,
+  "en": "GAHAR surveyor may interview involved staff to check their awareness of the hospital preoperative verification process, followed by tracing the patient who underwent or is going to undergo surgery / invasive procedure to ensure the correct verification process for needed documents and other requested orders, such as blood booking or investigations.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل العاملين المعنيين للتحقق من إلمامهم بعملية التحقق قبل الجراحة في المستشفى، ثم يتتبّع مريضًا خضع أو سيخضع لجراحة/إجراء باضع للتأكد من صحة عملية التحقق من المستندات اللازمة وغيرها من الطلبات، مثل حجز الدم أو الفحوص.",
+  "n": 117
+ },
+ {
+  "code": "SAS.06",
+  "type": "دليل عملية المراجعة",
+  "page": 173,
+  "en": "GAHAR surveyor may observe patient endorsement to the operating room or other invasive procedure unit.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ تسليم المريض إلى غرفة العمليات أو وحدة الإجراءات الباضعة.",
+  "n": 118
+ },
+ {
+  "code": "SAS.06",
+  "type": "دليل عملية المراجعة",
+  "page": 173,
+  "en": "GAHAR surveyor may review the document of endorsement and the checklist showing the availability and functioning of needed equipment.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على مستند التسليم وقائمة التحقق التي تُظهر توافر المعدات اللازمة وعملها.",
+  "n": 119
+ },
+ {
+  "code": "SAS.06",
+  "type": "دليل التطابق",
+  "page": 173,
+  "en": "The hospital has a process for preoperative verification of all needed documents and equipment.",
+  "ar": "لدى المستشفى عملية تحقق قبل الجراحة من جميع المستندات والمعدات اللازمة.",
+  "n": 120
+ },
+ {
+  "code": "SAS.06",
+  "type": "دليل التطابق",
+  "page": 174,
+  "en": "The staff involved are trained on the hospital process for preoperative verification.",
+  "ar": "العاملون المعنيون مدرَّبون على عملية التحقق قبل الجراحة في المستشفى.",
+  "n": 121
+ },
+ {
+  "code": "SAS.06",
+  "type": "دليل التطابق",
+  "page": 174,
+  "en": "Recorded evidence of preoperative verification of all items mentioned in the intent before each surgery or invasive procedure exists.",
+  "ar": "توجد أدلة مسجلة على التحقق قبل الجراحة من جميع العناصر المذكورة في الغرض قبل كل جراحة أو إجراء باضع.",
+  "n": 122
+ },
+ {
+  "code": "SAS.06",
+  "type": "دليل التطابق",
+  "page": 174,
+  "en": "The hospital monitors the reported data on the preoperative verification process and takes actions to control or improve the process as appropriate.",
+  "ar": "تتابع المستشفى البيانات المبلَّغ عنها بشأن عملية التحقق قبل الجراحة، وتتخذ إجراءات للضبط أو التحسين حسب الاقتضاء.",
+  "n": 123
+ },
+ {
+  "code": "SAS.06",
+  "type": "معايير مرتبطة",
+  "page": 174,
+  "en": "ACT.03 Patient identification, SAS.01 Surgery and Invasive Procedure Services, PCC.08 Informed consent, SAS.05 Surgical Site Marking.",
+  "ar": "ACT.03 التعرّف على المريض؛ SAS.01 خدمات الجراحة والإجراءات الباضعة؛ PCC.08 الموافقة المستنيرة؛ SAS.05 علامة موضع الجراحة.",
+  "n": 124
+ },
+ {
+  "code": "SAS.07",
+  "type": "عنوان",
+  "page": 174,
+  "en": "GSR.16 Time-out is conducted before starting surgical and invasive procedures, and sign-out is done before leaving the procedure location.",
+  "ar": "GSR.16 يُجرى التوقف التحققي قبل بدء الجراحات والإجراءات الباضعة، ويُجرى التسجيل الختامي قبل مغادرة موقع الإجراء.",
+  "n": 125
+ },
+ {
+  "code": "SAS.07",
+  "type": "الغرض",
+  "page": 174,
+  "en": "Time out for verification of the correct patient, correct surgery or invasive procedure, and correct site and side of surgery or invasive procedure is a single process proven to reduce wrong-site surgery.",
+  "ar": "التوقف التحققي للتأكد من المريض الصحيح والجراحة أو الإجراء الباضع الصحيح وموضع الجراحة وجانبها الصحيحين عملية واحدة ثبت أنها تقلّل الجراحة في موضع خاطئ.",
+  "n": 126
+ },
+ {
+  "code": "SAS.07",
+  "type": "الغرض",
+  "page": 174,
+  "en": "The surgery or invasive procedure team, including the performing physician, the nurse, and the anesthesiologist, when applicable, is involved in the time-out process.",
+  "ar": "ويشارك في عملية التوقف التحققي فريق الجراحة أو الإجراء الباضع، بما فيه الطبيب المنفّذ والممرض وطبيب التخدير عند انطباق ذلك.",
+  "n": 127
+ },
+ {
+  "code": "SAS.07",
+  "type": "الغرض",
+  "page": 174,
+  "en": "When performing a surgery or invasive procedure, healthcare professionals should verify the right patient, the right type of surgery, the right site, the right side, and the patient receiving prophylactic antibiotics if applicable.",
+  "ar": "وعند تنفيذ جراحة أو إجراء باضع، ينبغي للمهنيين الصحيين التحقق من المريض الصحيح ونوع الجراحة الصحيح والموضع الصحيح والجانب الصحيح، وحصول المريض على المضادات الحيوية الوقائية إن انطبق ذلك.",
+  "n": 128
+ },
+ {
+  "code": "SAS.07",
+  "type": "الغرض",
+  "page": 174,
+  "en": "The team shall not start the surgical or invasive procedure before resolving any conflict or confusion the team members could raise.",
+  "ar": "ولا يبدأ الفريق الجراحة أو الإجراء الباضع قبل حسم أي تعارض أو لبس قد يثيره أعضاء الفريق.",
+  "n": 129
+ },
+ {
+  "code": "SAS.07",
+  "type": "الغرض",
+  "page": 174,
+  "en": "The hospital shall develop and implement a policy and procedures to ensure the correct patient, the correct surgery or invasive procedure, and the correct site and side of the surgery or invasive procedure. The time-out process shall be applied just before the start of the surgery or invasive procedure (after induction of anesthesia).",
+  "ar": "وعلى المستشفى أن تضع وتنفّذ سياسة وإجراءات تضمن المريض الصحيح والجراحة أو الإجراء الباضع الصحيح وموضع الجراحة أو الإجراء وجانبه الصحيحين. ويُطبَّق التوقف التحققي قبل بدء الجراحة أو الإجراء الباضع مباشرة (بعد بدء التخدير).",
+  "n": 130
+ },
+ {
+  "code": "SAS.07",
+  "type": "الغرض",
+  "page": 174,
+  "en": "According to WHO, sign-out is a part of the safe surgery checklist in which the operating team shall review all the processes so far before leaving the operating location, including the procedure name, ensuring completion of the counting process, verifying the extracted specimen against its label as well as raising any other concerns and problems during the procedure.",
+  "ar": "ووفقًا لمنظمة الصحة العالمية، التسجيل الختامي جزء من قائمة التحقق للجراحة الآمنة، يراجع فيه فريق العمليات جميع الخطوات التي جرت قبل مغادرة موقع العمليات، بما فيها اسم الإجراء، والتأكد من اكتمال عملية العدّ، والتحقق من العينة المستخرجة مقابل بطاقتها، وإثارة أي شواغل ومشكلات أخرى حدثت أثناء الإجراء.",
+  "n": 131
+ },
+ {
+  "code": "SAS.07",
+  "type": "دليل عملية المراجعة",
+  "page": 174,
+  "en": "GAHAR surveyor may review the hospital policy guiding the time-out process and interview involved staff members to ensure their awareness.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على سياسة المستشفى التي توجّه عملية التوقف التحققي وأن يقابل العاملين المعنيين للتأكد من إلمامهم.",
+  "n": 132
+ },
+ {
+  "code": "SAS.07",
+  "type": "دليل عملية المراجعة",
+  "page": 174,
+  "en": "GAHAR surveyor may observe a case during the time-out process and ensure process conduction before starting surgical or invasive procedure (if applicable).",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ حالة أثناء عملية التوقف التحققي وأن يتأكد من إجرائها قبل بدء الجراحة أو الإجراء الباضع (عند انطباق ذلك).",
+  "n": 133
+ },
+ {
+  "code": "SAS.07",
+  "type": "دليل عملية المراجعة",
+  "page": 174,
+  "en": "GAHAR surveyor may review a sample of patients' medical records for those who underwent surgery/invasive procedure and related documents to check time-out process/sign-out process documentation.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على عيّنة من السجلات الطبية لمرضى خضعوا لجراحة/إجراء باضع وعلى المستندات ذات الصلة، للتحقق من توثيق عملية التوقف التحققي/التسجيل الختامي.",
+  "n": 134
+ },
+ {
+  "code": "SAS.07",
+  "type": "دليل التطابق",
+  "page": 174,
+  "en": "The hospital has an approved policy to ensure the correct patient, procedure, and body part before surgical or invasive procedures.",
+  "ar": "لدى المستشفى سياسة معتمدة تضمن المريض الصحيح والإجراء الصحيح وجزء الجسم الصحيح قبل الجراحات أو الإجراءات الباضعة.",
+  "n": 135
+ },
+ {
+  "code": "SAS.07",
+  "type": "دليل التطابق",
+  "page": 174,
+  "en": "Time out is done immediately before surgery or invasive procedure starts.",
+  "ar": "يُجرى التوقف التحققي مباشرة قبل بدء الجراحة أو الإجراء الباضع.",
+  "n": 136
+ },
+ {
+  "code": "SAS.07",
+  "type": "دليل التطابق",
+  "page": 174,
+  "en": "Sign-out is conducted at the end of all surgical and invasive procedures and before leaving the operating location.",
+  "ar": "يُجرى التسجيل الختامي في نهاية جميع الجراحات والإجراءات الباضعة وقبل مغادرة موقع العمليات.",
+  "n": 137
+ },
+ {
+  "code": "SAS.07",
+  "type": "دليل التطابق",
+  "page": 175,
+  "en": "The hospital monitors the reported data on time-out and sign-out processes and takes actions to control or improve the process as appropriate.",
+  "ar": "تتابع المستشفى البيانات المبلَّغ عنها بشأن عمليتي التوقف التحققي والتسجيل الختامي، وتتخذ إجراءات للضبط أو التحسين حسب الاقتضاء.",
+  "n": 138
+ },
+ {
+  "code": "SAS.07",
+  "type": "معايير مرتبطة",
+  "page": 175,
+  "en": "SAS.06 Pre-Operative Checklist, SAS.05 Surgical Site Marking, WFM.12 Clinical Privileges, ACT.03 Patient identification, IMT. 08 Patient’s Medical record Management.",
+  "ar": "SAS.06 قائمة التحقق قبل الجراحة؛ SAS.05 علامة موضع الجراحة؛ WFM.12 الامتيازات السريرية؛ ACT.03 التعرّف على المريض؛ IMT.08 إدارة السجل الطبي للمريض.",
+  "n": 139
+ },
+ {
+  "code": "SAS.08",
+  "type": "عنوان",
+  "page": 175,
+  "en": "Surgical or invasive procedure details are recorded immediately after the procedure.",
+  "ar": "تُسجَّل تفاصيل الجراحة أو الإجراء الباضع فور انتهاء الإجراء.",
+  "n": 140
+ },
+ {
+  "code": "SAS.08",
+  "type": "الغرض",
+  "page": 175,
+  "en": "Immediate reporting of the procedure has a significant role in the continuity of care. Planning for postoperative care depends on findings and special events that occurred during the procedure, as failure to report these events markedly compromises patient care.",
+  "ar": "للإبلاغ الفوري عن الإجراء دور مهم في استمرارية الرعاية. ويعتمد التخطيط للرعاية بعد الجراحة على النتائج والأحداث الخاصة التي وقعت أثناء الإجراء، إذ يضرّ عدم الإبلاغ عنها برعاية المريض ضررًا كبيرًا.",
+  "n": 141
+ },
+ {
+  "code": "SAS.08",
+  "type": "الغرض",
+  "page": 175,
+  "en": "The hospital is requested to immediately report the procedure details before the patient leaves the procedural unit. Recording the names of all staff involved in the procedure has a medicolegal aspect and communication aspect, and any similarity or discrepancy in the patient diagnoses before and after the procedure should be documented and clarified.",
+  "ar": "ويُطلب من المستشفى الإبلاغ فورًا عن تفاصيل الإجراء قبل مغادرة المريض وحدة الإجراء. ولتسجيل أسماء جميع العاملين المشاركين في الإجراء جانب طبي قانوني وجانب تواصلي، وينبغي توثيق أي تشابه أو اختلاف في تشخيص المريض قبل الإجراء وبعده وتوضيحه.",
+  "n": 142
+ },
+ {
+  "code": "SAS.08",
+  "type": "الغرض",
+  "page": 175,
+  "en": "Details of the procedure should be clearly stated, including the incision site, if applicable, step-by-step of the surgical technique, and ended by how the skin closure or ending of the procedure is done. The use of any prosthesis or implantable devices should be stated in the report, including any special precautions when dealing with or removing it.",
+  "ar": "وينبغي بيان تفاصيل الإجراء بوضوح، بما فيها موضع الشق عند انطباق ذلك، وخطوات التقنية الجراحية خطوة بخطوة، وتنتهي ببيان كيفية إغلاق الجلد أو إنهاء الإجراء. وينبغي ذكر استخدام أي طَرْف اصطناعي أو أجهزة قابلة للزرع في التقرير، بما فيه أي احتياطات خاصة عند التعامل معه أو إزالته.",
+  "n": 143
+ },
+ {
+  "code": "SAS.08",
+  "type": "الغرض",
+  "page": 175,
+  "en": "Complications that occur during the procedure should be recorded, along with the actions taken to manage them. Any specimen removed from the body should also be stated clearly in the procedure report.",
+  "ar": "وينبغي تسجيل المضاعفات التي تحدث أثناء الإجراء مع الإجراءات المتخذة لمعالجتها. كما ينبغي ذكر أي عينة أُزيلت من الجسم بوضوح في تقرير الإجراء.",
+  "n": 144
+ },
+ {
+  "code": "SAS.08",
+  "type": "الغرض",
+  "page": 175,
+  "en": "The report should address at least the following:",
+  "ar": "وينبغي أن يتناول التقرير على الأقل ما يلي:",
+  "n": 145
+ },
+ {
+  "code": "SAS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 175,
+  "en": "Time of start and time of the end of the procedure.",
+  "ar": "وقت بدء الإجراء ووقت انتهائه.",
+  "label": "أ",
+  "n": 146
+ },
+ {
+  "code": "SAS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 175,
+  "en": "Name of all staff involved in the procedure, including anesthesia.",
+  "ar": "أسماء جميع العاملين المشاركين في الإجراء، بمن فيهم فريق التخدير.",
+  "label": "ب",
+  "n": 147
+ },
+ {
+  "code": "SAS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 175,
+  "en": "Pre-procedure and post-procedure diagnoses.",
+  "ar": "التشخيص قبل الإجراء وبعده.",
+  "label": "ج",
+  "n": 148
+ },
+ {
+  "code": "SAS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 175,
+  "en": "The procedure performed with details and findings.",
+  "ar": "الإجراء المنفَّذ بتفاصيله ونتائجه.",
+  "label": "د",
+  "n": 149
+ },
+ {
+  "code": "SAS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 175,
+  "en": "The details of any implantable device or prosthesis used, including the batch number.",
+  "ar": "تفاصيل أي جهاز قابل للزرع أو طَرْف اصطناعي مستخدم، بما فيها رقم التشغيلة.",
+  "label": "هـ",
+  "n": 150
+ },
+ {
+  "code": "SAS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 175,
+  "en": "The occurrence of complications or not.",
+  "ar": "حدوث مضاعفات من عدمه.",
+  "label": "و",
+  "n": 151
+ },
+ {
+  "code": "SAS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 175,
+  "en": "Any removed specimen or not.",
+  "ar": "وجود عينة مُزالة من عدمه.",
+  "label": "ز",
+  "n": 152
+ },
+ {
+  "code": "SAS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 175,
+  "en": "Estimated blood loss and/or transfused blood.",
+  "ar": "فقد الدم التقديري و/أو الدم المنقول.",
+  "label": "ح",
+  "n": 153
+ },
+ {
+  "code": "SAS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 175,
+  "en": "Signature of the performing physician.",
+  "ar": "توقيع الطبيب المنفّذ.",
+  "label": "ط",
+  "n": 154
+ },
+ {
+  "code": "SAS.08",
+  "type": "دليل عملية المراجعة",
+  "page": 175,
+  "en": "GAHAR surveyor may review a sample of patients' medical records for those who underwent surgeries/invasive procedures to check the completeness of all components needed in the procedure report.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على عيّنة من السجلات الطبية لمرضى خضعوا لجراحات/إجراءات باضعة، للتحقق من اكتمال جميع المكونات اللازمة في تقرير الإجراء.",
+  "n": 155
+ },
+ {
+  "code": "SAS.08",
+  "type": "دليل التطابق",
+  "page": 175,
+  "en": "The procedure report is readily available for all patients who underwent a procedure before leaving the procedural unit.",
+  "ar": "تقرير الإجراء متاح فورًا لجميع المرضى الذين خضعوا لإجراء قبل مغادرتهم وحدة الإجراء.",
+  "n": 156
+ },
+ {
+  "code": "SAS.08",
+  "type": "دليل التطابق",
+  "page": 175,
+  "en": "The report includes at least items from a) to i) in the intent.",
+  "ar": "يتضمن التقرير على الأقل العناصر من (أ) إلى (ط) المذكورة في الغرض.",
+  "n": 157
+ },
+ {
+  "code": "SAS.08",
+  "type": "دليل التطابق",
+  "page": 175,
+  "en": "The report is kept in the patient’s medical record.",
+  "ar": "يُحفظ التقرير في السجل الطبي للمريض.",
+  "n": 158
+ },
+ {
+  "code": "SAS.08",
+  "type": "معايير مرتبطة",
+  "page": 175,
+  "en": "IMT. 08 Patient’s Medical record Management, SAS.16 Anesthesia Plan, SAS.13 Anesthesia Services, SAS.01 Surgery and Invasive Procedure Services, ACT.08 Handover communication",
+  "ar": "IMT.08 إدارة السجل الطبي للمريض؛ SAS.16 خطة التخدير؛ SAS.13 خدمات التخدير؛ SAS.01 خدمات الجراحة والإجراءات الباضعة؛ ACT.08 التواصل عند التسليم.",
+  "n": 159
+ },
+ {
+  "code": "SAS.09",
+  "type": "عنوان",
+  "page": 176,
+  "en": "GSR.17 The accuracy of counting sponges, needles, and instruments pre- and post-procedure is verified.",
+  "ar": "GSR.17 يُتحقَّق من دقة عدّ الإسفنج والإبر والأدوات قبل الإجراء وبعده.",
+  "n": 160
+ },
+ {
+  "code": "SAS.09",
+  "type": "الغرض",
+  "page": 176,
+  "en": "Missing sponges, suture reels, needles, blades, towels, or instruments inside the patient's body act as a foreign body and cause serious morbidity in the form of pain, organ injury and sepsis, which necessitate reopening the patient and could reach up to mortality.",
+  "ar": "يتحول فقدان الإسفنج أو بكرات الخيوط أو الإبر أو الشفرات أو المناشف أو الأدوات داخل جسم المريض إلى جسم غريب يسبب اعتلالًا خطيرًا في صورة ألم وإصابة أعضاء وتعفّن دموي، ويستلزم إعادة فتح المريض وقد يصل إلى الوفاة.",
+  "n": 161
+ },
+ {
+  "code": "SAS.09",
+  "type": "الغرض",
+  "page": 176,
+  "en": "The surgical team should spend all efforts to prevent missing any foreign body during surgery/invasive procedure by meticulously counting any item used before, during the closure of each body space, and after the closure of the skin.",
+  "ar": "وينبغي للفريق الجراحي بذل كل الجهد لمنع فقدان أي جسم غريب أثناء الجراحة/الإجراء الباضع، بعدّ أي عنصر مستخدم بدقة قبل الإجراء وأثناء إغلاق كل حيّز في الجسم وبعد إغلاق الجلد.",
+  "n": 162
+ },
+ {
+  "code": "SAS.09",
+  "type": "الغرض",
+  "page": 176,
+  "en": "Once a miscount is identified, the team shall conduct re-counting, check the missing item, make provisions using imaging studies, and report the miscount.",
+  "ar": "وعند اكتشاف خطأ في العدّ، يعيد الفريق العدّ ويبحث عن العنصر المفقود ويتخذ ترتيبات باستخدام دراسات التصوير ويبلّغ عن خطأ العدّ.",
+  "n": 163
+ },
+ {
+  "code": "SAS.09",
+  "type": "دليل عملية المراجعة",
+  "page": 176,
+  "en": "GAHAR surveyor may review the hospital process guiding accurate counting of sponges, needles, and instruments pre- and post-procedure, followed by interviewing involved staff members to check their awareness, and may inquire about the actions to be taken in case of an identified miscount.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على عملية المستشفى التي توجّه العدّ الدقيق للإسفنج والإبر والأدوات قبل الإجراء وبعده، ثم يقابل العاملين المعنيين للتحقق من إلمامهم، وله أن يسأل عن الإجراءات الواجب اتخاذها عند اكتشاف خطأ في العدّ.",
+  "n": 164
+ },
+ {
+  "code": "SAS.09",
+  "type": "دليل عملية المراجعة",
+  "page": 176,
+  "en": "GAHAR surveyor may observe a case during or after surgery or an invasive procedure (if applicable).",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ حالة أثناء الجراحة أو الإجراء الباضع أو بعده (عند انطباق ذلك).",
+  "n": 165
+ },
+ {
+  "code": "SAS.09",
+  "type": "دليل التطابق",
+  "page": 176,
+  "en": "The hospital has a process to manage surgical counts.",
+  "ar": "لدى المستشفى عملية لإدارة العدّ الجراحي.",
+  "n": 166
+ },
+ {
+  "code": "SAS.09",
+  "type": "دليل التطابق",
+  "page": 176,
+  "en": "Two staff members count sponges, needles, towels, or instruments before, during, and after the surgery or invasive procedure, as the second one acts as a witness for the first one.",
+  "ar": "يعدّ اثنان من العاملين الإسفنج أو الإبر أو المناشف أو الأدوات قبل الجراحة أو الإجراء الباضع وأثناءه وبعده، ويكون الثاني شاهدًا على الأول.",
+  "n": 167
+ },
+ {
+  "code": "SAS.09",
+  "type": "دليل التطابق",
+  "page": 176,
+  "en": "The preoperative, intraoperative, and postoperative counts are recorded, and the performing physician signs the record.",
+  "ar": "تُسجَّل أعداد ما قبل الجراحة وأثنائها وبعدها، ويوقّع الطبيب المنفّذ على السجل.",
+  "n": 168
+ },
+ {
+  "code": "SAS.09",
+  "type": "دليل التطابق",
+  "page": 176,
+  "en": "There is a process to manage and deal with miscounts once identified.",
+  "ar": "توجد عملية لإدارة أخطاء العدّ والتعامل معها عند اكتشافها.",
+  "n": 169
+ },
+ {
+  "code": "SAS.09",
+  "type": "دليل التطابق",
+  "page": 176,
+  "en": "The hospital monitors the reported data on the counting process and takes actions to control or improve the process as appropriate.",
+  "ar": "تتابع المستشفى البيانات المبلَّغ عنها بشأن عملية العدّ، وتتخذ إجراءات للضبط أو التحسين حسب الاقتضاء.",
+  "n": 170
+ },
+ {
+  "code": "SAS.09",
+  "type": "معايير مرتبطة",
+  "page": 176,
+  "en": "QPI.10 Incident Reporting System, SAS.07 Time-out/sign-out, SAS.08 Operative Report, SAS.01 Surgery and Invasive Procedure Services",
+  "ar": "QPI.10 نظام الإبلاغ عن الحوادث؛ SAS.07 التوقف التحققي/التسجيل الختامي؛ SAS.08 تقرير الإجراء؛ SAS.01 خدمات الجراحة والإجراءات الباضعة.",
+  "n": 171
+ },
+ {
+  "code": "SAS.10",
+  "type": "عنوان",
+  "page": 177,
+  "en": "Surgically removed tissue is sent for pathological examination unless present in the list of exempted tissues from the pathological examination.",
+  "ar": "تُرسل الأنسجة المستأصلة جراحيًا إلى الفحص المرضي ما لم تكن مدرجة في قائمة الأنسجة المستثناة من الفحص المرضي.",
+  "n": 172
+ },
+ {
+  "code": "SAS.10",
+  "type": "الغرض",
+  "page": 177,
+  "en": "Surgically removed tissue from the human body needs to be sent for pathological, histopathological, or immune histochemical examination for continuity of care, as it is essential to confirm or prove a diagnosis. Operative care may also depend on findings in the examination of the frozen section.",
+  "ar": "يلزم إرسال الأنسجة المستأصلة جراحيًا من جسم الإنسان إلى الفحص المرضي أو النسيجي المرضي أو الكيميائي النسيجي المناعي لاستمرارية الرعاية، لأنه أساسي لتأكيد التشخيص أو إثباته. وقد تعتمد الرعاية الجراحية كذلك على نتائج فحص المقطع المجمّد.",
+  "n": 173
+ },
+ {
+  "code": "SAS.10",
+  "type": "الغرض",
+  "page": 177,
+  "en": "Some surgically removed tissues do not need to be pathologically examined. The hospital should clearly identify these tissues as exempt from pathological examination in routine cases unless requested by the physician.",
+  "ar": "وبعض الأنسجة المستأصلة جراحيًا لا تحتاج إلى فحص مرضي. وينبغي للمستشفى أن تحدد بوضوح هذه الأنسجة بوصفها مستثناة من الفحص المرضي في الحالات الروتينية ما لم يطلب الطبيب خلاف ذلك.",
+  "n": 174
+ },
+ {
+  "code": "SAS.10",
+  "type": "الغرض",
+  "page": 177,
+  "en": "Surgically removed tissues are labeled with the date and time, patient identification, and tissue type.",
+  "ar": "وتوسم الأنسجة المستأصلة جراحيًا ببطاقة تحمل التاريخ والوقت وهوية المريض ونوع النسيج.",
+  "n": 175
+ },
+ {
+  "code": "SAS.10",
+  "type": "الغرض",
+  "page": 177,
+  "en": "The hospital is required to design a pathway for tissues removed from the human body to obtain a sample for laboratory examination, which is then sent to the appropriate disposition according to the type of tissue.",
+  "ar": "ويُطلب من المستشفى تصميم مسار للأنسجة المستأصلة من جسم الإنسان للحصول على عيّنة للفحص المعملي، ثم تُرسل إلى جهة التصرف المناسبة بحسب نوع النسيج.",
+  "n": 176
+ },
+ {
+  "code": "SAS.10",
+  "type": "دليل عملية المراجعة",
+  "page": 177,
+  "en": "GAHAR surveyor may review a sample of patients' medical records for those patients who underwent surgical removal of tissues/body parts and sent for pathological examination to check the availability of pathology results and the time frame of the results.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على عيّنة من السجلات الطبية لمرضى أُزيلت لهم أنسجة/أجزاء من الجسم جراحيًا وأُرسلت للفحص المرضي، للتحقق من توافر نتائج الفحص المرضي والإطار الزمني لصدورها.",
+  "n": 177
+ },
+ {
+  "code": "SAS.10",
+  "type": "دليل عملية المراجعة",
+  "page": 177,
+  "en": "GAHAR surveyor may interview involved staff members in the operating room and pathology laboratory to check their awareness.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل العاملين المعنيين في غرفة العمليات ومعمل الأمراض للتحقق من إلمامهم.",
+  "n": 178
+ },
+ {
+  "code": "SAS.10",
+  "type": "دليل عملية المراجعة",
+  "page": 177,
+  "en": "GAHAR surveyor may review related documents in the operating room and pathology laboratory.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على المستندات ذات الصلة في غرفة العمليات ومعمل الأمراض.",
+  "n": 179
+ },
+ {
+  "code": "SAS.10",
+  "type": "دليل عملية المراجعة",
+  "page": 177,
+  "en": "GAHAR surveyor may observe the pathway of a surgically removed tissue/body part till its disposition and labeling of surgically removed tissues with date, patient identification, and tissue type (if applicable).",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ مسار النسيج/الجزء المستأصل جراحيًا حتى التصرف فيه، ووسم الأنسجة المستأصلة جراحيًا بالتاريخ وهوية المريض ونوع النسيج (عند انطباق ذلك).",
+  "n": 180
+ },
+ {
+  "code": "SAS.10",
+  "type": "دليل التطابق",
+  "page": 177,
+  "en": "There is a clear pathway of any surgically removed tissue.",
+  "ar": "يوجد مسار واضح لأي نسيج مستأصل جراحيًا.",
+  "n": 181
+ },
+ {
+  "code": "SAS.10",
+  "type": "دليل التطابق",
+  "page": 177,
+  "en": "There is a list of exempted tissue from pathological examination.",
+  "ar": "توجد قائمة بالأنسجة المستثناة من الفحص المرضي.",
+  "n": 182
+ },
+ {
+  "code": "SAS.10",
+  "type": "دليل التطابق",
+  "page": 177,
+  "en": "Surgically removed tissues are labeled and sent for pathological examination.",
+  "ar": "تُوسم الأنسجة المستأصلة جراحيًا وتُرسل إلى الفحص المرضي.",
+  "n": 183
+ },
+ {
+  "code": "SAS.10",
+  "type": "دليل التطابق",
+  "page": 177,
+  "en": "The examination results are available in the patient’s medical record within the defined time frame.",
+  "ar": "نتائج الفحص متاحة في السجل الطبي للمريض خلال الإطار الزمني المحدد.",
+  "n": 184
+ },
+ {
+  "code": "SAS.10",
+  "type": "معايير مرتبطة",
+  "page": 177,
+  "en": "SAS.03 Assessment before surgery and invasive procedures, WFM.12 Clinical Privileges, ACT.03 Patient identification, SAS.08 Operative Report.",
+  "ar": "SAS.03 التقييم قبل الجراحة والإجراءات الباضعة؛ WFM.12 الامتيازات السريرية؛ ACT.03 التعرّف على المريض؛ SAS.08 تقرير الإجراء.",
+  "n": 185
+ },
+ {
+  "code": "SAS.11",
+  "type": "عنوان",
+  "page": 177,
+  "en": "The hospital has a system for managing implantable devices, including recall.",
+  "ar": "لدى المستشفى نظام لإدارة الأجهزة القابلة للزرع، بما في ذلك الاستدعاء.",
+  "n": 186
+ },
+ {
+  "code": "SAS.11",
+  "type": "الغرض",
+  "page": 177,
+  "en": "An implantable device is a medical device permanently placed into the body to continuously assist, restore, or replace a function or structure of the body or deliver medication throughout its useful life.",
+  "ar": "الجهاز القابل للزرع جهاز طبي يوضع في الجسم بصورة دائمة لمساعدة وظيفة أو بنية في الجسم أو استعادتها أو استبدالها باستمرار، أو لإيصال الدواء طوال عمره الافتراضي.",
+  "n": 187
+ },
+ {
+  "code": "SAS.11",
+  "type": "الغرض",
+  "page": 178,
+  "en": "Examples include orthopedic prostheses, stents, intracardiac defibrillators, cardiac pacemakers, intraocular lenses, intrauterine devices, and dental implants.",
+  "ar": "ومن أمثلتها الأطراف والمفاصل الاصطناعية الجراحية العظمية، والدعامات، ومزيلات الرجفان داخل القلب، وأجهزة تنظيم ضربات القلب، والعدسات داخل العين، واللوالب الرحمية، وزرعات الأسنان.",
+  "n": 188
+ },
+ {
+  "code": "SAS.11",
+  "type": "الغرض",
+  "page": 178,
+  "en": "Using implantable devices involves many considerations, including special instructions for use, sterility, manufactural considerations, and malfunction.",
+  "ar": "ويتضمن استخدام الأجهزة القابلة للزرع اعتبارات كثيرة، منها تعليمات الاستخدام الخاصة والتعقيم واعتبارات التصنيع والأعطال.",
+  "n": 189
+ },
+ {
+  "code": "SAS.11",
+  "type": "الغرض",
+  "page": 178,
+  "en": "The hospital is required to track the implantable device from its primary source to discover any unstable, contaminated, defective, or imitated product.",
+  "ar": "ويُطلب من المستشفى تتبع الجهاز القابل للزرع من مصدره الأساسي لاكتشاف أي منتج غير مستقر أو ملوث أو معيب أو مقلَّد.",
+  "n": 190
+ },
+ {
+  "code": "SAS.11",
+  "type": "الغرض",
+  "page": 178,
+  "en": "Every patient with an implantable device should be easily identified and reachable within a defined time frame to be ready for any device recall.",
+  "ar": "وينبغي أن يكون كل مريض لديه جهاز قابل للزرع سهل التعرّف عليه ويمكن الوصول إليه خلال إطار زمني محدد استعدادًا لأي استدعاء للجهاز.",
+  "n": 191
+ },
+ {
+  "code": "SAS.11",
+  "type": "الغرض",
+  "page": 178,
+  "en": "The hospital shall develop and implement a policy to manage the implantable devices that include:",
+  "ar": "وعلى المستشفى أن تضع وتنفّذ سياسة لإدارة الأجهزة القابلة للزرع تشمل:",
+  "n": 192
+ },
+ {
+  "code": "SAS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 178,
+  "en": "The selection process of implantable devices.",
+  "ar": "عملية اختيار الأجهزة القابلة للزرع.",
+  "label": "أ",
+  "n": 193
+ },
+ {
+  "code": "SAS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 178,
+  "en": "Process for procurement and availability in the operating location.",
+  "ar": "عملية الشراء والتوافر في موقع العمليات.",
+  "label": "ب",
+  "n": 194
+ },
+ {
+  "code": "SAS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 178,
+  "en": "Technical staff qualification and competency from internal or external (company representative).",
+  "ar": "مؤهلات الكوادر الفنية وكفاءتها، من الداخل أو الخارج (مندوب الشركة).",
+  "label": "ج",
+  "n": 195
+ },
+ {
+  "code": "SAS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 178,
+  "en": "Recording and documenting of implantable device in the patient’s and OR records.",
+  "ar": "تسجيل الجهاز القابل للزرع وتوثيقه في سجل المريض وسجل غرفة العمليات.",
+  "label": "د",
+  "n": 196
+ },
+ {
+  "code": "SAS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 178,
+  "en": "Process and criteria of identifying and reporting adverse events related to implantable device.",
+  "ar": "عملية ومعايير تحديد الأحداث الضائرة المرتبطة بالجهاز القابل للزرع والإبلاغ عنها.",
+  "label": "هـ",
+  "n": 197
+ },
+ {
+  "code": "SAS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 178,
+  "en": "Tracking and recall of devices.",
+  "ar": "تتبع الأجهزة واستدعاؤها.",
+  "label": "و",
+  "n": 198
+ },
+ {
+  "code": "SAS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 178,
+  "en": "Process of reporting malfunctions of implantable devices to authorities.",
+  "ar": "عملية الإبلاغ عن أعطال الأجهزة القابلة للزرع إلى الجهات المختصة.",
+  "label": "ز",
+  "n": 199
+ },
+ {
+  "code": "SAS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 178,
+  "en": "Discharge instructions, including infection prevention requirements.",
+  "ar": "تعليمات الخروج، بما فيها متطلبات الوقاية من العدوى.",
+  "label": "ح",
+  "n": 200
+ },
+ {
+  "code": "SAS.11",
+  "type": "دليل عملية المراجعة",
+  "page": 178,
+  "en": "GAHAR surveyor may review the hospital policy guiding implantable devices management and the list of implantable devices used in the hospital.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على سياسة المستشفى التي توجّه إدارة الأجهزة القابلة للزرع وعلى قائمة الأجهزة القابلة للزرع المستخدمة في المستشفى.",
+  "n": 201
+ },
+ {
+  "code": "SAS.11",
+  "type": "دليل عملية المراجعة",
+  "page": 178,
+  "en": "GAHAR surveyor may observe the process to ensure the presence of a process for retrospective tracing of any implantable device.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ العملية للتأكد من وجود عملية للتتبع الرجعي لأي جهاز قابل للزرع.",
+  "n": 202
+ },
+ {
+  "code": "SAS.11",
+  "type": "دليل عملية المراجعة",
+  "page": 178,
+  "en": "GAHAR surveyor may review a sample of patient's medical records who underwent device implantation, to check procedure report details including the batch number.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على عيّنة من السجلات الطبية لمرضى خضعوا لزرع جهاز، للتحقق من تفاصيل تقرير الإجراء بما فيها رقم التشغيلة.",
+  "n": 203
+ },
+ {
+  "code": "SAS.11",
+  "type": "دليل التطابق",
+  "page": 178,
+  "en": "The hospital has an approved policy for managing implantable devices that include items from a) through h) in the intent.",
+  "ar": "لدى المستشفى سياسة معتمدة لإدارة الأجهزة القابلة للزرع تشمل العناصر من (أ) إلى (ح) المذكورة في الغرض.",
+  "n": 204
+ },
+ {
+  "code": "SAS.11",
+  "type": "دليل التطابق",
+  "page": 178,
+  "en": "There is a list of implantable devices used in the hospital.",
+  "ar": "توجد قائمة بالأجهزة القابلة للزرع المستخدمة في المستشفى.",
+  "n": 205
+ },
+ {
+  "code": "SAS.11",
+  "type": "دليل التطابق",
+  "page": 178,
+  "en": "There is a process for retrospective tracing of any implantable device.",
+  "ar": "توجد عملية للتتبع الرجعي لأي جهاز قابل للزرع.",
+  "n": 206
+ },
+ {
+  "code": "SAS.11",
+  "type": "دليل التطابق",
+  "page": 178,
+  "en": "The procedure report includes the details of any used implantable device, including the batch number.",
+  "ar": "يتضمن تقرير الإجراء تفاصيل أي جهاز قابل للزرع مستخدم، بما فيها رقم التشغيلة.",
+  "n": 207
+ },
+ {
+  "code": "SAS.11",
+  "type": "دليل التطابق",
+  "page": 178,
+  "en": "There is a process for the recall of a patient who has an implantable device when necessary.",
+  "ar": "توجد عملية لاستدعاء المريض الذي لديه جهاز قابل للزرع عند الضرورة.",
+  "n": 208
+ },
+ {
+  "code": "SAS.11",
+  "type": "معايير مرتبطة",
+  "page": 178,
+  "en": "SAS.06 Pre-Operative Checklist, SAS.08 Operative Report, OGM.10 supply chain management, QPI.10 Incident Reporting System.",
+  "ar": "SAS.06 قائمة التحقق قبل الجراحة؛ SAS.08 تقرير الإجراء؛ OGM.10 إدارة سلسلة الإمداد؛ QPI.10 نظام الإبلاغ عن الحوادث.",
+  "n": 209
+ },
+ {
+  "code": "SAS.12",
+  "type": "عنوان",
+  "page": 178,
+  "en": "Postoperative care plan is determined and recorded before patient transfer.",
+  "ar": "تُحدَّد خطة الرعاية بعد الجراحة وتُسجَّل قبل نقل المريض.",
+  "n": 210
+ },
+ {
+  "code": "SAS.12",
+  "type": "الغرض",
+  "page": 178,
+  "en": "Postoperative care is a leading factor in determining procedure outcomes.",
+  "ar": "الرعاية بعد الجراحة عامل رئيسي في تحديد نتائج الإجراء.",
+  "n": 211
+ },
+ {
+  "code": "SAS.12",
+  "type": "الغرض",
+  "page": 178,
+  "en": "Creating the postoperative care plan should start immediately after the procedure before the patient leaves the procedural room to prevent any delay, wrong, unnecessary, or missing care.",
+  "ar": "وينبغي أن يبدأ إعداد خطة الرعاية بعد الجراحة فور انتهاء الإجراء وقبل مغادرة المريض غرفة الإجراء، لمنع أي تأخير في الرعاية أو خطأ فيها أو رعاية غير لازمة أو ناقصة.",
+  "n": 212
+ },
+ {
+  "code": "SAS.12",
+  "type": "الغرض",
+  "page": 178,
+  "en": "A postoperative plan of care is developed by the physician who performed the procedure and the anesthesiologist (when applicable) and includes the level of care, patient position, activity, required monitoring, diet, medications, intravenous fluids, and required investigations follow-up.",
+  "ar": "ويضع خطة الرعاية بعد الجراحة الطبيب الذي نفّذ الإجراء وطبيب التخدير (عند انطباق ذلك)، وتشمل مستوى الرعاية ووضعية المريض والنشاط والمتابعة المطلوبة والنظام الغذائي والأدوية والسوائل الوريدية ومتابعة الفحوص المطلوبة.",
+  "n": 213
+ },
+ {
+  "code": "SAS.12",
+  "type": "دليل عملية المراجعة",
+  "page": 179,
+  "en": "GAHAR surveyor may review a sample of patient's medical records who underwent surgical procedures to ensure the procedure-performing physician develops the postoperative plan of care.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على عيّنة من السجلات الطبية لمرضى خضعوا لإجراءات جراحية، للتأكد من أن الطبيب المنفّذ للإجراء يضع خطة الرعاية بعد الجراحة.",
+  "n": 214
+ },
+ {
+  "code": "SAS.12",
+  "type": "دليل عملية المراجعة",
+  "page": 179,
+  "en": "GAHAR surveyor may observe postoperative plan of care implementation, including related physician orders.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ تنفيذ خطة الرعاية بعد الجراحة، بما فيه أوامر الطبيب ذات الصلة.",
+  "n": 215
+ },
+ {
+  "code": "SAS.12",
+  "type": "دليل التطابق",
+  "page": 179,
+  "en": "There is a postoperative care plan for all patients performed the procedure developed by the performing physician.",
+  "ar": "توجد خطة رعاية بعد الجراحة لجميع المرضى الذين أُجري لهم الإجراء، يضعها الطبيب المنفّذ.",
+  "n": 216
+ },
+ {
+  "code": "SAS.12",
+  "type": "دليل التطابق",
+  "page": 179,
+  "en": "Postoperative care plans are developed based on identified postoperative needs.",
+  "ar": "تُوضع خطط الرعاية بعد الجراحة بناءً على الاحتياجات المحددة بعد الجراحة.",
+  "n": 217
+ },
+ {
+  "code": "SAS.12",
+  "type": "دليل التطابق",
+  "page": 179,
+  "en": "The postoperative care plan is documented in the patient’s record before leaving the procedure room.",
+  "ar": "خطة الرعاية بعد الجراحة موثقة في سجل المريض قبل مغادرة غرفة الإجراء.",
+  "n": 218
+ },
+ {
+  "code": "SAS.12",
+  "type": "دليل التطابق",
+  "page": 179,
+  "en": "The postoperative care plan is implemented and updated based on changes in clinical conditions.",
+  "ar": "تُنفَّذ خطة الرعاية بعد الجراحة وتُحدَّث بناءً على التغيرات في الحالة السريرية.",
+  "n": 219
+ },
+ {
+  "code": "SAS.12",
+  "type": "معايير مرتبطة",
+  "page": 179,
+  "en": "ICD.15 Plan of care, ACT.08 Handover communication, SAS.08 Operative Report.",
+  "ar": "ICD.15 خطة الرعاية؛ ACT.08 التواصل عند التسليم؛ SAS.08 تقرير الإجراء.",
+  "n": 220
+ },
+ {
+  "code": "SAS.13",
+  "type": "عنوان",
+  "page": 179,
+  "en": "Anesthesia and sedation services are provided in accordance with applicable laws, regulations, and professional practice guidelines under the supervision of a qualified anesthesiologist.",
+  "ar": "تُقدَّم خدمات التخدير والتهدئة وفقًا للقوانين واللوائح والإرشادات المهنية المعمول بها، تحت إشراف طبيب تخدير مؤهل.",
+  "n": 221
+ },
+ {
+  "code": "SAS.13",
+  "type": "الغرض",
+  "page": 179,
+  "en": "The provision of anesthesia and sedation is a high-risk and problem-prone service. Laws, regulations, and professional practice guidelines set governing frameworks and controls for these services.",
+  "ar": "يُعدّ تقديم التخدير والتهدئة خدمة عالية الخطورة وعرضة للمشكلات. وتضع القوانين واللوائح والإرشادات المهنية أطرًا وضوابط حاكمة لهذه الخدمات.",
+  "n": 222
+ },
+ {
+  "code": "SAS.13",
+  "type": "الغرض",
+  "page": 179,
+  "en": "Anesthesia services are performed by a qualified anesthesia physician with uniform provision of service throughout the hospital.",
+  "ar": "ويؤدي خدمات التخدير طبيب تخدير مؤهل، مع تقديم موحّد للخدمة في كل أنحاء المستشفى.",
+  "n": 223
+ },
+ {
+  "code": "SAS.13",
+  "type": "الغرض",
+  "page": 179,
+  "en": "Sedation service could be performed by a physician if he/she is trained in performing sedation service and has a valid certificate in basic life support, provided that advanced life support is reachable within 5 minutes maximum under the overall responsibility of an anesthesiologist.",
+  "ar": "ويجوز أن يؤدي خدمة التهدئة طبيب إذا كان مدرَّبًا على أدائها ولديه شهادة سارية في دعم الحياة الأساسي، بشرط إمكان الوصول إلى دعم الحياة المتقدم خلال 5 دقائق كحد أقصى، وذلك تحت المسؤولية العامة لطبيب تخدير.",
+  "n": 224
+ },
+ {
+  "code": "SAS.13",
+  "type": "الغرض",
+  "page": 179,
+  "en": "A minimum setup, including equipment, medications, medical supplies, and medical gases, shall be available for the safe performance of anesthesia and sedation.",
+  "ar": "ويجب توافر حدّ أدنى من التجهيزات، بما فيها المعدات والأدوية والمستلزمات الطبية والغازات الطبية، للأداء الآمن للتخدير والتهدئة.",
+  "n": 225
+ },
+ {
+  "code": "SAS.13",
+  "type": "الغرض",
+  "page": 179,
+  "en": "The hospital is required to appoint a competently qualified anesthesiologist to lead the anesthesia and sedation services with a specific, detailed, and implemented job description.",
+  "ar": "ويُطلب من المستشفى تعيين طبيب تخدير مؤهل بكفاءة لقيادة خدمات التخدير والتهدئة، بوصف وظيفي محدد ومفصّل ومنفَّذ.",
+  "n": 226
+ },
+ {
+  "code": "SAS.13",
+  "type": "الغرض",
+  "page": 179,
+  "en": "The anesthesia leader determines the minimum requirements for providing service, including staffing, equipment, medications, and medical supplies.",
+  "ar": "ويحدد قائد التخدير الحد الأدنى من متطلبات تقديم الخدمة، بما فيها الكوادر والمعدات والأدوية والمستلزمات الطبية.",
+  "n": 227
+ },
+ {
+  "code": "SAS.13",
+  "type": "دليل عملية المراجعة",
+  "page": 179,
+  "en": "GAHAR surveyor may observe the provision of anesthesia and sedation services, the structure of the place, available equipment, medications, and medical supplies while visiting the hospital units where anesthesia and sedation are performed.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ تقديم خدمات التخدير والتهدئة وبنية المكان والمعدات والأدوية والمستلزمات الطبية المتاحة أثناء زيارة وحدات المستشفى التي يُجرى فيها التخدير والتهدئة.",
+  "n": 228
+ },
+ {
+  "code": "SAS.13",
+  "type": "دليل عملية المراجعة",
+  "page": 179,
+  "en": "GAHAR surveyor may review a sample of staff files to check the credentials of the staff involved in these services.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على عيّنة من ملفات العاملين للتحقق من مؤهلات العاملين المشاركين في هذه الخدمات.",
+  "n": 229
+ },
+ {
+  "code": "SAS.13",
+  "type": "دليل عملية المراجعة",
+  "page": 179,
+  "en": "GAHAR surveyor may review the anesthesia leader's staff file to ensure that the job description clearly outlines responsibilities.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على ملف قائد التخدير للتأكد من أن الوصف الوظيفي يحدد المسؤوليات بوضوح.",
+  "n": 230
+ },
+ {
+  "code": "SAS.13",
+  "type": "دليل عملية المراجعة",
+  "page": 180,
+  "en": "GAHAR surveyor may interview the anesthesia leader to inquire about the structure, process, and outcome of the anesthesia and sedation care.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل قائد التخدير للاستفسار عن هيكل رعاية التخدير والتهدئة وعمليتها ونتيجتها.",
+  "n": 231
+ },
+ {
+  "code": "SAS.13",
+  "type": "دليل التطابق",
+  "page": 180,
+  "en": "The provision of anesthesia and sedation services meets the applicable professional practice guidelines, national laws, and regulations.",
+  "ar": "يستوفي تقديم خدمات التخدير والتهدئة الإرشادات المهنية المعمول بها والقوانين واللوائح الوطنية.",
+  "n": 232
+ },
+ {
+  "code": "SAS.13",
+  "type": "دليل التطابق",
+  "page": 180,
+  "en": "Minimum setups are available, which include equipment, medications, medical supplies, and medical gases.",
+  "ar": "توجد الحدود الدنيا من التجهيزات، وتشمل المعدات والأدوية والمستلزمات الطبية والغازات الطبية.",
+  "n": 233
+ },
+ {
+  "code": "SAS.13",
+  "type": "دليل التطابق",
+  "page": 180,
+  "en": "All staff performing anesthesia and sedation services are qualified, competent, and appropriate in number.",
+  "ar": "جميع العاملين الذين يؤدون خدمات التخدير والتهدئة مؤهلون وأكفّاء وعددهم مناسب.",
+  "n": 234
+ },
+ {
+  "code": "SAS.13",
+  "type": "دليل التطابق",
+  "page": 180,
+  "en": "There is a qualified leader for the anesthesia and sedation services with clear responsibilities.",
+  "ar": "يوجد قائد مؤهل لخدمات التخدير والتهدئة بمسؤوليات واضحة.",
+  "n": 235
+ },
+ {
+  "code": "SAS.13",
+  "type": "دليل التطابق",
+  "page": 180,
+  "en": "The anesthesia and sedation leader evaluates the outcome of provided services and takes action based on the findings.",
+  "ar": "يقيّم قائد التخدير والتهدئة نتيجة الخدمات المقدَّمة ويتخذ إجراءً بناءً على النتائج.",
+  "n": 236
+ },
+ {
+  "code": "SAS.13",
+  "type": "معايير مرتبطة",
+  "page": 180,
+  "en": "WFM.12 Clinical Privileges, EFS.01 Hospital environment and facility safety management, WFM.09 Staff Performance Evaluation,",
+  "ar": "WFM.12 الامتيازات السريرية؛ EFS.01 إدارة سلامة بيئة المستشفى ومنشآته؛ WFM.09 تقييم أداء العاملين.",
+  "n": 237
+ },
+ {
+  "code": "SAS.14",
+  "type": "عنوان",
+  "page": 180,
+  "en": "Anesthesia and sedation services are uniform throughout the hospital and readily available 24 hours a day, seven days a week.",
+  "ar": "خدمات التخدير والتهدئة موحّدة في كل أنحاء المستشفى ومتاحة فورًا على مدار 24 ساعة يوميًا وسبعة أيام في الأسبوع.",
+  "n": 238
+ },
+ {
+  "code": "SAS.14",
+  "type": "الغرض",
+  "page": 180,
+  "en": "A shortage of qualified staff or proper equipment might lead to non-uniformity of anesthesia services, which could affect patient safety.",
+  "ar": "قد يؤدي نقص العاملين المؤهلين أو المعدات المناسبة إلى عدم توحيد خدمات التخدير، مما قد يؤثر في سلامة المرضى.",
+  "n": 239
+ },
+ {
+  "code": "SAS.14",
+  "type": "الغرض",
+  "page": 180,
+  "en": "Safe provision of anesthesia and sedation services is required to be uniform all over the hospital and during the 24 hours without any changes in the structure or process used.",
+  "ar": "ويُطلب أن يكون التقديم الآمن لخدمات التخدير والتهدئة موحّدًا في كل أنحاء المستشفى وعلى مدار 24 ساعة دون أي تغيير في الهيكل أو العملية المستخدمة.",
+  "n": 240
+ },
+ {
+  "code": "SAS.14",
+  "type": "الغرض",
+  "page": 180,
+  "en": "According to the hospital's scope and occupancy, an anesthesiologist (s) shall be present 24 hours a day, seven days a week, to support elective and emergency anesthesia services.",
+  "ar": "ووفقًا لنطاق المستشفى ونسبة إشغالها، يتواجد طبيب (أطباء) تخدير على مدار 24 ساعة يوميًا وسبعة أيام في الأسبوع لدعم خدمات التخدير الاختيارية والطارئة.",
+  "n": 241
+ },
+ {
+  "code": "SAS.14",
+  "type": "دليل عملية المراجعة",
+  "page": 180,
+  "en": "GAHAR surveyor may review the schedule of anesthesiologists.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على جدول أطباء التخدير.",
+  "n": 242
+ },
+ {
+  "code": "SAS.14",
+  "type": "دليل عملية المراجعة",
+  "page": 180,
+  "en": "GAHAR surveyor may interview the anesthesia team to ask about the distribution of duties and the daily tasks performed by them.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل فريق التخدير ويسأل عن توزيع الواجبات والمهام اليومية التي يؤدونها.",
+  "n": 243
+ },
+ {
+  "code": "SAS.14",
+  "type": "دليل التطابق",
+  "page": 180,
+  "en": "The provision of anesthesia services is uniform all over the hospital.",
+  "ar": "تقديم خدمات التخدير موحّد في كل أنحاء المستشفى.",
+  "n": 244
+ },
+ {
+  "code": "SAS.14",
+  "type": "دليل التطابق",
+  "page": 180,
+  "en": "The provision of sedation services is uniform all over the hospital.",
+  "ar": "تقديم خدمات التهدئة موحّد في كل أنحاء المستشفى.",
+  "n": 245
+ },
+ {
+  "code": "SAS.14",
+  "type": "دليل التطابق",
+  "page": 180,
+  "en": "anesthesia and sedation services are readily available 24 hours, seven days a week, to meet elective and emergency patient needs.",
+  "ar": "خدمات التخدير والتهدئة متاحة فورًا على مدار 24 ساعة وسبعة أيام في الأسبوع لتلبية احتياجات المرضى الاختيارية والطارئة.",
+  "n": 246
+ },
+ {
+  "code": "SAS.14",
+  "type": "معايير مرتبطة",
+  "page": 180,
+  "en": "SAS.13 Anesthesia Services, EFS.01 Hospital environment and facility safety management, EFS.10 Medical equipment plan, WFM.02 Staffing Plan, SAS.19 Anesthesia Care Unit Equipment.",
+  "ar": "SAS.13 خدمات التخدير؛ EFS.01 إدارة سلامة بيئة المستشفى ومنشآته؛ EFS.10 خطة المعدات الطبية؛ WFM.02 خطة التوظيف؛ SAS.19 معدات وحدة رعاية التخدير.",
+  "n": 247
+ },
+ {
+  "code": "SAS.15",
+  "type": "عنوان",
+  "page": 181,
+  "en": "Anesthesia techniques and management of serious anesthesia emergencies or complications are guided by clinical protocols.",
+  "ar": "تُوجَّه تقنيات التخدير وإدارة طوارئ التخدير الخطيرة أو مضاعفاته ببروتوكولات إكلينيكية.",
+  "n": 248
+ },
+ {
+  "code": "SAS.15",
+  "type": "الغرض",
+  "page": 181,
+  "en": "Anesthesia emergencies or complications include but are not limited to vomiting, laryngospasm, difficult ventilation, and malignant hyperthermia. Management of anesthesia emergencies and complications is the most critical part of providing anesthesia care.",
+  "ar": "تشمل طوارئ التخدير أو مضاعفاته، دون أن تقتصر على، القيء وتشنج الحنجرة وصعوبة التهوية وفرط الحرارة الخبيث. وتُعدّ إدارة طوارئ التخدير ومضاعفاته أهم جزء في تقديم رعاية التخدير.",
+  "n": 249
+ },
+ {
+  "code": "SAS.15",
+  "type": "الغرض",
+  "page": 181,
+  "en": "Written protocols for the management of complications ensure the professional management of these conditions if they occur. To unify the provision of anesthesia services, clinical protocols shall be developed for the approved anesthesia techniques based on professional practice guidelines. These protocols are designed according to the hospital's scope of service and the type of surgeries and invasive procedures. All anesthesia staff should be trained on and follow clinical protocols.",
+  "ar": "وتضمن البروتوكولات المكتوبة لإدارة المضاعفات الإدارة المهنية لهذه الحالات إذا حدثت. ولتوحيد تقديم خدمات التخدير، تُوضع بروتوكولات إكلينيكية لتقنيات التخدير المعتمدة استنادًا إلى الإرشادات المهنية. وتُصمَّم هذه البروتوكولات وفقًا لنطاق خدمات المستشفى ونوع الجراحات والإجراءات الباضعة. وينبغي تدريب جميع العاملين في التخدير على البروتوكولات الإكلينيكية واتباعها.",
+  "n": 250
+ },
+ {
+  "code": "SAS.15",
+  "type": "الغرض",
+  "page": 181,
+  "en": "Anesthesiologists shall be ready all the time for any anesthesia emergencies or complications to deal with. This will occur through proper patient assessment, making sure of the availability of appropriate tools that will be used in the management of these conditions.",
+  "ar": "ويجب أن يكون أطباء التخدير على أهبة الاستعداد دائمًا للتعامل مع أي طوارئ أو مضاعفات تخدير. ويتحقق ذلك من خلال التقييم السليم للمريض والتأكد من توافر الأدوات المناسبة التي ستُستخدم في إدارة هذه الحالات.",
+  "n": 251
+ },
+ {
+  "code": "SAS.15",
+  "type": "دليل عملية المراجعة",
+  "page": 181,
+  "en": "GAHAR surveyor may review the anesthesia protocols and anesthesia emergencies and complications management protocols.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على بروتوكولات التخدير وبروتوكولات إدارة طوارئ التخدير ومضاعفاته.",
+  "n": 252
+ },
+ {
+  "code": "SAS.15",
+  "type": "دليل عملية المراجعة",
+  "page": 181,
+  "en": "GAHAR surveyor may interview the anesthesiologist to ask about the anesthesia protocols implementation.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل طبيب التخدير ويسأل عن تنفيذ بروتوكولات التخدير.",
+  "n": 253
+ },
+ {
+  "code": "SAS.15",
+  "type": "دليل عملية المراجعة",
+  "page": 181,
+  "en": "GAHAR surveyor may observe to check the availability of all equipment, medications, and medical supplies needed for the implementation of anesthesia emergencies and complications management protocols.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ للتحقق من توافر جميع المعدات والأدوية والمستلزمات الطبية اللازمة لتنفيذ بروتوكولات إدارة طوارئ التخدير ومضاعفاته.",
+  "n": 254
+ },
+ {
+  "code": "SAS.15",
+  "type": "دليل التطابق",
+  "page": 181,
+  "en": "Hospital-approved protocols are implemented for anesthesia techniques used in the hospital.",
+  "ar": "تُنفَّذ بروتوكولات معتمدة من المستشفى لتقنيات التخدير المستخدمة فيها.",
+  "n": 255
+ },
+ {
+  "code": "SAS.15",
+  "type": "دليل التطابق",
+  "page": 181,
+  "en": "Hospital-approved protocols are implemented for the management of anesthesia emergencies and complications.",
+  "ar": "تُنفَّذ بروتوكولات معتمدة من المستشفى لإدارة طوارئ التخدير ومضاعفاته.",
+  "n": 256
+ },
+ {
+  "code": "SAS.15",
+  "type": "دليل التطابق",
+  "page": 181,
+  "en": "The equipment, medications, and medical supplies needed during anesthesia emergencies and complications are readily available in the hospital.",
+  "ar": "المعدات والأدوية والمستلزمات الطبية اللازمة أثناء طوارئ التخدير ومضاعفاته متاحة فورًا في المستشفى.",
+  "n": 257
+ },
+ {
+  "code": "SAS.15",
+  "type": "معايير مرتبطة",
+  "page": 181,
+  "en": "SAS.13 Anesthesia Services, WFM.12 Clinical Privileges, EFS.10 Medical equipment plan, MMS.03 Medication Procurement, Formulary, SAS.17 Physiological assessment by anesthesia, SAS.19 Anesthesia Care Unit Equipment",
+  "ar": "SAS.13 خدمات التخدير؛ WFM.12 الامتيازات السريرية؛ EFS.10 خطة المعدات الطبية؛ MMS.03 شراء الأدوية والقائمة الدوائية؛ SAS.17 التقييم الفسيولوجي أثناء التخدير؛ SAS.19 معدات وحدة رعاية التخدير.",
+  "n": 258
+ },
+ {
+  "code": "SAS.16",
+  "type": "عنوان",
+  "page": 181,
+  "en": "A qualified anesthesiologist performs pre-anesthesia and pre-induction assessment and plans for anesthesia care.",
+  "ar": "يُجري طبيب تخدير مؤهل التقييم قبل التخدير وقبل بدئه ويخطط لرعاية التخدير.",
+  "n": 259
+ },
+ {
+  "code": "SAS.16",
+  "type": "الغرض",
+  "page": 181,
+  "en": "Anesthesia services usually start with a pre-anesthesia assessment. Pre-anesthesia assessment determines the patient's condition, risk scoring for receiving anesthesia, and required interventions/care before, during, and after receiving anesthesia.",
+  "ar": "تبدأ خدمات التخدير عادةً بتقييم ما قبل التخدير. ويحدد هذا التقييم حالة المريض ودرجة خطورة تلقي التخدير والتدخلات/الرعاية المطلوبة قبل التخدير وأثناءه وبعده.",
+  "n": 260
+ },
+ {
+  "code": "SAS.16",
+  "type": "الغرض",
+  "page": 182,
+  "en": "The hospital is required to perform a pre-anesthesia assessment and pre-induction of anesthesia assessment for all patients before transfer to perform the surgeries by a qualified anesthesiologist. Assessment outcome includes risk scoring of receiving anesthesia, additional required investigations, other required specialty consultation, and premedication.",
+  "ar": "ويُطلب من المستشفى إجراء تقييم ما قبل التخدير وتقييم ما قبل بدء التخدير لجميع المرضى قبل نقلهم لإجراء الجراحات، بواسطة طبيب تخدير مؤهل. وتشمل نتيجة التقييم درجة خطورة تلقي التخدير والفحوص الإضافية المطلوبة والاستشارات التخصصية الأخرى المطلوبة والأدوية السابقة للتخدير.",
+  "n": 261
+ },
+ {
+  "code": "SAS.16",
+  "type": "الغرض",
+  "page": 182,
+  "en": "The anesthesiologist is required to record an anesthesia plan that includes:",
+  "ar": "ويُطلب من طبيب التخدير تسجيل خطة تخدير تشمل:",
+  "n": 262
+ },
+ {
+  "code": "SAS.16",
+  "type": "الغرض (بند حرفي)",
+  "page": 182,
+  "en": "Type of anesthesia used, either local anesthesia, regional anesthesia, or general anesthesia.",
+  "ar": "نوع التخدير المستخدم، سواء كان تخديرًا موضعيًا أو نصفيًا أو كليًا.",
+  "label": "أ",
+  "n": 263
+ },
+ {
+  "code": "SAS.16",
+  "type": "الغرض (بند حرفي)",
+  "page": 182,
+  "en": "Technique of induction, including the used medications with doses, route, and time of administration.",
+  "ar": "تقنية بدء التخدير، بما فيها الأدوية المستخدمة بجرعاتها وطريق إعطائها ووقته.",
+  "label": "ب",
+  "n": 264
+ },
+ {
+  "code": "SAS.16",
+  "type": "الغرض (بند حرفي)",
+  "page": 182,
+  "en": "Airway management and patient ventilation.",
+  "ar": "إدارة مجرى الهواء وتهوية المريض.",
+  "label": "ج",
+  "n": 265
+ },
+ {
+  "code": "SAS.16",
+  "type": "الغرض (بند حرفي)",
+  "page": 182,
+  "en": "Fluid management, including deficit replacement and maintenance requirements, with a final estimation of the fluid balance, including the types of IV fluids, blood, or blood products used.",
+  "ar": "إدارة السوائل، بما فيها تعويض النقص ومتطلبات الإدامة، مع تقدير نهائي لميزان السوائل، بما فيه أنواع السوائل الوريدية أو الدم أو منتجات الدم المستخدمة.",
+  "label": "د",
+  "n": 266
+ },
+ {
+  "code": "SAS.16",
+  "type": "الغرض (بند حرفي)",
+  "page": 182,
+  "en": "Any medications or IV fluids administered during the anesthesia should also be timed.",
+  "ar": "ينبغي كذلك تسجيل توقيت أي أدوية أو سوائل وريدية أُعطيت أثناء التخدير.",
+  "label": "هـ",
+  "n": 267
+ },
+ {
+  "code": "SAS.16",
+  "type": "الغرض (بند حرفي)",
+  "page": 182,
+  "en": "Any unusual event that occurred during anesthesia with the management that occurred for effective communication.",
+  "ar": "أي حدث غير معتاد وقع أثناء التخدير مع الإدارة التي تمت، لضمان التواصل الفعّال.",
+  "label": "و",
+  "n": 268
+ },
+ {
+  "code": "SAS.16",
+  "type": "دليل عملية المراجعة",
+  "page": 182,
+  "en": "GAHAR surveyor may trace a patient who received anesthesia to evaluate the process of pre-anesthesia assessment, including its validity and the process of development of an anesthesia plan of care.",
+  "ar": "يجوز لمراجع الهيئة أن يتتبّع مريضًا تلقى التخدير لتقييم عملية ما قبل التخدير، بما فيها صلاحيتها وعملية وضع خطة رعاية التخدير.",
+  "n": 269
+ },
+ {
+  "code": "SAS.16",
+  "type": "دليل عملية المراجعة",
+  "page": 182,
+  "en": "GAHAR surveyor may review a sample of patients' medical records for those who received anesthesia to check the pre-anesthesia assessment, including the risk scoring of receiving anesthesia and the anesthesia plan.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على عيّنة من السجلات الطبية لمرضى تلقوا التخدير، للتحقق من تقييم ما قبل التخدير، بما فيه درجة خطورة تلقي التخدير وخطة التخدير.",
+  "n": 270
+ },
+ {
+  "code": "SAS.16",
+  "type": "دليل عملية المراجعة",
+  "page": 182,
+  "en": "GAHAR surveyor may review a sample of corresponding staff files to ensure that pre-anesthesia assessment and the anesthesia plan development are performed by a qualified anesthesiologist.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على عيّنة من ملفات العاملين المقابلة للتأكد من أن تقييم ما قبل التخدير ووضع خطة التخدير يتمّان بواسطة طبيب تخدير مؤهل.",
+  "n": 271
+ },
+ {
+  "code": "SAS.16",
+  "type": "دليل التطابق",
+  "page": 182,
+  "en": "A pre-anesthesia assessment is performed for all patients before they receive anesthesia.",
+  "ar": "يُجرى تقييم ما قبل التخدير لجميع المرضى قبل تلقيهم التخدير.",
+  "n": 272
+ },
+ {
+  "code": "SAS.16",
+  "type": "دليل التطابق",
+  "page": 182,
+  "en": "After performing the pre-anesthesia assessment, a detailed anesthesia plan is developed for each patient, including items from a) through f) in the intent.",
+  "ar": "بعد إجراء تقييم ما قبل التخدير تُوضع خطة تخدير مفصلة لكل مريض تشمل العناصر من (أ) إلى (و) المذكورة في الغرض.",
+  "n": 273
+ },
+ {
+  "code": "SAS.16",
+  "type": "دليل التطابق",
+  "page": 182,
+  "en": "Pre-anesthesia assessment and the anesthesia plan development is performed by a qualified anesthesiologist.",
+  "ar": "يتم تقييم ما قبل التخدير ووضع خطة التخدير بواسطة طبيب تخدير مؤهل.",
+  "n": 274
+ },
+ {
+  "code": "SAS.16",
+  "type": "دليل التطابق",
+  "page": 182,
+  "en": "The pre-anesthesia assessment and the anesthesia plan are recorded in the patient’s medical record.",
+  "ar": "يُسجَّل تقييم ما قبل التخدير وخطة التخدير في السجل الطبي للمريض.",
+  "n": 275
+ },
+ {
+  "code": "SAS.16",
+  "type": "دليل التطابق",
+  "page": 182,
+  "en": "Immediate pre-induction assessment is performed by the anesthesiologist and recorded in the patient’s medical record.",
+  "ar": "يُجري طبيب التخدير التقييم الفوري قبل بدء التخدير ويُسجَّل في السجل الطبي للمريض.",
+  "n": 276
+ },
+ {
+  "code": "SAS.16",
+  "type": "معايير مرتبطة",
+  "page": 182,
+  "en": "SAS.03 Assessment before surgery and invasive procedures, SAS.13 Anesthesia Services, SAS.17 Physiological assessment by anesthesia, SAS.14 Uniform anesthesia care, IMT. 08 Patient’s Medical record Management, SAS.15 Anesthesia Protocols.",
+  "ar": "SAS.03 التقييم قبل الجراحة والإجراءات الباضعة؛ SAS.13 خدمات التخدير؛ SAS.17 التقييم الفسيولوجي أثناء التخدير؛ SAS.14 توحيد رعاية التخدير؛ IMT.08 إدارة السجل الطبي للمريض؛ SAS.15 بروتوكولات التخدير.",
+  "n": 277
+ },
+ {
+  "code": "SAS.17",
+  "type": "عنوان",
+  "page": 183,
+  "en": "A competent anesthesiologist performs continuous monitoring of the patient's physiological status before and during anesthesia.",
+  "ar": "يُجري طبيب تخدير كفء مراقبة مستمرة للحالة الفسيولوجية للمريض قبل التخدير وأثناءه.",
+  "n": 278
+ },
+ {
+  "code": "SAS.17",
+  "type": "الغرض",
+  "page": 183,
+  "en": "Administering anesthesia and performing surgeries and invasive procedures are associated with changes in the patient’s physiologic status that could be very rapid. Accordingly, the patient’s physiologic status is required to be continuously monitored starting from receiving the anesthesia to determine the baseline of the patient’s condition, which is used in determining the patient’s criteria for discharge from the post-anesthesia care unit.",
+  "ar": "يرتبط إعطاء التخدير وإجراء الجراحات والإجراءات الباضعة بتغيّرات في الحالة الفسيولوجية للمريض قد تكون سريعة جدًا. وعليه يُطلب مراقبة الحالة الفسيولوجية للمريض باستمرار بدءًا من تلقي التخدير لتحديد خط الأساس لحالة المريض، الذي يُستخدم في تحديد معايير خروج المريض من وحدة رعاية ما بعد التخدير.",
+  "n": 279
+ },
+ {
+  "code": "SAS.17",
+  "type": "الغرض",
+  "page": 183,
+  "en": "The type of monitoring is determined according to the patient's condition, age, type of anesthesia, type, and duration of surgery based on the clinical practice guidelines.",
+  "ar": "ويُحدَّد نوع المراقبة وفقًا لحالة المريض وعمره ونوع التخدير ونوع الجراحة ومدتها استنادًا إلى الإرشادات الإكلينيكية.",
+  "n": 280
+ },
+ {
+  "code": "SAS.17",
+  "type": "الغرض",
+  "page": 183,
+  "en": "Continuous monitoring allows the anesthesiologist to on-time intervention for any changes in the patient's condition.",
+  "ar": "وتتيح المراقبة المستمرة لطبيب التخدير التدخل في الوقت المناسب عند أي تغيّر في حالة المريض.",
+  "n": 281
+ },
+ {
+  "code": "SAS.17",
+  "type": "دليل عملية المراجعة",
+  "page": 183,
+  "en": "GAHAR surveyor may observe a patient while receiving anesthesia to evaluate the patient monitoring process and the staff involved in it.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ مريضًا أثناء تلقيه التخدير لتقييم عملية مراقبة المريض والعاملين المشاركين فيها.",
+  "n": 282
+ },
+ {
+  "code": "SAS.17",
+  "type": "دليل عملية المراجعة",
+  "page": 183,
+  "en": "GAHAR surveyor may review a sample of patients' medical records for those who received anesthesia to ensure that the results of the patient monitoring during anesthesia are recorded in the patient’s medical record regularly according to the approved professional practice guidelines/protocols.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على عيّنة من السجلات الطبية لمرضى تلقوا التخدير للتأكد من تسجيل نتائج مراقبة المريض أثناء التخدير في السجل الطبي بانتظام وفق الإرشادات/البروتوكولات المهنية المعتمدة.",
+  "n": 283
+ },
+ {
+  "code": "SAS.17",
+  "type": "دليل التطابق",
+  "page": 183,
+  "en": "The patient’s physiologic status is monitored during anesthesia based on hospital-approved professional practice guidelines.",
+  "ar": "تُراقَب الحالة الفسيولوجية للمريض أثناء التخدير استنادًا إلى الإرشادات المهنية المعتمدة من المستشفى.",
+  "n": 284
+ },
+ {
+  "code": "SAS.17",
+  "type": "دليل التطابق",
+  "page": 183,
+  "en": "The monitoring of patient physiologic status is performed by a qualified anesthesiologist.",
+  "ar": "يتولى مراقبة الحالة الفسيولوجية للمريض طبيب تخدير مؤهل.",
+  "n": 285
+ },
+ {
+  "code": "SAS.17",
+  "type": "دليل التطابق",
+  "page": 183,
+  "en": "The results of the monitoring are recorded in the patient’s medical record regularly according to the approved professional practice guidelines/protocols.",
+  "ar": "تُسجَّل نتائج المراقبة في السجل الطبي للمريض بانتظام وفق الإرشادات/البروتوكولات المهنية المعتمدة.",
+  "n": 286
+ },
+ {
+  "code": "SAS.17",
+  "type": "معايير مرتبطة",
+  "page": 183,
+  "en": "SAS.03 Assessment before surgery and invasive procedures, SAS.16 Anesthesia Plan, IMT. 08 Patient’s Medical record Management, SAS.08 Operative Report.",
+  "ar": "SAS.03 التقييم قبل الجراحة والإجراءات الباضعة؛ SAS.16 خطة التخدير؛ IMT.08 إدارة السجل الطبي للمريض؛ SAS.08 تقرير الإجراء.",
+  "n": 287
+ },
+ {
+  "code": "SAS.18",
+  "type": "عنوان",
+  "page": 183,
+  "en": "The hospital has an established process for patient care during anesthesia.",
+  "ar": "لدى المستشفى عملية مستقرة لرعاية المريض أثناء التخدير.",
+  "n": 288
+ },
+ {
+  "code": "SAS.18",
+  "type": "الغرض",
+  "page": 183,
+  "en": "To perform safe anesthesia, the process of anesthesia care does not include only the administration of anesthesia medications; it includes multiple acts, from induction of anesthesia (takeoff) to return the patient to the previous condition before anesthesia (landing).",
+  "ar": "لأداء تخدير آمن، لا تقتصر عملية رعاية التخدير على إعطاء أدوية التخدير، بل تشمل أفعالًا متعددة، من بدء التخدير (الإقلاع) حتى عودة المريض إلى حالته السابقة قبل التخدير (الهبوط).",
+  "n": 289
+ },
+ {
+  "code": "SAS.18",
+  "type": "الغرض",
+  "page": 183,
+  "en": "As mentioned before, the patient's physiological status shall be continuously monitored and recorded before and during the administration of anesthesia. Finally, after the patient returns to the pre-anesthesia status, the physiological status shall be recorded.",
+  "ar": "وكما ورد سابقًا، تُراقَب الحالة الفسيولوجية للمريض وتُسجَّل باستمرار قبل إعطاء التخدير وأثناءه. وأخيرًا، بعد عودة المريض إلى حالته السابقة للتخدير، تُسجَّل الحالة الفسيولوجية.",
+  "n": 290
+ },
+ {
+  "code": "SAS.18",
+  "type": "الغرض",
+  "page": 183,
+  "en": "The anesthesiologist shall order for patient transfer to either the post-anesthesia care unit or intensive care unit and record the time of transfer.",
+  "ar": "ويأمر طبيب التخدير بنقل المريض إلى وحدة رعاية ما بعد التخدير أو العناية المركزة ويسجّل وقت النقل.",
+  "n": 291
+ },
+ {
+  "code": "SAS.18",
+  "type": "الغرض",
+  "page": 184,
+  "en": "The anesthesia record includes at least the following:",
+  "ar": "ويتضمن سجل التخدير ما يلي على الأقل:",
+  "n": 292
+ },
+ {
+  "code": "SAS.18",
+  "type": "الغرض (بند حرفي)",
+  "page": 184,
+  "en": "The patient’s physiologic status.",
+  "ar": "الحالة الفسيولوجية للمريض.",
+  "label": "أ",
+  "n": 293
+ },
+ {
+  "code": "SAS.18",
+  "type": "الغرض (بند حرفي)",
+  "page": 184,
+  "en": "Time of anesthesia induction.",
+  "ar": "وقت بدء التخدير.",
+  "label": "ب",
+  "n": 294
+ },
+ {
+  "code": "SAS.18",
+  "type": "الغرض (بند حرفي)",
+  "page": 184,
+  "en": "Used type of anesthesia.",
+  "ar": "نوع التخدير المستخدم.",
+  "label": "ج",
+  "n": 295
+ },
+ {
+  "code": "SAS.18",
+  "type": "الغرض (بند حرفي)",
+  "page": 184,
+  "en": "Administered medications with dose, route, and time of administration.",
+  "ar": "الأدوية المعطاة بجرعتها وطريق إعطائها ووقته.",
+  "label": "د",
+  "n": 296
+ },
+ {
+  "code": "SAS.18",
+  "type": "الغرض (بند حرفي)",
+  "page": 184,
+  "en": "Fluid management includes intake and output.",
+  "ar": "إدارة السوائل وتشمل المدخلات والمخرجات.",
+  "label": "هـ",
+  "n": 297
+ },
+ {
+  "code": "SAS.18",
+  "type": "الغرض (بند حرفي)",
+  "page": 184,
+  "en": "Administered blood or blood products.",
+  "ar": "الدم أو منتجات الدم المعطاة.",
+  "label": "و",
+  "n": 298
+ },
+ {
+  "code": "SAS.18",
+  "type": "الغرض (بند حرفي)",
+  "page": 184,
+  "en": "The occurrence of any unusual event.",
+  "ar": "حدوث أي حدث غير معتاد.",
+  "label": "ز",
+  "n": 299
+ },
+ {
+  "code": "SAS.18",
+  "type": "الغرض (بند حرفي)",
+  "page": 184,
+  "en": "The patient's condition before leaving the theater.",
+  "ar": "حالة المريض قبل مغادرة غرفة العمليات.",
+  "label": "ح",
+  "n": 300
+ },
+ {
+  "code": "SAS.18",
+  "type": "الغرض (بند حرفي)",
+  "page": 184,
+  "en": "Patient disposition.",
+  "ar": "وجهة المريض.",
+  "label": "ط",
+  "n": 301
+ },
+ {
+  "code": "SAS.18",
+  "type": "الغرض (بند حرفي)",
+  "page": 184,
+  "en": "Time of transfer.",
+  "ar": "وقت النقل.",
+  "label": "ي",
+  "n": 302
+ },
+ {
+  "code": "SAS.18",
+  "type": "الغرض (بند حرفي)",
+  "page": 184,
+  "en": "Signature of the anesthesiologist",
+  "ar": "توقيع طبيب التخدير.",
+  "label": "ك",
+  "n": 303
+ },
+ {
+  "code": "SAS.18",
+  "type": "دليل عملية المراجعة",
+  "page": 184,
+  "en": "GAHAR surveyor may observe and evaluate the process of anesthesia care.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ عملية رعاية التخدير ويقيّمها.",
+  "n": 304
+ },
+ {
+  "code": "SAS.18",
+  "type": "دليل عملية المراجعة",
+  "page": 184,
+  "en": "GAHAR surveyor may review a sample of patients' medical records to check the documented anesthesia care.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على عيّنة من السجلات الطبية للتحقق من توثيق رعاية التخدير.",
+  "n": 305
+ },
+ {
+  "code": "SAS.18",
+  "type": "دليل التطابق",
+  "page": 184,
+  "en": "Anesthesia care is performed safely based on approved anesthesia techniques.",
+  "ar": "تُقدَّم رعاية التخدير بأمان استنادًا إلى تقنيات التخدير المعتمدة.",
+  "n": 306
+ },
+ {
+  "code": "SAS.18",
+  "type": "دليل التطابق",
+  "page": 184,
+  "en": "The implemented anesthesia care is recorded in the patient’s medical record, including all elements from a) to k) in the intent.",
+  "ar": "تُسجَّل رعاية التخدير المنفَّذة في السجل الطبي للمريض، بما فيها جميع العناصر من (أ) إلى (ك) المذكورة في الغرض.",
+  "n": 307
+ },
+ {
+  "code": "SAS.18",
+  "type": "دليل التطابق",
+  "page": 184,
+  "en": "A copy of the anesthesia record is kept in the patient’s medical record.",
+  "ar": "تُحفظ نسخة من سجل التخدير في السجل الطبي للمريض.",
+  "n": 308
+ },
+ {
+  "code": "SAS.18",
+  "type": "معايير مرتبطة",
+  "page": 184,
+  "en": "SAS.15 Anesthesia Protocols, IMT. 08 Patient’s Medical record Management, SAS.13 Anesthesia Services.",
+  "ar": "SAS.15 بروتوكولات التخدير؛ IMT.08 إدارة السجل الطبي للمريض؛ SAS.13 خدمات التخدير.",
+  "n": 309
+ },
+ {
+  "code": "SAS.19",
+  "type": "عنوان",
+  "page": 184,
+  "en": "post-anesthesia care unit is equipped according to applicable laws, regulations, and professional practice guidelines.",
+  "ar": "تُجهَّز وحدة رعاية ما بعد التخدير وفقًا للقوانين واللوائح والإرشادات المهنية المعمول بها.",
+  "n": 310
+ },
+ {
+  "code": "SAS.19",
+  "type": "الغرض",
+  "page": 184,
+  "en": "Anesthesia risks may occur even in the post-anesthesia period, where the patient should be regularly monitored.",
+  "ar": "قد تحدث مخاطر التخدير حتى في فترة ما بعد التخدير، حيث ينبغي مراقبة المريض بانتظام.",
+  "n": 311
+ },
+ {
+  "code": "SAS.19",
+  "type": "الغرض",
+  "page": 184,
+  "en": "There should be a post-anesthesia care unit with at least one bed for each operating room.",
+  "ar": "وينبغي أن توجد وحدة رعاية ما بعد التخدير بسرير واحد على الأقل لكل غرفة عمليات.",
+  "n": 312
+ },
+ {
+  "code": "SAS.19",
+  "type": "الغرض",
+  "page": 184,
+  "en": "The post-anesthesia care unit must be equipped with monitoring equipment, a crash cart with a defibrillator, an oxygen source, recommended medications, and medical supplies.",
+  "ar": "ويجب تجهيز وحدة رعاية ما بعد التخدير بمعدات المراقبة وعربة طوارئ بها جهاز لإزالة الرجفان ومصدر للأكسجين والأدوية الموصى بها والمستلزمات الطبية.",
+  "n": 313
+ },
+ {
+  "code": "SAS.19",
+  "type": "الغرض",
+  "page": 184,
+  "en": "The post-anesthesia care unit shall be provided with all critical supplies and medications which are used to save patients’ lives during emergencies. The recovery period is a critical period postoperatively for most cases.",
+  "ar": "وتُزوَّد وحدة رعاية ما بعد التخدير بجميع المستلزمات والأدوية الحرجة التي تُستخدم لإنقاذ حياة المرضى في الطوارئ. وتُعدّ فترة الإفاقة فترة حرجة بعد الجراحة في معظم الحالات.",
+  "n": 314
+ },
+ {
+  "code": "SAS.19",
+  "type": "دليل عملية المراجعة",
+  "page": 184,
+  "en": "GAHAR surveyor may observe the units where anesthesia is performed in the hospital to check the area used for post-anesthesia care and ensure the availability of the equipment, supplies, and medications needed there.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ وحدات المستشفى التي يُجرى فيها التخدير للتحقق من المنطقة المستخدمة لرعاية ما بعد التخدير والتأكد من توافر المعدات والمستلزمات والأدوية اللازمة فيها.",
+  "n": 315
+ },
+ {
+  "code": "SAS.19",
+  "type": "دليل التطابق",
+  "page": 185,
+  "en": "There is a post-anesthesia care unit for each department where surgery or invasive procedures are performed.",
+  "ar": "توجد وحدة رعاية ما بعد التخدير لكل قسم تُجرى فيه جراحات أو إجراءات باضعة.",
+  "n": 316
+ },
+ {
+  "code": "SAS.19",
+  "type": "دليل التطابق",
+  "page": 185,
+  "en": "The post-anesthesia care unit is equipped with the required equipment according to laws, regulations, and professional practice guidelines.",
+  "ar": "وحدة رعاية ما بعد التخدير مجهزة بالمعدات المطلوبة وفق القوانين واللوائح والإرشادات المهنية.",
+  "n": 317
+ },
+ {
+  "code": "SAS.19",
+  "type": "دليل التطابق",
+  "page": 185,
+  "en": "All needed supplies and medications are identified, available, and checked properly.",
+  "ar": "جميع المستلزمات والأدوية اللازمة محددة ومتاحة ويجري فحصها بصورة سليمة.",
+  "n": 318
+ },
+ {
+  "code": "SAS.19",
+  "type": "معايير مرتبطة",
+  "page": 185,
+  "en": "EFS.10 Medical equipment plan, MMS.03 Medication Procurement, Formulary, SAS.18 Patient care during anesthesia, MMS.05 Emergency medications, EFS.01 Hospital environment and facility safety management.",
+  "ar": "EFS.10 خطة المعدات الطبية؛ MMS.03 شراء الأدوية والقائمة الدوائية؛ SAS.18 رعاية المريض أثناء التخدير؛ MMS.05 أدوية الطوارئ؛ EFS.01 إدارة سلامة بيئة المستشفى ومنشآته.",
+  "n": 319
+ },
+ {
+  "code": "SAS.20",
+  "type": "عنوان",
+  "page": 185,
+  "en": "Patient monitoring in the post-anesthesia care unit and the decision of the discharge/transfer from the unit are performed according to professional practice guidelines.",
+  "ar": "تُجرى مراقبة المريض في وحدة رعاية ما بعد التخدير، وقرار الخروج/النقل من الوحدة، وفقًا للإرشادات المهنية.",
+  "n": 320
+ },
+ {
+  "code": "SAS.20",
+  "type": "الغرض",
+  "page": 185,
+  "en": "Post-anesthesia care includes monitoring the patient’s physiological status, allowing anesthesiologists to intervene on time for any changes in the patient's condition, and determining the patient's criteria for discharge from the post-anesthesia care unit.",
+  "ar": "تشمل رعاية ما بعد التخدير مراقبة الحالة الفسيولوجية للمريض، بما يتيح لأطباء التخدير التدخل في الوقت المناسب عند أي تغيّر في حالة المريض، وتحديد معايير خروج المريض من وحدة رعاية ما بعد التخدير.",
+  "n": 321
+ },
+ {
+  "code": "SAS.20",
+  "type": "الغرض",
+  "page": 185,
+  "en": "The type of monitoring is determined according to the professional practice guidelines based on the patient's condition, age, anesthesia used, type, and duration of surgery.",
+  "ar": "ويُحدَّد نوع المراقبة وفقًا للإرشادات المهنية بناءً على حالة المريض وعمره والتخدير المستخدم ونوع الجراحة ومدتها.",
+  "n": 322
+ },
+ {
+  "code": "SAS.20",
+  "type": "الغرض",
+  "page": 185,
+  "en": "In some hemodynamically unstable patients, the surgeon with an anesthesiologist may decide to transfer the patient directly from the operating room to the critical care unit without passing through the post-anesthesia care unit to ensure the patient's safety. In such a situation, the first two hours in the receiving unit will be considered recovery time, which requires the frequency of monitoring and records similar to those used in the post-anesthesia care unit to ensure uniformity of care.",
+  "ar": "وفي بعض المرضى غير المستقرين دوريًا، يجوز للجراح مع طبيب التخدير أن يقررا نقل المريض مباشرة من غرفة العمليات إلى وحدة الرعاية الحرجة دون المرور بوحدة رعاية ما بعد التخدير لضمان سلامته. وفي هذه الحالة تُعدّ أول ساعتين في الوحدة المستقبِلة وقت إفاقة، ويستلزم ذلك تكرار مراقبة وسجلات مماثلة لما يُستخدم في وحدة رعاية ما بعد التخدير لضمان توحيد الرعاية.",
+  "n": 323
+ },
+ {
+  "code": "SAS.20",
+  "type": "الغرض",
+  "page": 185,
+  "en": "Patient monitoring is required to be done by a competent clinical practitioner.",
+  "ar": "ويُطلب أن يتولى مراقبة المريض ممارس إكلينيكي كفء.",
+  "n": 324
+ },
+ {
+  "code": "SAS.20",
+  "type": "الغرض",
+  "page": 185,
+  "en": "Administration of any medications, IV fluids, blood, or blood products ordered and administered should be recorded in the patient’s medical record.",
+  "ar": "وينبغي تسجيل إعطاء أي أدوية أو سوائل وريدية أو دم أو منتجات دم مطلوبة ومعطاة في السجل الطبي للمريض.",
+  "n": 325
+ },
+ {
+  "code": "SAS.20",
+  "type": "الغرض",
+  "page": 185,
+  "en": "The hospital is required to ensure good communication between staff in different units by ensuring the recording of exceptional or unusual events that occurred inside the post-anesthesia care unit with the management provided, the time of receiving the patient, and the time of transfer from the post-anesthesia unit. Competent clinical practitioner record includes at least the following:",
+  "ar": "ويُطلب من المستشفى ضمان التواصل الجيد بين العاملين في الوحدات المختلفة بتسجيل الأحداث الاستثنائية أو غير المعتادة التي وقعت داخل وحدة رعاية ما بعد التخدير مع الإدارة المقدَّمة ووقت استلام المريض ووقت نقله من وحدة ما بعد التخدير. ويتضمن سجل الممارس الإكلينيكي الكفء ما يلي على الأقل:",
+  "n": 326
+ },
+ {
+  "code": "SAS.20",
+  "type": "الغرض (بند حرفي)",
+  "page": 185,
+  "en": "The patient’s physiologic status.",
+  "ar": "الحالة الفسيولوجية للمريض.",
+  "label": "أ",
+  "n": 327
+ },
+ {
+  "code": "SAS.20",
+  "type": "الغرض (بند حرفي)",
+  "page": 185,
+  "en": "The time of receiving the patient.",
+  "ar": "وقت استلام المريض.",
+  "label": "ب",
+  "n": 328
+ },
+ {
+  "code": "SAS.20",
+  "type": "الغرض (بند حرفي)",
+  "page": 185,
+  "en": "The used type of anesthesia.",
+  "ar": "نوع التخدير المستخدم.",
+  "label": "ج",
+  "n": 329
+ },
+ {
+  "code": "SAS.20",
+  "type": "الغرض (بند حرفي)",
+  "page": 185,
+  "en": "Administered medications with dose, route, and time of administration.",
+  "ar": "الأدوية المعطاة بجرعتها وطريق إعطائها ووقته.",
+  "label": "د",
+  "n": 330
+ },
+ {
+  "code": "SAS.20",
+  "type": "الغرض (بند حرفي)",
+  "page": 185,
+  "en": "Fluid management includes intake and output.",
+  "ar": "إدارة السوائل وتشمل المدخلات والمخرجات.",
+  "label": "هـ",
+  "n": 331
+ },
+ {
+  "code": "SAS.20",
+  "type": "الغرض (بند حرفي)",
+  "page": 185,
+  "en": "Administered blood or blood products.",
+  "ar": "الدم أو منتجات الدم المعطاة.",
+  "label": "و",
+  "n": 332
+ },
+ {
+  "code": "SAS.20",
+  "type": "الغرض (بند حرفي)",
+  "page": 185,
+  "en": "The occurrence of any unusual event.",
+  "ar": "حدوث أي حدث غير معتاد.",
+  "label": "ز",
+  "n": 333
+ },
+ {
+  "code": "SAS.20",
+  "type": "الغرض (بند حرفي)",
+  "page": 185,
+  "en": "The patient’s condition before leaving according to defined criteria.",
+  "ar": "حالة المريض قبل المغادرة وفق معايير محددة.",
+  "label": "ح",
+  "n": 334
+ },
+ {
+  "code": "SAS.20",
+  "type": "الغرض (بند حرفي)",
+  "page": 185,
+  "en": "Patient disposition.",
+  "ar": "وجهة المريض.",
+  "label": "ط",
+  "n": 335
+ },
+ {
+  "code": "SAS.20",
+  "type": "الغرض (بند حرفي)",
+  "page": 185,
+  "en": "Time of transfer from the post-anesthesia care unit.",
+  "ar": "وقت النقل من وحدة رعاية ما بعد التخدير.",
+  "label": "ي",
+  "n": 336
+ },
+ {
+  "code": "SAS.20",
+  "type": "الغرض (بند حرفي)",
+  "page": 185,
+  "en": "Signature of the clinical practitioner.",
+  "ar": "توقيع الممارس الإكلينيكي.",
+  "label": "ك",
+  "n": 337
+ },
+ {
+  "code": "SAS.20",
+  "type": "دليل عملية المراجعة",
+  "page": 185,
+  "en": "GAHAR surveyor may trace a patient who received anesthesia till the post-anesthesia stage.",
+  "ar": "يجوز لمراجع الهيئة أن يتتبّع مريضًا تلقى التخدير حتى مرحلة ما بعد التخدير.",
+  "n": 338
+ },
+ {
+  "code": "SAS.20",
+  "type": "دليل عملية المراجعة",
+  "page": 185,
+  "en": "GAHAR surveyor may observe the process to check monitoring cases transferred directly from the OR to critical care units.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ العملية للتحقق من مراقبة الحالات المنقولة مباشرة من غرفة العمليات إلى وحدات الرعاية الحرجة.",
+  "n": 339
+ },
+ {
+  "code": "SAS.20",
+  "type": "دليل عملية المراجعة",
+  "page": 186,
+  "en": "GAHAR surveyor may review a sample of patients' medical records for those who received anesthesia to check the recorded post-anesthesia care.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على عيّنة من السجلات الطبية لمرضى تلقوا التخدير للتحقق من رعاية ما بعد التخدير المسجَّلة.",
+  "n": 340
+ },
+ {
+  "code": "SAS.20",
+  "type": "دليل التطابق",
+  "page": 186,
+  "en": "A competent healthcare practitioner performs post-anesthesia care.",
+  "ar": "يقدّم رعاية ما بعد التخدير ممارس رعاية صحية كفء.",
+  "n": 341
+ },
+ {
+  "code": "SAS.20",
+  "type": "دليل التطابق",
+  "page": 186,
+  "en": "The patient’s physiologic status is monitored during post-anesthesia care, according to professional practice guidelines, and recorded in the patient’s medical record.",
+  "ar": "تُراقَب الحالة الفسيولوجية للمريض أثناء رعاية ما بعد التخدير وفق الإرشادات المهنية وتُسجَّل في السجل الطبي للمريض.",
+  "n": 342
+ },
+ {
+  "code": "SAS.20",
+  "type": "دليل التطابق",
+  "page": 186,
+  "en": "There is a process in place to manage the monitoring of cases transferred directly from the OR to critical care units.",
+  "ar": "توجد عملية لإدارة مراقبة الحالات المنقولة مباشرة من غرفة العمليات إلى وحدات الرعاية الحرجة.",
+  "n": 343
+ },
+ {
+  "code": "SAS.20",
+  "type": "دليل التطابق",
+  "page": 186,
+  "en": "The provided post-anesthesia care from a) to k) in the intent is recorded in the patient's medical record.",
+  "ar": "تُسجَّل رعاية ما بعد التخدير المقدَّمة من (أ) إلى (ك) المذكورة في الغرض في السجل الطبي للمريض.",
+  "n": 344
+ },
+ {
+  "code": "SAS.20",
+  "type": "دليل التطابق",
+  "page": 186,
+  "en": "A qualified anesthesiologist decides whether to transfer/discharge a patient from the postanesthetic care unit or by other practitioners according to defined criteria.",
+  "ar": "يقرر طبيب تخدير مؤهل، أو ممارسون آخرون، نقل/خروج المريض من وحدة رعاية ما بعد التخدير وفق معايير محددة.",
+  "n": 345
+ },
+ {
+  "code": "SAS.20",
+  "type": "معايير مرتبطة",
+  "page": 186,
+  "en": "ICD.15 Plan of care, ACT.08 Handover communication, SAS.15 Anesthesia Protocols, WFM.09 Staff Performance Evaluation, WFM.12 Clinical Privileges, MMS.05 Emergency medications.",
+  "ar": "ICD.15 خطة الرعاية؛ ACT.08 التواصل عند التسليم؛ SAS.15 بروتوكولات التخدير؛ WFM.09 تقييم أداء العاملين؛ WFM.12 الامتيازات السريرية؛ MMS.05 أدوية الطوارئ.",
+  "n": 346
+ },
+ {
+  "code": "SAS.21",
+  "type": "عنوان",
+  "page": 186,
+  "en": "Procedural sedation techniques and management of related complications are guided by clinical protocols.",
+  "ar": "تُوجَّه تقنيات التهدئة الإجرائية وإدارة المضاعفات المرتبطة بها ببروتوكولات إكلينيكية.",
+  "n": 347
+ },
+ {
+  "code": "SAS.21",
+  "type": "الغرض",
+  "page": 186,
+  "en": "The American College of Emergency Physicians (ACEP) defines procedural sedation as \"a technique of administering sedatives or dissociative agents with or without analgesics to induce a state that allows the patient to tolerate unpleasant procedures while maintaining cardiorespiratory function. Procedural sedation and analgesia (PSA) are intended to result in a depressed level of consciousness that allows the patient to maintain oxygenation and airway control independently.\"",
+  "ar": "تعرّف الكلية الأمريكية لأطباء الطوارئ (ACEP) التهدئة الإجرائية بأنها «تقنية لإعطاء المهدئات أو العوامل التفارقية، مع مسكنات أو دونها، لإحداث حالة تتيح للمريض تحمّل الإجراءات المزعجة مع الحفاظ على وظائف القلب والجهاز التنفسي. والمقصود من التهدئة الإجرائية والتسكين أن ينتج عنها انخفاض في مستوى الوعي يتيح للمريض الحفاظ على الأكسجة والتحكم في مجرى الهواء بصورة مستقلة.»",
+  "n": 348
+ },
+ {
+  "code": "SAS.21",
+  "type": "الغرض",
+  "page": 186,
+  "en": "To ensure uniformity of procedural sedation services, clinical protocols shall be developed for the approved procedural sedation techniques based on professional practice guidelines. These protocols are designed according to the scope of service of the hospital and the types of surgeries and invasive procedures.",
+  "ar": "ولضمان توحيد خدمات التهدئة الإجرائية، تُوضع بروتوكولات إكلينيكية لتقنيات التهدئة الإجرائية المعتمدة استنادًا إلى الإرشادات المهنية. وتُصمَّم هذه البروتوكولات وفقًا لنطاق خدمات المستشفى وأنواع الجراحات والإجراءات الباضعة.",
+  "n": 349
+ },
+ {
+  "code": "SAS.21",
+  "type": "الغرض",
+  "page": 186,
+  "en": "Clinical protocols shall be explained and applied by all medical staff privileged to perform procedural sedation. These protocols should also include the management of complications that could occur by providing sedation.",
+  "ar": "ويجب أن يُشرح البروتوكولات الإكلينيكية ويطبّقها جميع العاملين الطبيين الممنوحين امتياز أداء التهدئة الإجرائية. وينبغي أن تتضمن هذه البروتوكولات إدارة المضاعفات التي قد تحدث بسبب تقديم التهدئة.",
+  "n": 350
+ },
+ {
+  "code": "SAS.21",
+  "type": "الغرض",
+  "page": 186,
+  "en": "The hospital shall develop and implement a policy to manage procedural sedation all over the hospital to include at least the following:",
+  "ar": "وعلى المستشفى أن تضع وتنفّذ سياسة لإدارة التهدئة الإجرائية في كل أنحاء المستشفى تشمل ما يلي على الأقل:",
+  "n": 351
+ },
+ {
+  "code": "SAS.21",
+  "type": "الغرض (بند حرفي)",
+  "page": 186,
+  "en": "The locations in which procedural sedation is allowed to be performed.",
+  "ar": "المواقع المسموح فيها بأداء التهدئة الإجرائية.",
+  "label": "أ",
+  "n": 352
+ },
+ {
+  "code": "SAS.21",
+  "type": "الغرض (بند حرفي)",
+  "page": 186,
+  "en": "The competencies and privileges required for staff involved in performing or monitoring procedural sedation.",
+  "ar": "الكفاءات والامتيازات المطلوبة للعاملين المشاركين في أداء التهدئة الإجرائية أو مراقبتها.",
+  "label": "ب",
+  "n": 353
+ },
+ {
+  "code": "SAS.21",
+  "type": "الغرض (بند حرفي)",
+  "page": 186,
+  "en": "Situations in which procedural sedation must be conducted by an anesthesiologist only.",
+  "ar": "الحالات التي يجب أن يجري فيها التهدئة الإجرائية طبيب تخدير فقط.",
+  "label": "ج",
+  "n": 354
+ },
+ {
+  "code": "SAS.21",
+  "type": "الغرض (بند حرفي)",
+  "page": 186,
+  "en": "Sedative agents used in procedural sedation for different patient categories and reverse agents.",
+  "ar": "العوامل المهدئة المستخدمة في التهدئة الإجرائية لفئات المرضى المختلفة والعوامل العاكسة.",
+  "label": "د",
+  "n": 355
+ },
+ {
+  "code": "SAS.21",
+  "type": "الغرض (بند حرفي)",
+  "page": 186,
+  "en": "Emergencies are expected, and the needed requirements to manage such situations include the availability of critical equipment, supplies, and medications that cover all ages.",
+  "ar": "الطوارئ متوقعة، وتشمل المتطلبات اللازمة لإدارة هذه المواقف توافر المعدات والمستلزمات والأدوية الحرجة التي تغطي جميع الأعمار.",
+  "label": "هـ",
+  "n": 356
+ },
+ {
+  "code": "SAS.21",
+  "type": "دليل عملية المراجعة",
+  "page": 186,
+  "en": "GAHAR surveyor may review the approved hospital policy guiding the management of procedural sedation and the sedation protocols.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على سياسة المستشفى المعتمدة التي توجّه إدارة التهدئة الإجرائية وعلى بروتوكولات التهدئة.",
+  "n": 357
+ },
+ {
+  "code": "SAS.21",
+  "type": "دليل عملية المراجعة",
+  "page": 187,
+  "en": "GAHAR surveyor may interview the involved staff members to assess their awareness of the hospital policy and the implementation of sedation protocols.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل العاملين المعنيين لتقييم إلمامهم بسياسة المستشفى وتنفيذ بروتوكولات التهدئة.",
+  "n": 358
+ },
+ {
+  "code": "SAS.21",
+  "type": "دليل عملية المراجعة",
+  "page": 187,
+  "en": "GAHAR surveyor may review a sample of patients' medical records for those who received sedation to check the recorded sedation technique used.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على عيّنة من السجلات الطبية لمرضى تلقوا التهدئة للتحقق من تقنية التهدئة المسجَّلة.",
+  "n": 359
+ },
+ {
+  "code": "SAS.21",
+  "type": "دليل عملية المراجعة",
+  "page": 187,
+  "en": "GAHAR surveyor may review the protocols for managing sedation complications and observe the process to check the availability of all needed tools to apply these protocols if necessary.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على بروتوكولات إدارة مضاعفات التهدئة وأن يلاحظ العملية للتحقق من توافر جميع الأدوات اللازمة لتطبيق هذه البروتوكولات عند الحاجة.",
+  "n": 360
+ },
+ {
+  "code": "SAS.21",
+  "type": "دليل التطابق",
+  "page": 187,
+  "en": "Hospital-approved protocols for procedural sedation are used in the hospital.",
+  "ar": "تُستخدم في المستشفى بروتوكولات معتمدة للتهدئة الإجرائية.",
+  "n": 361
+ },
+ {
+  "code": "SAS.21",
+  "type": "دليل التطابق",
+  "page": 187,
+  "en": "There is an approved policy guiding the management of procedural sedation that covers elements from a) to e) in the intent.",
+  "ar": "توجد سياسة معتمدة توجّه إدارة التهدئة الإجرائية تغطي العناصر من (أ) إلى (هـ) المذكورة في الغرض.",
+  "n": 362
+ },
+ {
+  "code": "SAS.21",
+  "type": "دليل التطابق",
+  "page": 187,
+  "en": "The involved staff are aware of the policy requirements for procedural sedation.",
+  "ar": "العاملون المعنيون على دراية بمتطلبات سياسة التهدئة الإجرائية.",
+  "n": 363
+ },
+ {
+  "code": "SAS.21",
+  "type": "دليل التطابق",
+  "page": 187,
+  "en": "The equipment, medications, and medical supplies needed during the sedation are readily available in the hospital.",
+  "ar": "المعدات والأدوية والمستلزمات الطبية اللازمة أثناء التهدئة متاحة فورًا في المستشفى.",
+  "n": 364
+ },
+ {
+  "code": "SAS.21",
+  "type": "دليل التطابق",
+  "page": 187,
+  "en": "The staff's competency in performing and monitoring procedural sedation is ensured.",
+  "ar": "يتم التحقق من كفاءة العاملين في أداء التهدئة الإجرائية ومراقبتها.",
+  "n": 365
+ },
+ {
+  "code": "SAS.21",
+  "type": "معايير مرتبطة",
+  "page": 187,
+  "en": "MMS.06 High-alert medications and concentrated electrolytes, WFM.09 Staff Performance Evaluation, WFM.12 Clinical Privileges.",
+  "ar": "MMS.06 الأدوية عالية الخطورة والإلكتروليتات المركزة؛ WFM.09 تقييم أداء العاملين؛ WFM.12 الامتيازات السريرية.",
+  "n": 366
+ },
+ {
+  "code": "SAS.22",
+  "type": "عنوان",
+  "page": 187,
+  "en": "Pre-procedural sedation assessment and procedural sedation plan are performed by competent physicians.",
+  "ar": "يتولى أطباء أكفاء إجراء تقييم ما قبل التهدئة الإجرائية ووضع خطة التهدئة الإجرائية.",
+  "n": 367
+ },
+ {
+  "code": "SAS.22",
+  "type": "الغرض",
+  "page": 187,
+  "en": "Safe procedural sedation service includes multiple steps, starting with a pre-procedural sedation assessment and continuing through the administration of sedation medications until the patient safely returns to baseline condition.",
+  "ar": "تتضمن خدمة التهدئة الإجرائية الآمنة خطوات متعددة، تبدأ بتقييم ما قبل التهدئة الإجرائية وتستمر عبر إعطاء أدوية التهدئة حتى يعود المريض بأمان إلى حالته الأساسية.",
+  "n": 368
+ },
+ {
+  "code": "SAS.22",
+  "type": "الغرض",
+  "page": 187,
+  "en": "The pre-procedural sedation assessment determines the patient's condition, risk scoring for receiving sedation, and required interventions/care before, during, and after receiving sedation. The hospital is required to perform a pre-procedural sedation assessment for all patients before transfer to perform the procedures. The outcome of the assessment includes the risk scoring of receiving sedation and the sedation plan.",
+  "ar": "يحدد تقييم ما قبل التهدئة الإجرائية حالة المريض ودرجة خطورة تلقي التهدئة والتدخلات/الرعاية المطلوبة قبل التهدئة وأثناءها وبعدها. ويُطلب من المستشفى إجراء تقييم ما قبل التهدئة الإجرائية لجميع المرضى قبل نقلهم لإجراء الإجراءات. وتشمل نتيجة التقييم درجة خطورة تلقي التهدئة وخطة التهدئة.",
+  "n": 369
+ },
+ {
+  "code": "SAS.22",
+  "type": "الغرض",
+  "page": 187,
+  "en": "Procedural sedation services shall be performed by a competent medical staff that includes a physician trained and certified in providing procedural sedation services and having at least basic competency in resuscitative services, provided that advanced life support is reachable within 5 minutes maximum.",
+  "ar": "ويجب أن يؤدي خدمات التهدئة الإجرائية عاملون طبيون أكفاء يضمون طبيبًا مدرَّبًا ومعتمدًا في تقديم خدمات التهدئة الإجرائية ولديه كفاءة أساسية على الأقل في خدمات الإنعاش، بشرط إمكان الوصول إلى دعم الحياة المتقدم خلال 5 دقائق كحد أقصى.",
+  "n": 370
+ },
+ {
+  "code": "SAS.22",
+  "type": "دليل عملية المراجعة",
+  "page": 187,
+  "en": "GAHAR surveyor may observe patients who received procedural sedation to evaluate the pre-procedural sedation assessment process, including its validity and the development process for procedural sedation care.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ مرضى تلقوا التهدئة الإجرائية لتقييم عملية تقييم ما قبل التهدئة الإجرائية، بما فيها صلاحيتها وعملية وضع رعاية التهدئة الإجرائية.",
+  "n": 371
+ },
+ {
+  "code": "SAS.22",
+  "type": "دليل عملية المراجعة",
+  "page": 187,
+  "en": "GAHAR surveyor may review a sample of patients' medical records for those who received procedural sedation to check the pre-procedural sedation assessment and the procedural sedation plan records.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على عيّنة من السجلات الطبية لمرضى تلقوا التهدئة الإجرائية للتحقق من سجلات تقييم ما قبل التهدئة الإجرائية وخطة التهدئة الإجرائية.",
+  "n": 372
+ },
+ {
+  "code": "SAS.22",
+  "type": "دليل التطابق",
+  "page": 187,
+  "en": "A pre-procedural sedation assessment is performed for patients before they receive procedural sedation.",
+  "ar": "يُجرى تقييم ما قبل التهدئة الإجرائية للمرضى قبل تلقيهم التهدئة الإجرائية.",
+  "n": 373
+ },
+ {
+  "code": "SAS.22",
+  "type": "دليل التطابق",
+  "page": 188,
+  "en": "There is a developed procedural sedation plan for patients after performing the pre-procedural sedation assessment.",
+  "ar": "توجد خطة تهدئة إجرائية موضوعة للمرضى بعد إجراء تقييم ما قبل التهدئة الإجرائية.",
+  "n": 374
+ },
+ {
+  "code": "SAS.22",
+  "type": "دليل التطابق",
+  "page": 188,
+  "en": "Pre-procedural sedation assessment and the procedural sedation plan development are performed by competent physicians.",
+  "ar": "يتولى أطباء أكفاء إجراء تقييم ما قبل التهدئة الإجرائية ووضع خطة التهدئة الإجرائية.",
+  "n": 375
+ },
+ {
+  "code": "SAS.22",
+  "type": "دليل التطابق",
+  "page": 188,
+  "en": "The pre-procedural sedation assessment and the procedural sedation plan are recorded in the patient’s medical record.",
+  "ar": "يُسجَّل تقييم ما قبل التهدئة الإجرائية وخطة التهدئة الإجرائية في السجل الطبي للمريض.",
+  "n": 376
+ },
+ {
+  "code": "SAS.22",
+  "type": "معايير مرتبطة",
+  "page": 188,
+  "en": "SAS.21 Sedation Protocol, SAS.03 Assessment before surgery and invasive procedures, SAS.08 Operative Report, WFM.09 Staff Performance Evaluation, WFM.12 Clinical Privileges.",
+  "ar": "SAS.21 بروتوكول التهدئة؛ SAS.03 التقييم قبل الجراحة والإجراءات الباضعة؛ SAS.08 تقرير الإجراء؛ WFM.09 تقييم أداء العاملين؛ WFM.12 الامتيازات السريرية.",
+  "n": 377
+ },
+ {
+  "code": "SAS.23",
+  "type": "عنوان",
+  "page": 188,
+  "en": "Continuous monitoring of the patient’s physiological status during sedation is performed and recorded by a competent physician.",
+  "ar": "يتولى طبيب كفء المراقبة المستمرة للحالة الفسيولوجية للمريض أثناء التهدئة وتسجيلها.",
+  "n": 378
+ },
+ {
+  "code": "SAS.23",
+  "type": "الغرض",
+  "page": 188,
+  "en": "Changes in sedated patients’ physiologic status could be very rapid. Patient physiologic status is required to be continuously monitored starting before receiving the procedural sedation to determine the baseline of the patient’s condition. This also helps in determining patient criteria for discharge from the post-procedural sedation care unit. Continuous monitoring allows the medical staff to do on-time interventions for any changes in the patient's condition. The type of monitoring is determined according to the patient's condition, age, sedation technique, type, and duration of invasive procedure based on the professional practice guidelines.",
+  "ar": "قد تكون تغيّرات الحالة الفسيولوجية للمرضى الخاضعين للتهدئة سريعة جدًا. ويُطلب مراقبة الحالة الفسيولوجية للمريض باستمرار بدءًا من ما قبل تلقي التهدئة الإجرائية لتحديد خط الأساس لحالة المريض. ويساعد ذلك أيضًا في تحديد معايير خروج المريض من وحدة رعاية ما بعد التهدئة الإجرائية. وتتيح المراقبة المستمرة للعاملين الطبيين التدخل في الوقت المناسب عند أي تغيّر في حالة المريض. ويُحدَّد نوع المراقبة وفقًا لحالة المريض وعمره وتقنية التهدئة ونوع الإجراء الباضع ومدته استنادًا إلى الإرشادات المهنية.",
+  "n": 379
+ },
+ {
+  "code": "SAS.23",
+  "type": "الغرض",
+  "page": 188,
+  "en": "A medical staff member is required to record the implemented procedural sedation care, including the medications used, their doses, routes, and times of administration. Any unusual event that occurred during procedural sedation and its management must also be recorded.",
+  "ar": "ويُطلب من أحد العاملين الطبيين تسجيل رعاية التهدئة الإجرائية المنفَّذة، بما فيها الأدوية المستخدمة وجرعاتها وطرق إعطائها وأوقاته. ويجب كذلك تسجيل أي حدث غير معتاد وقع أثناء التهدئة الإجرائية وإدارته.",
+  "n": 380
+ },
+ {
+  "code": "SAS.23",
+  "type": "الغرض",
+  "page": 188,
+  "en": "Finally, after returning to pre-procedural sedation status, the patient’s physiological status must be recorded. Medical staff member orders for patient transfer to either the post-procedural sedation care unit or intensive care unit and records the time of transfer.",
+  "ar": "وأخيرًا، بعد العودة إلى الحالة السابقة للتهدئة الإجرائية، يجب تسجيل الحالة الفسيولوجية للمريض. ويأمر أحد العاملين الطبيين بنقل المريض إلى وحدة رعاية ما بعد التهدئة الإجرائية أو العناية المركزة ويسجّل وقت النقل.",
+  "n": 381
+ },
+ {
+  "code": "SAS.23",
+  "type": "الغرض",
+  "page": 188,
+  "en": "The record during sedation includes at least the following:",
+  "ar": "ويتضمن السجل أثناء التهدئة ما يلي على الأقل:",
+  "n": 382
+ },
+ {
+  "code": "SAS.23",
+  "type": "الغرض (بند حرفي)",
+  "page": 188,
+  "en": "The patient’s physiological status.",
+  "ar": "الحالة الفسيولوجية للمريض.",
+  "label": "أ",
+  "n": 383
+ },
+ {
+  "code": "SAS.23",
+  "type": "الغرض (بند حرفي)",
+  "page": 188,
+  "en": "Time of start of sedation.",
+  "ar": "وقت بدء التهدئة.",
+  "label": "ب",
+  "n": 384
+ },
+ {
+  "code": "SAS.23",
+  "type": "الغرض (بند حرفي)",
+  "page": 188,
+  "en": "Sedation score.",
+  "ar": "درجة التهدئة.",
+  "label": "ج",
+  "n": 385
+ },
+ {
+  "code": "SAS.23",
+  "type": "الغرض (بند حرفي)",
+  "page": 188,
+  "en": "Administered medications with dose, route, and time of administration.",
+  "ar": "الأدوية المعطاة بجرعتها وطريق إعطائها ووقته.",
+  "label": "د",
+  "n": 386
+ },
+ {
+  "code": "SAS.23",
+  "type": "الغرض (بند حرفي)",
+  "page": 188,
+  "en": "Fluid management includes intake and output.",
+  "ar": "إدارة السوائل وتشمل المدخلات والمخرجات.",
+  "label": "هـ",
+  "n": 387
+ },
+ {
+  "code": "SAS.23",
+  "type": "الغرض (بند حرفي)",
+  "page": 188,
+  "en": "The occurrence of any unusual event.",
+  "ar": "حدوث أي حدث غير معتاد.",
+  "label": "و",
+  "n": 388
+ },
+ {
+  "code": "SAS.23",
+  "type": "الغرض (بند حرفي)",
+  "page": 188,
+  "en": "The patient’s condition before leaving the theater.",
+  "ar": "حالة المريض قبل مغادرة غرفة العمليات.",
+  "label": "ز",
+  "n": 389
+ },
+ {
+  "code": "SAS.23",
+  "type": "الغرض (بند حرفي)",
+  "page": 188,
+  "en": "Patient disposition.",
+  "ar": "وجهة المريض.",
+  "label": "ح",
+  "n": 390
+ },
+ {
+  "code": "SAS.23",
+  "type": "الغرض (بند حرفي)",
+  "page": 188,
+  "en": "Time of transfer.",
+  "ar": "وقت النقل.",
+  "label": "ط",
+  "n": 391
+ },
+ {
+  "code": "SAS.23",
+  "type": "الغرض (بند حرفي)",
+  "page": 188,
+  "en": "Signature of the physician.",
+  "ar": "توقيع الطبيب.",
+  "label": "ي",
+  "n": 392
+ },
+ {
+  "code": "SAS.23",
+  "type": "دليل عملية المراجعة",
+  "page": 188,
+  "en": "GAHAR surveyor may observe a patient receiving sedation service to evaluate the patient monitoring process and the staff involved in it.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ مريضًا يتلقى خدمة التهدئة لتقييم عملية مراقبة المريض والعاملين المشاركين فيها.",
+  "n": 393
+ },
+ {
+  "code": "SAS.23",
+  "type": "دليل عملية المراجعة",
+  "page": 188,
+  "en": "GAHAR surveyor may observe a patient who received the sedation service to evaluate the process of sedation care.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ مريضًا تلقى خدمة التهدئة لتقييم عملية رعاية التهدئة.",
+  "n": 394
+ },
+ {
+  "code": "SAS.23",
+  "type": "دليل عملية المراجعة",
+  "page": 189,
+  "en": "GAHAR surveyor may review a sample of patients' medical records for those who received sedation to check procedural sedation records and the documented sedation care.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على عيّنة من السجلات الطبية لمرضى تلقوا التهدئة للتحقق من سجلات التهدئة الإجرائية ورعاية التهدئة الموثقة.",
+  "n": 395
+ },
+ {
+  "code": "SAS.23",
+  "type": "دليل التطابق",
+  "page": 189,
+  "en": "Patient physiologic status is monitored during procedural sedation based on professional practice guidelines.",
+  "ar": "تُراقَب الحالة الفسيولوجية للمريض أثناء التهدئة الإجرائية استنادًا إلى الإرشادات المهنية.",
+  "n": 396
+ },
+ {
+  "code": "SAS.23",
+  "type": "دليل التطابق",
+  "page": 189,
+  "en": "Monitoring of the patient’s physiologic status is performed by a competent physician.",
+  "ar": "يتولى طبيب كفء مراقبة الحالة الفسيولوجية للمريض.",
+  "n": 397
+ },
+ {
+  "code": "SAS.23",
+  "type": "دليل التطابق",
+  "page": 189,
+  "en": "Procedural sedation care is performed based on approved sedation protocols.",
+  "ar": "تُقدَّم رعاية التهدئة الإجرائية استنادًا إلى بروتوكولات التهدئة المعتمدة.",
+  "n": 398
+ },
+ {
+  "code": "SAS.23",
+  "type": "دليل التطابق",
+  "page": 189,
+  "en": "The procedural sedation record, including all elements in the intent from a) through j), is complete.",
+  "ar": "سجل التهدئة الإجرائية، بما فيه جميع العناصر المذكورة في الغرض من (أ) إلى (ي)، مكتمل.",
+  "n": 399
+ },
+ {
+  "code": "SAS.23",
+  "type": "دليل التطابق",
+  "page": 189,
+  "en": "Procedural sedation record is kept in the patient’s medical record.",
+  "ar": "يُحفظ سجل التهدئة الإجرائية في السجل الطبي للمريض.",
+  "n": 400
+ },
+ {
+  "code": "SAS.23",
+  "type": "معايير مرتبطة",
+  "page": 189,
+  "en": "SAS.21 Sedation Protocol, WFM.09 Staff Performance Evaluation, WFM.12 Clinical Privileges, IMT. 08 Patient’s Medical record Management.",
+  "ar": "SAS.21 بروتوكول التهدئة؛ WFM.09 تقييم أداء العاملين؛ WFM.12 الامتيازات السريرية؛ IMT.08 إدارة السجل الطبي للمريض.",
+  "n": 401
+ },
+ {
+  "code": "SAS.24",
+  "type": "عنوان",
+  "page": 189,
+  "en": "A competent clinical practitioner performs post-procedural sedation care and continuously monitors the patient’s physiological status in an appropriately equipped place.",
+  "ar": "يقدّم ممارس إكلينيكي كفء رعاية ما بعد التهدئة الإجرائية ويراقب الحالة الفسيولوجية للمريض باستمرار في مكان مجهز بصورة مناسبة.",
+  "n": 402
+ },
+ {
+  "code": "SAS.24",
+  "type": "الغرض",
+  "page": 189,
+  "en": "Procedural sedation risks may occur even during the post-procedural sedation period, so the patient should be regularly monitored. A nurse or physician trained in post-procedural sedation care shall be assigned to the post-sedation care unit/location to perform the required post-procedural sedation care for the patients.",
+  "ar": "قد تحدث مخاطر التهدئة الإجرائية حتى في فترة ما بعد التهدئة الإجرائية، لذلك ينبغي مراقبة المريض بانتظام. ويُكلَّف ممرض أو طبيب مدرَّب على رعاية ما بعد التهدئة الإجرائية بوحدة/موقع رعاية ما بعد التهدئة لتقديم الرعاية المطلوبة للمرضى.",
+  "n": 403
+ },
+ {
+  "code": "SAS.24",
+  "type": "الغرض",
+  "page": 189,
+  "en": "Accordingly, there should be a post-procedural sedation care unit/location equipped with at least monitoring equipment, a source of oxygen supply, recommended medications, medical supplies, and advanced life support to be reachable.",
+  "ar": "وعليه ينبغي أن توجد وحدة/موقع لرعاية ما بعد التهدئة الإجرائية مجهز على الأقل بمعدات المراقبة ومصدر لإمداد الأكسجين والأدوية الموصى بها والمستلزمات الطبية، مع إمكان الوصول إلى دعم الحياة المتقدم.",
+  "n": 404
+ },
+ {
+  "code": "SAS.24",
+  "type": "الغرض",
+  "page": 189,
+  "en": "Post-procedural sedation care includes monitoring the patient’s physiologic status, allowing medical staff to intervene on time for any changes in the patient’s condition, and determining the patient's criteria for discharge from the post-sedation care unit.",
+  "ar": "تشمل رعاية ما بعد التهدئة الإجرائية مراقبة الحالة الفسيولوجية للمريض، بما يتيح للعاملين الطبيين التدخل في الوقت المناسب عند أي تغيّر في حالة المريض، وتحديد معايير خروج المريض من وحدة رعاية ما بعد التهدئة.",
+  "n": 405
+ },
+ {
+  "code": "SAS.24",
+  "type": "الغرض",
+  "page": 189,
+  "en": "The type of monitoring is determined according to the patient's condition, age, sedation used, type, and duration of surgery/invasive procedure based on the professional practice guidelines. Patient monitoring is required to be done by a competent nurse or physician.",
+  "ar": "ويُحدَّد نوع المراقبة وفقًا لحالة المريض وعمره والتهدئة المستخدمة ونوع الجراحة/الإجراء الباضع ومدته استنادًا إلى الإرشادات المهنية. ويُطلب أن يتولى مراقبة المريض ممرض أو طبيب كفء.",
+  "n": 406
+ },
+ {
+  "code": "SAS.24",
+  "type": "الغرض",
+  "page": 189,
+  "en": "Administration of any medications or IV fluids should be ordered and administered and recorded in the patient’s medical record.",
+  "ar": "وينبغي أن يُطلب إعطاء أي أدوية أو سوائل وريدية وأن يُعطى ويُسجَّل في السجل الطبي للمريض.",
+  "n": 407
+ },
+ {
+  "code": "SAS.24",
+  "type": "الغرض",
+  "page": 189,
+  "en": "The hospital is required to ensure good communication between staff in different units by ensuring the recording of exceptional or unusual events that occurred inside the post-sedation care unit with provided management, the time of receiving the patient, and the time of transfer from the post-sedation unit. Post-sedation care records include at least the following:",
+  "ar": "ويُطلب من المستشفى ضمان التواصل الجيد بين العاملين في الوحدات المختلفة بتسجيل الأحداث الاستثنائية أو غير المعتادة التي وقعت داخل وحدة رعاية ما بعد التهدئة مع الإدارة المقدَّمة ووقت استلام المريض ووقت نقله من وحدة ما بعد التهدئة. وتتضمن سجلات رعاية ما بعد التهدئة ما يلي على الأقل:",
+  "n": 408
+ },
+ {
+  "code": "SAS.24",
+  "type": "الغرض (بند حرفي)",
+  "page": 189,
+  "en": "Recording the patient’s physiological status.",
+  "ar": "تسجيل الحالة الفسيولوجية للمريض.",
+  "label": "أ",
+  "n": 409
+ },
+ {
+  "code": "SAS.24",
+  "type": "الغرض (بند حرفي)",
+  "page": 189,
+  "en": "Time of receiving the patient.",
+  "ar": "وقت استلام المريض.",
+  "label": "ب",
+  "n": 410
+ },
+ {
+  "code": "SAS.24",
+  "type": "الغرض (بند حرفي)",
+  "page": 189,
+  "en": "The occurrence of any unusual event.",
+  "ar": "حدوث أي حدث غير معتاد.",
+  "label": "ج",
+  "n": 411
+ },
+ {
+  "code": "SAS.24",
+  "type": "الغرض (بند حرفي)",
+  "page": 189,
+  "en": "The patient's condition before leaving according to a defined score.",
+  "ar": "حالة المريض قبل المغادرة وفق درجة محددة.",
+  "label": "د",
+  "n": 412
+ },
+ {
+  "code": "SAS.24",
+  "type": "الغرض (بند حرفي)",
+  "page": 189,
+  "en": "Patient disposition.",
+  "ar": "وجهة المريض.",
+  "label": "هـ",
+  "n": 413
+ },
+ {
+  "code": "SAS.24",
+  "type": "الغرض (بند حرفي)",
+  "page": 189,
+  "en": "Time of transfer.",
+  "ar": "وقت النقل.",
+  "label": "و",
+  "n": 414
+ },
+ {
+  "code": "SAS.24",
+  "type": "الغرض (بند حرفي)",
+  "page": 189,
+  "en": "Signature of the physician.",
+  "ar": "توقيع الطبيب.",
+  "label": "ز",
+  "n": 415
+ },
+ {
+  "code": "SAS.24",
+  "type": "دليل عملية المراجعة",
+  "page": 190,
+  "en": "GAHAR surveyor may observe the units where sedation is performed in the hospital and check the area used for post-sedation care to ensure the availability of equipment and other resources in that area.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ وحدات المستشفى التي تُجرى فيها التهدئة وأن يتحقق من المنطقة المستخدمة لرعاية ما بعد التهدئة للتأكد من توافر المعدات والموارد الأخرى فيها.",
+  "n": 416
+ },
+ {
+  "code": "SAS.24",
+  "type": "دليل عملية المراجعة",
+  "page": 190,
+  "en": "GAHAR surveyor may observe a patient who received sedation till the post-sedation stage (if applicable).",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ مريضًا تلقى التهدئة حتى مرحلة ما بعد التهدئة (عند انطباق ذلك).",
+  "n": 417
+ },
+ {
+  "code": "SAS.24",
+  "type": "دليل عملية المراجعة",
+  "page": 190,
+  "en": "GAHAR surveyor may review a sample of patients' medical records for those who received sedation to check post-sedation care records.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على عيّنة من السجلات الطبية لمرضى تلقوا التهدئة للتحقق من سجلات رعاية ما بعد التهدئة.",
+  "n": 418
+ },
+ {
+  "code": "SAS.24",
+  "type": "دليل عملية المراجعة",
+  "page": 190,
+  "en": "GAHAR surveyor may review a sample of patients' medical records for those who received sedation to ensure that the patient's transfer/discharge decision from the post-procedural sedation area is made by a competent physician according to defined criteria.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على عيّنة من السجلات الطبية لمرضى تلقوا التهدئة للتأكد من أن قرار نقل/خروج المريض من منطقة ما بعد التهدئة الإجرائية يتخذه طبيب كفء وفق معايير محددة.",
+  "n": 419
+ },
+ {
+  "code": "SAS.24",
+  "type": "دليل التطابق",
+  "page": 190,
+  "en": "There is a post-procedural sedation care unit/location for each department where surgery or invasive procedures are performed, and the unit/location is equipped with the required equipment.",
+  "ar": "توجد وحدة/موقع لرعاية ما بعد التهدئة الإجرائية لكل قسم تُجرى فيه جراحات أو إجراءات باضعة، وهي مجهزة بالمعدات المطلوبة.",
+  "n": 420
+ },
+ {
+  "code": "SAS.24",
+  "type": "دليل التطابق",
+  "page": 190,
+  "en": "A qualified healthcare professional monitors the patient's physiologic status during post-sedation care according to professional practice guidelines.",
+  "ar": "يراقب أخصائي رعاية صحية مؤهل الحالة الفسيولوجية للمريض أثناء رعاية ما بعد التهدئة وفق الإرشادات المهنية.",
+  "n": 421
+ },
+ {
+  "code": "SAS.24",
+  "type": "دليل التطابق",
+  "page": 190,
+  "en": "The provided post-procedural sedation care is recorded in the patient’s medical record, including items from a) to g) in the intent.",
+  "ar": "تُسجَّل رعاية ما بعد التهدئة الإجرائية المقدَّمة في السجل الطبي للمريض، بما فيها العناصر من (أ) إلى (ز) المذكورة في الغرض.",
+  "n": 422
+ },
+ {
+  "code": "SAS.24",
+  "type": "دليل التطابق",
+  "page": 190,
+  "en": "A competent physician decides on the patient's transfer/discharge from the post-procedural sedation area according to defined criteria.",
+  "ar": "يقرر طبيب كفء نقل/خروج المريض من منطقة ما بعد التهدئة الإجرائية وفق معايير محددة.",
+  "n": 423
+ },
+ {
+  "code": "SAS.24",
+  "type": "معايير مرتبطة",
+  "page": 190,
+  "en": "SAS.21 Sedation Protocol, IMT. 08 Patient’s Medical record Management, MMS.05 Emergency medications, WFM.09 Staff Performance Evaluation, ACT.08 Handover communication.",
+  "ar": "SAS.21 بروتوكول التهدئة؛ IMT.08 إدارة السجل الطبي للمريض؛ MMS.05 أدوية الطوارئ؛ WFM.09 تقييم أداء العاملين؛ ACT.08 التواصل عند التسليم.",
+  "n": 424
+ }
+]
