@@ -1,0 +1,2769 @@
+[
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 191,
+  "en": "Chapter intent:",
+  "ar": "الغرض من الفصل:",
+  "n": 1
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 191,
+  "en": "Maximizing the effectiveness of medications for both patients and society is becoming increasingly crucial as the number of people taking medications continues to rise. Health services worldwide provide these medications, which play a vital role in preventing, treating, and managing numerous illnesses and conditions. Medications are the most prevalent interventions in healthcare.",
+  "ar": "يزداد تعظيم فعالية الأدوية للمرضى وللمجتمع أهمية مع ارتفاع عدد الأشخاص الذين يتناولون الأدوية. وتوفّر الخدمات الصحية في أنحاء العالم هذه الأدوية، التي تؤدي دورًا حيويًا في الوقاية من أمراض وحالات كثيرة وعلاجها وإدارتها. والأدوية هي أكثر التدخلات شيوعًا في الرعاية الصحية.",
+  "n": 2
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 191,
+  "en": "Medication is defined as any prescription medications, including narcotics; herbal remedies; vitamins; nutraceuticals, over-the-counter (OTC) medications; vaccines; biological, diagnostic, and contrast agents used on or administered to persons to diagnose, treat, or prevent disease or other abnormal conditions; radioactive medications; respiratory therapy treatments; parenteral nutrition; blood products; medication containing products, and intravenous solutions with electrolytes and/or medications. The definition of medication does not include enteral nutrition solutions (which are considered food products), oxygen, and other medical gases unless explicitly stated.",
+  "ar": "يُعرَّف الدواء بأنه أي أدوية بوصفة طبية، بما فيها المخدرات؛ والعلاجات العشبية؛ والفيتامينات؛ والمغذيات الدوائية؛ والأدوية التي تُصرف دون وصفة طبية؛ واللقاحات؛ والعوامل الحيوية والتشخيصية والتباينية المستخدمة على الأشخاص أو المعطاة لهم لتشخيص مرض أو حالة غير طبيعية أخرى أو علاجها أو الوقاية منها؛ والأدوية المشعة؛ وعلاجات الجهاز التنفسي؛ والتغذية الوريدية؛ ومنتجات الدم؛ والمنتجات المحتوية على أدوية؛ والمحاليل الوريدية التي تحتوي على إلكتروليتات و/أو أدوية. ولا يشمل تعريف الدواء محاليل التغذية المعوية (التي تُعدّ منتجات غذائية)، ولا الأكسجين وسائر الغازات الطبية ما لم يُنصّ على ذلك صراحةً.",
+  "n": 3
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 191,
+  "en": "Medication management is a critical responsibility in any hospital. This complex process involves multiple phases: planning, procurement, storage, prescribing, transcribing, ordering, dispensing, administration, monitoring of medications, and program evaluation.",
+  "ar": "إدارة الدواء مسؤولية حاسمة في أي مستشفى. وتتضمن هذه العملية المعقدة مراحل متعددة: التخطيط، والشراء، والتخزين، والوصف، والنسخ، والطلب، والصرف، والإعطاء، ومتابعة الأدوية، وتقييم البرنامج.",
+  "n": 4
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 191,
+  "en": "Evidence indicates that errors occur at each phase of the medication management cycle, adversely affecting patient safety, which is a top priority in modern healthcare. The substantial and increasing use of medications, coupled with the need to prescribe for special populations and the introduction of many new medications, brings a heightened risk of harm. This risk underscores the critical need for medication safety in the healthcare system.",
+  "ar": "تشير الأدلة إلى أن الأخطاء تحدث في كل مرحلة من دورة إدارة الدواء، وتؤثر سلبًا في سلامة المرضى، وهي أولوية قصوى في الرعاية الصحية الحديثة. ويؤدي الاستخدام الكبير والمتزايد للأدوية، مع الحاجة إلى الوصف لفئات خاصة من السكان وظهور أدوية جديدة كثيرة، إلى ارتفاع خطر الضرر. ويؤكد هذا الخطر الحاجة الماسّة إلى سلامة الدواء في المنظومة الصحية.",
+  "n": 5
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 191,
+  "en": "Medication errors are among the most common errors in healthcare institutions, occurring at any stage of the medication management process. These errors lead to significant morbidity, resulting in high financial costs for healthcare facilities and negatively impacting patients' quality of life. Preventing medication errors is a top priority in the healthcare system, with many international organizations, including the WHO, incorporating medication safety into their global patient safety initiatives.",
+  "ar": "تُعدّ الأخطاء الدوائية من أكثر الأخطاء شيوعًا في المنشآت الصحية، وقد تحدث في أي مرحلة من عملية إدارة الدواء. وتؤدي هذه الأخطاء إلى اعتلال كبير، وتكاليف مالية مرتفعة على المنشآت الصحية، وتأثير سلبي في جودة حياة المرضى. ومنع الأخطاء الدوائية أولوية قصوى في المنظومة الصحية، وقد أدرجت منظمات دولية كثيرة، منها منظمة الصحة العالمية، سلامة الدواء ضمن مبادراتها العالمية لسلامة المرضى.",
+  "n": 6
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 191,
+  "en": "GAHAR sets rigorous standards for medication management to ensure safe and rational medication use in hospitals. These standards are designed to promote best practices, ensure proper medication handling, and facilitate continuous quality improvement in medication management processes.",
+  "ar": "تضع الهيئة معايير صارمة لإدارة الدواء لضمان الاستخدام الآمن والرشيد للأدوية في المستشفيات. وتهدف هذه المعايير إلى تعزيز أفضل الممارسات وضمان التعامل السليم مع الأدوية وتيسير التحسين المستمر لجودة عمليات إدارة الدواء.",
+  "n": 7
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 191,
+  "en": "Chapter purpose:",
+  "ar": "الغرض من الفصل (الأهداف):",
+  "n": 8
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 191,
+  "en": "To ensure that medications are appropriately and effectively used during every step of the cycle, maximizing patient benefits.",
+  "ar": "ضمان استخدام الأدوية بصورة مناسبة وفعّالة في كل خطوة من خطوات الدورة، بما يعظّم فائدة المريض.",
+  "n": 9
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 191,
+  "en": "To implement systems for monitoring, evaluating, and enhancing practices at each stage of the medication management cycle, fostering a culture of ongoing quality improvement.",
+  "ar": "تطبيق نظم لمتابعة الممارسات وتقييمها وتحسينها في كل مرحلة من دورة إدارة الدواء، بما يرسّخ ثقافة التحسين المستمر للجودة.",
+  "n": 10
+ },
+ {
+  "code": "SECTION-1",
+  "type": "مقدمة القسم",
+  "page": 191,
+  "en": "To identify and reduce risks at each phase of the medication management cycle, thereby minimizing medication errors and adverse drug events.",
+  "ar": "تحديد المخاطر وتقليلها في كل مرحلة من دورة إدارة الدواء، بما يقلل الأخطاء الدوائية والأحداث الدوائية الضائرة إلى الحد الأدنى.",
+  "n": 11
+ },
+ {
+  "code": "MMS.01",
+  "type": "عنوان",
+  "page": 196,
+  "en": "Medication management and usage are aligned with the hospital's scope of services to meet patients’ needs according to the applicable laws and regulations.",
+  "ar": "تتواءم إدارة الدواء واستخدامه مع نطاق خدمات المستشفى لتلبية احتياجات المرضى وفقًا للقوانين واللوائح المعمول بها.",
+  "n": 12
+ },
+ {
+  "code": "MMS.01",
+  "type": "الغرض",
+  "page": 196,
+  "en": "Medication management remains a primary concern in hospitals and is an essential component in the palliative, symptomatic, and curative treatment of many diseases. The unsafe use of medication is not the only safety problem in the healthcare system, but it is certainly one of the most significant issues. Ensuring a safer medication management program in any hospital is a major challenge. Medication management processes should be implemented according to the applicable laws and regulations.",
+  "ar": "تظل إدارة الدواء شاغلًا رئيسيًا في المستشفيات، وهي عنصر أساسي في العلاج التلطيفي والعرضي والشافي لأمراض كثيرة. والاستخدام غير الآمن للدواء ليس المشكلة الوحيدة المتعلقة بالسلامة في المنظومة الصحية، لكنه بالتأكيد من أهمها. وضمان برنامج أكثر أمانًا لإدارة الدواء في أي مستشفى تحدٍّ كبير. وينبغي تنفيذ عمليات إدارة الدواء وفقًا للقوانين واللوائح المعمول بها.",
+  "n": 13
+ },
+ {
+  "code": "MMS.01",
+  "type": "الغرض",
+  "page": 196,
+  "en": "The hospital shall develop and implement a safe medication management program that addresses at least the following:",
+  "ar": "وعلى المستشفى أن تضع وتنفّذ برنامجًا آمنًا لإدارة الدواء يتناول ما يلي على الأقل:",
+  "n": 14
+ },
+ {
+  "code": "MMS.01",
+  "type": "الغرض (بند حرفي)",
+  "page": 196,
+  "en": "Planning",
+  "ar": "التخطيط.",
+  "label": "أ",
+  "n": 15
+ },
+ {
+  "code": "MMS.01",
+  "type": "الغرض (بند حرفي)",
+  "page": 196,
+  "en": "Selection and procurement",
+  "ar": "الاختيار والشراء.",
+  "label": "ب",
+  "n": 16
+ },
+ {
+  "code": "MMS.01",
+  "type": "الغرض (بند حرفي)",
+  "page": 196,
+  "en": "Storage",
+  "ar": "التخزين.",
+  "label": "ج",
+  "n": 17
+ },
+ {
+  "code": "MMS.01",
+  "type": "الغرض (بند حرفي)",
+  "page": 196,
+  "en": "Ordering and prescribing",
+  "ar": "الطلب والوصف.",
+  "label": "د",
+  "n": 18
+ },
+ {
+  "code": "MMS.01",
+  "type": "الغرض (بند حرفي)",
+  "page": 196,
+  "en": "Preparing and dispensing",
+  "ar": "التحضير والصرف.",
+  "label": "هـ",
+  "n": 19
+ },
+ {
+  "code": "MMS.01",
+  "type": "الغرض (بند حرفي)",
+  "page": 196,
+  "en": "Administration",
+  "ar": "الإعطاء.",
+  "label": "و",
+  "n": 20
+ },
+ {
+  "code": "MMS.01",
+  "type": "الغرض (بند حرفي)",
+  "page": 196,
+  "en": "Monitoring and evaluation",
+  "ar": "المتابعة والتقييم.",
+  "label": "ز",
+  "n": 21
+ },
+ {
+  "code": "MMS.01",
+  "type": "الغرض",
+  "page": 196,
+  "en": "A qualified and licensed pharmacist or healthcare professional shall directly supervise the medication management program according to law and regulations. This program is a multidisciplinary effort exerted by all healthcare professionals involved in the medication management process. Usually, the medication management system is managed and updated through the Drug and Therapeutic Committee (DTC) (also known as the Pharmacy and Therapeutic Committee (PTC)). The presence of DTC with clear terms of reference is essential in the management of medication use. The DTC is involved in the development and evaluation of the medication management program. In addition, a system review shall be performed at least annually.",
+  "ar": "ويشرف إشرافًا مباشرًا على برنامج إدارة الدواء صيدلي مؤهل ومرخَّص أو أخصائي رعاية صحية مؤهل ومرخَّص وفقًا للقانون واللوائح. وهذا البرنامج جهد متعدد التخصصات يبذله جميع المهنيين الصحيين المشاركين في عملية إدارة الدواء. وعادةً يُدار نظام إدارة الدواء ويُحدَّث عبر لجنة الأدوية والعلاج (DTC)، وتُعرف أيضًا بلجنة الصيدلة والعلاج (PTC). ووجود لجنة الأدوية والعلاج بإطار مرجعي واضح أساسي في إدارة استخدام الدواء. وتشارك اللجنة في وضع برنامج إدارة الدواء وتقييمه. وإضافةً إلى ذلك تُجرى مراجعة للنظام مرة سنويًا على الأقل.",
+  "n": 22
+ },
+ {
+  "code": "MMS.01",
+  "type": "دليل عملية المراجعة",
+  "page": 196,
+  "en": "GAHAR surveyor may review the medication management program document, interview healthcare professionals involved in medication management, and inquire about all steps of the medication management process.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على وثيقة برنامج إدارة الدواء، وأن يقابل المهنيين الصحيين المشاركين في إدارة الدواء، وأن يستفسر عن جميع خطوات عملية إدارة الدواء.",
+  "n": 23
+ },
+ {
+  "code": "MMS.01",
+  "type": "دليل عملية المراجعة",
+  "page": 196,
+  "en": "GAHAR surveyor may review the DTC terms of reference, the meeting minutes, and the medication management program annual report.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على الإطار المرجعي للجنة الأدوية والعلاج ومحاضر اجتماعاتها والتقرير السنوي لبرنامج إدارة الدواء.",
+  "n": 24
+ },
+ {
+  "code": "MMS.01",
+  "type": "دليل التطابق",
+  "page": 196,
+  "en": "The hospital has a medication management and safety program according to the applicable laws and regulations that address all elements from a) through g) in the intent.",
+  "ar": "لدى المستشفى برنامج لإدارة الدواء وسلامته وفقًا للقوانين واللوائح المعمول بها يتناول جميع العناصر من (أ) إلى (ز) المذكورة في الغرض.",
+  "n": 25
+ },
+ {
+  "code": "MMS.01",
+  "type": "دليل التطابق",
+  "page": 196,
+  "en": "A licensed pharmacist supervises all medication management activities according to law and regulations.",
+  "ar": "يشرف صيدلي مرخَّص على جميع أنشطة إدارة الدواء وفقًا للقانون واللوائح.",
+  "n": 26
+ },
+ {
+  "code": "MMS.01",
+  "type": "دليل التطابق",
+  "page": 196,
+  "en": "The hospital has a drug and therapeutic committee (DTC) with a clear term of reference. The committee is involved in the development and ongoing evaluation of the medication management and safety program.",
+  "ar": "لدى المستشفى لجنة أدوية وعلاج (DTC) بإطار مرجعي واضح. وتشارك اللجنة في وضع برنامج إدارة الدواء وسلامته وفي تقييمه المستمر.",
+  "n": 27
+ },
+ {
+  "code": "MMS.01",
+  "type": "دليل التطابق",
+  "page": 196,
+  "en": "Updated and appropriate medication-related information source(s) are available to those involved in medication management either electronically or in paper form.",
+  "ar": "تتوافر لمن يشاركون في إدارة الدواء مصادر معلومات دوائية محدّثة ومناسبة، إلكترونيًا أو ورقيًا.",
+  "n": 28
+ },
+ {
+  "code": "MMS.01",
+  "type": "دليل التطابق",
+  "page": 196,
+  "en": "There is an annual documented review of the medication management and safety program, addressing elements from a) through g) in the intent as appropriate.",
+  "ar": "توجد مراجعة سنوية موثقة لبرنامج إدارة الدواء وسلامته، تتناول العناصر من (أ) إلى (ز) المذكورة في الغرض بحسب ما يناسب.",
+  "n": 29
+ },
+ {
+  "code": "MMS.01",
+  "type": "معايير مرتبطة",
+  "page": 196,
+  "en": "MMS.03 Medication Procurement, Formulary, MMS.04 Medication storage and labelling, MMS.11 Ordering, prescribing, transcribing, MMS.13 Medication preparation, medication preparation area, labeling of medications, MMS.14 Medication dispensing, distribution system, patient education, and counseling, MMS.15 Medication administration, order verification, medication-self administration, WFM.04 Job Description",
+  "ar": "MMS.03 شراء الأدوية وقائمة الأدوية؛ MMS.04 تخزين الأدوية ووسمها؛ MMS.11 الطلب والوصف والنسخ؛ MMS.13 تحضير الأدوية ومنطقة تحضيرها ووسم الأدوية؛ MMS.14 صرف الأدوية ونظام توزيعها وتثقيف المريض وإرشاده؛ MMS.15 إعطاء الأدوية والتحقق من الأوامر والإعطاء الذاتي للدواء؛ WFM.04 الوصف الوظيفي.",
+  "n": 30
+ },
+ {
+  "code": "MMS.02",
+  "type": "عنوان",
+  "page": 197,
+  "en": "Antimicrobial stewardship program is developed and implemented to enhance rational use of antimicrobials.",
+  "ar": "يُوضع برنامج إدارة استخدام مضادات الميكروبات ويُنفَّذ لتعزيز الاستخدام الرشيد لمضادات الميكروبات.",
+  "n": 31
+ },
+ {
+  "code": "MMS.02",
+  "type": "الغرض",
+  "page": 197,
+  "en": "Due to repeated antimicrobial prescriptions for doubtful indications and for longer than necessary, antimicrobial resistance is acquired, which can negatively impact patient outcomes and pose a significant threat to patient safety.",
+  "ar": "بسبب تكرار وصف مضادات الميكروبات لدواعٍ مشكوك فيها ولمدة أطول من اللازم، تُكتسب مقاومة مضادات الميكروبات، مما قد يؤثر سلبًا في نتائج المرضى ويشكّل تهديدًا كبيرًا لسلامتهم.",
+  "n": 32
+ },
+ {
+  "code": "MMS.02",
+  "type": "الغرض",
+  "page": 197,
+  "en": "Antimicrobial stewardship is the effort to promote the optimal use of antimicrobial agents, reduce the transmission of infections, and educate healthcare professionals, patients, and the public.",
+  "ar": "إدارة استخدام مضادات الميكروبات هي الجهد المبذول لتعزيز الاستخدام الأمثل لمضادات الميكروبات وتقليل انتقال العدوى وتثقيف المهنيين الصحيين والمرضى والجمهور.",
+  "n": 33
+ },
+ {
+  "code": "MMS.02",
+  "type": "الغرض",
+  "page": 197,
+  "en": "ASP is an organizational priority that requires leadership commitment and support. Leadership support examples include accountability documents, dedicating necessary resources, plans for infection prevention, performance improvement, strategic plans, and using the patient’s medical record to collect antimicrobial stewardship data. It is also important to appoint a leader responsible for program outcomes.",
+  "ar": "برنامج إدارة استخدام مضادات الميكروبات (ASP) أولوية للمنشأة تتطلب التزام القيادة ودعمها. ومن أمثلة دعم القيادة وثائق المساءلة، وتخصيص الموارد اللازمة، وخطط الوقاية من العدوى، وتحسين الأداء، والخطط الاستراتيجية، واستخدام السجل الطبي للمريض لجمع بيانات إدارة استخدام مضادات الميكروبات. ومن المهم أيضًا تعيين قائد مسؤول عن نتائج البرنامج.",
+  "n": 34
+ },
+ {
+  "code": "MMS.02",
+  "type": "الغرض",
+  "page": 197,
+  "en": "An effective ASP will implement at least one intervention that meets a need within the hospital. A stepwise implementation approach will help familiarize staff with the new policies and procedures. Interventions may include the following:",
+  "ar": "وينفّذ البرنامج الفعّال تدخلًا واحدًا على الأقل يلبّي حاجة داخل المستشفى. ويساعد التنفيذ المتدرج العاملين على التآلف مع السياسات والإجراءات الجديدة. وقد تشمل التدخلات ما يلي:",
+  "n": 35
+ },
+ {
+  "code": "MMS.02",
+  "type": "الغرض",
+  "page": 197,
+  "en": "The development and implementation of clinical guidelines based on local, national, or international data (management of urinary tract infections, respiratory tract infections, etc.).",
+  "ar": "وضع إرشادات إكلينيكية وتنفيذها استنادًا إلى بيانات محلية أو وطنية أو دولية (إدارة عدوى المسالك البولية وعدوى الجهاز التنفسي وغيرها).",
+  "n": 36
+ },
+ {
+  "code": "MMS.02",
+  "type": "الغرض",
+  "page": 197,
+  "en": "Prophylactic use of antibiotics in surgery.",
+  "ar": "الاستخدام الوقائي للمضادات الحيوية في الجراحة.",
+  "n": 37
+ },
+ {
+  "code": "MMS.02",
+  "type": "الغرض",
+  "page": 197,
+  "en": "Restricting the use of certain antimicrobial agents based on the spectrum of activity or cost.",
+  "ar": "تقييد استخدام بعض مضادات الميكروبات بحسب طيف النشاط أو التكلفة.",
+  "n": 38
+ },
+ {
+  "code": "MMS.02",
+  "type": "الغرض",
+  "page": 197,
+  "en": "Preauthorization, de-escalation of empirical antimicrobial therapy, or the alteration of antimicrobial therapy once culture (if applicable) results become available.",
+  "ar": "الموافقة المسبقة، أو خفض مستوى العلاج التجريبي بمضادات الميكروبات، أو تعديل العلاج بمضادات الميكروبات حال توافر نتائج المزرعة (عند انطباق ذلك).",
+  "n": 39
+ },
+ {
+  "code": "MMS.02",
+  "type": "الغرض",
+  "page": 197,
+  "en": "The development of clinical criteria and guidelines for switching from parenteral to oral agent.",
+  "ar": "وضع معايير وإرشادات إكلينيكية للتحول من الدواء الحقني إلى الدواء الفموي.",
+  "n": 40
+ },
+ {
+  "code": "MMS.02",
+  "type": "الغرض",
+  "page": 197,
+  "en": "Detection and prevention of antibiotic-related drug-drug interactions can also be implemented.",
+  "ar": "ويمكن أيضًا تنفيذ الكشف عن التداخلات الدوائية المرتبطة بالمضادات الحيوية والوقاية منها.",
+  "n": 41
+ },
+ {
+  "code": "MMS.02",
+  "type": "الغرض",
+  "page": 197,
+  "en": "The decision to select which intervention to implement shall be based on staffing, patient population, clinical culture, and resources.",
+  "ar": "ويستند قرار اختيار التدخل المراد تنفيذه إلى الكوادر وفئة المرضى والثقافة الإكلينيكية والموارد.",
+  "n": 42
+ },
+ {
+  "code": "MMS.02",
+  "type": "الغرض",
+  "page": 197,
+  "en": "Tracking the program's effectiveness is important to assess, monitor, and improve the program. Examples of program evaluation include:",
+  "ar": "وتتبّع فعالية البرنامج مهم لتقييم البرنامج ومتابعته وتحسينه. ومن أمثلة تقييم البرنامج:",
+  "n": 43
+ },
+ {
+  "code": "MMS.02",
+  "type": "الغرض",
+  "page": 197,
+  "en": "Evidence of a decrease in the inappropriate use of antimicrobials.",
+  "ar": "أدلة على انخفاض الاستخدام غير المناسب لمضادات الميكروبات.",
+  "n": 44
+ },
+ {
+  "code": "MMS.02",
+  "type": "الغرض",
+  "page": 197,
+  "en": "Collecting data on adherence to antibiotic prescribing policies and antibiotic use.",
+  "ar": "جمع بيانات عن الالتزام بسياسات وصف المضادات الحيوية وعن استخدامها.",
+  "n": 45
+ },
+ {
+  "code": "MMS.02",
+  "type": "الغرض",
+  "page": 197,
+  "en": "Tracking the appropriate use of prophylactic antibiotics.",
+  "ar": "تتبّع الاستخدام المناسب للمضادات الحيوية الوقائية.",
+  "n": 46
+ },
+ {
+  "code": "MMS.02",
+  "type": "الغرض",
+  "page": 197,
+  "en": "Measurement of antimicrobial consumption and cost (e.g., using defined daily doses (DDD) or days of therapy (DOT).",
+  "ar": "قياس استهلاك مضادات الميكروبات وتكلفتها (مثل استخدام الجرعات اليومية المحددة (DDD) أو أيام العلاج (DOT)).",
+  "n": 47
+ },
+ {
+  "code": "MMS.02",
+  "type": "الغرض",
+  "page": 197,
+  "en": "Collecting data on resistance patterns in the hospital.",
+  "ar": "جمع بيانات عن أنماط المقاومة في المستشفى.",
+  "n": 48
+ },
+ {
+  "code": "MMS.02",
+  "type": "الغرض",
+  "page": 197,
+  "en": "It is important to ensure that antimicrobial stewardship reports are regularly available to leadership and healthcare professionals, which serves as a reminder of the program’s importance. Educating healthcare professionals, patients, and their families on optimal antimicrobial use, antimicrobial resistance, and antimicrobial stewardship practices is also important.",
+  "ar": "ومن المهم ضمان توافر تقارير إدارة استخدام مضادات الميكروبات للقيادة وللمهنيين الصحيين بانتظام، فذلك يذكّر بأهمية البرنامج. ومن المهم أيضًا تثقيف المهنيين الصحيين والمرضى وأسرهم بشأن الاستخدام الأمثل لمضادات الميكروبات ومقاومتها وممارسات إدارة استخدامها.",
+  "n": 49
+ },
+ {
+  "code": "MMS.02",
+  "type": "دليل عملية المراجعة",
+  "page": 198,
+  "en": "GAHAR surveyor may review the antimicrobial stewardship program document.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على وثيقة برنامج إدارة استخدام مضادات الميكروبات.",
+  "n": 50
+ },
+ {
+  "code": "MMS.02",
+  "type": "دليل عملية المراجعة",
+  "page": 198,
+  "en": "GAHAR surveyor may interview the healthcare providers to assess their awareness of any activity related to the antimicrobial stewardship program.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل مقدمي الرعاية الصحية لتقييم إلمامهم بأي نشاط متعلق ببرنامج إدارة استخدام مضادات الميكروبات.",
+  "n": 51
+ },
+ {
+  "code": "MMS.02",
+  "type": "دليل عملية المراجعة",
+  "page": 198,
+  "en": "GAHAR surveyor may trace the prescription of antimicrobial agents and follow the process steps for selecting, ordering, dispensing, administering, and monitoring the agent.",
+  "ar": "يجوز لمراجع الهيئة أن يتتبّع وصف مضادات الميكروبات وأن يتابع خطوات العملية من اختيار المضاد وطلبه وصرفه وإعطائه ومتابعته.",
+  "n": 52
+ },
+ {
+  "code": "MMS.02",
+  "type": "دليل التطابق",
+  "page": 198,
+  "en": "The antimicrobial stewardship program is a hospital priority with leadership commitment and support.",
+  "ar": "برنامج إدارة استخدام مضادات الميكروبات أولوية للمستشفى بالتزام القيادة ودعمها.",
+  "n": 53
+ },
+ {
+  "code": "MMS.02",
+  "type": "دليل التطابق",
+  "page": 198,
+  "en": "The hospital has an approved multidisciplinary antimicrobial stewardship program based on national and/or international core elements and guidelines.",
+  "ar": "لدى المستشفى برنامج معتمد متعدد التخصصات لإدارة استخدام مضادات الميكروبات يستند إلى العناصر الأساسية والإرشادات الوطنية و/أو الدولية.",
+  "n": 54
+ },
+ {
+  "code": "MMS.02",
+  "type": "دليل التطابق",
+  "page": 198,
+  "en": "The hospital educates staff, patients, and their families about antimicrobial stewardship practices and the appropriate use of antimicrobials.",
+  "ar": "تثقّف المستشفى العاملين والمرضى وأسرهم بشأن ممارسات إدارة استخدام مضادات الميكروبات والاستخدام المناسب لها.",
+  "n": 55
+ },
+ {
+  "code": "MMS.02",
+  "type": "دليل التطابق",
+  "page": 198,
+  "en": "The antimicrobial stewardship program uses hospital-approved interdisciplinary protocols.",
+  "ar": "يستخدم برنامج إدارة استخدام مضادات الميكروبات بروتوكولات متعددة التخصصات معتمدة من المستشفى.",
+  "n": 56
+ },
+ {
+  "code": "MMS.02",
+  "type": "دليل التطابق",
+  "page": 198,
+  "en": "The hospital monitors the reported data on its antimicrobial stewardship program and takes actions to control or improve the process as appropriate.",
+  "ar": "تتابع المستشفى البيانات المبلَّغ عنها بشأن برنامج إدارة استخدام مضادات الميكروبات وتتخذ إجراءً للتحكم في العملية أو تحسينها بحسب ما يناسب.",
+  "n": 57
+ },
+ {
+  "code": "MMS.02",
+  "type": "معايير مرتبطة",
+  "page": 198,
+  "en": "MMS.01 Medication management, IPC.02 IPC program, risk assessment, guidelines, IPC.19 Multi-Drug Resistant Organisms.",
+  "ar": "MMS.01 إدارة الدواء؛ IPC.02 برنامج مكافحة العدوى وتقييم المخاطر والإرشادات؛ IPC.19 الكائنات المقاومة للأدوية المتعددة.",
+  "n": 58
+ },
+ {
+  "code": "MMS.03",
+  "type": "عنوان",
+  "page": 198,
+  "en": "Hospital medications are selected, listed, and procured based on approved criteria.",
+  "ar": "تُختار أدوية المستشفى وتُدرج وتُشترى استنادًا إلى معايير معتمدة.",
+  "n": 59
+ },
+ {
+  "code": "MMS.03",
+  "type": "الغرض",
+  "page": 198,
+  "en": "Medication selection and procurement is an interdisciplinary process, and it involves (if not being done through higher authority outside the hospital) efforts to quantify medication requirements, select appropriate procurement methods, and prequalify suppliers and products. It also involves managing tenders, establishing contract terms, assuring medication quality, and obtaining the best prices. It is performed based on a transparent process according to applicable laws and regulations.",
+  "ar": "اختيار الدواء وشراؤه عملية متعددة التخصصات، وتتضمن (إن لم تكن تتم عبر جهة أعلى خارج المستشفى) جهودًا لتقدير الاحتياجات الدوائية واختيار أساليب الشراء المناسبة والتحقق المسبق من استيفاء الموردين والمنتجات للشروط. وتتضمن كذلك إدارة المناقصات وتحديد شروط العقود وضمان جودة الدواء والحصول على أفضل الأسعار. وتتم وفق عملية شفافة بحسب القوانين واللوائح المعمول بها.",
+  "n": 60
+ },
+ {
+  "code": "MMS.03",
+  "type": "الغرض",
+  "page": 198,
+  "en": "The hospital (represented by the drug and therapeutic committee) shall develop a list (known as a formulary) of all the medications it stocks. A formulary is selected based on disease prevalence, evidence of efficacy, safety, and comparative cost-effectiveness. Laws and regulations may determine the medications on the list. The formulary shall include (but not limited to):",
+  "ar": "وعلى المستشفى (ممثلةً بلجنة الأدوية والعلاج) أن تضع قائمة (تُعرف بالفورمولاري) بجميع الأدوية التي تخزّنها. وتُختار القائمة بناءً على انتشار الأمراض وأدلة الفعالية والسلامة والفعالية النسبية للتكلفة. وقد تحدد القوانين واللوائح الأدوية المدرجة في القائمة. ويجب أن تتضمن قائمة الأدوية (دون أن تقتصر على):",
+  "n": 61
+ },
+ {
+  "code": "MMS.03",
+  "type": "الغرض (بند حرفي)",
+  "page": 198,
+  "en": "Names of medications,",
+  "ar": "أسماء الأدوية.",
+  "label": "أ",
+  "n": 62
+ },
+ {
+  "code": "MMS.03",
+  "type": "الغرض (بند حرفي)",
+  "page": 198,
+  "en": "Strengths/concentrations of medication(s),",
+  "ar": "تراكيز/قوة الدواء (الأدوية).",
+  "label": "ب",
+  "n": 63
+ },
+ {
+  "code": "MMS.03",
+  "type": "الغرض (بند حرفي)",
+  "page": 198,
+  "en": "Dosage forms of the medication(s),",
+  "ar": "الأشكال الصيدلانية للدواء (للأدوية).",
+  "label": "ج",
+  "n": 64
+ },
+ {
+  "code": "MMS.03",
+  "type": "الغرض (بند حرفي)",
+  "page": 198,
+  "en": "Indications for use,",
+  "ar": "دواعي الاستخدام.",
+  "label": "د",
+  "n": 65
+ },
+ {
+  "code": "MMS.03",
+  "type": "الغرض (بند حرفي)",
+  "page": 198,
+  "en": "Risks/side effects of the medications.",
+  "ar": "مخاطر الأدوية/آثارها الجانبية.",
+  "label": "هـ",
+  "n": 66
+ },
+ {
+  "code": "MMS.03",
+  "type": "الغرض",
+  "page": 198,
+  "en": "Updating the medication list is guided by criteria (e.g., indications for use, effectiveness, drug interactions, adverse drug events, sentinel events, and population(s) served (e.g., pediatrics, geriatrics). The hospital develops and implements a process to evaluate the medication use in the hospital to monitor and update the medication list (e.g., ABC analysis, vital/essential/nonessential, and (VEN) analysis). Evaluation of medications, intending to add or delete them from the formulary, is a necessary criterion for formulary update and maintenance.",
+  "ar": "يسترشد تحديث قائمة الأدوية بمعايير (مثل دواعي الاستخدام والفعالية والتداخلات الدوائية والأحداث الدوائية الضائرة والأحداث الجسيمة وفئات المرضى المخدومة (مثل الأطفال وكبار السن)). وتضع المستشفى وتنفّذ عملية لتقييم استخدام الدواء فيها لمتابعة قائمة الأدوية وتحديثها (مثل تحليل ABC وتحليل الحيوي/الأساسي/غير الأساسي (VEN)). وتقييم الأدوية بقصد إضافتها إلى قائمة الأدوية أو حذفها منها معيار ضروري لتحديث القائمة والحفاظ عليها.",
+  "n": 67
+ },
+ {
+  "code": "MMS.03",
+  "type": "دليل عملية المراجعة",
+  "page": 198,
+  "en": "GAHAR surveyor may review the hospital formulary and check for its availability.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على قائمة أدوية المستشفى وأن يتحقق من توافرها.",
+  "n": 68
+ },
+ {
+  "code": "MMS.03",
+  "type": "دليل عملية المراجعة",
+  "page": 199,
+  "en": "GAHAR surveyor may interview the DTC members about the process of adding/deleting medication to/from the hospital formulary.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل أعضاء لجنة الأدوية والعلاج بشأن عملية إضافة الدواء إلى قائمة أدوية المستشفى أو حذفه منها.",
+  "n": 69
+ },
+ {
+  "code": "MMS.03",
+  "type": "دليل عملية المراجعة",
+  "page": 199,
+  "en": "GAHAR surveyor may ask about the action taken in case of medication shortage.",
+  "ar": "يجوز لمراجع الهيئة أن يسأل عن الإجراء المتخذ عند نقص الدواء.",
+  "n": 70
+ },
+ {
+  "code": "MMS.03",
+  "type": "دليل التطابق",
+  "page": 199,
+  "en": "The hospital has a defined process for the appropriate selection and procurement of medications according to the applicable laws and regulations, hospital mission, patient needs, and services provided.",
+  "ar": "لدى المستشفى عملية محددة للاختيار والشراء المناسبين للأدوية وفقًا للقوانين واللوائح المعمول بها ورسالة المستشفى واحتياجات المرضى والخدمات المقدَّمة.",
+  "n": 71
+ },
+ {
+  "code": "MMS.03",
+  "type": "دليل التطابق",
+  "page": 199,
+  "en": "The hospital has an approved list of medications (formulary), which includes at least items from a) to e) in the intent.",
+  "ar": "لدى المستشفى قائمة معتمدة بالأدوية (الفورمولاري) تتضمن على الأقل العناصر من (أ) إلى (هـ) المذكورة في الغرض.",
+  "n": 72
+ },
+ {
+  "code": "MMS.03",
+  "type": "دليل التطابق",
+  "page": 199,
+  "en": "A controlled printed and/or electronic formulary copy of the approved medications shall be readily available and accessible to all those involved in medication management.",
+  "ar": "تتوافر نسخة مضبوطة مطبوعة و/أو إلكترونية من قائمة الأدوية المعتمدة وتكون متاحة لجميع المشاركين في إدارة الدواء.",
+  "n": 73
+ },
+ {
+  "code": "MMS.03",
+  "type": "دليل التطابق",
+  "page": 199,
+  "en": "There is a process for overseeing medication use in the hospital to monitor, maintain, and update the medication list.",
+  "ar": "توجد عملية للإشراف على استخدام الدواء في المستشفى لمتابعة قائمة الأدوية والحفاظ عليها وتحديثها.",
+  "n": 74
+ },
+ {
+  "code": "MMS.03",
+  "type": "دليل التطابق",
+  "page": 199,
+  "en": "The hospital has a defined process to guide the addition/deletion of medication to/from the medication list (formulary).",
+  "ar": "لدى المستشفى عملية محددة توجّه إضافة الدواء إلى قائمة الأدوية (الفورمولاري) أو حذفه منها.",
+  "n": 75
+ },
+ {
+  "code": "MMS.03",
+  "type": "دليل التطابق",
+  "page": 199,
+  "en": "The hospital has an approved process for properly communicating medication shortages and outages to prescribers and other healthcare professionals.",
+  "ar": "لدى المستشفى عملية معتمدة لإبلاغ واصفي الدواء وسائر المهنيين الصحيين بنقص الأدوية ونفادها إبلاغًا سليمًا.",
+  "n": 76
+ },
+ {
+  "code": "MMS.03",
+  "type": "معايير مرتبطة",
+  "page": 199,
+  "en": "MMS.01 Medication management, MMS.04 Medication storage and labeling, MMS.08 Medication recall, expired, and outdated medication, OGM.10 Supply Chain Management.",
+  "ar": "MMS.01 إدارة الدواء؛ MMS.04 تخزين الأدوية ووسمها؛ MMS.08 سحب الأدوية والمنتهية والقديمة؛ OGM.10 إدارة سلسلة الإمداد.",
+  "n": 77
+ },
+ {
+  "code": "MMS.04",
+  "type": "عنوان",
+  "page": 199,
+  "en": "GSR.19 Medications are stored in a manner that maintains the security and quality of the medications and is according to the applicable laws and regulations.",
+  "ar": "GSR.19 تُخزَّن الأدوية بطريقة تحافظ على أمنها وجودتها وتتفق مع القوانين واللوائح المعمول بها.",
+  "n": 78
+ },
+ {
+  "code": "MMS.04",
+  "type": "الغرض",
+  "page": 199,
+  "en": "Appropriate storage of medications can reduce waste, incorrect medication dispensing and handling, and the incidence of missed doses. Medications are usually stored in pharmacies, storage areas, or patient care areas in the hospital according to the manufacturer’s recommendation and according to the applicable laws and regulations.",
+  "ar": "يمكن للتخزين المناسب للأدوية أن يقلل الهدر وخطأ صرف الدواء والتعامل معه وحدوث الجرعات الفائتة. وتُخزَّن الأدوية عادةً في الصيدليات أو مناطق التخزين أو مناطق رعاية المرضى في المستشفى وفق توصية الشركة المصنّعة والقوانين واللوائح المعمول بها.",
+  "n": 79
+ },
+ {
+  "code": "MMS.04",
+  "type": "الغرض",
+  "page": 199,
+  "en": "The stability/effectiveness of some medications depends on storing them in the correct conditions, such as light, humidity, and temperature. The hospital shall maintain appropriate storage conditions in medication storage areas to protect the stability of medications (temperature, light, humidity) 24 hours a day, seven days a week.",
+  "ar": "يعتمد ثبات بعض الأدوية وفعاليتها على تخزينها في الظروف الصحيحة، مثل الضوء والرطوبة ودرجة الحرارة. وعلى المستشفى أن تحافظ على ظروف تخزين مناسبة في مناطق تخزين الأدوية لحماية ثبات الأدوية (درجة الحرارة والضوء والرطوبة) على مدار 24 ساعة يوميًا وسبعة أيام في الأسبوع.",
+  "n": 80
+ },
+ {
+  "code": "MMS.04",
+  "type": "الغرض",
+  "page": 199,
+  "en": "The hospital shall limit access to medication storage areas with the level of security required to protect it against loss or theft, depending on the types of medications stored.",
+  "ar": "وعلى المستشفى أن تقيّد الوصول إلى مناطق تخزين الأدوية بمستوى الأمن المطلوب لحمايتها من الفقد أو السرقة، بحسب أنواع الأدوية المخزَّنة.",
+  "n": 81
+ },
+ {
+  "code": "MMS.04",
+  "type": "الغرض",
+  "page": 199,
+  "en": "Labeling all medications, medication containers, and other solutions is a risk-reduction activity consistent with safe medication management. This practice addresses a recognized risk point in the administration of drugs. Medications or other solutions in unlabeled containers are unidentifiable. Errors, sometimes tragic, have resulted from medications and other solutions being removed from their original containers and placed into unlabeled containers. This unsafe practice neglects the basic principles of safe medication management, yet it is routine in many hospitals.",
+  "ar": "وسم جميع الأدوية وحاويات الأدوية والمحاليل الأخرى نشاط لتقليل المخاطر يتسق مع إدارة الدواء الآمنة. وتعالج هذه الممارسة نقطة خطر معروفة في إعطاء الأدوية. فالأدوية أو المحاليل الأخرى في حاويات غير موسومة لا يمكن التعرف عليها. وقد نتجت أخطاء، مأساوية أحيانًا، عن إخراج الأدوية والمحاليل الأخرى من حاوياتها الأصلية ووضعها في حاويات غير موسومة. وتتجاهل هذه الممارسة غير الآمنة المبادئ الأساسية لإدارة الدواء الآمنة، ومع ذلك فهي روتينية في مستشفيات كثيرة.",
+  "n": 82
+ },
+ {
+  "code": "MMS.04",
+  "type": "الغرض",
+  "page": 199,
+  "en": "Medications, medication containers, other solutions, and the components used in their preparation are clearly labeled (if not clearly shown in the original packages or boxes) with the name, concentration/ strength, expiration date, batch number, and any applicable warnings.",
+  "ar": "توسم الأدوية وحاويات الأدوية والمحاليل الأخرى والمكوّنات المستخدمة في تحضيرها وسمًا واضحًا (إذا لم يكن ظاهرًا بوضوح على العبوات أو العلب الأصلية) بالاسم والتركيز/القوة وتاريخ انتهاء الصلاحية ورقم التشغيلة وأي تحذيرات منطبقة.",
+  "n": 83
+ },
+ {
+  "code": "MMS.04",
+  "type": "دليل عملية المراجعة",
+  "page": 200,
+  "en": "GAHAR surveyor may observe the medication storage and preparation areas, including areas in perioperative and procedural settings, to assess storage conditions and labeling.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ مناطق تخزين الأدوية وتحضيرها، بما فيها المناطق في أماكن ما حول الجراحة والإجراءات، لتقييم ظروف التخزين والوسم.",
+  "n": 84
+ },
+ {
+  "code": "MMS.04",
+  "type": "دليل التطابق",
+  "page": 200,
+  "en": "Medications are safely and securely stored according to the manufacturer/marketing authorization holder's recommendations and kept clean and organized.",
+  "ar": "تُخزَّن الأدوية بأمان وأمن وفق توصيات الشركة المصنّعة/حامل ترخيص التسويق وتُحفظ نظيفة ومنظمة.",
+  "n": 85
+ },
+ {
+  "code": "MMS.04",
+  "type": "دليل التطابق",
+  "page": 200,
+  "en": "The hospital has an approved process for the use and storage of multi-dose medications to ensure their stability and safety.",
+  "ar": "لدى المستشفى عملية معتمدة لاستخدام الأدوية متعددة الجرعات وتخزينها لضمان ثباتها وسلامتها.",
+  "n": 86
+ },
+ {
+  "code": "MMS.04",
+  "type": "دليل التطابق",
+  "page": 200,
+  "en": "The hospital has a clear process to deal with an electric power outage to ensure the integrity of any affected medications before use.",
+  "ar": "لدى المستشفى عملية واضحة للتعامل مع انقطاع التيار الكهربائي لضمان سلامة أي أدوية متأثرة قبل استخدامها.",
+  "n": 87
+ },
+ {
+  "code": "MMS.04",
+  "type": "دليل التطابق",
+  "page": 200,
+  "en": "Medications in stores, pharmacies, and patient care areas are periodically (at least monthly) inspected to confirm compliance with proper storage conditions.",
+  "ar": "تُفحص الأدوية في المخازن والصيدليات ومناطق رعاية المرضى دوريًا (شهريًا على الأقل) للتأكد من الالتزام بظروف التخزين السليمة.",
+  "n": 88
+ },
+ {
+  "code": "MMS.04",
+  "type": "دليل التطابق",
+  "page": 200,
+  "en": "Medications, medication containers, other solutions, and the components used in their preparation are clearly labeled (if not clearly shown in the original packages or boxes) with the name, concentration/ strength, expiration date, batch number, and any applicable warnings.",
+  "ar": "توسم الأدوية وحاويات الأدوية والمحاليل الأخرى والمكوّنات المستخدمة في تحضيرها وسمًا واضحًا (إذا لم يكن ظاهرًا بوضوح على العبوات أو العلب الأصلية) بالاسم والتركيز/القوة وتاريخ انتهاء الصلاحية ورقم التشغيلة وأي تحذيرات منطبقة.",
+  "n": 89
+ },
+ {
+  "code": "MMS.04",
+  "type": "معايير مرتبطة",
+  "page": 200,
+  "en": "MMS.01 Medication management program, MMS.06 High-alert medications and concentrated electrolytes, MMS.07 Look-alike and Sound like medications., EFS.11 Utility Management, MMS.08 Medication recall, expired, and outdated medication.",
+  "ar": "MMS.01 برنامج إدارة الدواء؛ MMS.06 الأدوية عالية الخطورة والإلكتروليتات المركزة؛ MMS.07 الأدوية المتشابهة في الشكل والنطق؛ EFS.11 إدارة المرافق؛ MMS.08 سحب الأدوية والمنتهية والقديمة.",
+  "n": 90
+ },
+ {
+  "code": "MMS.05",
+  "type": "عنوان",
+  "page": 200,
+  "en": "Emergency medications are available, accessible, and secured at all times.",
+  "ar": "أدوية الطوارئ متوافرة ومتاحة ومؤمَّنة في جميع الأوقات.",
+  "n": 91
+ },
+ {
+  "code": "MMS.05",
+  "type": "الغرض",
+  "page": 200,
+  "en": "When a patient emergency occurs, quick access to emergency medications is critical and may be lifesaving. Emergency medications shall be readily accessible and uniformly stored to facilitate quick access to the proper medication to meet emergency needs. For example, in each emergency cart in the hospital, emergency medications are in the same drawer and laid out in the same manner within the drawer of each cart.",
+  "ar": "عند حدوث طارئ للمريض يكون الوصول السريع إلى أدوية الطوارئ حاسمًا وقد ينقذ الحياة. ويجب أن تكون أدوية الطوارئ متاحة بسهولة ومخزَّنة بصورة موحدة لتسهيل الوصول السريع إلى الدواء المناسب لتلبية احتياجات الطوارئ. فعلى سبيل المثال، في كل عربة طوارئ في المستشفى توجد أدوية الطوارئ في الدرج نفسه ومرتبة بالطريقة نفسها داخل درج كل عربة.",
+  "n": 92
+ },
+ {
+  "code": "MMS.05",
+  "type": "الغرض",
+  "page": 200,
+  "en": "The hospital shall develop and implement a policy and procedures to ensure the availability of emergency medications in patient care areas that address at least the following:",
+  "ar": "وعلى المستشفى أن تضع وتنفّذ سياسة وإجراءات لضمان توافر أدوية الطوارئ في مناطق رعاية المرضى تتناول ما يلي على الأقل:",
+  "n": 93
+ },
+ {
+  "code": "MMS.05",
+  "type": "الغرض (بند حرفي)",
+  "page": 200,
+  "en": "Emergency medications should be readily accessible and uniformly stored.",
+  "ar": "ينبغي أن تكون أدوية الطوارئ متاحة بسهولة ومخزَّنة بصورة موحدة.",
+  "label": "أ",
+  "n": 94
+ },
+ {
+  "code": "MMS.05",
+  "type": "الغرض (بند حرفي)",
+  "page": 200,
+  "en": "Prevention of abuse, loss, or theft of emergency medications to ensure their availability when needed.",
+  "ar": "منع إساءة استخدام أدوية الطوارئ أو فقدها أو سرقتها لضمان توافرها عند الحاجة.",
+  "label": "ب",
+  "n": 95
+ },
+ {
+  "code": "MMS.05",
+  "type": "الغرض (بند حرفي)",
+  "page": 200,
+  "en": "Replacement of emergency medication at the most appropriate time when used, damaged, or outdated.",
+  "ar": "استبدال دواء الطوارئ في الوقت الأنسب عند استخدامه أو تلفه أو انتهاء صلاحيته.",
+  "label": "ج",
+  "n": 96
+ },
+ {
+  "code": "MMS.05",
+  "type": "دليل عملية المراجعة",
+  "page": 200,
+  "en": "GAHAR surveyor may review the hospital policy for emergency medication management.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على سياسة المستشفى لإدارة أدوية الطوارئ.",
+  "n": 97
+ },
+ {
+  "code": "MMS.05",
+  "type": "دليل عملية المراجعة",
+  "page": 200,
+  "en": "GAHAR surveyor may interview staff members who are responsible for emergency medication storage to inquire about storage conditions, accessibility, storage security, and replacement of medications when needed.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل العاملين المسؤولين عن تخزين أدوية الطوارئ للاستفسار عن ظروف التخزين وإتاحتها وأمن التخزين واستبدال الأدوية عند الحاجة.",
+  "n": 98
+ },
+ {
+  "code": "MMS.05",
+  "type": "دليل عملية المراجعة",
+  "page": 200,
+  "en": "GAHAR surveyor may observe emergency medication storage areas.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ مناطق تخزين أدوية الطوارئ.",
+  "n": 99
+ },
+ {
+  "code": "MMS.05",
+  "type": "دليل التطابق",
+  "page": 200,
+  "en": "The hospital has an approved policy to guide emergency medication availability that addresses at least all elements mentioned in the intent from a) through c).",
+  "ar": "لدى المستشفى سياسة معتمدة توجّه توافر أدوية الطوارئ وتتناول على الأقل جميع العناصر المذكورة في الغرض من (أ) إلى (ج).",
+  "n": 100
+ },
+ {
+  "code": "MMS.05",
+  "type": "دليل التطابق",
+  "page": 201,
+  "en": "Emergency medications are appropriately available and accessible to the clinical areas when required.",
+  "ar": "أدوية الطوارئ متوافرة ومتاحة للمناطق السريرية بصورة مناسبة عند الطلب.",
+  "n": 101
+ },
+ {
+  "code": "MMS.05",
+  "type": "دليل التطابق",
+  "page": 201,
+  "en": "Emergency medications are uniformly stored in all locations.",
+  "ar": "تُخزَّن أدوية الطوارئ بصورة موحدة في جميع المواقع.",
+  "n": 102
+ },
+ {
+  "code": "MMS.05",
+  "type": "دليل التطابق",
+  "page": 201,
+  "en": "Emergency medications are replaced within a predefined timeframe when used, damaged, or outdated.",
+  "ar": "تُستبدل أدوية الطوارئ خلال إطار زمني محدد مسبقًا عند استخدامها أو تلفها أو انتهاء صلاحيتها.",
+  "n": 103
+ },
+ {
+  "code": "MMS.05",
+  "type": "معايير مرتبطة",
+  "page": 201,
+  "en": "CSS.05 Cardiopulmonary resuscitation, MMS.01 Medication management program, MMS.03 Medication Procurement, Formulary, MMS.04 Medication storage and labelling.",
+  "ar": "CSS.05 الإنعاش القلبي الرئوي؛ MMS.01 برنامج إدارة الدواء؛ MMS.03 شراء الأدوية وقائمة الأدوية؛ MMS.04 تخزين الأدوية ووسمها.",
+  "n": 104
+ },
+ {
+  "code": "MMS.06",
+  "type": "عنوان",
+  "page": 201,
+  "en": "GSR.20 High-Alert medications and concentrated electrolytes are identified, stored, and dispensed in a way that assures that risk is minimized.",
+  "ar": "GSR.20 تُحدَّد الأدوية عالية الخطورة والإلكتروليتات المركزة وتُخزَّن وتُصرف بطريقة تضمن تقليل الخطر.",
+  "n": 105
+ },
+ {
+  "code": "MMS.06",
+  "type": "الغرض",
+  "page": 201,
+  "en": "High-alert medications are those that bear a heightened risk of causing significant patient harm when they are used in error. Although mistakes may or may not be more familiar with these medications, the consequences of an error are clearly more devastating to patients. Examples of high-alert medications include but are not limited to, anticoagulants, hypoglycemic agents, medications with a narrow therapeutic range, anesthesia medications, and inotropic agents.",
+  "ar": "الأدوية عالية الخطورة هي التي تحمل خطرًا مرتفعًا للتسبب في ضرر كبير للمريض عند استخدامها بصورة خاطئة. ورغم أن الأخطاء قد تكون أو لا تكون أكثر شيوعًا مع هذه الأدوية، فإن عواقب الخطأ أشد فتكًا بالمرضى بوضوح. ومن أمثلة الأدوية عالية الخطورة، دون أن تقتصر على، مضادات التخثر، وخافضات سكر الدم، والأدوية ذات المدى العلاجي الضيق، وأدوية التخدير، والعوامل المقوّية لانقباض القلب.",
+  "n": 106
+ },
+ {
+  "code": "MMS.06",
+  "type": "الغرض",
+  "page": 201,
+  "en": "Concentrated electrolytes include, but are not limited to, potassium chloride [equal to or greater than two mEq/mL concentration], potassium phosphate [equal to or greater than three mmol/mL concentration], and magnesium sulfate [equal to or greater than 50% concentration]. There are several reports of accidental deaths due to the inadvertent administration of concentrated electrolytes. Avoiding storage of concentrated electrolytes in patient care areas is one method to minimize the risk of death or injury associated with these medications.",
+  "ar": "تشمل الإلكتروليتات المركزة، دون أن تقتصر على، كلوريد البوتاسيوم [بتركيز يساوي أو يزيد على 2 مللي مكافئ/مل]، وفوسفات البوتاسيوم [بتركيز يساوي أو يزيد على 3 مللي مول/مل]، وكبريتات المغنيسيوم [بتركيز يساوي أو يزيد على 50%]. وهناك تقارير عدة عن وفيات عرضية بسبب الإعطاء غير المقصود للإلكتروليتات المركزة. ويُعدّ تجنب تخزين الإلكتروليتات المركزة في مناطق رعاية المرضى إحدى طرق تقليل خطر الوفاة أو الإصابة المرتبط بهذه الأدوية.",
+  "n": 107
+ },
+ {
+  "code": "MMS.06",
+  "type": "الغرض",
+  "page": 201,
+  "en": "The hospital shall develop and implement a policy and procedures to guide the process of safe use of high-alert medications and concentrated electrolytes that address at least the following:",
+  "ar": "وعلى المستشفى أن تضع وتنفّذ سياسة وإجراءات توجّه عملية الاستخدام الآمن للأدوية عالية الخطورة والإلكتروليتات المركزة وتتناول ما يلي على الأقل:",
+  "n": 108
+ },
+ {
+  "code": "MMS.06",
+  "type": "الغرض (بند حرفي)",
+  "page": 201,
+  "en": "Lists of high-alert medications and concentrated electrolytes based on the hospital's own data and both national and internationally recognized organizations (e.g., Institute of Safe Medication Practice (ISMP) and the World Health Organization (WHO).",
+  "ar": "قوائم بالأدوية عالية الخطورة والإلكتروليتات المركزة مبنية على بيانات المستشفى نفسها وعلى منظمات معترف بها وطنيًا ودوليًا (مثل معهد الممارسات الدوائية الآمنة (ISMP) ومنظمة الصحة العالمية (WHO)).",
+  "label": "أ",
+  "n": 109
+ },
+ {
+  "code": "MMS.06",
+  "type": "الغرض (بند حرفي)",
+  "page": 201,
+  "en": "Strategies are in place to prevent the inadvertent use of these medications.",
+  "ar": "توجد استراتيجيات لمنع الاستخدام غير المقصود لهذه الأدوية.",
+  "label": "ب",
+  "n": 110
+ },
+ {
+  "code": "MMS.06",
+  "type": "الغرض (بند حرفي)",
+  "page": 201,
+  "en": "A uniform process for the safe storage and administration of high-alert medications and concentrated electrolytes",
+  "ar": "عملية موحدة للتخزين الآمن للأدوية عالية الخطورة والإلكتروليتات المركزة وإعطائها.",
+  "label": "ج",
+  "n": 111
+ },
+ {
+  "code": "MMS.06",
+  "type": "دليل عملية المراجعة",
+  "page": 201,
+  "en": "GAHAR surveyor may review the hospital policy that guides the process of safe use of high-alert medications.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على سياسة المستشفى التي توجّه عملية الاستخدام الآمن للأدوية عالية الخطورة.",
+  "n": 112
+ },
+ {
+  "code": "MMS.06",
+  "type": "دليل عملية المراجعة",
+  "page": 201,
+  "en": "GAHAR surveyor may observe patient care areas and assess measures to ensure the safe storage of high-alert medications (such as being labeled) and concentrated electrolytes (such as being removed whenever possible, labeled with a warning reminder, or separated in secure areas).",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ مناطق رعاية المرضى ويقيّم التدابير الكفيلة بالتخزين الآمن للأدوية عالية الخطورة (مثل وسمها) والإلكتروليتات المركزة (مثل إزالتها كلما أمكن، أو وسمها بتذكير تحذيري، أو فصلها في مناطق آمنة).",
+  "n": 113
+ },
+ {
+  "code": "MMS.06",
+  "type": "دليل عملية المراجعة",
+  "page": 201,
+  "en": "GAHAR surveyor may interview pharmacists/nurses at different patient care areas to assess their understanding of preventive strategies for managing these medications and concentrated electrolytes.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل الصيادلة/الممرضين في مناطق رعاية المرضى المختلفة لتقييم فهمهم لاستراتيجيات الوقاية في إدارة هذه الأدوية والإلكتروليتات المركزة.",
+  "n": 114
+ },
+ {
+  "code": "MMS.06",
+  "type": "دليل التطابق",
+  "page": 202,
+  "en": "The hospital has an approved policy that addresses all elements from a) through c) in the intent",
+  "ar": "لدى المستشفى سياسة معتمدة تتناول جميع العناصر من (أ) إلى (ج) المذكورة في الغرض.",
+  "n": 115
+ },
+ {
+  "code": "MMS.06",
+  "type": "دليل التطابق",
+  "page": 202,
+  "en": "The hospital has an approved and annually updated list(s) of high-alert medications and concentrated electrolytes.",
+  "ar": "لدى المستشفى قائمة (قوائم) معتمدة ومحدّثة سنويًا بالأدوية عالية الخطورة والإلكتروليتات المركزة.",
+  "n": 116
+ },
+ {
+  "code": "MMS.06",
+  "type": "دليل التطابق",
+  "page": 202,
+  "en": "The hospital implements process(es) to prevent inadvertent use of high-alert medications and concentrated electrolytes.",
+  "ar": "تنفّذ المستشفى عملية (عمليات) لمنع الاستخدام غير المقصود للأدوية عالية الخطورة والإلكتروليتات المركزة.",
+  "n": 117
+ },
+ {
+  "code": "MMS.06",
+  "type": "دليل التطابق",
+  "page": 202,
+  "en": "The hospital trains healthcare professionals involved in the management and use of high-alert medications and concentrated electrolytes.",
+  "ar": "تدرّب المستشفى المهنيين الصحيين المشاركين في إدارة الأدوية عالية الخطورة والإلكتروليتات المركزة واستخدامها.",
+  "n": 118
+ },
+ {
+  "code": "MMS.06",
+  "type": "دليل التطابق",
+  "page": 202,
+  "en": "The hospital monitors the reported data on the management of high-alert medications and concentrated electrolytes and takes actions to control or improve the process as appropriate.",
+  "ar": "تتابع المستشفى البيانات المبلَّغ عنها بشأن إدارة الأدوية عالية الخطورة والإلكتروليتات المركزة وتتخذ إجراءً للتحكم في العملية أو تحسينها بحسب ما يناسب.",
+  "n": 119
+ },
+ {
+  "code": "MMS.06",
+  "type": "معايير مرتبطة",
+  "page": 202,
+  "en": "MMS.04 Medication storage and labelling, MMS.13 Medication preparation, medication preparation area, labeling of medications, MMS.15 Medication administration, order verification, medication-self administration, MMS.17 Medication errors, near miss, medication therapy problems.",
+  "ar": "MMS.04 تخزين الأدوية ووسمها؛ MMS.13 تحضير الأدوية ومنطقة تحضيرها ووسم الأدوية؛ MMS.15 إعطاء الأدوية والتحقق من الأوامر والإعطاء الذاتي للدواء؛ MMS.17 الأخطاء الدوائية والأخطاء الوشيكة ومشكلات العلاج الدوائي.",
+  "n": 120
+ },
+ {
+  "code": "MMS.07",
+  "type": "عنوان",
+  "page": 202,
+  "en": "GSR.21 Look-alike and sound-alike medications are identified and stored in a manner to minimize the risk of medication dispensing and administration errors.",
+  "ar": "GSR.21 تُحدَّد الأدوية المتشابهة في الشكل والنطق وتُخزَّن بطريقة تقلل خطر أخطاء صرف الدواء وإعطائه.",
+  "n": 121
+ },
+ {
+  "code": "MMS.07",
+  "type": "الغرض",
+  "page": 202,
+  "en": "Look-alike sound-alike (LASA) medications are those visually similar in physical appearance or packaging and names of medications with spelling similarities and/or similar phonetics. Any confusion between these medications may lead to harmful errors.",
+  "ar": "الأدوية المتشابهة في الشكل والنطق (LASA) هي الأدوية المتشابهة بصريًا في المظهر المادي أو التغليف، وأسماء الأدوية المتشابهة في الهجاء و/أو النطق. وأي خلط بين هذه الأدوية قد يؤدي إلى أخطاء ضارة.",
+  "n": 122
+ },
+ {
+  "code": "MMS.07",
+  "type": "الغرض",
+  "page": 202,
+  "en": "The Institute for Safe Medication Practices (ISMP) maintains an ongoing list of LASA medication names to highlight medications that may require special safeguards.",
+  "ar": "يحتفظ معهد الممارسات الدوائية الآمنة (ISMP) بقائمة مستمرة بأسماء الأدوية المتشابهة في الشكل والنطق لإبراز الأدوية التي قد تتطلب ضمانات خاصة.",
+  "n": 123
+ },
+ {
+  "code": "MMS.07",
+  "type": "الغرض",
+  "page": 202,
+  "en": "One strategy that ISMP recommends for reducing LASA medication errors is to include both the brand and non-proprietary names, dosage forms, strengths, directions, and the indication for use to help differentiate LASA medication names. If LASA medications have different indications, associating an indication with a medication may help differentiate it from another with a similar-sounding name. Other recommendations focus on ensuring prescription legibility through improved handwriting and printing.",
+  "ar": "من الاستراتيجيات التي يوصي بها المعهد لتقليل أخطاء الأدوية المتشابهة في الشكل والنطق إدراج الاسم التجاري والاسم العلمي والأشكال الصيدلانية والتراكيز والتعليمات ودواعي الاستعمال للمساعدة في التمييز بين أسماء هذه الأدوية. وإذا كانت لهذه الأدوية دواعي مختلفة، فقد يساعد ربط الدواء بداعي استعماله في تمييزه عن دواء آخر متشابه النطق. وتركّز توصيات أخرى على ضمان وضوح الوصفة الطبية بتحسين الخط والطباعة.",
+  "n": 124
+ },
+ {
+  "code": "MMS.07",
+  "type": "الغرض",
+  "page": 202,
+  "en": "Some hospitals may use physical separation and segregation of these medications in medication storage areas to minimize the risk.",
+  "ar": "وقد تستخدم بعض المستشفيات الفصل المادي لهذه الأدوية وعزلها في مناطق تخزين الأدوية لتقليل الخطر.",
+  "n": 125
+ },
+ {
+  "code": "MMS.07",
+  "type": "الغرض",
+  "page": 202,
+  "en": "In addition, some hospitals use specially designed labels or “tall man” (mixed case) lettering (e.g., DOPamine versus DoBUTamine) to emphasize drug name differences.",
+  "ar": "وإضافةً إلى ذلك تستخدم بعض المستشفيات بطاقات مصممة خصيصًا أو حروفًا بنمط «الرجل الطويل» (حروف مختلطة الحالة) (مثل DOPamine مقابل DoBUTamine) لإبراز الفروق بين أسماء الأدوية.",
+  "n": 126
+ },
+ {
+  "code": "MMS.07",
+  "type": "الغرض",
+  "page": 202,
+  "en": "The hospital develops a risk management strategy to minimize adverse events with LASA medications and enhance patient safety.",
+  "ar": "وتضع المستشفى استراتيجية لإدارة المخاطر لتقليل الأحداث الضائرة المرتبطة بالأدوية المتشابهة في الشكل والنطق وتعزيز سلامة المرضى.",
+  "n": 127
+ },
+ {
+  "code": "MMS.07",
+  "type": "الغرض",
+  "page": 202,
+  "en": "The hospital shall develop and implement a policy and procedure to ensure the safety of LASA that includes at least the following:",
+  "ar": "وعلى المستشفى أن تضع وتنفّذ سياسة وإجراءً لضمان سلامة الأدوية المتشابهة في الشكل والنطق يتضمنان ما يلي على الأقل:",
+  "n": 128
+ },
+ {
+  "code": "MMS.07",
+  "type": "الغرض (بند حرفي)",
+  "page": 202,
+  "en": "List of Look-alike Sound-alike medications",
+  "ar": "قائمة بالأدوية المتشابهة في الشكل والنطق.",
+  "label": "أ",
+  "n": 129
+ },
+ {
+  "code": "MMS.07",
+  "type": "الغرض (بند حرفي)",
+  "page": 202,
+  "en": "Storage requirements",
+  "ar": "متطلبات التخزين.",
+  "label": "ب",
+  "n": 130
+ },
+ {
+  "code": "MMS.07",
+  "type": "الغرض (بند حرفي)",
+  "page": 202,
+  "en": "Labeling requirements",
+  "ar": "متطلبات الوسم.",
+  "label": "ج",
+  "n": 131
+ },
+ {
+  "code": "MMS.07",
+  "type": "الغرض (بند حرفي)",
+  "page": 202,
+  "en": "Dispensing requirements",
+  "ar": "متطلبات الصرف.",
+  "label": "د",
+  "n": 132
+ },
+ {
+  "code": "MMS.07",
+  "type": "دليل عملية المراجعة",
+  "page": 202,
+  "en": "GAHAR surveyor may review the hospital policy that guides the process of safe use of LASA medications.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على سياسة المستشفى التي توجّه عملية الاستخدام الآمن للأدوية المتشابهة في الشكل والنطق.",
+  "n": 133
+ },
+ {
+  "code": "MMS.07",
+  "type": "دليل عملية المراجعة",
+  "page": 202,
+  "en": "GAHAR surveyor may review the hospital's updated list of look-alike and sound-alike medications.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على قائمة المستشفى المحدّثة بالأدوية المتشابهة في الشكل والنطق.",
+  "n": 134
+ },
+ {
+  "code": "MMS.07",
+  "type": "دليل عملية المراجعة",
+  "page": 202,
+  "en": "GAHAR surveyor may Interview pharmacists and nurses to inquire about processes to minimize the risk of using look-alike sound-alike medications.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل الصيادلة والممرضين للاستفسار عن العمليات المتبعة لتقليل خطر استخدام الأدوية المتشابهة في الشكل والنطق.",
+  "n": 135
+ },
+ {
+  "code": "MMS.07",
+  "type": "دليل عملية المراجعة",
+  "page": 203,
+  "en": "GAHAR surveyor may observe the pharmacy, medication carts, medication storage, and medication preparation areas to check the labeling of LASA medications.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ الصيدلية وعربات الأدوية ومناطق تخزين الأدوية وتحضيرها للتحقق من وسم الأدوية المتشابهة في الشكل والنطق.",
+  "n": 136
+ },
+ {
+  "code": "MMS.07",
+  "type": "دليل التطابق",
+  "page": 203,
+  "en": "The hospital has an approved policy that addresses all elements from a) to d) in the intent.",
+  "ar": "لدى المستشفى سياسة معتمدة تتناول جميع العناصر من (أ) إلى (د) المذكورة في الغرض.",
+  "n": 137
+ },
+ {
+  "code": "MMS.07",
+  "type": "دليل التطابق",
+  "page": 203,
+  "en": "There is an approved list of LASA medications that is updated at least annually.",
+  "ar": "توجد قائمة معتمدة بالأدوية المتشابهة في الشكل والنطق تُحدَّث سنويًا على الأقل.",
+  "n": 138
+ },
+ {
+  "code": "MMS.07",
+  "type": "دليل التطابق",
+  "page": 203,
+  "en": "The hospital provides training to the healthcare professionals involved in the management and use of LASA.",
+  "ar": "توفّر المستشفى التدريب للمهنيين الصحيين المشاركين في إدارة الأدوية المتشابهة في الشكل والنطق واستخدامها.",
+  "n": 139
+ },
+ {
+  "code": "MMS.07",
+  "type": "دليل التطابق",
+  "page": 203,
+  "en": "LASA medications are stored, segregated, and labeled safely and uniformly in all locations.",
+  "ar": "تُخزَّن الأدوية المتشابهة في الشكل والنطق وتُعزل وتُوسم بأمان وبصورة موحدة في جميع المواقع.",
+  "n": 140
+ },
+ {
+  "code": "MMS.07",
+  "type": "دليل التطابق",
+  "page": 203,
+  "en": "The hospital monitors the reported data on the management of LASA and takes actions to control or improve the process as appropriate.",
+  "ar": "تتابع المستشفى البيانات المبلَّغ عنها بشأن إدارة الأدوية المتشابهة في الشكل والنطق وتتخذ إجراءً للتحكم في العملية أو تحسينها بحسب ما يناسب.",
+  "n": 141
+ },
+ {
+  "code": "MMS.07",
+  "type": "معايير مرتبطة",
+  "page": 203,
+  "en": "APC.03 Sustaining compliance with accreditation standards, MMS.04 Medication storage and labelling, MMS.13 Medication preparation, medication preparation area, labeling of medications, MMS.15 Medication administration, order verification, medication-self administration, MMS.17 Medication errors, near miss, medication therapy problems.",
+  "ar": "APC.03 استدامة الامتثال لمعايير الاعتماد؛ MMS.04 تخزين الأدوية ووسمها؛ MMS.13 تحضير الأدوية ومنطقة تحضيرها ووسم الأدوية؛ MMS.15 إعطاء الأدوية والتحقق من الأوامر والإعطاء الذاتي للدواء؛ MMS.17 الأخطاء الدوائية والأخطاء الوشيكة ومشكلات العلاج الدوائي.",
+  "n": 142
+ },
+ {
+  "code": "MMS.08",
+  "type": "عنوان",
+  "page": 203,
+  "en": "The hospital has a system in place for medication recall.",
+  "ar": "لدى المستشفى نظام لسحب الأدوية.",
+  "n": 143
+ },
+ {
+  "code": "MMS.08",
+  "type": "الغرض",
+  "page": 203,
+  "en": "The great benefits derived from medications are also accompanied by many risks, which may be derived from the properties of the drug substance, the quality of the medications, or, in some cases, the product's defectiveness.",
+  "ar": "تصاحب الفوائد الكبيرة المستمدة من الأدوية مخاطر كثيرة، قد تنشأ من خصائص المادة الدوائية أو جودة الأدوية أو، في بعض الحالات، عيب المنتج.",
+  "n": 144
+ },
+ {
+  "code": "MMS.08",
+  "type": "الغرض",
+  "page": 203,
+  "en": "When safety issues arise, a medication recall is required, and defective products must be returned to the manufacturer/distributor. This includes expired, outdated, damaged, or contaminated medications. It also includes sterile and non-sterile compounded preparations in which recalled medications/ingredients have been used in their preparation.",
+  "ar": "عند ظهور مشكلات تتعلق بالسلامة يلزم سحب الدواء، ويجب إعادة المنتجات المعيبة إلى الشركة المصنّعة/الموزّع. ويشمل ذلك الأدوية المنتهية الصلاحية أو القديمة أو التالفة أو الملوثة. ويشمل أيضًا المستحضرات المركّبة المعقّمة وغير المعقّمة التي استُخدمت في تحضيرها أدوية/مكوّنات مسحوبة.",
+  "n": 145
+ },
+ {
+  "code": "MMS.08",
+  "type": "الغرض",
+  "page": 203,
+  "en": "Medication recalls can be extremely costly and damage consumer confidence in the product or company, so all companies naturally try to avoid such scenarios as much as possible.",
+  "ar": "وقد يكون سحب الأدوية مكلفًا للغاية ويضر بثقة المستهلك في المنتج أو الشركة، لذلك تحاول جميع الشركات بطبيعة الحال تجنب هذه السيناريوهات قدر الإمكان.",
+  "n": 146
+ },
+ {
+  "code": "MMS.08",
+  "type": "الغرض",
+  "page": 203,
+  "en": "The hospital must have a process in place for the proper identification and retrieval of medications recalled by the local health authorities, the manufacturer, or other well-recognized bodies. The hospital shall develop and implement a policy and procedures to guide the process of managing recalled medication. It ensures that expired medications cannot be inadvertently distributed, dispensed, or administered that addresses at least the following:",
+  "ar": "ويجب أن تكون لدى المستشفى عملية للتعرف السليم على الأدوية المسحوبة من الجهات الصحية المحلية أو الشركة المصنّعة أو جهات أخرى معترف بها جيدًا واسترجاعها. وعلى المستشفى أن تضع وتنفّذ سياسة وإجراءات توجّه عملية إدارة الدواء المسحوب. وتضمن ألا تُوزَّع الأدوية المنتهية الصلاحية أو تُصرف أو تُعطى عن غير قصد، وتتناول ما يلي على الأقل:",
+  "n": 147
+ },
+ {
+  "code": "MMS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 203,
+  "en": "Process to retrieve recalled medications.",
+  "ar": "عملية استرجاع الأدوية المسحوبة.",
+  "label": "أ",
+  "n": 148
+ },
+ {
+  "code": "MMS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 203,
+  "en": "Labelling and separation of recalled medications.",
+  "ar": "وسم الأدوية المسحوبة وفصلها.",
+  "label": "ب",
+  "n": 149
+ },
+ {
+  "code": "MMS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 203,
+  "en": "Patient notification (when applicable).",
+  "ar": "إبلاغ المريض (عند انطباق ذلك).",
+  "label": "ج",
+  "n": 150
+ },
+ {
+  "code": "MMS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 203,
+  "en": "Disposal or removal.",
+  "ar": "الإتلاف أو الإزالة.",
+  "label": "د",
+  "n": 151
+ },
+ {
+  "code": "MMS.08",
+  "type": "دليل عملية المراجعة",
+  "page": 203,
+  "en": "GAHAR surveyor may review the hospital policy followed by interviewing pharmacists and nurses to inquire about processes to manage recalled, expired, outdated, damaged, dispensed but not used, and/or contaminated medications.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على سياسة المستشفى ثم يقابل الصيادلة والممرضين للاستفسار عن عمليات إدارة الأدوية المسحوبة والمنتهية الصلاحية والقديمة والتالفة والمصروفة غير المستخدمة و/أو الملوثة.",
+  "n": 152
+ },
+ {
+  "code": "MMS.08",
+  "type": "دليل عملية المراجعة",
+  "page": 203,
+  "en": "GAHAR surveyor may observe the pharmacy, medication carts, medication storage, medication preparation, and patient care areas to check for the presence of recalled, expired, outdated, damaged, dispensed but not used, and/or contaminated medications.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ الصيدلية وعربات الأدوية ومناطق تخزين الأدوية وتحضيرها ومناطق رعاية المرضى للتحقق من وجود أدوية مسحوبة أو منتهية الصلاحية أو قديمة أو تالفة أو مصروفة غير مستخدمة و/أو ملوثة.",
+  "n": 153
+ },
+ {
+  "code": "MMS.08",
+  "type": "دليل عملية المراجعة",
+  "page": 203,
+  "en": "GAHAR surveyor may request to trace a recalled medication from the reception of the medication recall notice till disposal or removal.",
+  "ar": "يجوز لمراجع الهيئة أن يطلب تتبّع دواء مسحوب منذ استلام إشعار سحب الدواء حتى إتلافه أو إزالته.",
+  "n": 154
+ },
+ {
+  "code": "MMS.08",
+  "type": "دليل التطابق",
+  "page": 204,
+  "en": "The hospital has an approved policy to guide the medication recall process, including all elements from a) through d) in the intent.",
+  "ar": "لدى المستشفى سياسة معتمدة توجّه عملية سحب الأدوية، تتضمن جميع العناصر من (أ) إلى (د) المذكورة في الغرض.",
+  "n": 155
+ },
+ {
+  "code": "MMS.08",
+  "type": "دليل التطابق",
+  "page": 204,
+  "en": "Staff members involved in the medication recall process are aware of the policy requirements.",
+  "ar": "العاملون المشاركون في عملية سحب الأدوية على دراية بمتطلبات السياسة.",
+  "n": 156
+ },
+ {
+  "code": "MMS.08",
+  "type": "دليل التطابق",
+  "page": 204,
+  "en": "Recalled medication(s) is/are retrieved, labeled, separated, and disposed of (or removed) safely.",
+  "ar": "يُسترجع الدواء (الأدوية) المسحوب ويُوسم ويُفصل ويُتلف (أو يُزال) بأمان.",
+  "n": 157
+ },
+ {
+  "code": "MMS.08",
+  "type": "دليل التطابق",
+  "page": 204,
+  "en": "Expired, outdated, damaged, and/or contaminated medications are stored, disposed, or removed according to the policy.",
+  "ar": "تُخزَّن الأدوية المنتهية الصلاحية والقديمة والتالفة و/أو الملوثة أو تُتلف أو تُزال وفق السياسة.",
+  "n": 158
+ },
+ {
+  "code": "MMS.08",
+  "type": "معايير مرتبطة",
+  "page": 204,
+  "en": "MMS.01 Medication management program, MMS.04 Medication storage and labelling.",
+  "ar": "MMS.01 برنامج إدارة الدواء؛ MMS.04 تخزين الأدوية ووسمها.",
+  "n": 159
+ },
+ {
+  "code": "MMS.09",
+  "type": "عنوان",
+  "page": 204,
+  "en": "Medications require special considerations to ensure that risk is minimized.",
+  "ar": "تتطلب بعض الأدوية اعتبارات خاصة لضمان تقليل الخطر.",
+  "n": 160
+ },
+ {
+  "code": "MMS.09",
+  "type": "الغرض",
+  "page": 204,
+  "en": "Some medications and nutrition products pose a challenge in their identification/labeling, storage, and control of use. They require special process(es) for handling. These medications include but are not limited to contrast media, radiopharmaceuticals, narcotics, and medications brought by patients. The hospital shall identify medications that may pose a challenge in their management.",
+  "ar": "تمثّل بعض الأدوية ومنتجات التغذية تحديًا في تحديدها/وسمها وتخزينها وضبط استخدامها. وتتطلب عملية (عمليات) خاصة للتعامل معها. وتشمل هذه الأدوية، دون أن تقتصر على، المواد المتباينة والأدوية الإشعاعية والمخدرات والأدوية التي يحضرها المرضى. وعلى المستشفى أن تحدد الأدوية التي قد تمثّل تحديًا في إدارتها.",
+  "n": 161
+ },
+ {
+  "code": "MMS.09",
+  "type": "الغرض",
+  "page": 204,
+  "en": "The hospital shall develop and implement a policy and procedures to guide the process of handling and management of these medications (narcotics, contrast media, radiopharmaceuticals, medications brought by patients) that address at least the following:",
+  "ar": "وعلى المستشفى أن تضع وتنفّذ سياسة وإجراءات توجّه عملية التعامل مع هذه الأدوية (المخدرات والمواد المتباينة والأدوية الإشعاعية والأدوية التي يحضرها المرضى) وإدارتها، وتتناول ما يلي على الأقل:",
+  "n": 162
+ },
+ {
+  "code": "MMS.09",
+  "type": "الغرض (بند حرفي)",
+  "page": 204,
+  "en": "Receipt",
+  "ar": "الاستلام.",
+  "label": "أ",
+  "n": 163
+ },
+ {
+  "code": "MMS.09",
+  "type": "الغرض (بند حرفي)",
+  "page": 204,
+  "en": "Identification and labeling",
+  "ar": "التعريف والوسم.",
+  "label": "ب",
+  "n": 164
+ },
+ {
+  "code": "MMS.09",
+  "type": "الغرض (بند حرفي)",
+  "page": 204,
+  "en": "Storage",
+  "ar": "التخزين.",
+  "label": "ج",
+  "n": 165
+ },
+ {
+  "code": "MMS.09",
+  "type": "الغرض (بند حرفي)",
+  "page": 204,
+  "en": "Administration",
+  "ar": "الإعطاء.",
+  "label": "د",
+  "n": 166
+ },
+ {
+  "code": "MMS.09",
+  "type": "دليل عملية المراجعة",
+  "page": 204,
+  "en": "GAHAR surveyor may review the hospital policy followed by interviewing pharmacists, nurses, radiology technicians, and other healthcare professionals to inquire about processes for managing these medications.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على سياسة المستشفى ثم يقابل الصيادلة والممرضين وفنيي الأشعة وغيرهم من المهنيين الصحيين للاستفسار عن عمليات إدارة هذه الأدوية.",
+  "n": 167
+ },
+ {
+  "code": "MMS.09",
+  "type": "دليل عملية المراجعة",
+  "page": 204,
+  "en": "GAHAR surveyor may observe the pharmacy medication storage, medication preparation, and patient care areas, including radiology, maternal, and childcare areas, to assess the identification, labeling, storage, and administration of these medications.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ مناطق تخزين الأدوية في الصيدلية وتحضير الأدوية ومناطق رعاية المرضى، بما فيها مناطق الأشعة ورعاية الأمهات والأطفال، لتقييم تعريف هذه الأدوية ووسمها وتخزينها وإعطائها.",
+  "n": 168
+ },
+ {
+  "code": "MMS.09",
+  "type": "دليل التطابق",
+  "page": 204,
+  "en": "The hospital has an approved policy to guide the use of medications with special consideration that addresses all elements mentioned in the intent from a) through d).",
+  "ar": "لدى المستشفى سياسة معتمدة توجّه استخدام الأدوية ذات الاعتبارات الخاصة وتتناول جميع العناصر المذكورة في الغرض من (أ) إلى (د).",
+  "n": 169
+ },
+ {
+  "code": "MMS.09",
+  "type": "دليل التطابق",
+  "page": 204,
+  "en": "Staff members involved in managing medications with special consideration demonstrate knowledge of the procedures.",
+  "ar": "يُظهر العاملون المشاركون في إدارة الأدوية ذات الاعتبارات الخاصة معرفتهم بالإجراءات.",
+  "n": 170
+ },
+ {
+  "code": "MMS.09",
+  "type": "دليل التطابق",
+  "page": 204,
+  "en": "Contrast media and radiopharmaceuticals are received, identified, labeled, stored, and administered safely.",
+  "ar": "تُستلم المواد المتباينة والأدوية الإشعاعية وتُعرَّف وتُوسم وتُخزَّن وتُعطى بأمان.",
+  "n": 171
+ },
+ {
+  "code": "MMS.09",
+  "type": "دليل التطابق",
+  "page": 204,
+  "en": "Narcotics and psychotropic agents are procured, stored, prescribed, dispensed, administered, and monitored according to law and regulations.",
+  "ar": "تُشترى المخدرات والعوامل المؤثرة نفسيًا وتُخزَّن وتُوصف وتُصرف وتُعطى وتُتابَع وفقًا للقانون واللوائح.",
+  "n": 172
+ },
+ {
+  "code": "MMS.09",
+  "type": "دليل التطابق",
+  "page": 204,
+  "en": "Medications brought by patients are received, identified, labeled, stored, and administered safely.",
+  "ar": "تُستلم الأدوية التي يحضرها المرضى وتُعرَّف وتُوسم وتُخزَّن وتُعطى بأمان.",
+  "n": 173
+ },
+ {
+  "code": "MMS.09",
+  "type": "معايير مرتبطة",
+  "page": 204,
+  "en": "MMS.04 Medication storage and labelling, EFS.01 Hospital environment and facility safety management, EFS.11 Utility Management.",
+  "ar": "MMS.04 تخزين الأدوية ووسمها؛ EFS.01 إدارة سلامة بيئة المستشفى ومنشآته؛ EFS.11 إدارة المرافق.",
+  "n": 174
+ },
+ {
+  "code": "MMS.10",
+  "type": "عنوان",
+  "page": 205,
+  "en": "GSR.18 Medications are reconciled across all interfaces of care in the hospital.",
+  "ar": "GSR.18 تُجرى مطابقة الأدوية عبر جميع نقاط التماس في الرعاية داخل المستشفى.",
+  "n": 175
+ },
+ {
+  "code": "MMS.10",
+  "type": "الغرض",
+  "page": 205,
+  "en": "Patients often receive new medications or have changes made to their existing medications at times of transition in care (hospital admission, transfer from one unit to another during hospitalization, discharge from the hospital, or during receiving ambulatory care services).",
+  "ar": "كثيرًا ما يتلقى المرضى أدوية جديدة أو تُجرى تغييرات على أدويتهم الحالية عند الانتقال في الرعاية (دخول المستشفى، أو النقل من وحدة إلى أخرى أثناء التنويم، أو الخروج من المستشفى، أو عند تلقي خدمات الرعاية الخارجية).",
+  "n": 176
+ },
+ {
+  "code": "MMS.10",
+  "type": "الغرض",
+  "page": 205,
+  "en": "As a result, the new medication regimen prescribed at discharge may inadvertently omit needed medications, unnecessarily duplicate existing therapies, or contain incorrect dosages. These discrepancies place patients at risk for adverse drug events (ADEs).",
+  "ar": "ونتيجةً لذلك قد يغفل النظام الدوائي الجديد المصروف عند الخروج أدوية لازمة عن غير قصد، أو يكرر علاجات قائمة دون داعٍ، أو يتضمن جرعات غير صحيحة. وتعرّض هذه التباينات المرضى لخطر الأحداث الدوائية الضائرة (ADEs).",
+  "n": 177
+ },
+ {
+  "code": "MMS.10",
+  "type": "الغرض",
+  "page": 205,
+  "en": "The medication reconciliation process requires developing a list of current medications and medications to be prescribed, comparing the medications on the two lists, and making clinical decisions based on the comparison.",
+  "ar": "تتطلب عملية مطابقة الأدوية إعداد قائمة بالأدوية الحالية والأدوية المراد وصفها، ومقارنة الأدوية في القائمتين، واتخاذ قرارات إكلينيكية بناءً على المقارنة.",
+  "n": 178
+ },
+ {
+  "code": "MMS.10",
+  "type": "الغرض",
+  "page": 205,
+  "en": "The medication reconciliation process is a multidisciplinary activity with responsibilities shared among physicians, nurses, pharmacists, and other clinicians involved in the patient’s care.",
+  "ar": "عملية مطابقة الأدوية نشاط متعدد التخصصات تتقاسم مسؤولياته الأطباء والممرضون والصيادلة وسائر الممارسين السريريين المشاركين في رعاية المريض.",
+  "n": 179
+ },
+ {
+  "code": "MMS.10",
+  "type": "الغرض",
+  "page": 205,
+  "en": "The hospital shall develop and implement a policy and procedures to guide the medication reconciliation process that addresses at least the following:",
+  "ar": "وعلى المستشفى أن تضع وتنفّذ سياسة وإجراءات توجّه عملية مطابقة الأدوية وتتناول ما يلي على الأقل:",
+  "n": 180
+ },
+ {
+  "code": "MMS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 205,
+  "en": "Situations where medication reconciliation is required:",
+  "ar": "الحالات التي تلزم فيها مطابقة الأدوية:",
+  "label": "أ",
+  "n": 181
+ },
+ {
+  "code": "MMS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 205,
+  "en": "On admission (matching the current medication orders with the best possible medication history (BPMH) before ordering any new medication.",
+  "ar": "عند الدخول (مطابقة أوامر الأدوية الحالية مع أفضل تاريخ دوائي ممكن (BPMH) قبل طلب أي دواء جديد).",
+  "label": "i",
+  "n": 182
+ },
+ {
+  "code": "MMS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 205,
+  "en": "During the episode of care (verifying that the current list of medications is accurately communicated each time care is transferred and when medications are recorded).",
+  "ar": "أثناء نوبة الرعاية (التحقق من إبلاغ قائمة الأدوية الحالية بدقة عند كل نقل للرعاية وعند تسجيل الأدوية).",
+  "label": "ii",
+  "n": 183
+ },
+ {
+  "code": "MMS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 205,
+  "en": "On discharge (checking that medications ordered on the discharge prescription match those prescribed before and during the episode of care).",
+  "ar": "عند الخروج (التحقق من أن الأدوية المطلوبة في وصفة الخروج تطابق ما وُصف قبل نوبة الرعاية وأثناءها).",
+  "label": "iii",
+  "n": 184
+ },
+ {
+  "code": "MMS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 205,
+  "en": "During ambulatory care services (if it involves medication) before prescribing.",
+  "ar": "أثناء خدمات الرعاية الخارجية (إن تضمنت دواءً) قبل الوصف.",
+  "label": "iv",
+  "n": 185
+ },
+ {
+  "code": "MMS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 205,
+  "en": "Identify the responsibility of performing medication reconciliation.",
+  "ar": "تحديد مسؤولية إجراء مطابقة الأدوية.",
+  "label": "ب",
+  "n": 186
+ },
+ {
+  "code": "MMS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 205,
+  "en": "Patients and family involvement.",
+  "ar": "مشاركة المرضى وأسرهم.",
+  "label": "ج",
+  "n": 187
+ },
+ {
+  "code": "MMS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 205,
+  "en": "Steps of the medication reconciliation process such as collecting the list of both prescribed and non-prescribed medications (e.g., vitamins, nutritional supplements, over-the-counter drugs, and vaccines) used by patients, clarification whether these medications and their dosages are appropriate, matching with a new list of medication and recording changes.",
+  "ar": "خطوات عملية مطابقة الأدوية، مثل جمع قائمة الأدوية الموصوفة وغير الموصوفة (مثل الفيتامينات والمكملات الغذائية والأدوية التي تُصرف دون وصفة طبية واللقاحات) التي يستخدمها المرضى، وتوضيح مدى ملاءمة هذه الأدوية وجرعاتها، ومطابقتها مع قائمة الأدوية الجديدة، وتسجيل التغييرات.",
+  "label": "د",
+  "n": 188
+ },
+ {
+  "code": "MMS.10",
+  "type": "دليل عملية المراجعة",
+  "page": 205,
+  "en": "GAHAR surveyor may review the hospital policy and interview medical staff members, pharmacists, and nurses to inquire about the medication reconciliation process.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على سياسة المستشفى وأن يقابل العاملين الطبيين والصيادلة والممرضين للاستفسار عن عملية مطابقة الأدوية.",
+  "n": 189
+ },
+ {
+  "code": "MMS.10",
+  "type": "دليل عملية المراجعة",
+  "page": 205,
+  "en": "GAHAR surveyors may review a sample of patients' medical records to assess the recording of current medications upon admission.",
+  "ar": "يجوز لمراجعي الهيئة أن يطّلعوا على عيّنة من السجلات الطبية للمرضى لتقييم تسجيل الأدوية الحالية عند الدخول.",
+  "n": 190
+ },
+ {
+  "code": "MMS.10",
+  "type": "دليل عملية المراجعة",
+  "page": 205,
+  "en": "GAHAR surveyor may interview an appropriate number of patients to inquire about medication history assessment.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل عددًا مناسبًا من المرضى للاستفسار عن تقييم التاريخ الدوائي.",
+  "n": 191
+ },
+ {
+  "code": "MMS.10",
+  "type": "دليل عملية المراجعة",
+  "page": 205,
+  "en": "GAHAR surveyor may check whether the patient’s own medications match the recorded current medications upon admission and are included in the medication reconciliation process.",
+  "ar": "يجوز لمراجع الهيئة أن يتحقق مما إذا كانت أدوية المريض نفسه تطابق الأدوية الحالية المسجّلة عند الدخول وأنها مشمولة في عملية مطابقة الأدوية.",
+  "n": 192
+ },
+ {
+  "code": "MMS.10",
+  "type": "دليل التطابق",
+  "page": 205,
+  "en": "The hospital has an approved policy for medication reconciliation that includes all elements mentioned in the intent from a) through d).",
+  "ar": "لدى المستشفى سياسة معتمدة لمطابقة الأدوية تتضمن جميع العناصر المذكورة في الغرض من (أ) إلى (د).",
+  "n": 193
+ },
+ {
+  "code": "MMS.10",
+  "type": "دليل التطابق",
+  "page": 205,
+  "en": "Staff responsible for reconciling medications are trained to take the best possible medication history (BPMH) and reconcile medications.",
+  "ar": "العاملون المسؤولون عن مطابقة الأدوية مدرَّبون على أخذ أفضل تاريخ دوائي ممكن (BPMH) ومطابقة الأدوية.",
+  "n": 194
+ },
+ {
+  "code": "MMS.10",
+  "type": "دليل التطابق",
+  "page": 205,
+  "en": "Medication reconciliation occurs in situations mentioned in the intent from i) to iv) within a defined timeframe.",
+  "ar": "تُجرى مطابقة الأدوية في الحالات المذكورة في الغرض من (i) إلى (iv) خلال إطار زمني محدد.",
+  "n": 195
+ },
+ {
+  "code": "MMS.10",
+  "type": "دليل التطابق",
+  "page": 206,
+  "en": "Medication prescribers compare the list of current medications with the list of medications to be prescribed and make clinical decisions based on the comparison.",
+  "ar": "يقارن واصفو الأدوية قائمة الأدوية الحالية بقائمة الأدوية المراد وصفها ويتخذون قرارات إكلينيكية بناءً على المقارنة.",
+  "n": 196
+ },
+ {
+  "code": "MMS.10",
+  "type": "دليل التطابق",
+  "page": 206,
+  "en": "Reconciled medications are clearly recorded, and related information is clearly communicated to healthcare professionals involved in the patient’s medication prescribing.",
+  "ar": "تُسجَّل الأدوية المطابَقة تسجيلًا واضحًا، وتُبلَّغ المعلومات ذات الصلة بوضوح إلى المهنيين الصحيين المشاركين في وصف أدوية المريض.",
+  "n": 197
+ },
+ {
+  "code": "MMS.10",
+  "type": "معايير مرتبطة",
+  "page": 206,
+  "en": "PCC.07 Patient and family education process, ACT.08 Handover communication, ACT.07 Patient’s care responsibility, ICD.06 Medical patient assessments, ACT.14 Patient’s referral, transfer, temporary discharge, and discharge.",
+  "ar": "PCC.07 عملية تثقيف المريض وأسرته؛ ACT.08 التواصل عند التسليم؛ ACT.07 مسؤولية رعاية المريض؛ ICD.06 تقييم المرضى طبيًا؛ ACT.14 إحالة المريض ونقله والخروج المؤقت والخروج.",
+  "n": 198
+ },
+ {
+  "code": "MMS.11",
+  "type": "عنوان",
+  "page": 206,
+  "en": "Medication ordering, prescribing, and transcribing processes follow laws and regulations.",
+  "ar": "تتبع عمليات طلب الأدوية ووصفها ونسخها القوانين واللوائح.",
+  "n": 199
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض",
+  "page": 206,
+  "en": "When prescribed and used effectively, medications have the potential to significantly improve quality of life, patient safety, and outcomes. However, the challenges associated with prescribing the right medications, transcribing them, and supporting patients' effective use should not be underestimated. Treating a patient with medication(s) requires specific knowledge and experience.",
+  "ar": "عند وصف الأدوية واستخدامها بفعالية يمكن أن تحسّن جودة الحياة وسلامة المرضى والنتائج تحسينًا كبيرًا. غير أن التحديات المرتبطة بوصف الأدوية الصحيحة ونسخها ودعم الاستخدام الفعّال للمرضى لا ينبغي الاستهانة بها. فعلاج المريض بدواء (أدوية) يتطلب معرفة وخبرة محددتين.",
+  "n": 200
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض",
+  "page": 206,
+  "en": "Each hospital is responsible for identifying those individuals by experience and who are permitted by licensure, certification, laws, or regulations to prescribe or to order and transcribe medications.",
+  "ar": "وكل مستشفى مسؤول عن تحديد الأفراد، بحسب الخبرة ومن يُسمح لهم بموجب الترخيص أو الشهادة أو القوانين أو اللوائح، بوصف الأدوية أو طلبها ونسخها.",
+  "n": 201
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض",
+  "page": 206,
+  "en": "The hospital shall develop and implement a policy and procedures to guide the processes of ordering, prescribing, and transcribing medications that address at least the following:",
+  "ar": "وعلى المستشفى أن تضع وتنفّذ سياسة وإجراءات توجّه عمليات طلب الأدوية ووصفها ونسخها وتتناول ما يلي على الأقل:",
+  "n": 202
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 206,
+  "en": "Identify who is authorized to prescribe which type of medications.",
+  "ar": "تحديد من يُصرَّح له بوصف أي أنواع من الأدوية.",
+  "label": "أ",
+  "n": 203
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 206,
+  "en": "Uniform location in the patient’s medical record to order/prescribe medications.",
+  "ar": "موضع موحد في السجل الطبي للمريض لطلب/وصف الأدوية.",
+  "label": "ب",
+  "n": 204
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 206,
+  "en": "The limited situation(s) where the transcription process is necessary and cannot be avoided.",
+  "ar": "الحالة (الحالات) المحدودة التي يلزم فيها النسخ ولا يمكن تجنبه.",
+  "label": "ج",
+  "n": 205
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 206,
+  "en": "The process of discontinuing medication order/prescription.",
+  "ar": "عملية إيقاف أمر/وصفة الدواء.",
+  "label": "د",
+  "n": 206
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 206,
+  "en": "The minimum required elements of complete medication prescriptions include:",
+  "ar": "الحد الأدنى من العناصر المطلوبة للوصفات الدوائية الكاملة، ويشمل:",
+  "label": "هـ",
+  "n": 207
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 206,
+  "en": "Patient identifications",
+  "ar": "هوية المريض.",
+  "label": "i",
+  "n": 208
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 206,
+  "en": "Patient demographics include weight and height",
+  "ar": "البيانات الديموغرافية للمريض وتشمل الوزن والطول.",
+  "label": "ii",
+  "n": 209
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 206,
+  "en": "Drug name",
+  "ar": "اسم الدواء.",
+  "label": "iii",
+  "n": 210
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 206,
+  "en": "Dosage form",
+  "ar": "الشكل الصيدلاني.",
+  "label": "iv",
+  "n": 211
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 206,
+  "en": "Strength or concentration",
+  "ar": "القوة أو التركيز.",
+  "label": "v",
+  "n": 212
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 206,
+  "en": "Dosage, frequency, and duration",
+  "ar": "الجرعة وتكرارها ومدتها.",
+  "label": "vi",
+  "n": 213
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 206,
+  "en": "Route of administration",
+  "ar": "طريق الإعطاء.",
+  "label": "vii",
+  "n": 214
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 206,
+  "en": "Rates of administration (when intravenous infusions are ordered)",
+  "ar": "معدلات الإعطاء (عند طلب تسريب وريدي).",
+  "label": "viii",
+  "n": 215
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 206,
+  "en": "Indications for use, maximum frequency, and maximum daily dose for PRN orders.",
+  "ar": "دواعي الاستعمال والحد الأقصى للتكرار والحد الأقصى للجرعة اليومية لأوامر عند اللزوم (PRN).",
+  "label": "ix",
+  "n": 216
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 206,
+  "en": "Date and time of the order",
+  "ar": "تاريخ الأمر ووقته.",
+  "label": "x",
+  "n": 217
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 206,
+  "en": "Physician’s identification",
+  "ar": "هوية الطبيب.",
+  "label": "xi",
+  "n": 218
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 206,
+  "en": "The process to manage special types of orders, such as weight-based dosing, standing orders, emergency orders, or orders that need titration, tapering, or range doses orders.",
+  "ar": "عملية إدارة أنواع الأوامر الخاصة، مثل الجرعات المبنية على الوزن والأوامر الدائمة وأوامر الطوارئ أو الأوامر التي تتطلب معايرة أو تقليلًا تدريجيًا أو جرعات في نطاق.",
+  "label": "و",
+  "n": 219
+ },
+ {
+  "code": "MMS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 206,
+  "en": "Process to manage medication orders that are incomplete, illegible, or unclear medication orders.",
+  "ar": "عملية إدارة أوامر الأدوية غير المكتملة أو غير المقروءة أو غير الواضحة.",
+  "label": "ز",
+  "n": 220
+ },
+ {
+  "code": "MMS.11",
+  "type": "دليل عملية المراجعة",
+  "page": 206,
+  "en": "GAHAR surveyor may review the hospital policy followed by interviewing medical staff members, pharmacists, and nurses to inquire about the prescription/order process in any location, including inpatient wards, radiology areas, emergency rooms, and post-anesthesia care units.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على سياسة المستشفى ثم يقابل العاملين الطبيين والصيادلة والممرضين للاستفسار عن عملية الوصف/الطلب في أي موقع، بما فيه أجنحة التنويم ومناطق الأشعة وغرف الطوارئ ووحدات رعاية ما بعد التخدير.",
+  "n": 221
+ },
+ {
+  "code": "MMS.11",
+  "type": "دليل عملية المراجعة",
+  "page": 206,
+  "en": "GAHAR surveyor may review the patient’s medical records to assess the completion, legibility, and clarity of medication orders.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على السجلات الطبية للمرضى لتقييم اكتمال أوامر الأدوية ووضوح خطها وبيانها.",
+  "n": 222
+ },
+ {
+  "code": "MMS.11",
+  "type": "دليل التطابق",
+  "page": 207,
+  "en": "The hospital has an approved policy to guide the processes of ordering/prescribing and transcribing medications that address all elements mentioned in the intent from a) through g).",
+  "ar": "لدى المستشفى سياسة معتمدة توجّه عمليات طلب/وصف الأدوية ونسخها وتتناول جميع العناصر المذكورة في الغرض من (أ) إلى (ز).",
+  "n": 223
+ },
+ {
+  "code": "MMS.11",
+  "type": "دليل التطابق",
+  "page": 207,
+  "en": "Involved staff are aware of the contents of the policy.",
+  "ar": "العاملون المعنيون على دراية بمحتوى السياسة.",
+  "n": 224
+ },
+ {
+  "code": "MMS.11",
+  "type": "دليل التطابق",
+  "page": 207,
+  "en": "Medication prescriptions are complete and recorded for each patient, including elements from i) to xi) in the intent, as applicable.",
+  "ar": "الوصفات الدوائية كاملة ومسجَّلة لكل مريض، بما فيها العناصر من (i) إلى (xi) المذكورة في الغرض بحسب ما ينطبق.",
+  "n": 225
+ },
+ {
+  "code": "MMS.11",
+  "type": "دليل التطابق",
+  "page": 207,
+  "en": "Special types of orders, such as weight-based dosing, standing orders, emergency orders, and orders requiring titration, tapering, or range doses, are prescribed according to the policy.",
+  "ar": "تُوصف أنواع الأوامر الخاصة، مثل الجرعات المبنية على الوزن والأوامر الدائمة وأوامر الطوارئ والأوامر التي تتطلب معايرة أو تقليلًا تدريجيًا أو جرعات في نطاق، وفق السياسة.",
+  "n": 226
+ },
+ {
+  "code": "MMS.11",
+  "type": "دليل التطابق",
+  "page": 207,
+  "en": "Incomplete, illegible, or unclear prescriptions are managed according to hospital policy.",
+  "ar": "تُدار الوصفات غير المكتملة أو غير المقروءة أو غير الواضحة وفق سياسة المستشفى.",
+  "n": 227
+ },
+ {
+  "code": "MMS.11",
+  "type": "معايير مرتبطة",
+  "page": 207,
+  "en": "APC.03 Sustaining compliance with accreditation standards, MMS.04 Medication storage and labelling, ACT.03 Patient identification, IMT.04 abbreviations, ICD.17 Orders and requests.",
+  "ar": "APC.03 استدامة الامتثال لمعايير الاعتماد؛ MMS.04 تخزين الأدوية ووسمها؛ ACT.03 التعرّف على المريض؛ IMT.04 الاختصارات؛ ICD.17 الأوامر والطلبات.",
+  "n": 228
+ },
+ {
+  "code": "MMS.12",
+  "type": "عنوان",
+  "page": 207,
+  "en": "Medication prescriptions are reviewed for accuracy and appropriateness.",
+  "ar": "تُراجع الوصفات الدوائية للتحقق من دقتها وملاءمتها.",
+  "n": 229
+ },
+ {
+  "code": "MMS.12",
+  "type": "الغرض",
+  "page": 207,
+  "en": "Dispensing is a core clinical activity that enables pharmacists to ensure the safety and effectiveness of medications.",
+  "ar": "الصرف نشاط سريري أساسي يمكّن الصيادلة من ضمان سلامة الأدوية وفعاليتها.",
+  "n": 230
+ },
+ {
+  "code": "MMS.12",
+  "type": "الغرض",
+  "page": 207,
+  "en": "All medication orders are reviewed for accuracy and appropriateness before dispensing or removal from floor stock. The appropriateness review is performed by competent individual(s) (e.g., clinical pharmacist).",
+  "ar": "تُراجع جميع أوامر الأدوية للتحقق من دقتها وملاءمتها قبل الصرف أو الإخراج من مخزون الأقسام. ويُجري مراجعة الملاءمة فرد (أفراد) أكفاء (مثل الصيدلي الإكلينيكي).",
+  "n": 231
+ },
+ {
+  "code": "MMS.12",
+  "type": "الغرض",
+  "page": 207,
+  "en": "Each newly prescribed medication is reviewed for the following elements (when applicable):",
+  "ar": "وتُراجَع كل دواء موصوف حديثًا من حيث العناصر التالية (عند انطباقها):",
+  "n": 232
+ },
+ {
+  "code": "MMS.12",
+  "type": "الغرض (بند حرفي)",
+  "page": 207,
+  "en": "The suitability of the medication regarding the indication.",
+  "ar": "ملاءمة الدواء للداعي.",
+  "label": "أ",
+  "n": 233
+ },
+ {
+  "code": "MMS.12",
+  "type": "الغرض (بند حرفي)",
+  "page": 207,
+  "en": "The dosage regimen, including the dose, frequency, route of administration, and duration of treatment, considering the patient’s physiological information.",
+  "ar": "نظام الجرعات، بما فيه الجرعة وتكرارها وطريق الإعطاء ومدة العلاج، مع مراعاة المعلومات الفسيولوجية للمريض.",
+  "label": "ب",
+  "n": 234
+ },
+ {
+  "code": "MMS.12",
+  "type": "الغرض (بند حرفي)",
+  "page": 207,
+  "en": "Therapeutic duplication.",
+  "ar": "التكرار العلاجي.",
+  "label": "ج",
+  "n": 235
+ },
+ {
+  "code": "MMS.12",
+  "type": "الغرض (بند حرفي)",
+  "page": 207,
+  "en": "Variation from the hospital criteria for use.",
+  "ar": "الاختلاف عن معايير الاستخدام في المستشفى.",
+  "label": "د",
+  "n": 236
+ },
+ {
+  "code": "MMS.12",
+  "type": "الغرض (بند حرفي)",
+  "page": 207,
+  "en": "Contraindications.",
+  "ar": "موانع الاستعمال.",
+  "label": "هـ",
+  "n": 237
+ },
+ {
+  "code": "MMS.12",
+  "type": "الغرض (بند حرفي)",
+  "page": 207,
+  "en": "Real or potential allergies/sensitivities.",
+  "ar": "الحساسيات/فرط الحساسية الفعلية أو المحتملة.",
+  "label": "و",
+  "n": 238
+ },
+ {
+  "code": "MMS.12",
+  "type": "الغرض (بند حرفي)",
+  "page": 207,
+  "en": "Real or potential interactions between the medication and other medications or food.",
+  "ar": "التداخلات الفعلية أو المحتملة بين الدواء وأدوية أخرى أو الغذاء.",
+  "label": "ز",
+  "n": 239
+ },
+ {
+  "code": "MMS.12",
+  "type": "الغرض (بند حرفي)",
+  "page": 207,
+  "en": "Potential toxicity.",
+  "ar": "السمّية المحتملة.",
+  "label": "ح",
+  "n": 240
+ },
+ {
+  "code": "MMS.12",
+  "type": "الغرض",
+  "page": 207,
+  "en": "A new appropriateness review is performed when the dosage or other appropriateness factors are noted before changes; for example, therapeutic duplication may be an issue when a new medication is prescribed. The hospital defines the patient-specific information required for the appropriateness review of the prescription.",
+  "ar": "وتُجرى مراجعة ملاءمة جديدة عند ملاحظة الجرعة أو عوامل الملاءمة الأخرى قبل التغييرات؛ فعلى سبيل المثال قد يكون التكرار العلاجي مشكلة عند وصف دواء جديد. وتحدد المستشفى المعلومات الخاصة بالمريض اللازمة لمراجعة ملاءمة الوصفة.",
+  "n": 241
+ },
+ {
+  "code": "MMS.12",
+  "type": "الغرض",
+  "page": 207,
+  "en": "Appropriateness reviews should be conducted even when circumstances are not ideal, for example, if the pharmacy is not open and the medication is to be dispensed from stock in the nursing unit. The full appropriateness review is performed within 24 hours of dispensing the first dose.",
+  "ar": "وينبغي إجراء مراجعات الملاءمة حتى عندما لا تكون الظروف مثالية، مثلًا إذا كانت الصيدلية مغلقة وسيُصرف الدواء من المخزون في وحدة التمريض. وتُجرى مراجعة الملاءمة الكاملة خلال 24 ساعة من صرف الجرعة الأولى.",
+  "n": 242
+ },
+ {
+  "code": "MMS.12",
+  "type": "الغرض",
+  "page": 207,
+  "en": "The hospital is responsible for identifying those healthcare providers (qualified, competent, and trained pharmacists) permitted to conduct appropriateness reviews and provide them with current and updated resources to facilitate the review process.",
+  "ar": "والمستشفى مسؤولة عن تحديد مقدمي الرعاية الصحية (الصيادلة المؤهلين الأكفاء المدرَّبين) المسموح لهم بإجراء مراجعات الملاءمة وتزويدهم بمصادر حالية ومحدّثة لتيسير عملية المراجعة.",
+  "n": 243
+ },
+ {
+  "code": "MMS.12",
+  "type": "دليل عملية المراجعة",
+  "page": 207,
+  "en": "GAHAR surveyor may interview pharmacists, nurses, and other healthcare professionals involved in the appropriateness review to inquire about the process and its variations and may observe the process.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل الصيادلة والممرضين وغيرهم من المهنيين الصحيين المشاركين في مراجعة الملاءمة للاستفسار عن العملية واختلافاتها، وأن يلاحظ العملية.",
+  "n": 244
+ },
+ {
+  "code": "MMS.12",
+  "type": "دليل التطابق",
+  "page": 208,
+  "en": "The patient-specific information required for an effective review process and its sources are always available and accessible.",
+  "ar": "المعلومات الخاصة بالمريض اللازمة لعملية مراجعة فعّالة ومصادرها متوافرة ومتاحة دائمًا.",
+  "n": 245
+ },
+ {
+  "code": "MMS.12",
+  "type": "دليل التطابق",
+  "page": 208,
+  "en": "Healthcare professionals permitted to perform appropriateness reviews are competent.",
+  "ar": "المهنيون الصحيون المسموح لهم بإجراء مراجعات الملاءمة أكفاء.",
+  "n": 246
+ },
+ {
+  "code": "MMS.12",
+  "type": "دليل التطابق",
+  "page": 208,
+  "en": "Each prescription is reviewed for appropriateness before dispensing, including elements a) through h) in the intent.",
+  "ar": "تُراجع كل وصفة للتحقق من ملاءمتها قبل الصرف، بما فيها العناصر من (أ) إلى (ح) المذكورة في الغرض.",
+  "n": 247
+ },
+ {
+  "code": "MMS.12",
+  "type": "دليل التطابق",
+  "page": 208,
+  "en": "When an on-site licensed, competent pharmacist is unavailable, a trained healthcare professional determined by the hospital will review critical elements f) through h) in the intent using current and updated resources.",
+  "ar": "عند عدم توافر صيدلي مرخَّص كفء في الموقع، يراجع مهني صحي مدرَّب تحدده المستشفى العناصر الحرجة من (و) إلى (ح) المذكورة في الغرض باستخدام مصادر حالية ومحدّثة.",
+  "n": 248
+ },
+ {
+  "code": "MMS.12",
+  "type": "دليل التطابق",
+  "page": 208,
+  "en": "There is a process to contact the prescriber when questions or concerns arise.",
+  "ar": "توجد عملية للتواصل مع واصف الدواء عند ظهور أسئلة أو مخاوف.",
+  "n": 249
+ },
+ {
+  "code": "MMS.12",
+  "type": "معايير مرتبطة",
+  "page": 208,
+  "en": "MMS.11 Ordering, prescribing, transcribing, MMS 14 Medication dispensing, distribution system, patient education, and counseling.",
+  "ar": "MMS.11 الطلب والوصف والنسخ؛ MMS.14 صرف الأدوية ونظام توزيعها وتثقيف المريض وإرشاده.",
+  "note": "طُبع في الدليل MMS 14 بلا نقطة، والمقصود MMS.14 صرف الأدوية ونظام توزيعها وتثقيف المريض وإرشاده، وأُبقي المعنى كما هو مطبوعًا.",
+  "note_en": "Printed in the manual as MMS 14 without the period; the intended standard is MMS.14 Medication dispensing, distribution system, patient education, and counseling. The meaning is kept as printed.",
+  "n": 250
+ },
+ {
+  "code": "MMS.13",
+  "type": "عنوان",
+  "page": 209,
+  "en": "The hospital has a process to ensure safe medication preparation.",
+  "ar": "لدى المستشفى عملية لضمان التحضير الآمن للأدوية.",
+  "n": 251
+ },
+ {
+  "code": "MMS.13",
+  "type": "الغرض",
+  "page": 209,
+  "en": "A safe, clean, and organized working environment provides the basis for appropriate medication preparation practice. This includes qualified/trained staff, appropriate physical surroundings, adequate shelving and storage areas, proper work surfaces, suitable equipment, and necessary packaging materials.",
+  "ar": "توفّر بيئة العمل الآمنة النظيفة المنظمة الأساس لممارسة تحضير الأدوية المناسبة. ويشمل ذلك العاملين المؤهلين/المدرَّبين، والمحيط المادي المناسب، والأرفف ومناطق التخزين الكافية، وأسطح العمل المناسبة، والمعدات الملائمة، ومواد التغليف اللازمة.",
+  "n": 252
+ },
+ {
+  "code": "MMS.13",
+  "type": "الغرض",
+  "page": 209,
+  "en": "The hospital identifies the standards of practice for a safe preparation environment. Healthcare professionals who prepare medications are requested to use techniques to ensure accuracy (e.g., calculation double-checking) and avoid contamination, including using clean or aseptic techniques, as appropriate, and maintaining clean and uncluttered areas for product preparation. Healthcare professionals preparing compounded sterile products or preparing medications using multi-dose vials are trained in the principles of medication preparation and aseptic technique. Similarly, laminar airflow hoods are available and used when indicated by professional practices (e.g., cytotoxic medications).",
+  "ar": "وتحدد المستشفى معايير الممارسة لبيئة تحضير آمنة. ويُطلب من المهنيين الصحيين الذين يحضّرون الأدوية استخدام تقنيات تضمن الدقة (مثل المراجعة المزدوجة للحسابات) وتتجنب التلوث، بما في ذلك استخدام التقنيات النظيفة أو المعقمة بحسب ما يناسب، والحفاظ على مناطق نظيفة غير مزدحمة لتحضير المنتجات. ويُدرَّب المهنيون الصحيون الذين يحضّرون المنتجات المركّبة المعقمة أو الأدوية باستخدام قوارير متعددة الجرعات على مبادئ تحضير الأدوية والتقنية المعقمة. وبالمثل تتوافر خزائن التدفق الهوائي الرقائقي وتُستخدم عندما تقتضي الممارسات المهنية ذلك (مثل الأدوية السامة للخلايا).",
+  "n": 253
+ },
+ {
+  "code": "MMS.13",
+  "type": "الغرض",
+  "page": 209,
+  "en": "Medications are labeled in a standardized manner. This requirement shall be applied to any medication that is prepared but not administered immediately (It does not apply to a medication prepared and administered immediately).",
+  "ar": "وتُوسم الأدوية بطريقة موحدة. ويُطبَّق هذا المتطلب على أي دواء يُحضَّر ولا يُعطى فورًا (ولا ينطبق على دواء يُحضَّر ويُعطى فورًا).",
+  "n": 254
+ },
+ {
+  "code": "MMS.13",
+  "type": "الغرض",
+  "page": 209,
+  "en": "At a minimum, labels must include the following (if any is not apparent from the medication container):",
+  "ar": "وعلى البطاقات أن تتضمن ما يلي على الأقل (إذا لم يكن أي منها ظاهرًا من حاوية الدواء):",
+  "n": 255
+ },
+ {
+  "code": "MMS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 209,
+  "en": "Patient identifications (2 unique identifiers),",
+  "ar": "هوية المريض (معرّفان فريدان).",
+  "label": "أ",
+  "n": 256
+ },
+ {
+  "code": "MMS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 209,
+  "en": "Medication name,",
+  "ar": "اسم الدواء.",
+  "label": "ب",
+  "n": 257
+ },
+ {
+  "code": "MMS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 209,
+  "en": "Strength/concentration,",
+  "ar": "القوة/التركيز.",
+  "label": "ج",
+  "n": 258
+ },
+ {
+  "code": "MMS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 209,
+  "en": "Expiration date or beyond use date (for opened medication(s) or compounded preparations),",
+  "ar": "تاريخ انتهاء الصلاحية أو تاريخ ما بعد الاستخدام (للأدوية المفتوحة أو المستحضرات المركّبة).",
+  "label": "د",
+  "n": 259
+ },
+ {
+  "code": "MMS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 209,
+  "en": "Directions for use,",
+  "ar": "تعليمات الاستعمال.",
+  "label": "هـ",
+  "n": 260
+ },
+ {
+  "code": "MMS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 209,
+  "en": "Any special/cautionary instructions (if any),",
+  "ar": "أي تعليمات خاصة/تحذيرية (إن وُجدت).",
+  "label": "و",
+  "n": 261
+ },
+ {
+  "code": "MMS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 209,
+  "en": "The diluent for all compounded intravenous (IV) admixtures, and parenteral solutions (if available), and",
+  "ar": "المخفِّف لجميع المخاليط الوريدية المركّبة والمحاليل الحقنية (إن توافر).",
+  "label": "ز",
+  "n": 262
+ },
+ {
+  "code": "MMS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 209,
+  "en": "Date of preparation",
+  "ar": "تاريخ التحضير.",
+  "label": "ح",
+  "n": 263
+ },
+ {
+  "code": "MMS.13",
+  "type": "دليل عملية المراجعة",
+  "page": 209,
+  "en": "GAHAR surveyor may observe the pharmacy, medication preparation, and patient care areas, including inpatient wards, procedure areas, and operation rooms, to assess the preparation and labeling of medications.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ الصيدلية ومناطق تحضير الأدوية ومناطق رعاية المرضى، بما فيها أجنحة التنويم ومناطق الإجراءات وغرف العمليات، لتقييم تحضير الأدوية ووسمها.",
+  "n": 264
+ },
+ {
+  "code": "MMS.13",
+  "type": "دليل عملية المراجعة",
+  "page": 209,
+  "en": "GAHAR surveyor may interview pharmacists, nurses, and other healthcare professionals involved in medication preparation to inquire about preparation processes and may observe the process.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل الصيادلة والممرضين وغيرهم من المهنيين الصحيين المشاركين في تحضير الأدوية للاستفسار عن عمليات التحضير، وأن يلاحظ العملية.",
+  "n": 265
+ },
+ {
+  "code": "MMS.13",
+  "type": "دليل التطابق",
+  "page": 209,
+  "en": "Medications are prepared in clean, uncluttered, and separate areas, provided with appropriate medical equipment and supplies, and complying with the applicable professional standards of practice.",
+  "ar": "تُحضَّر الأدوية في مناطق نظيفة غير مزدحمة ومنفصلة، مزوّدة بالمعدات والمستلزمات الطبية المناسبة، وتلتزم بمعايير الممارسة المهنية المعمول بها.",
+  "n": 266
+ },
+ {
+  "code": "MMS.13",
+  "type": "دليل التطابق",
+  "page": 209,
+  "en": "The hospital identifies those healthcare professionals authorized to prepare medications in different situations.",
+  "ar": "تحدد المستشفى المهنيين الصحيين المصرَّح لهم بتحضير الأدوية في الحالات المختلفة.",
+  "n": 267
+ },
+ {
+  "code": "MMS.13",
+  "type": "دليل التطابق",
+  "page": 210,
+  "en": "The hospital has a system for safely providing medications to meet patient needs when the pharmacy is closed.",
+  "ar": "لدى المستشفى نظام لتوفير الأدوية بأمان لتلبية احتياجات المرضى عند إغلاق الصيدلية.",
+  "n": 268
+ },
+ {
+  "code": "MMS.13",
+  "type": "دليل التطابق",
+  "page": 210,
+  "en": "The hospital implements a process to guide the compounding and preparation of sterile and non-sterile preparations.",
+  "ar": "تنفّذ المستشفى عملية توجّه تركيب المستحضرات المعقمة وغير المعقمة وتحضيرها.",
+  "n": 269
+ },
+ {
+  "code": "MMS.13",
+  "type": "دليل التطابق",
+  "page": 210,
+  "en": "All medications prepared in the hospital are correctly labeled in a standardized manner with the applicable elements from a) to h) in the intent.",
+  "ar": "توسم جميع الأدوية المحضَّرة في المستشفى وسمًا صحيحًا بطريقة موحدة بالعناصر المنطبقة من (أ) إلى (ح) المذكورة في الغرض.",
+  "n": 270
+ },
+ {
+  "code": "MMS.13",
+  "type": "معايير مرتبطة",
+  "page": 210,
+  "en": "ACT.03 Patient identification, MMS.11 Ordering, prescribing, transcribing, EFS.07 Safety Management Plan, IPC.04 Hand Hygiene, IPC.05 PPE guidelines, Physical Barriers, MMS.04 Medication storage and labelling.",
+  "ar": "ACT.03 التعرّف على المريض؛ MMS.11 الطلب والوصف والنسخ؛ EFS.07 خطة إدارة السلامة؛ IPC.04 نظافة اليدين؛ IPC.05 إرشادات معدات الوقاية الشخصية والحواجز المادية؛ MMS.04 تخزين الأدوية ووسمها.",
+  "n": 271
+ },
+ {
+  "code": "MMS.14",
+  "type": "عنوان",
+  "page": 210,
+  "en": "Medications are dispensed according to laws and regulations.",
+  "ar": "تُصرف الأدوية وفقًا للقوانين واللوائح.",
+  "n": 272
+ },
+ {
+  "code": "MMS.14",
+  "type": "الغرض",
+  "page": 210,
+  "en": "Dispensing medications within the hospital follows standardized processes to ensure patient safety. A uniform system for dispensing and distributing medications can help to reduce the risk of medication errors.",
+  "ar": "يتبع صرف الأدوية داخل المستشفى عمليات موحدة لضمان سلامة المرضى. ويمكن لنظام موحد لصرف الأدوية وتوزيعها أن يساعد في تقليل خطر الأخطاء الدوائية.",
+  "n": 273
+ },
+ {
+  "code": "MMS.14",
+  "type": "الغرض",
+  "page": 210,
+  "en": "The hospital dispenses medications in the most ready-to-administer form possible to minimize opportunities for error during distribution and administration.",
+  "ar": "وتصرف المستشفى الأدوية بأقرب شكل ممكن إلى الجاهزية للإعطاء لتقليل فرص الخطأ أثناء التوزيع والإعطاء.",
+  "n": 274
+ },
+ {
+  "code": "MMS.14",
+  "type": "الغرض",
+  "page": 210,
+  "en": "Medications are dispensed in quantities enough to meet the patient’s needs but at the same time to minimize diversion (i.e., quantities dispensed are not excessive to permit diversion).",
+  "ar": "وتُصرف الأدوية بكميات تكفي لتلبية احتياجات المريض، وفي الوقت نفسه تقلل التحويل غير المشروع (أي ألا تكون الكميات المصروفة مفرطة بما يتيح التحويل).",
+  "n": 275
+ },
+ {
+  "code": "MMS.14",
+  "type": "الغرض",
+  "page": 210,
+  "en": "The hospital educates patients and their families so that they have the knowledge and skills to participate in and make decisions related to patient care processes. This education (especially on patients’ discharge) includes, but is not limited to, a pharmacist's verbal explanation to patients and their families on the storage, safe and effective use, and administration of the prescribed medications.",
+  "ar": "وتثقّف المستشفى المرضى وأسرهم ليمتلكوا المعرفة والمهارات اللازمة للمشاركة في عمليات رعاية المريض واتخاذ القرارات المتعلقة بها. ويشمل هذا التثقيف (خاصةً عند خروج المريض)، دون أن يقتصر على، شرح شفهي من الصيدلي للمرضى وأسرهم عن تخزين الأدوية الموصوفة واستخدامها الآمن والفعّال وإعطائها.",
+  "n": 276
+ },
+ {
+  "code": "MMS.14",
+  "type": "دليل عملية المراجعة",
+  "page": 210,
+  "en": "GAHAR surveyor may interview pharmacists, nurses, and other healthcare professionals involved in medication dispensing to inquire about the process and its variations and may observe the process.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل الصيادلة والممرضين وغيرهم من المهنيين الصحيين المشاركين في صرف الأدوية للاستفسار عن العملية واختلافاتها، وأن يلاحظ العملية.",
+  "n": 277
+ },
+ {
+  "code": "MMS.14",
+  "type": "دليل عملية المراجعة",
+  "page": 210,
+  "en": "GAHAR surveyor may interview a patient and/or a family member to inquire about the medication education process.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل مريضًا و/أو أحد أفراد أسرته للاستفسار عن عملية التثقيف الدوائي.",
+  "n": 278
+ },
+ {
+  "code": "MMS.14",
+  "type": "دليل التطابق",
+  "page": 210,
+  "en": "The hospital is responsible for identifying healthcare professionals permitted by law and regulation, as well as their qualifications, training, experience, and job descriptions, to dispense medications.",
+  "ar": "المستشفى مسؤولة عن تحديد المهنيين الصحيين المسموح لهم بصرف الأدوية بموجب القانون واللوائح، وكذلك مؤهلاتهم وتدريبهم وخبرتهم وأوصافهم الوظيفية.",
+  "n": 279
+ },
+ {
+  "code": "MMS.14",
+  "type": "دليل التطابق",
+  "page": 210,
+  "en": "The hospital has a uniform medication dispensing and distribution system according to applicable laws and regulations.",
+  "ar": "لدى المستشفى نظام موحد لصرف الأدوية وتوزيعها وفقًا للقوانين واللوائح المعمول بها.",
+  "n": 280
+ },
+ {
+  "code": "MMS.14",
+  "type": "دليل التطابق",
+  "page": 210,
+  "en": "Medications are dispensed in the most ready-to-administer form and quantities consistent with the patient’s needs and conditions.",
+  "ar": "تُصرف الأدوية بأقرب شكل إلى الجاهزية للإعطاء وبكميات تتسق مع احتياجات المريض وحالته.",
+  "n": 281
+ },
+ {
+  "code": "MMS.14",
+  "type": "دليل التطابق",
+  "page": 210,
+  "en": "Hospital pharmacy has a process for providing medication education and counseling (when applicable) to patients and/or their families, especially on patients’ discharge. Patients are given a chance to ask questions.",
+  "ar": "لدى صيدلية المستشفى عملية لتقديم التثقيف الدوائي والإرشاد (عند انطباقه) للمرضى و/أو أسرهم، خاصةً عند خروج المرضى. ويُتاح للمرضى فرصة لطرح الأسئلة.",
+  "n": 282
+ },
+ {
+  "code": "MMS.14",
+  "type": "معايير مرتبطة",
+  "page": 211,
+  "en": "MMS.11 Ordering, prescribing, transcribing, ICD.15 Plan of Care, MMS.12 Medication appropriateness review, competent pharmacist, PCC.07 Patient and family education process.",
+  "ar": "MMS.11 الطلب والوصف والنسخ؛ ICD.15 خطة الرعاية؛ MMS.12 مراجعة ملاءمة الأدوية والصيدلي الكفء؛ PCC.07 عملية تثقيف المريض وأسرته.",
+  "n": 283
+ },
+ {
+  "code": "MMS.15",
+  "type": "عنوان",
+  "page": 211,
+  "en": "Medications are administered according to laws, and regulations.",
+  "ar": "تُعطى الأدوية وفقًا للقوانين واللوائح.",
+  "n": 284
+ },
+ {
+  "code": "MMS.15",
+  "type": "الغرض",
+  "page": 211,
+  "en": "Medication administration to manage a patient requires specific knowledge and experience. In addition, medications administered within the hospital follow standardized processes to ensure the appropriateness, effectiveness, and safety of medication based on prescription or order.",
+  "ar": "يتطلب إعطاء الدواء لعلاج المريض معرفة وخبرة محددتين. وإضافةً إلى ذلك تتبع الأدوية المعطاة داخل المستشفى عمليات موحدة لضمان ملاءمة الدواء وفعاليته وسلامته بناءً على الوصفة أو الأمر.",
+  "n": 285
+ },
+ {
+  "code": "MMS.15",
+  "type": "الغرض",
+  "page": 211,
+  "en": "The safe administration of medications includes verifying the following:",
+  "ar": "ويتضمن الإعطاء الآمن للأدوية التحقق مما يلي:",
+  "n": 286
+ },
+ {
+  "code": "MMS.15",
+  "type": "الغرض (بند حرفي)",
+  "page": 211,
+  "en": "Presence of medication order",
+  "ar": "وجود أمر الدواء.",
+  "label": "أ",
+  "n": 287
+ },
+ {
+  "code": "MMS.15",
+  "type": "الغرض (بند حرفي)",
+  "page": 211,
+  "en": "Patient identifications (2 unique identifiers)",
+  "ar": "هوية المريض (معرّفان فريدان).",
+  "label": "ب",
+  "n": 288
+ },
+ {
+  "code": "MMS.15",
+  "type": "الغرض (بند حرفي)",
+  "page": 211,
+  "en": "Right medication",
+  "ar": "الدواء الصحيح.",
+  "label": "ج",
+  "n": 289
+ },
+ {
+  "code": "MMS.15",
+  "type": "الغرض (بند حرفي)",
+  "page": 211,
+  "en": "Reasons/indications for prescribing medication",
+  "ar": "أسباب/دواعي وصف الدواء.",
+  "label": "د",
+  "n": 290
+ },
+ {
+  "code": "MMS.15",
+  "type": "الغرض (بند حرفي)",
+  "page": 211,
+  "en": "Right dosage amount and regimen",
+  "ar": "مقدار الجرعة الصحيح ونظامها.",
+  "label": "هـ",
+  "n": 291
+ },
+ {
+  "code": "MMS.15",
+  "type": "الغرض (بند حرفي)",
+  "page": 211,
+  "en": "Right route of administration",
+  "ar": "طريق الإعطاء الصحيح.",
+  "label": "و",
+  "n": 292
+ },
+ {
+  "code": "MMS.15",
+  "type": "الغرض (بند حرفي)",
+  "page": 211,
+  "en": "Right time and frequency of administration",
+  "ar": "وقت الإعطاء الصحيح وتكراره.",
+  "label": "ز",
+  "n": 293
+ },
+ {
+  "code": "MMS.15",
+  "type": "الغرض (بند حرفي)",
+  "page": 211,
+  "en": "Review if the patient is allergic to any medication in the prescription or order.",
+  "ar": "مراجعة ما إذا كان المريض لديه حساسية تجاه أي دواء في الوصفة أو الأمر.",
+  "label": "ح",
+  "n": 294
+ },
+ {
+  "code": "MMS.15",
+  "type": "الغرض",
+  "page": 211,
+  "en": "The hospital should identify those healthcare professionals, by law and regulation, qualification, training, experience, and job description, authorized to administer medications and admixtures, with or without supervision.",
+  "ar": "وينبغي للمستشفى أن تحدد المهنيين الصحيين المصرَّح لهم بإعطاء الأدوية والمخاليط، بإشراف أو دونه، بحسب القانون واللوائح والمؤهل والتدريب والخبرة والوصف الوظيفي.",
+  "n": 295
+ },
+ {
+  "code": "MMS.15",
+  "type": "الغرض",
+  "page": 211,
+  "en": "Self-administration of medications is clearly defined (e.g., use of inhalers, self-administration of insulin, insertion of suppositories/vaginal pessaries) if approved, known to the patient’s physician, supervised, and noted in the patient’s medical record. The processes of self-administration of medications, if allowed, should assure the competency of the patient (or, in the case of pediatrics, the patient’s parents/guardians) and safety of administration by providing education to the patient about medications, dose, frequency, route, indications, and possible side effects.",
+  "ar": "يُعرَّف الإعطاء الذاتي للأدوية تعريفًا واضحًا (مثل استخدام البخاخات والحقن الذاتي بالإنسولين وإدخال التحاميل/الحلقات المهبلية) إذا كان معتمدًا ومعلومًا لطبيب المريض ومُشرفًا عليه ومدوَّنًا في السجل الطبي للمريض. وينبغي أن تضمن عمليات الإعطاء الذاتي للأدوية، إن سُمح بها، كفاءة المريض (أو والدي/أوصياء المريض في حالة الأطفال) وسلامة الإعطاء بتثقيف المريض عن الأدوية والجرعة وتكرارها وطريق الإعطاء والدواعي والآثار الجانبية المحتملة.",
+  "n": 296
+ },
+ {
+  "code": "MMS.15",
+  "type": "دليل عملية المراجعة",
+  "page": 211,
+  "en": "GAHAR surveyor may interview pharmacists, nurses, other healthcare professionals, patients, and their families involved in medication administration to inquire about the process and its variations. This can occur in any location, including inpatient wards, emergency room observation areas, and procedure areas.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل الصيادلة والممرضين وغيرهم من المهنيين الصحيين والمرضى وأسرهم المشاركين في إعطاء الأدوية للاستفسار عن العملية واختلافاتها. ويمكن أن يحدث ذلك في أي موقع، بما فيه أجنحة التنويم ومناطق الملاحظة في غرفة الطوارئ ومناطق الإجراءات.",
+  "n": 297
+ },
+ {
+  "code": "MMS.15",
+  "type": "دليل عملية المراجعة",
+  "page": 211,
+  "en": "GAHAR surveyor may observe the process of medication administration.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ عملية إعطاء الأدوية.",
+  "n": 298
+ },
+ {
+  "code": "MMS.15",
+  "type": "دليل التطابق",
+  "page": 211,
+  "en": "The hospital identifies those healthcare professionals authorized to administer medications and admixtures, with or without supervision, by law and regulation, qualification, training, experience, and job description.",
+  "ar": "تحدد المستشفى المهنيين الصحيين المصرَّح لهم بإعطاء الأدوية والمخاليط، بإشراف أو دونه، بحسب القانون واللوائح والمؤهل والتدريب والخبرة والوصف الوظيفي.",
+  "n": 299
+ },
+ {
+  "code": "MMS.15",
+  "type": "دليل التطابق",
+  "page": 212,
+  "en": "Medication administration includes a process to verify elements addressed in the intent from a) to h) in the intent.",
+  "ar": "يتضمن إعطاء الأدوية عملية للتحقق من العناصر المذكورة في الغرض من (أ) إلى (ح).",
+  "n": 300
+ },
+ {
+  "code": "MMS.15",
+  "type": "دليل التطابق",
+  "page": 212,
+  "en": "Patients are informed about the medications they will be given, including any potential adverse drug reactions or other concerns about administering medication, and are given a chance to ask questions.",
+  "ar": "يُبلَّغ المرضى بالأدوية التي سيُعطونها، بما فيها أي تفاعلات دوائية ضائرة محتملة أو مخاوف أخرى بشأن إعطاء الدواء، ويُتاح لهم فرصة لطرح الأسئلة.",
+  "n": 301
+ },
+ {
+  "code": "MMS.15",
+  "type": "دليل التطابق",
+  "page": 212,
+  "en": "Medications administered, refused, or omitted are recorded in the patient’s medical record.",
+  "ar": "تُسجَّل الأدوية المعطاة أو المرفوضة أو المغفلة في السجل الطبي للمريض.",
+  "n": 302
+ },
+ {
+  "code": "MMS.15",
+  "type": "دليل التطابق",
+  "page": 212,
+  "en": "The hospital implements a process that guides the safe and accurate self-administration of medications or administration of medications by a person who is not a staff member (If allowed) and addresses training, supervision, and administration documentation.",
+  "ar": "تنفّذ المستشفى عملية توجّه الإعطاء الذاتي الآمن والدقيق للأدوية أو إعطاءها بواسطة شخص ليس من العاملين (إن سُمح بذلك) وتتناول التدريب والإشراف وتوثيق الإعطاء.",
+  "n": 303
+ },
+ {
+  "code": "MMS.15",
+  "type": "معايير مرتبطة",
+  "page": 212,
+  "en": "PCC.07 Patient and family education process, ACT.03 Patient identification, ICD.15 Plan of care, MMS.11 Ordering, prescribing, transcribing.",
+  "ar": "PCC.07 عملية تثقيف المريض وأسرته؛ ACT.03 التعرّف على المريض؛ ICD.15 خطة الرعاية؛ MMS.11 الطلب والوصف والنسخ.",
+  "n": 304
+ },
+ {
+  "code": "MMS.16",
+  "type": "عنوان",
+  "page": 212,
+  "en": "Medication effect(s) on patients is/are monitored.",
+  "ar": "تُتابَع تأثيرات الأدوية في المرضى.",
+  "n": 305
+ },
+ {
+  "code": "MMS.16",
+  "type": "الغرض",
+  "page": 212,
+  "en": "Medication monitoring is a multidisciplinary process where the patient and their physician, pharmacist, nurse, and other healthcare professionals collaborate to monitor patients on medications.",
+  "ar": "متابعة الأدوية عملية متعددة التخصصات يتعاون فيها المريض وطبيبه والصيدلي والممرض وسائر المهنيين الصحيين لمتابعة المرضى الذين يتناولون الأدوية.",
+  "n": 306
+ },
+ {
+  "code": "MMS.16",
+  "type": "الغرض",
+  "page": 212,
+  "en": "The purpose of monitoring is to evaluate the therapeutic response of the medication(s), including safety and effectiveness, adjust the dosage or type of medication when required, evaluate for any medication interaction, and evaluate the patient for adverse effects or allergic reactions.",
+  "ar": "والغرض من المتابعة تقييم الاستجابة العلاجية للدواء (للأدوية)، بما فيها السلامة والفعالية، وتعديل الجرعة أو نوع الدواء عند الحاجة، وتقييم أي تداخل دوائي، وتقييم المريض من حيث الآثار الضائرة أو التفاعلات التحسسية.",
+  "n": 307
+ },
+ {
+  "code": "MMS.16",
+  "type": "الغرض",
+  "page": 212,
+  "en": "Medications are monitored for patient clinical effectiveness and adverse medication effects to ensure that medication therapy is appropriate, and risks are minimized.",
+  "ar": "وتُتابَع الأدوية من حيث الفعالية السريرية للمريض والآثار الدوائية الضائرة لضمان ملاءمة العلاج الدوائي وتقليل المخاطر.",
+  "n": 308
+ },
+ {
+  "code": "MMS.16",
+  "type": "الغرض",
+  "page": 212,
+  "en": "The record of each patient who receives medications in the hospital contains a list of the current medications prescribed or ordered. This list facilitates monitoring all the medications a patient may currently be taking.",
+  "ar": "ويحتوي سجل كل مريض يتلقى أدوية في المستشفى على قائمة بالأدوية الحالية الموصوفة أو المطلوبة. وتيسّر هذه القائمة متابعة جميع الأدوية التي قد يتناولها المريض حاليًا.",
+  "n": 309
+ },
+ {
+  "code": "MMS.16",
+  "type": "الغرض",
+  "page": 212,
+  "en": "Monitoring medication effects includes observing and recording any adverse effects. This is done using a standardized reporting format and educating staff on the process and the importance of reporting. Reporting to the authorized institutions is done at the most appropriate time without any delay as per national/international regulations.",
+  "ar": "وتتضمن متابعة تأثيرات الأدوية ملاحظة أي آثار ضائرة وتسجيلها. ويتم ذلك باستخدام نموذج إبلاغ موحد وتثقيف العاملين بالعملية وأهمية الإبلاغ. ويُجرى الإبلاغ للجهات المصرَّح لها في الوقت الأنسب دون أي تأخير وفق اللوائح الوطنية/الدولية.",
+  "n": 310
+ },
+ {
+  "code": "MMS.16",
+  "type": "دليل عملية المراجعة",
+  "page": 212,
+  "en": "GAHAR surveyor may interview medical staff members, pharmacists, nurses, other healthcare professionals, patients, and their families involved in medication administration to inquire about the process of medication monitoring; this can occur in any location, including inpatient wards, radiology areas, and procedure areas.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل العاملين الطبيين والصيادلة والممرضين وغيرهم من المهنيين الصحيين والمرضى وأسرهم المشاركين في إعطاء الأدوية للاستفسار عن عملية متابعة الأدوية؛ ويمكن أن يحدث ذلك في أي موقع، بما فيه أجنحة التنويم ومناطق الأشعة ومناطق الإجراءات.",
+  "n": 311
+ },
+ {
+  "code": "MMS.16",
+  "type": "دليل عملية المراجعة",
+  "page": 212,
+  "en": "GAHAR surveyor may review the process of reporting adverse drug events.",
+  "ar": "يجوز لمراجع الهيئة أن يراجع عملية الإبلاغ عن الأحداث الدوائية الضائرة.",
+  "n": 312
+ },
+ {
+  "code": "MMS.16",
+  "type": "دليل التطابق",
+  "page": 212,
+  "en": "The patient’s response to their medication is monitored according to their clinical conditions/status.",
+  "ar": "تُتابَع استجابة المريض لدوائه بحسب حالته السريرية.",
+  "n": 313
+ },
+ {
+  "code": "MMS.16",
+  "type": "دليل التطابق",
+  "page": 212,
+  "en": "The hospital implements a process for monitoring the response to the first dose (if any) of new medications to the patient, which is expected to show noxious effects while the patient is under the hospital's direct care.",
+  "ar": "تنفّذ المستشفى عملية لمتابعة الاستجابة للجرعة الأولى (إن وُجدت) من الأدوية الجديدة للمريض، والمتوقع أن تُظهر آثارًا ضارة أثناء وجود المريض تحت الرعاية المباشرة للمستشفى.",
+  "n": 314
+ },
+ {
+  "code": "MMS.16",
+  "type": "دليل التطابق",
+  "page": 213,
+  "en": "Actual or potential medication adverse drug effects on patients are monitored and documented in the patient’s record, including the action(s) to be taken in response.",
+  "ar": "تُتابَع الآثار الدوائية الضائرة الفعلية أو المحتملة في المرضى وتُوثَّق في سجل المريض، بما فيها الإجراء (الإجراءات) الواجب اتخاذها استجابةً لها.",
+  "n": 315
+ },
+ {
+  "code": "MMS.16",
+  "type": "دليل التطابق",
+  "page": 213,
+  "en": "Adverse drug events (ADEs) are reported in a manner consistent with national and international guidelines.",
+  "ar": "يُبلَّغ عن الأحداث الدوائية الضائرة (ADEs) بطريقة تتسق مع الإرشادات الوطنية والدولية.",
+  "n": 316
+ },
+ {
+  "code": "MMS.16",
+  "type": "دليل التطابق",
+  "page": 213,
+  "en": "The hospital implements a process for informing the prescriber when an adverse effect(s) occurs.",
+  "ar": "تنفّذ المستشفى عملية لإبلاغ واصف الدواء عند حدوث أثر (آثار) ضائرة.",
+  "n": 317
+ },
+ {
+  "code": "MMS.16",
+  "type": "معايير مرتبطة",
+  "page": 213,
+  "en": "PCC.07 Patient and family education process, QPI.10 Incident Reporting System, QPI.11 Sentinel events, MMS.17 Medication errors, near misses, medication therapy problems.",
+  "ar": "PCC.07 عملية تثقيف المريض وأسرته؛ QPI.10 نظام الإبلاغ عن الحوادث؛ QPI.11 الأحداث الجسيمة؛ MMS.17 الأخطاء الدوائية والأخطاء الوشيكة ومشكلات العلاج الدوائي.",
+  "n": 318
+ },
+ {
+  "code": "MMS.17",
+  "type": "عنوان",
+  "page": 213,
+  "en": "Medication errors, near misses, and medication therapy problems are detected, reported, and acted upon.",
+  "ar": "تُكتشف الأخطاء الدوائية والأخطاء الوشيكة ومشكلات العلاج الدوائي ويُبلَّغ عنها ويُتخذ إجراء بشأنها.",
+  "n": 319
+ },
+ {
+  "code": "MMS.17",
+  "type": "الغرض",
+  "page": 213,
+  "en": "Given the large and growing global volume of medication use, medication errors, and near misses are particularly important. Medication errors can occur at several different stages of the medication prescription and use process. Although serious errors are relatively rare, the absolute number is sizeable, with the potential for considerable adverse health consequences.",
+  "ar": "نظرًا إلى الحجم العالمي الكبير والمتزايد لاستخدام الأدوية، تكتسب الأخطاء الدوائية والأخطاء الوشيكة أهمية خاصة. ويمكن أن تحدث الأخطاء الدوائية في عدة مراحل مختلفة من عملية وصف الدواء واستخدامه. ورغم أن الأخطاء الجسيمة نادرة نسبيًا، فإن عددها المطلق كبير، مع احتمال عواقب صحية ضائرة كبيرة.",
+  "n": 320
+ },
+ {
+  "code": "MMS.17",
+  "type": "الغرض",
+  "page": 213,
+  "en": "Each hospital can have a system for detecting and reporting medication errors, near misses, and medication-related problems (also known as drug therapy problems). This system focuses on preventing and managing medication errors and near misses or any other safety issues, including but not limited to overdose, toxicity, misuse, abuse, occupational exposure, medication exposure during pregnancy, and lactation.",
+  "ar": "يمكن لكل مستشفى أن يكون لديه نظام لاكتشاف الأخطاء الدوائية والأخطاء الوشيكة والمشكلات المرتبطة بالأدوية (وتُعرف أيضًا بمشكلات العلاج الدوائي) والإبلاغ عنها. ويركّز هذا النظام على منع الأخطاء الدوائية والأخطاء الوشيكة أو أي مشكلات أخرى تتعلق بالسلامة وإدارتها، بما فيها، دون أن تقتصر على، الجرعة الزائدة والسمّية وسوء الاستخدام والإساءة والتعرض المهني والتعرض للدواء أثناء الحمل والرضاعة.",
+  "n": 321
+ },
+ {
+  "code": "MMS.17",
+  "type": "الغرض",
+  "page": 213,
+  "en": "Each hospital shall develop a process for identifying and reporting medication errors and near misses. The process includes defining a medication error and near miss, using a standardized format for reporting, and educating staff on the process and importance of reporting.",
+  "ar": "وعلى كل مستشفى أن يضع عملية لتحديد الأخطاء الدوائية والأخطاء الوشيكة والإبلاغ عنها. وتتضمن العملية تعريف الخطأ الدوائي والخطأ الوشيك، واستخدام نموذج موحد للإبلاغ، وتثقيف العاملين بالعملية وأهمية الإبلاغ.",
+  "n": 322
+ },
+ {
+  "code": "MMS.17",
+  "type": "الغرض",
+  "page": 213,
+  "en": "Definitions and processes are developed through a collaborative process that includes all those involved in the different steps in medication management. The reporting process shall be part of the hospital quality improvement and patient safety program.",
+  "ar": "وتوضع التعريفات والعمليات عبر عملية تعاونية تشمل جميع المشاركين في خطوات إدارة الدواء المختلفة. وتكون عملية الإبلاغ جزءًا من برنامج تحسين الجودة وسلامة المرضى في المستشفى.",
+  "n": 323
+ },
+ {
+  "code": "MMS.17",
+  "type": "الغرض",
+  "page": 213,
+  "en": "Medication errors, near misses, and medication therapy problems are identified and reported to the following:",
+  "ar": "وتُحدَّد الأخطاء الدوائية والأخطاء الوشيكة ومشكلات العلاج الدوائي ويُبلَّغ عنها إلى الجهات التالية:",
+  "n": 324
+ },
+ {
+  "code": "MMS.17",
+  "type": "الغرض (بند حرفي)",
+  "page": 213,
+  "en": "Prescriber and/or another healthcare professional (as required)",
+  "ar": "واصف الدواء و/أو مهني صحي آخر (بحسب المطلوب).",
+  "label": "أ",
+  "n": 325
+ },
+ {
+  "code": "MMS.17",
+  "type": "الغرض (بند حرفي)",
+  "page": 213,
+  "en": "Pharmacy and therapeutics committee",
+  "ar": "لجنة الصيدلة والعلاج.",
+  "label": "ب",
+  "n": 326
+ },
+ {
+  "code": "MMS.17",
+  "type": "الغرض (بند حرفي)",
+  "page": 213,
+  "en": "Quality department/committee",
+  "ar": "إدارة/لجنة الجودة.",
+  "label": "ج",
+  "n": 327
+ },
+ {
+  "code": "MMS.17",
+  "type": "الغرض (بند حرفي)",
+  "page": 213,
+  "en": "Leaders of the hospital (If not represented in points b or c).",
+  "ar": "قيادات المستشفى (إن لم تكن ممثلة في البندين ب أو ج).",
+  "label": "د",
+  "n": 328
+ },
+ {
+  "code": "MMS.17",
+  "type": "الغرض (بند حرفي)",
+  "page": 213,
+  "en": "Authorized institutions, according to national/international regulations.",
+  "ar": "الجهات المصرَّح لها، وفق اللوائح الوطنية/الدولية.",
+  "label": "هـ",
+  "n": 329
+ },
+ {
+  "code": "MMS.17",
+  "type": "الغرض",
+  "page": 213,
+  "en": "The hospital shall establish performance indicators related to medication safety, such as medication error rates, adherence to medication protocols, and the frequency of adverse drug events. It shall monitor and analyze these metrics to identify trends, improvement areas, and intervention opportunities.",
+  "ar": "وعلى المستشفى أن تضع مؤشرات أداء متعلقة بسلامة الدواء، مثل معدلات الأخطاء الدوائية والالتزام ببروتوكولات الأدوية وتكرار الأحداث الدوائية الضائرة. وتتابع هذه المقاييس وتحللها لتحديد الاتجاهات ومجالات التحسين وفرص التدخل.",
+  "n": 330
+ },
+ {
+  "code": "MMS.17",
+  "type": "دليل عملية المراجعة",
+  "page": 213,
+  "en": "GAHAR surveyor may interview healthcare professionals involved in medication management processes during the medication management review session and inquire about the detection, analysis, reporting, and actions of medication errors, near misses, and medication therapy problems.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل المهنيين الصحيين المشاركين في عمليات إدارة الدواء أثناء جلسة مراجعة إدارة الدواء وأن يستفسر عن اكتشاف الأخطاء الدوائية والأخطاء الوشيكة ومشكلات العلاج الدوائي وتحليلها والإبلاغ عنها والإجراءات المتخذة بشأنها.",
+  "n": 331
+ },
+ {
+  "code": "MMS.17",
+  "type": "دليل التطابق",
+  "page": 214,
+  "en": "The hospital has an approved policy to guide the process of defining, reporting, analyzing, and acting on medication errors, near misses, and medication therapy problems based on national/international references.",
+  "ar": "لدى المستشفى سياسة معتمدة توجّه عملية تعريف الأخطاء الدوائية والأخطاء الوشيكة ومشكلات العلاج الدوائي والإبلاغ عنها وتحليلها واتخاذ إجراء بشأنها استنادًا إلى مراجع وطنية/دولية.",
+  "n": 332
+ },
+ {
+  "code": "MMS.17",
+  "type": "دليل التطابق",
+  "page": 214,
+  "en": "The hospital implements a process for detecting and reporting to bodies from a) to e) identified in the intent and acting on medication errors, near misses, and medication therapy problems.",
+  "ar": "تنفّذ المستشفى عملية لاكتشاف الأخطاء الدوائية والأخطاء الوشيكة ومشكلات العلاج الدوائي والإبلاغ عنها إلى الجهات من (أ) إلى (هـ) المحددة في الغرض واتخاذ إجراء بشأنها.",
+  "n": 333
+ },
+ {
+  "code": "MMS.17",
+  "type": "دليل التطابق",
+  "page": 214,
+  "en": "The hospital monitors the reported data on medication errors, near misses, and medication therapy problems and takes actions to control or improve the process as appropriate.",
+  "ar": "تتابع المستشفى البيانات المبلَّغ عنها بشأن الأخطاء الدوائية والأخطاء الوشيكة ومشكلات العلاج الدوائي وتتخذ إجراءً للتحكم في العملية أو تحسينها بحسب ما يناسب.",
+  "n": 334
+ },
+ {
+  "code": "MMS.17",
+  "type": "معايير مرتبطة",
+  "page": 214,
+  "en": "ACT.07 Patient’s care responsibility, QPI.10 Incident Reporting System, QPI.11 Sentinel events.",
+  "ar": "ACT.07 مسؤولية رعاية المريض؛ QPI.10 نظام الإبلاغ عن الحوادث؛ QPI.11 الأحداث الجسيمة.",
+  "n": 335
+ }
+]
