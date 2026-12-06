@@ -77,7 +77,7 @@ out.append('<p class="chrome" style="color:var(--muted);font-weight:700">معا�
 
 # intro
 intro = [r for r in rows if r['type'] == 'مقدمة القسم']
-out.append('<div class="gauge"><b>مقدمة القسم الأول</b>' + ''.join('<p>%s</p>' % r['ar'] for r in intro) + '</div>')
+out.append('<div class="gauge"><b>' + os.environ.get('INTRO_HEAD','مقدمة القسم الأول') + '</b>' + ''.join('<p>%s</p>' % r['ar'] for r in intro) + '</div>')
 
 # toc
 toc = ['<nav class="toc chrome" aria-label="محتويات الفصل"><b>محتويات الفصل</b><ol>']
