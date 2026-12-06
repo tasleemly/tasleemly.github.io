@@ -1,0 +1,2891 @@
+[
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 216,
+  "en": "Section 3: Organization-Centered Standards",
+  "ar": "القسم الثالث: المعايير المتمحورة حول المنشأة",
+  "n": 1
+ },
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 216,
+  "en": "In the healthcare sector, the concept of safety often centers around patient care. However, a comprehensive approach to healthcare must also consider the safety and well-being of healthcare professionals. These professionals are integral to the functionality and effectiveness of any healthcare system. Despite ongoing debates about whether worker well-being should be considered part of patient safety initiatives, it is undeniable that the safety and mental health of healthcare workers are crucial. Many healthcare organizations, including leading global institutions, now recognize this and incorporate worker well-being into their safety strategies.",
+  "ar": "في قطاع الرعاية الصحية، يتمحور مفهوم السلامة في الغالب حول رعاية المريض. غير أن النهج الشامل للرعاية الصحية يجب أن يراعي أيضًا سلامة المهنيين الصحيين ورفاههم. فهؤلاء المهنيون جزء أساسي من أداء أي منظومة صحية وفعاليتها. ورغم الجدل المستمر حول ما إذا كان رفاه العاملين يُعدّ جزءًا من مبادرات سلامة المرضى، فلا خلاف على أن سلامة العاملين في الرعاية الصحية وصحتهم النفسية أمران بالغا الأهمية. وتقرّ اليوم منظمات رعاية صحية كثيرة، منها مؤسسات عالمية رائدة، بذلك، وتُدرج رفاه العاملين ضمن استراتيجياتها للسلامة.",
+  "n": 2
+ },
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 216,
+  "en": "Hospitals are among the most hazardous workplaces, as highlighted by the United States Department of Labor's Occupational Safety and Health Administration (OSHA). Healthcare professionals face a higher risk of non-fatal illnesses and injuries than those in construction and manufacturing. Between 2002 and 2013, the rate of serious workplace violence incidents requiring time off for recuperation was more than four times higher in healthcare than in private industry on average. These figures underscore the critical need for effective safety measures in healthcare settings. While workplace violence and injuries come at a high cost, both financially and emotionally, they are largely preventable through appropriate training, safety protocols, and supportive workplace environments.",
+  "ar": "تُعدّ المستشفيات من أكثر أماكن العمل خطورة، كما تبيّن إدارة السلامة والصحة المهنية (OSHA) التابعة لوزارة العمل الأمريكية. ويواجه المهنيون الصحيون خطرًا أعلى للإصابة بأمراض وإصابات غير مميتة مقارنةً بالعاملين في قطاعي الإنشاءات والتصنيع. وبين عامي 2002 و2013، كان معدل حوادث العنف الجسيم في مكان العمل التي استلزمت إجازة للتعافي أعلى في الرعاية الصحية بأكثر من أربعة أضعاف متوسطه في القطاع الخاص. وتؤكد هذه الأرقام الحاجة الماسة إلى تدابير سلامة فعّالة في بيئات الرعاية الصحية. ورغم أن العنف والإصابات في مكان العمل مكلفان ماليًا وعاطفيًا، فإنه يمكن في الغالب الوقاية منهما بالتدريب المناسب وبروتوكولات السلامة وبيئات العمل الداعمة.",
+  "n": 3
+ },
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 216,
+  "en": "Beyond physical safety, healthcare professionals also face significant stress. Prolonged exposure to stress can reduce efficiency and negatively impact health, family, and social life. It is important to distinguish between general stress and workplace-specific stress. Healthcare is inherently stressful, with some professions ranking among the most stressful. Not all healthcare workers experience stress at the same level, nor do they all reach the point of professional burnout. Studies indicate that Intensive Care Unit (ICU) staff often report dealing with death as their primary stressor, whereas nurses in internal medicine or surgical departments cite workload and workforce planning as major stress sources. Addressing stress in healthcare settings requires a multifaceted approach, including adequate staffing, appropriate workload distribution, and support systems for healthcare professionals.",
+  "ar": "وإلى جانب السلامة الجسدية، يواجه المهنيون الصحيون ضغطًا نفسيًا كبيرًا. فالتعرض الطويل للضغط قد يقلل الكفاءة ويؤثر سلبًا في الصحة والحياة الأسرية والاجتماعية. ومن المهم التمييز بين الضغط العام والضغط الخاص ببيئة العمل. فالرعاية الصحية مجهدة بطبيعتها، وبعض المهن فيها من أكثر المهن إجهادًا. ولا يعاني جميع العاملين في الرعاية الصحية الضغط بالمستوى نفسه، ولا يصل جميعهم إلى حد الإنهاك المهني. وتشير الدراسات إلى أن العاملين في وحدات العناية المركزة يذكرون في الغالب أن التعامل مع الوفاة هو مصدر الضغط الأول لديهم، في حين يذكر التمريض في أقسام الباطنة أو الجراحة عبء العمل وتخطيط القوى العاملة من مصادر الضغط الرئيسية. ومعالجة الضغط في بيئات الرعاية الصحية تتطلب نهجًا متعدد الأبعاد، يشمل كفاية التوظيف والتوزيع المناسب لعبء العمل ونظم الدعم للمهنيين الصحيين.",
+  "n": 4
+ },
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 216,
+  "en": "Hospital structure is a vital component in maintaining both patient and worker safety. A well-defined organizational structure clarifies roles and responsibilities, streamlines workflows, and supports the addition of new positions as needed, facilitating growth and adaptation to changing healthcare demands. Effective hospital management must adhere to a clear ethical framework that responds to community needs and involves staff in community assessments and responses. This engagement ensures that workers feel valued and that their safety and stress concerns are addressed proactively.",
+  "ar": "يُعدّ هيكل المستشفى عنصرًا حيويًا في الحفاظ على سلامة المرضى والعاملين معًا. فالهيكل التنظيمي المحدد جيدًا يوضّح الأدوار والمسؤوليات، ويسهّل سير العمل، ويدعم إضافة وظائف جديدة عند الحاجة، مما ييسّر النمو والتكيف مع احتياجات الرعاية الصحية المتغيرة. ويجب أن تلتزم الإدارة الفعّالة للمستشفى بإطار أخلاقي واضح يستجيب لاحتياجات المجتمع ويُشرك العاملين في تقييمات المجتمع والاستجابة لها. وتضمن هذه المشاركة أن يشعر العاملون بالتقدير وأن تُعالَج مخاوفهم بشأن السلامة والضغط بصورة استباقية.",
+  "n": 5
+ },
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 216,
+  "en": "Both management and staff share responsibility for maintaining a safe workplace. While management is tasked with providing personal protective equipment (PPE) and detailed work instructions, staff must adhere to safety protocols and use the equipment as required. This collaborative approach helps prevent safety failures and promotes a culture of mutual accountability and continuous improvement.",
+  "ar": "وتشترك الإدارة والعاملون في المسؤولية عن الحفاظ على مكان عمل آمن. فبينما تتولى الإدارة توفير معدات الوقاية الشخصية (PPE) وتعليمات العمل التفصيلية، يجب على العاملين الالتزام ببروتوكولات السلامة واستخدام المعدات حسب المطلوب. ويساعد هذا النهج التعاوني على منع إخفاقات السلامة ويعزز ثقافة المساءلة المتبادلة والتحسين المستمر.",
+  "n": 6
+ },
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 216,
+  "en": "To address these challenges and create a safer, more efficient healthcare environment, innovative tools like HealthWISE have been developed. Created by the International Labor Organization (ILO) in collaboration with the World Health Organization (WHO), HealthWISE is a practical, participatory, and cost-effective tool designed to improve work conditions, performance, occupational health and safety, and the quality of healthcare services. By fostering collaboration between management and staff, HealthWISE encourages a culture of continuous improvement and engagement, aiming to make healthcare settings safer and more effective for both workers and patients.",
+  "ar": "ولمواجهة هذه التحديات وتوفير بيئة رعاية صحية أكثر أمانًا وكفاءة، طُوّرت أدوات مبتكرة مثل HealthWISE. وقد أعدّتها منظمة العمل الدولية (ILO) بالتعاون مع منظمة الصحة العالمية (WHO)، وهي أداة عملية تشاركية منخفضة التكلفة تهدف إلى تحسين ظروف العمل والأداء والصحة والسلامة المهنيتين وجودة خدمات الرعاية الصحية. ومن خلال تعزيز التعاون بين الإدارة والعاملين، تشجّع HealthWISE ثقافة التحسين المستمر والمشاركة، بهدف جعل بيئات الرعاية الصحية أكثر أمانًا وفعالية للعاملين وللمرضى على حد سواء.",
+  "n": 7
+ },
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 217,
+  "en": "Environmental and Facility Safety",
+  "ar": "سلامة البيئة والمرافق",
+  "n": 8
+ },
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 217,
+  "en": "Chapter intent:",
+  "ar": "الغرض من الفصل:",
+  "n": 9
+ },
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 217,
+  "en": "Hospitals are complex environments that demand meticulous attention to both environmental and facility management to ensure the safety and well-being of patients, staff, and visitors. Environmental and Facility Safety (EFS) in hospitals is a multifaceted discipline aimed at minimizing risks and creating a safe, secure, and compliant healthcare environment. This involves adherence to local laws, regulations, fire and building codes, and the implementation of best practices in environmental management. The scope of EFS includes everything from waste management and environmental safety to the prevention of accidents and the training of healthcare staff in emergency preparedness and safety procedures.",
+  "ar": "المستشفيات بيئات معقدة تتطلب عناية دقيقة بإدارة البيئة والمرافق معًا لضمان سلامة المرضى والعاملين والزوار ورفاههم. وسلامة البيئة والمرافق (EFS) في المستشفيات تخصص متعدد الجوانب يهدف إلى تقليل المخاطر وتوفير بيئة رعاية صحية آمنة ومحميّة وملتزمة بالمتطلبات. ويشمل ذلك الالتزام بالقوانين واللوائح المحلية وأكواد الحريق والبناء، وتطبيق أفضل الممارسات في الإدارة البيئية. ويشمل نطاق سلامة البيئة والمرافق كل شيء بدءًا من إدارة النفايات والسلامة البيئية وصولًا إلى منع الحوادث وتدريب العاملين الصحيين على الاستعداد للطوارئ وإجراءات السلامة.",
+  "n": 10
+ },
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 217,
+  "en": "Facility safety involves the establishment of organized efforts and procedures to identify workplace hazards and reduce the risk of accidents and exposure to harmful situations. This includes maintaining the structural integrity of the hospital building, ensuring compliance with fire and building codes, and conducting regular inspections to identify and address potential hazards. A critical component of facility safety is the development and implementation of emergency preparedness plans, enabling hospitals to respond effectively to a wide range of emergencies, from natural disasters to man-made crises.",
+  "ar": "وتتضمن سلامة المرافق وضع جهود وإجراءات منظمة لتحديد مخاطر مكان العمل وتقليل خطر الحوادث والتعرض لمواقف ضارة. ويشمل ذلك الحفاظ على السلامة الإنشائية لمبنى المستشفى، وضمان الالتزام بأكواد الحريق والبناء، وإجراء فحوص منتظمة لتحديد المخاطر المحتملة ومعالجتها. ومن المكونات الأساسية لسلامة المرافق وضع خطط الاستعداد للطوارئ وتنفيذها، بما يمكّن المستشفيات من الاستجابة الفعّالة لطيف واسع من الطوارئ، من الكوارث الطبيعية إلى الأزمات التي يتسبب فيها الإنسان.",
+  "n": 11
+ },
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 217,
+  "en": "Training hospital staff is essential for both environmental and facility safety. Staff members must be thoroughly trained in accident prevention, emergency response, and the use of protective equipment. This training should be ongoing and cover various important topics, such as handling hazardous materials, responding to fires or chemical spills, and safely evacuating patients during emergencies. Additionally, implementing energy-efficient systems, using sustainable materials, and reducing water consumption are key aspects of a hospital’s environmental management strategy. These practices contribute not only to the safety of the hospital environment but also to the broader goal of environmental sustainability.",
+  "ar": "ويُعدّ تدريب العاملين في المستشفى أساسيًا لسلامة البيئة والمرافق معًا. ويجب تدريب العاملين تدريبًا شاملًا على منع الحوادث والاستجابة للطوارئ واستخدام معدات الوقاية. وينبغي أن يكون هذا التدريب مستمرًا وأن يغطي موضوعات مهمة متنوعة، مثل التعامل مع المواد الخطرة، والاستجابة للحرائق أو الانسكابات الكيميائية، وإخلاء المرضى بأمان أثناء الطوارئ. وبالإضافة إلى ذلك، يُعدّ تطبيق نظم موفّرة للطاقة، واستخدام مواد مستدامة، وتقليل استهلاك المياه، من الجوانب الأساسية في استراتيجية الإدارة البيئية للمستشفى. ولا تسهم هذه الممارسات في سلامة بيئة المستشفى فحسب، بل في الهدف الأوسع للاستدامة البيئية أيضًا.",
+  "n": 12
+ },
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 217,
+  "en": "Chapter Purpose:",
+  "ar": "الغرض من الفصل (الأهداف):",
+  "n": 13
+ },
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 217,
+  "en": "This chapter begins by focusing on the planning and effective management of hospital environmental facility safety. It then outlines the need for the development, implementation, monitoring, improvement, evaluation, and annual updating of environmental safety plans. The primary objective is to ensure that the organization can identify safety issues and establish safe, effective plans to maintain and enhance environmental safety. The chapter covers the following key areas:",
+  "ar": "يبدأ هذا الفصل بالتركيز على تخطيط سلامة بيئة المستشفى ومرافقها وإدارتها بفعالية. ثم يبيّن الحاجة إلى وضع خطط السلامة البيئية وتنفيذها ومتابعتها وتحسينها وتقييمها وتحديثها سنويًا. والهدف الرئيسي هو ضمان قدرة المنظمة على تحديد قضايا السلامة ووضع خطط آمنة وفعّالة للحفاظ على السلامة البيئية وتعزيزها. ويغطي الفصل المجالات الرئيسية التالية:",
+  "n": 14
+ },
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 217,
+  "en": "Fire Safety: strategies for fire prevention, early detection, appropriate response, and safe evacuation in case of a fire.",
+  "ar": "السلامة من الحريق: استراتيجيات منع الحريق والكشف المبكر عنه والاستجابة المناسبة له والإخلاء الآمن عند حدوثه.",
+  "n": 15
+ },
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 217,
+  "en": "Hazardous Materials: measures for the safe handling, storage, transportation, use, and disposal of hazardous materials and waste.",
+  "ar": "المواد الخطرة: تدابير التعامل الآمن مع المواد والنفايات الخطرة وتخزينها ونقلها واستخدامها والتخلص منها.",
+  "n": 16
+ },
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 217,
+  "en": "Safety: Ensuring a safe work environment for all occupants by maintaining hospital buildings, construction areas, and equipment so they do not pose hazards or risks to patients, staff, and visitors.",
+  "ar": "السلامة: ضمان بيئة عمل آمنة لجميع شاغلي المبنى بصيانة مباني المستشفى ومناطق الإنشاء والمعدات بحيث لا تشكّل أخطارًا أو مخاطر على المرضى والعاملين والزوار.",
+  "n": 17
+ },
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 217,
+  "en": "Security: Protecting the property of all occupants from loss, theft, destruction, tampering, or unauthorized access or use.",
+  "ar": "الأمن: حماية ممتلكات جميع شاغلي المبنى من الفقد والسرقة والتلف والعبث والوصول أو الاستخدام غير المصرّح به.",
+  "n": 18
+ },
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 217,
+  "en": "Medical Equipment: Processes for selecting, inspecting, testing, maintaining, and safely using medical equipment.",
+  "ar": "المعدات الطبية: عمليات اختيار المعدات الطبية وفحصها واختبارها وصيانتها واستخدامها بأمان.",
+  "n": 19
+ },
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 217,
+  "en": "Utility Systems: Ensuring the efficiency and effectiveness of all utilities through regular inspection, maintenance, testing, and repair to minimize the risk of operational failures.",
+  "ar": "نظم المرافق الخدمية: ضمان كفاءة جميع المرافق الخدمية وفعاليتها بالفحص والصيانة والاختبار والإصلاح المنتظم لتقليل خطر الأعطال التشغيلية.",
+  "n": 20
+ },
+ {
+  "code": "SECTION-3",
+  "type": "مقدمة القسم",
+  "page": 217,
+  "en": "Disaster Preparedness: Preparing for and responding to disasters and emergencies that may occur within the hospital's geographical area, including evaluating the structural integrity of the patient care environment.",
+  "ar": "الاستعداد للكوارث: الاستعداد للكوارث والطوارئ التي قد تقع في النطاق الجغرافي للمستشفى والاستجابة لها، بما في ذلك تقييم السلامة الإنشائية لبيئة رعاية المرضى.",
+  "n": 21
+ },
+ {
+  "code": "EFS.01",
+  "type": "عنوان",
+  "page": 223,
+  "en": "Hospital facilities comply with laws, regulations, fire, and national building codes.",
+  "ar": "تلتزم مرافق المستشفى بالقوانين واللوائح وأكواد الحريق والبناء الوطنية.",
+  "n": 22
+ },
+ {
+  "code": "EFS.01",
+  "type": "الغرض",
+  "page": 223,
+  "en": "Building codes were established to provide guidance on safety measures while designing hospital settings. The hospital should comply with relevant laws, regulations, and codes, such as civil defense, fire, and building codes, to ensure the safety of patients, staff, visitors, vendors, and the environment.",
+  "ar": "وُضعت أكواد البناء لتقديم إرشادات بشأن تدابير السلامة عند تصميم بيئات المستشفيات. وينبغي أن يلتزم المستشفى بالقوانين واللوائح والأكواد ذات الصلة، مثل الدفاع المدني وأكواد الحريق والبناء، لضمان سلامة المرضى والعاملين والزوار والموردين والبيئة.",
+  "n": 23
+ },
+ {
+  "code": "EFS.01",
+  "type": "الغرض",
+  "page": 223,
+  "en": "While hospitals are meant to provide healing and comfort, they also include certain dangers. Hospitals contain hazardous chemicals, chemotherapeutic drugs, radioactive material, and infectious matter, among other threatening items. In addition, there are also dangers from fire and smoke that can be particularly perilous for vulnerable hospital patients, staff, visitors, and vendors. Safe evacuation and traffic inside the facility are directly related to the design and code compliance as regards the number of exits, width of corridors, and waiting areas; otherwise, the facility should have a safe alternative. For this reason, governmental authorities enforce laws and regulations to ensure protection against these exposures.",
+  "ar": "ورغم أن المستشفيات وُجدت للشفاء وتوفير الراحة، فإنها تنطوي أيضًا على أخطار معينة. فهي تحتوي على مواد كيميائية خطرة وأدوية للعلاج الكيميائي ومواد مشعة ومواد معدية، إلى جانب أشياء مهددة أخرى. وهناك كذلك أخطار الحريق والدخان التي قد تكون بالغة الخطورة على المرضى الضعفاء والعاملين والزوار والموردين في المستشفى. ويرتبط الإخلاء الآمن والحركة داخل المنشأة ارتباطًا مباشرًا بالتصميم والالتزام بالأكواد من حيث عدد المخارج وعرض الممرات ومناطق الانتظار؛ وإلا وجب أن يكون للمنشأة بديل آمن. ولهذا السبب تفرض الجهات الحكومية القوانين واللوائح لضمان الحماية من هذه المخاطر.",
+  "n": 24
+ },
+ {
+  "code": "EFS.01",
+  "type": "الغرض",
+  "page": 223,
+  "en": "Special situations should be considered, such as:",
+  "ar": "وينبغي مراعاة حالات خاصة، مثل:",
+  "n": 25
+ },
+ {
+  "code": "EFS.01",
+  "type": "الغرض",
+  "page": 223,
+  "en": "Non-stand-alone hospitals, which are part of another building, where the leaders should ensure availability of maintenance with related documents, utility safety and effectiveness, emergency exits availability, and alternative ways that keep the physical environment safe in coordination with external authorities.",
+  "ar": "المستشفيات غير القائمة بذاتها، وهي التي تقع ضمن مبنى آخر، وعلى قادتها ضمان توافر الصيانة مع الوثائق المتعلقة بها، وسلامة المرافق الخدمية وفعاليتها، وتوافر مخارج الطوارئ، والطرق البديلة التي تحافظ على سلامة البيئة المادية بالتنسيق مع الجهات الخارجية.",
+  "n": 26
+ },
+ {
+  "code": "EFS.01",
+  "type": "الغرض",
+  "page": 223,
+  "en": "Hospitals that were designed and built before the application of some codes or laws and regulations to re-adjust their current situation according to basic alternatives to keep safety for all.",
+  "ar": "المستشفيات التي صُمّمت وبُنيت قبل تطبيق بعض الأكواد أو القوانين واللوائح، لتعديل وضعها الحالي وفق بدائل أساسية تحفظ السلامة للجميع.",
+  "n": 27
+ },
+ {
+  "code": "EFS.01",
+  "type": "الغرض",
+  "page": 223,
+  "en": "When the organization has nonhospital entities within the patient care facilities (such as an independently owned coffee shop or gift shop), it has an obligation to ensure that these independent entities comply with the laws, regulations, and facility management and safety programs.",
+  "ar": "عندما يكون لدى المنظمة كيانات غير تابعة للمستشفى داخل مرافق رعاية المرضى (مثل مقهى أو متجر هدايا مملوك لجهة مستقلة)، يقع عليها التزام بضمان امتثال هذه الجهات المستقلة للقوانين واللوائح وبرامج إدارة المرافق والسلامة.",
+  "n": 28
+ },
+ {
+  "code": "EFS.01",
+  "type": "الغرض",
+  "page": 223,
+  "en": "If an external authority, such as civil defense and other local authorities, reports an observation during the inspection, the hospital leadership is responsible for providing a corrective action plan and following up on any non-compliance within the required timeframe.",
+  "ar": "إذا سجّلت جهة خارجية، مثل الدفاع المدني وجهات محلية أخرى، ملاحظة أثناء الفحص، فإن قيادة المستشفى مسؤولة عن تقديم خطة إجراءات تصحيحية ومتابعة أي حالة عدم امتثال خلال الإطار الزمني المطلوب.",
+  "n": 29
+ },
+ {
+  "code": "EFS.01",
+  "type": "الغرض",
+  "page": 223,
+  "en": "The hospital should have a current permit, licenses, and design drawings, as well as budget availability for upgrading and/or replacing instruments or systems to maintain environmental safety and/or expand the services provided.",
+  "ar": "وينبغي أن يكون لدى المستشفى تصريح وتراخيص ومخططات تصميم سارية، إضافة إلى ميزانية متاحة لتحديث الأجهزة أو النظم و/أو استبدالها للحفاظ على السلامة البيئية و/أو لتوسيع الخدمات المقدمة.",
+  "n": 30
+ },
+ {
+  "code": "EFS.01",
+  "type": "دليل عملية المراجعة",
+  "page": 223,
+  "en": "GAHAR surveyor may review documents demonstrating hospital drawings, budget, and external authorities reports with action plans.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على وثائق تبيّن مخططات المستشفى والميزانية وتقارير الجهات الخارجية مع خطط الإجراءات.",
+  "n": 31
+ },
+ {
+  "code": "EFS.01",
+  "type": "دليل عملية المراجعة",
+  "page": 223,
+  "en": "GAHAR surveyor may observe to ensure compliance with local laws and regulations requirements and matching allocated spaces to departmental functions.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ للتأكد من الالتزام بمتطلبات القوانين واللوائح المحلية وتطابق المساحات المخصصة مع وظائف الأقسام.",
+  "n": 32
+ },
+ {
+  "code": "EFS.01",
+  "type": "دليل عملية المراجعة",
+  "page": 223,
+  "en": "GAHAR surveyor may review all the environmental and facility safety plans to ensure they are all evaluated and updated.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على جميع خطط سلامة البيئة والمرافق للتأكد من تقييمها جميعًا وتحديثها.",
+  "n": 33
+ },
+ {
+  "code": "EFS.01",
+  "type": "دليل التطابق",
+  "page": 223,
+  "en": "The hospital maintains basic requirements for compliance with local laws, regulations, and codes with different alternatives.",
+  "ar": "يحافظ المستشفى على المتطلبات الأساسية للالتزام بالقوانين واللوائح والأكواد المحلية مع البدائل المختلفة.",
+  "n": 34
+ },
+ {
+  "code": "EFS.01",
+  "type": "دليل التطابق",
+  "page": 224,
+  "en": "The hospital's leadership ensures compliance with external inspection reports and correction of observations within the required timeframe.",
+  "ar": "تضمن قيادة المستشفى الالتزام بتقارير الفحص الخارجي وتصحيح الملاحظات خلال الإطار الزمني المطلوب.",
+  "n": 35
+ },
+ {
+  "code": "EFS.01",
+  "type": "دليل التطابق",
+  "page": 224,
+  "en": "The non-standalone hospital has evidence of maintenance of shared utilities, systems, and different alternatives according to national laws and regulations.",
+  "ar": "لدى المستشفى غير القائمة بذاتها دليل على صيانة المرافق الخدمية والنظم المشتركة والبدائل المختلفة وفق القوانين واللوائح الوطنية.",
+  "n": 36
+ },
+ {
+  "code": "EFS.01",
+  "type": "دليل التطابق",
+  "page": 224,
+  "en": "The hospital ensures that independent entities comply with all aspects of the facility management plans.",
+  "ar": "يضمن المستشفى امتثال الجهات المستقلة لجميع جوانب خطط إدارة المرافق.",
+  "n": 37
+ },
+ {
+  "code": "EFS.01",
+  "type": "دليل التطابق",
+  "page": 224,
+  "en": "The hospital budgets for maintaining and upgrading hospital environmental safety.",
+  "ar": "يخصص المستشفى ميزانية للحفاظ على السلامة البيئية للمستشفى وتحديثها.",
+  "n": 38
+ },
+ {
+  "code": "EFS.01",
+  "type": "دليل التطابق",
+  "page": 224,
+  "en": "The hospital leadership ensures that all environmental and facility safety plans are evaluated and updated annually, with improvements when necessary.",
+  "ar": "تضمن قيادة المستشفى تقييم جميع خطط سلامة البيئة والمرافق وتحديثها سنويًا، مع إجراء تحسينات عند الحاجة.",
+  "n": 39
+ },
+ {
+  "code": "EFS.01",
+  "type": "معايير مرتبطة",
+  "page": 224,
+  "en": "EFS.03 Fire and smoke safety, EFS.13 Disaster Plan, EFS.04 Fire drills, EFS.07 Safety Management Plan, DAS.01 Planning medical imaging services, DAS.10 Laboratory services planning and management, DAS.09 Radiation Safety Program, DAS.23 Laboratory Safety Program",
+  "ar": "EFS.03 السلامة من الحريق والدخان؛ EFS.13 خطة الكوارث؛ EFS.04 تمارين الحريق؛ EFS.07 خطة إدارة السلامة؛ DAS.01 تخطيط خدمات التصوير الطبي؛ DAS.10 تخطيط خدمات المختبر وإدارتها؛ DAS.09 برنامج السلامة الإشعاعية؛ DAS.23 برنامج سلامة المختبر.",
+  "n": 40
+ },
+ {
+  "code": "EFS.02",
+  "type": "عنوان",
+  "page": 224,
+  "en": "Hospital environment and facility safety are overseen and monitored by qualified staff.",
+  "ar": "تُشرف على سلامة بيئة المستشفى ومرافقها وتتابعها كوادر مؤهلة.",
+  "n": 41
+ },
+ {
+  "code": "EFS.02",
+  "type": "الغرض",
+  "page": 224,
+  "en": "Maintaining an active environment and facility safety requires special skills to measure performance, identify gaps, and take corrective action.",
+  "ar": "يتطلب الحفاظ على سلامة بيئة ومرافق فعّالة مهارات خاصة لقياس الأداء وتحديد الفجوات واتخاذ الإجراء التصحيحي.",
+  "n": 42
+ },
+ {
+  "code": "EFS.02",
+  "type": "الغرض",
+  "page": 224,
+  "en": "The hospital should ensure the availability of qualified and trained staff (at least training on safety requirements and civil defense) according to the scope of the provided services, local laws, and regulations.",
+  "ar": "وينبغي أن يضمن المستشفى توافر عاملين مؤهلين ومدرَّبين (على الأقل تدريب على متطلبات السلامة والدفاع المدني) بحسب نطاق الخدمات المقدمة والقوانين واللوائح المحلية.",
+  "n": 43
+ },
+ {
+  "code": "EFS.02",
+  "type": "الغرض",
+  "page": 224,
+  "en": "The hospital should have a committee overseeing environmental safety activities with defined terms of reference. The committee's role includes reviewing aggregated essential data, incident reports, drill reports, safety plan measures, recommended actions, and following up to ensure compliance with all safety requirements. The committee should report to the hospital’s leadership quarterly, and feedback from hospital leadership should be received.",
+  "ar": "وينبغي أن يكون لدى المستشفى لجنة تُشرف على أنشطة السلامة البيئية بمرجعية محددة. ويشمل دور اللجنة مراجعة البيانات الأساسية المجمّعة وتقارير الحوادث وتقارير التمارين وتدابير خطة السلامة والإجراءات الموصى بها، ومتابعة ذلك لضمان الالتزام بجميع متطلبات السلامة. وينبغي أن ترفع اللجنة تقريرًا إلى قيادة المستشفى كل ربع سنة، وأن تتلقى ملاحظات قيادة المستشفى.",
+  "n": 44
+ },
+ {
+  "code": "EFS.02",
+  "type": "الغرض",
+  "page": 224,
+  "en": "One or more qualified individuals is/are responsible for inspecting buildings to identify maintenance and safety issues, such as clogged drains, leaky ceilings, and faulty electrical switches. Different tools could be used, like inspection checklists that cover different components of environmental safety activities. Risk assessment is used to identify high-risk observations that require appropriate intervention.",
+  "ar": "يتولى فرد مؤهل أو أكثر مسؤولية فحص المباني لتحديد مشكلات الصيانة والسلامة، مثل البالوعات المسدودة والأسقف المتسربة والمفاتيح الكهربائية المعطلة. ويمكن استخدام أدوات مختلفة، مثل قوائم الفحص التي تغطي مكونات مختلفة من أنشطة السلامة البيئية. ويُستخدم تقييم المخاطر لتحديد الملاحظات عالية الخطورة التي تتطلب تدخلًا مناسبًا.",
+  "n": 45
+ },
+ {
+  "code": "EFS.02",
+  "type": "الغرض",
+  "page": 224,
+  "en": "The hospital should create continuous monitoring mechanisms for environmental and facility safety. An multidisciplinary environment and facility surveillance team are formed from all stakeholders, e.g. (safety officer, utility responsible person, biomedical, quality professional, infection control, and others as appropriate). The team shall perform surveillance rounds across all hospital areas and services, including independent entities, at least quarterly. Environment and facility surveillance round reports should be sent to the concerned stakeholders, environment and facility safety committee, and hospital leadership.",
+  "ar": "وينبغي أن ينشئ المستشفى آليات متابعة مستمرة لسلامة البيئة والمرافق. ويُشكَّل فريق متعدد التخصصات لمراقبة البيئة والمرافق من جميع أصحاب المصلحة، مثل (مسؤول السلامة، والمسؤول عن المرافق الخدمية، والهندسة الطبية الحيوية، وأخصائي الجودة، ومكافحة العدوى، وآخرين بحسب الحاجة). وعلى الفريق إجراء جولات مراقبة في جميع مناطق المستشفى وخدماتها، بما فيها الجهات المستقلة، مرة كل ربع سنة على الأقل. وينبغي إرسال تقارير جولات مراقبة البيئة والمرافق إلى أصحاب المصلحة المعنيين ولجنة سلامة البيئة والمرافق وقيادة المستشفى.",
+  "n": 46
+ },
+ {
+  "code": "EFS.02",
+  "type": "دليل عملية المراجعة",
+  "page": 225,
+  "en": "GAHAR surveyor may review documents demonstrating environmental and facility surveillance plans, surveillance schedules, rounds, and reports.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على وثائق تبيّن خطط مراقبة البيئة والمرافق وجداول المراقبة والجولات والتقارير.",
+  "n": 47
+ },
+ {
+  "code": "EFS.02",
+  "type": "دليل عملية المراجعة",
+  "page": 225,
+  "en": "GAHAR surveyor may review the environment and facility safety committee meeting agenda, meeting minutes, and meeting notes to ensure round report observations are considered during meetings.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على جدول أعمال اجتماعات لجنة سلامة البيئة والمرافق ومحاضرها وملاحظاتها للتأكد من أن ملاحظات تقارير الجولات تُؤخذ في الاعتبار أثناء الاجتماعات.",
+  "n": 48
+ },
+ {
+  "code": "EFS.02",
+  "type": "دليل عملية المراجعة",
+  "page": 225,
+  "en": "GAHAR surveyor may interview responsible staff members to ensure their awareness of environmental safety requirements.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل العاملين المسؤولين للتأكد من إلمامهم بمتطلبات السلامة البيئية.",
+  "n": 49
+ },
+ {
+  "code": "EFS.02",
+  "type": "دليل عملية المراجعة",
+  "page": 225,
+  "en": "GAHAR surveyor may review responsible staff members' files to check their qualifications.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على ملفات العاملين المسؤولين للتحقق من مؤهلاتهم.",
+  "n": 50
+ },
+ {
+  "code": "EFS.02",
+  "type": "دليل التطابق",
+  "page": 225,
+  "en": "The hospital ensures the availability of environmentally safe, qualified staff who match the needs of the hospital's scope of services, laws, and regulations.",
+  "ar": "يضمن المستشفى توافر عاملين مؤهلين في مجال السلامة البيئية بما يتناسب مع احتياجات نطاق خدمات المستشفى والقوانين واللوائح.",
+  "n": 51
+ },
+ {
+  "code": "EFS.02",
+  "type": "دليل التطابق",
+  "page": 225,
+  "en": "The hospital has a committee overseeing environmental safety activities with defined membership and terms of reference.",
+  "ar": "لدى المستشفى لجنة تُشرف على أنشطة السلامة البيئية بعضوية ومرجعية محددتين.",
+  "n": 52
+ },
+ {
+  "code": "EFS.02",
+  "type": "دليل التطابق",
+  "page": 225,
+  "en": "The committee meets on a regular basis, and the minutes of meetings are recorded.",
+  "ar": "تجتمع اللجنة بصورة منتظمة وتُدوَّن محاضر الاجتماعات.",
+  "n": 53
+ },
+ {
+  "code": "EFS.02",
+  "type": "دليل التطابق",
+  "page": 225,
+  "en": "The hospital ensures that multidisciplinary environmental and facility surveillance rounds are performed at least quarterly across all hospital areas and services, including independent entities.",
+  "ar": "يضمن المستشفى إجراء جولات مراقبة متعددة التخصصات للبيئة والمرافق مرة كل ربع سنة على الأقل في جميع مناطق المستشفى وخدماتها، بما فيها الجهات المستقلة.",
+  "n": 54
+ },
+ {
+  "code": "EFS.02",
+  "type": "دليل التطابق",
+  "page": 225,
+  "en": "A report is submitted quarterly to the hospital’s governing body about the significant observations during the surveillance rounds and the corrective actions taken or needed.",
+  "ar": "يُرفع تقرير كل ربع سنة إلى الهيئة الحاكمة للمستشفى عن الملاحظات المهمة أثناء جولات المراقبة والإجراءات التصحيحية المتخذة أو المطلوبة.",
+  "n": 55
+ },
+ {
+  "code": "EFS.02",
+  "type": "معايير مرتبطة",
+  "page": 225,
+  "en": "OGM.05 Committee structure, OGM.04 Hospital Director, OGM.08 Hospital leaders, OGM.09 Departmental management, OGM.03 Effective communication with the governing body",
+  "ar": "OGM.05 هيكل اللجان؛ OGM.04 مدير المستشفى؛ OGM.08 قادة المستشفى؛ OGM.09 إدارة الأقسام؛ OGM.03 التواصل الفعّال مع الهيئة الحاكمة.",
+  "n": 56
+ },
+ {
+  "code": "EFS.03",
+  "type": "عنوان",
+  "page": 225,
+  "en": "GSR.23 Fire and smoke safety plan addresses prevention, early detection, response, and safe evacuation in case of fire and/or other internal emergencies.",
+  "ar": "GSR.23 تتناول خطة السلامة من الحريق والدخان الوقاية والكشف المبكر والاستجابة والإخلاء الآمن عند الحريق و/أو الطوارئ الداخلية الأخرى.",
+  "n": 57
+ },
+ {
+  "code": "EFS.03",
+  "type": "الغرض",
+  "page": 225,
+  "en": "One critical consideration for the hospitals' safety design is the prevention of fire, particularly with respect to the combustibility of construction and furnishing materials and the spread of fire and smoke.",
+  "ar": "من الاعتبارات الحاسمة في تصميم السلامة بالمستشفيات منع الحريق، ولا سيما فيما يتعلق بقابلية مواد البناء والتأثيث للاشتعال وانتشار الحريق والدخان.",
+  "n": 58
+ },
+ {
+  "code": "EFS.03",
+  "type": "الغرض",
+  "page": 225,
+  "en": "Fire alarm systems and suppression equipment need to be readily accessible to combat accidental or malicious fires. Hospital staff must be knowledgeable about equipment usage, remain calm, and communicate effectively based on previous arrangements and training.",
+  "ar": "ويجب أن تكون نظم إنذار الحريق ومعدات الإطفاء متاحة بسهولة لمكافحة الحرائق العرضية أو المتعمدة. ويجب أن يكون العاملون في المستشفى على دراية باستخدام المعدات، وأن يحافظوا على هدوئهم، وأن يتواصلوا بفعالية بناءً على الترتيبات والتدريب السابقين.",
+  "n": 59
+ },
+ {
+  "code": "EFS.03",
+  "type": "الغرض",
+  "page": 225,
+  "en": "If all attempts to fully suppress the fire fail, the hospital evacuates. The main goal of hospital evacuation is moving all patients, visitors, and staff out of dangerous and/or damaged areas as safely as possible.",
+  "ar": "وإذا فشلت جميع محاولات إخماد الحريق بالكامل، يقوم المستشفى بالإخلاء. والهدف الرئيسي من إخلاء المستشفى هو نقل جميع المرضى والزوار والعاملين خارج المناطق الخطرة و/أو المتضررة بأكبر قدر ممكن من الأمان.",
+  "n": 60
+ },
+ {
+  "code": "EFS.03",
+  "type": "الغرض",
+  "page": 225,
+  "en": "Priorities and respect should be taken into consideration during hospital evacuation. Independent cases then dependent cases using simple and available tools like mattresses, bed sheets, trolleys, wheelchairs, or other tools.",
+  "ar": "وينبغي مراعاة الأولويات والاحترام أثناء إخلاء المستشفى: الحالات المستقلة أولًا ثم الحالات غير المستقلة، باستخدام أدوات بسيطة ومتاحة مثل المراتب وملاءات الأسرّة والعربات والكراسي المتحركة أو أدوات أخرى.",
+  "n": 61
+ },
+ {
+  "code": "EFS.03",
+  "type": "الغرض",
+  "page": 225,
+  "en": "Proactive periodical environmental safety risk assessments for hospitals should be performed, with required risk mitigation measures for different hospital areas.",
+  "ar": "وينبغي إجراء تقييمات دورية استباقية لمخاطر السلامة البيئية في المستشفيات، مع تدابير تخفيف المخاطر المطلوبة لمناطق المستشفى المختلفة.",
+  "n": 62
+ },
+ {
+  "code": "EFS.03",
+  "type": "الغرض",
+  "page": 226,
+  "en": "During an evacuation scenario, paying attention to detail and processes will not be optimal. Understanding key principles is sufficient for helping staff members make good decisions during a chaotic event.",
+  "ar": "وفي سيناريو الإخلاء، لن يكون الانتباه إلى التفاصيل والعمليات هو الأمثل. ويكفي فهم المبادئ الأساسية لمساعدة العاملين على اتخاذ قرارات جيدة أثناء حدث فوضوي.",
+  "n": 63
+ },
+ {
+  "code": "EFS.03",
+  "type": "الغرض",
+  "page": 226,
+  "en": "The hospital shall develop and implement a fire, smoke, and non-fire safety plan based on environmental safety risk assessment that addresses at least the following:",
+  "ar": "وعلى المستشفى أن يضع وينفّذ خطة للسلامة من الحريق والدخان ومن الطوارئ غير الحريقية، مبنية على تقييم مخاطر السلامة البيئية، وتتناول ما يلي على الأقل:",
+  "n": 64
+ },
+ {
+  "code": "EFS.03",
+  "type": "الغرض (بند حرفي)",
+  "page": 226,
+  "en": "Preventive measures:",
+  "ar": "التدابير الوقائية:",
+  "label": "أ",
+  "n": 65
+ },
+ {
+  "code": "EFS.03",
+  "type": "الغرض (بند حرفي)",
+  "page": 226,
+  "en": "Safe storage and handling of highly flammable materials.",
+  "ar": "التخزين الآمن للمواد شديدة الاشتعال والتعامل معها.",
+  "label": "-",
+  "n": 66
+ },
+ {
+  "code": "EFS.03",
+  "type": "الغرض (بند حرفي)",
+  "page": 226,
+  "en": "Assesses compliance with Civil Defense requirements or recommendations.",
+  "ar": "تقييم الالتزام بمتطلبات الدفاع المدني أو توصياته.",
+  "label": "-",
+  "n": 67
+ },
+ {
+  "code": "EFS.03",
+  "type": "الغرض (بند حرفي)",
+  "page": 226,
+  "en": "Fire and smoke separation, areas under construction, and other high-risk areas, such as stores, fuel tanks, kitchens including hoods, generators, laundry, oxygen supply, medical gases rooms, electrical control panels, medical records room, garbage room, etc., with risk mitigation measures.",
+  "ar": "فصل الحريق والدخان، والمناطق قيد الإنشاء، والمناطق الأخرى عالية الخطورة، مثل المخازن وخزانات الوقود والمطابخ بما فيها شفاطات الدخان والمولدات والمغسلة وإمداد الأكسجين وغرف الغازات الطبية ولوحات التحكم الكهربائية وغرفة السجلات الطبية وغرفة القمامة وغيرها، مع تدابير تخفيف المخاطر.",
+  "label": "-",
+  "n": 68
+ },
+ {
+  "code": "EFS.03",
+  "type": "الغرض (بند حرفي)",
+  "page": 226,
+  "en": "Fire alarm and smoke detection system, including the central control panel connected to all areas in hospitals according to its functionality, and ensure continuous monitoring 24/7.",
+  "ar": "نظام إنذار الحريق وكشف الدخان، بما في ذلك لوحة التحكم المركزية المتصلة بجميع مناطق المستشفى بحسب وظيفتها، وضمان المراقبة المستمرة على مدار الساعة طوال أيام الأسبوع.",
+  "label": "ب",
+  "n": 69
+ },
+ {
+  "code": "EFS.03",
+  "type": "الغرض (بند حرفي)",
+  "page": 226,
+  "en": "Fire suppression systems, such as water systems and automated or manual fire extinguishers, and their distribution in the hospital. There should be signs explaining how to activate the fire alarm and use a fire extinguisher and hose reel.",
+  "ar": "نظم إطفاء الحريق، مثل نظم المياه وطفايات الحريق الآلية أو اليدوية، وتوزيعها في المستشفى. وينبغي وجود لافتات توضح كيفية تشغيل إنذار الحريق واستخدام طفاية الحريق وخرطوم الإطفاء.",
+  "label": "ج",
+  "n": 70
+ },
+ {
+  "code": "EFS.03",
+  "type": "الغرض (بند حرفي)",
+  "page": 226,
+  "en": "Safe evacuation through a continuous and unobstructed path of travel from any occupied part of the building to a safe area outside the building (assembly areas). This path must be clearly marked with exit signs and free from obstructions.",
+  "ar": "الإخلاء الآمن عبر مسار حركة متصل وخالٍ من العوائق من أي جزء مشغول من المبنى إلى منطقة آمنة خارج المبنى (مناطق التجمع). ويجب أن يكون هذا المسار محددًا بوضوح بعلامات الخروج وخاليًا من العوائق.",
+  "label": "د",
+  "n": 71
+ },
+ {
+  "code": "EFS.03",
+  "type": "الغرض (بند حرفي)",
+  "page": 226,
+  "en": "An annual training plan for all staff, ensuring everyone can proficiently demonstrate RACE, PASS, and other activities that ensure the safety of everyone during fire and non-fire emergencies, with documentation of all results regularly according to the training plan.",
+  "ar": "خطة تدريب سنوية لجميع العاملين، تضمن قدرة كل فرد على إظهار الإتقان في RACE وPASS وغيرهما من الأنشطة التي تكفل سلامة الجميع أثناء الطوارئ الحريقية وغير الحريقية، مع توثيق جميع النتائج بانتظام وفق خطة التدريب.",
+  "label": "هـ",
+  "n": 72
+ },
+ {
+  "code": "EFS.03",
+  "type": "الغرض (بند حرفي)",
+  "page": 226,
+  "en": "The fire and smoke safety plan is updated annually based on evaluation.",
+  "ar": "تُحدَّث خطة السلامة من الحريق والدخان سنويًا بناءً على التقييم.",
+  "label": "و",
+  "n": 73
+ },
+ {
+  "code": "EFS.03",
+  "type": "دليل عملية المراجعة",
+  "page": 226,
+  "en": "GAHAR surveyor may review the fire safety plan and related documents, such as facility fire safety inspections, fire system maintenance, and staff training (all staff should be trained on fire safety).",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على خطة السلامة من الحريق والوثائق المتعلقة بها، مثل فحوص السلامة من الحريق في المنشأة وصيانة نظم الحريق وتدريب العاملين (ويجب تدريب جميع العاملين على السلامة من الحريق).",
+  "n": 74
+ },
+ {
+  "code": "EFS.03",
+  "type": "دليل عملية المراجعة",
+  "page": 226,
+  "en": "GAHAR surveyors may observe to check the availability, accessibility, and effectiveness of fire alarm, firefighting, and smoke containment systems and compliance with civil defense requirements.",
+  "ar": "يجوز لمراجعي الهيئة أن يلاحظوا للتحقق من توافر نظم إنذار الحريق ومكافحته واحتواء الدخان وإتاحتها وفعاليتها والالتزام بمتطلبات الدفاع المدني.",
+  "n": 75
+ },
+ {
+  "code": "EFS.03",
+  "type": "دليل عملية المراجعة",
+  "page": 226,
+  "en": "GAHAR surveyor may review the plan of testing (drills).",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على خطة الاختبار (التمارين).",
+  "n": 76
+ },
+ {
+  "code": "EFS.03",
+  "type": "دليل التطابق",
+  "page": 226,
+  "en": "The hospital has an approved and updated fire and smoke safety plan that includes all elements from a) through f) in the intent.",
+  "ar": "لدى المستشفى خطة معتمدة ومحدَّثة للسلامة من الحريق والدخان تشمل جميع العناصر من (أ) إلى (و) في الغرض.",
+  "n": 77
+ },
+ {
+  "code": "EFS.03",
+  "type": "دليل التطابق",
+  "page": 226,
+  "en": "The hospital provides training on fire safety and evacuation for all staff at least annually.",
+  "ar": "يوفّر المستشفى تدريبًا على السلامة من الحريق والإخلاء لجميع العاملين مرة سنويًا على الأقل.",
+  "n": 78
+ },
+ {
+  "code": "EFS.03",
+  "type": "دليل التطابق",
+  "page": 226,
+  "en": "The hospital fire alarm and smoke containment system is available, accessible and functioning.",
+  "ar": "نظام إنذار الحريق واحتواء الدخان في المستشفى متاح ويمكن الوصول إليه ويعمل.",
+  "n": 79
+ },
+ {
+  "code": "EFS.03",
+  "type": "دليل التطابق",
+  "page": 226,
+  "en": "The hospital firefighting systems are available, accessible and functioning.",
+  "ar": "نظم مكافحة الحريق في المستشفى متاحة ويمكن الوصول إليها وتعمل.",
+  "n": 80
+ },
+ {
+  "code": "EFS.03",
+  "type": "دليل التطابق",
+  "page": 226,
+  "en": "Inspection, maintenance and testing of fire alarms, firefighting, and smoke containment systems are performed and recorded.",
+  "ar": "يُجرى فحص نظم إنذار الحريق ومكافحته واحتواء الدخان وصيانتها واختبارها ويُسجَّل ذلك.",
+  "n": 81
+ },
+ {
+  "code": "EFS.03",
+  "type": "دليل التطابق",
+  "page": 226,
+  "en": "The evacuation path is clearly marked with exit signs and free from obstructions.",
+  "ar": "مسار الإخلاء محدد بوضوح بعلامات الخروج وخالٍ من العوائق.",
+  "n": 82
+ },
+ {
+  "code": "EFS.03",
+  "type": "معايير مرتبطة",
+  "page": 226,
+  "en": "EFS.01 Hospital environment and facility safety management, EFS.04 Fire drills, EFS.05 Smoking-Free Environment, EFS.07 Safety Management Plan, EFS.13 Disaster Plan, QPI.9 Risk Management Program, WFM.07 Orientation Program, WFM.08 Continuous Education Program",
+  "ar": "EFS.01 إدارة سلامة بيئة المستشفى ومرافقها؛ EFS.04 تمارين الحريق؛ EFS.05 بيئة خالية من التدخين؛ EFS.07 خطة إدارة السلامة؛ EFS.13 خطة الكوارث؛ QPI.09 برنامج إدارة المخاطر؛ WFM.07 برنامج التهيئة؛ WFM.08 برنامج التعليم المستمر.",
+  "note": "طُبع في الدليل QPI.9، والمقصود QPI.09 برنامج إدارة المخاطر، وأُبقي المعنى كما هو مطبوعًا.",
+  "note_en": "Printed in the manual as QPI.9; the intended standard is QPI.09 Risk Management Program. The meaning is kept as printed.",
+  "n": 83
+ },
+ {
+  "code": "EFS.04",
+  "type": "عنوان",
+  "page": 227,
+  "en": "GSR.24 Fire drills are performed in different clinical and non-clinical areas.",
+  "ar": "GSR.24 تُجرى تمارين الحريق في مناطق سريرية وغير سريرية مختلفة.",
+  "n": 84
+ },
+ {
+  "code": "EFS.04",
+  "type": "الغرض",
+  "page": 227,
+  "en": "A fire drill is designed to ensure staff readiness in case of fire and/or other internal emergencies. It provides staff members with the necessary knowledge and comprehension of the fire safety plan by consistently conducting training sessions and simulations to respond promptly, safely, and appropriately. Periodical drills make the staff self-confident and able to fulfill their responsibilities in the event of a fire.",
+  "ar": "يهدف تمرين الحريق إلى ضمان جاهزية العاملين عند الحريق و/أو الطوارئ الداخلية الأخرى. وهو يمنح العاملين المعرفة والفهم اللازمين لخطة السلامة من الحريق من خلال إجراء جلسات تدريب ومحاكاة بصورة متواصلة للاستجابة بسرعة وأمان وبصورة مناسبة. وتمنح التمارين الدورية العاملين الثقة بالنفس والقدرة على أداء مسؤولياتهم عند وقوع حريق.",
+  "n": 85
+ },
+ {
+  "code": "EFS.04",
+  "type": "الغرض",
+  "page": 227,
+  "en": "Fire drills in hospitals should be performed at least quarterly, including one unannounced drill annually, and the hospital should record the details of the drill, including, but not limited to, the following:",
+  "ar": "وينبغي إجراء تمارين الحريق في المستشفيات مرة كل ربع سنة على الأقل، على أن يكون منها تمرين واحد سنويًا دون إعلان مسبق، وعلى المستشفى تسجيل تفاصيل التمرين، بما في ذلك ما يلي على سبيل المثال لا الحصر:",
+  "n": 86
+ },
+ {
+  "code": "EFS.04",
+  "type": "الغرض (بند حرفي)",
+  "page": 227,
+  "en": "Dates and timings.",
+  "ar": "التواريخ والأوقات.",
+  "label": "أ",
+  "n": 87
+ },
+ {
+  "code": "EFS.04",
+  "type": "الغرض (بند حرفي)",
+  "page": 227,
+  "en": "Staff who participated in the drill.",
+  "ar": "العاملون الذين شاركوا في التمرين.",
+  "label": "ب",
+  "n": 88
+ },
+ {
+  "code": "EFS.04",
+  "type": "الغرض (بند حرفي)",
+  "page": 227,
+  "en": "Involved areas.",
+  "ar": "المناطق المعنية.",
+  "label": "ج",
+  "n": 89
+ },
+ {
+  "code": "EFS.04",
+  "type": "الغرض (بند حرفي)",
+  "page": 227,
+  "en": "Shifts.",
+  "ar": "الورديات.",
+  "label": "د",
+  "n": 90
+ },
+ {
+  "code": "EFS.04",
+  "type": "دليل عملية المراجعة",
+  "page": 227,
+  "en": "GAHAR surveyor may review fire and evacuation drill records, including dates, timings, participating staff, and the hospital's involved areas.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على سجلات تمارين الحريق والإخلاء، بما فيها التواريخ والأوقات والعاملون المشاركون ومناطق المستشفى المعنية.",
+  "n": 91
+ },
+ {
+  "code": "EFS.04",
+  "type": "دليل عملية المراجعة",
+  "page": 227,
+  "en": "GAHAR surveyor may review the hospital's corrective action plan, which is based on the drill evaluation.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على خطة الإجراءات التصحيحية للمستشفى المبنية على تقييم التمرين.",
+  "n": 92
+ },
+ {
+  "code": "EFS.04",
+  "type": "دليل عملية المراجعة",
+  "page": 227,
+  "en": "GAHAR surveyor may interview staff members to check their awareness of the fire safety plan and basic procedures in such cases as RACE and PASS (Rescue, Alarm, Confine, Extinguish/Evacuate and Pull, Aim, Squeeze, Sweep).",
+  "ar": "يجوز لمراجع الهيئة أن يقابل العاملين للتحقق من إلمامهم بخطة السلامة من الحريق والإجراءات الأساسية في مثل هذه الحالات، كـRACE وPASS (الإنقاذ، الإنذار، الحصر، الإطفاء/الإخلاء، والسحب، التصويب، الضغط، الكنس).",
+  "n": 93
+ },
+ {
+  "code": "EFS.04",
+  "type": "دليل التطابق",
+  "page": 227,
+  "en": "Fire drills are performed at least quarterly, including one unannounced drill annually.",
+  "ar": "تُجرى تمارين الحريق مرة كل ربع سنة على الأقل، ويكون منها تمرين واحد سنويًا دون إعلان مسبق.",
+  "n": 94
+ },
+ {
+  "code": "EFS.04",
+  "type": "دليل التطابق",
+  "page": 227,
+  "en": "All staff members participate in fire drills at least once annually.",
+  "ar": "يشارك جميع العاملين في تمارين الحريق مرة واحدة على الأقل سنويًا.",
+  "n": 95
+ },
+ {
+  "code": "EFS.04",
+  "type": "دليل التطابق",
+  "page": 227,
+  "en": "Fire drill results are recorded, including items from a) through d) that are mentioned in the intent.",
+  "ar": "تُسجَّل نتائج تمارين الحريق، بما فيها البنود من (أ) إلى (د) المذكورة في الغرض.",
+  "n": 96
+ },
+ {
+  "code": "EFS.04",
+  "type": "دليل التطابق",
+  "page": 227,
+  "en": "Fire drill evaluation is performed after performing each drill with a corrective action plan when indicated.",
+  "ar": "يُجرى تقييم لتمرين الحريق بعد كل تمرين، مع خطة إجراءات تصحيحية عند الاقتضاء.",
+  "n": 97
+ },
+ {
+  "code": "EFS.04",
+  "type": "دليل التطابق",
+  "page": 227,
+  "en": "The hospital staff guarantees a safe evacuation for patients, staff, and visitors.",
+  "ar": "يضمن العاملون في المستشفى إخلاءً آمنًا للمرضى والعاملين والزوار.",
+  "n": 98
+ },
+ {
+  "code": "EFS.04",
+  "type": "معايير مرتبطة",
+  "page": 227,
+  "en": "EFS.01 Hospital environment and facility safety management, EFS.03 Fire and smoke safety, EFS.13 Disaster Plan, WFM.08 Continuous Education Program",
+  "ar": "EFS.01 إدارة سلامة بيئة المستشفى ومرافقها؛ EFS.03 السلامة من الحريق والدخان؛ EFS.13 خطة الكوارث؛ WFM.08 برنامج التعليم المستمر.",
+  "n": 99
+ },
+ {
+  "code": "EFS.05",
+  "type": "عنوان",
+  "page": 227,
+  "en": "The hospital's clinical and non-clinical areas are smoking-free.",
+  "ar": "المناطق السريرية وغير السريرية في المستشفى خالية من التدخين.",
+  "n": 100
+ },
+ {
+  "code": "EFS.05",
+  "type": "الغرض",
+  "page": 227,
+  "en": "According to the Centers for Disease Control (CDC), smoking is responsible for approximately 90% of all lung cancer deaths. Cigarette smoking is responsible for approximately 80% of deaths from chronic obstructive pulmonary disease (COPD). It also increases the risk of death from all causes in both men and women.",
+  "ar": "بحسب مراكز مكافحة الأمراض (CDC)، يتسبب التدخين في نحو 90% من جميع وفيات سرطان الرئة. ويتسبب تدخين السجائر في نحو 80% من الوفيات الناجمة عن مرض الانسداد الرئوي المزمن (COPD). كما أنه يزيد خطر الوفاة لجميع الأسباب لدى الرجال والنساء على حد سواء.",
+  "n": 101
+ },
+ {
+  "code": "EFS.05",
+  "type": "الغرض",
+  "page": 228,
+  "en": "Despite restrictions on smoking inside hospitals, many individuals continue to smoke outside, leading to issues with second-hand smoke exposure, littering, fire hazards, and setting a negative example for others.",
+  "ar": "ورغم القيود على التدخين داخل المستشفيات، يواصل أفراد كثيرون التدخين في الخارج، مما يؤدي إلى مشكلات التعرض للتدخين السلبي وإلقاء المخلفات وأخطار الحريق وإعطاء مثال سلبي للآخرين.",
+  "n": 102
+ },
+ {
+  "code": "EFS.05",
+  "type": "الغرض",
+  "page": 228,
+  "en": "Enforcing smoke-free policies is an integral part of a holistic approach to decreasing tobacco use and its associated health risks. Furthermore, implementing anti-smoking regulations has been linked to improvements in employee performance, productivity, and job retention.",
+  "ar": "ويُعدّ إنفاذ سياسات منع التدخين جزءًا لا يتجزأ من نهج شامل لتقليل استخدام التبغ وما يرتبط به من مخاطر صحية. كما ارتبط تطبيق لوائح مكافحة التدخين بتحسن أداء الموظفين وإنتاجيتهم واستمرارهم في العمل.",
+  "n": 103
+ },
+ {
+  "code": "EFS.05",
+  "type": "الغرض",
+  "page": 228,
+  "en": "The hospital ensures a smoking-free environment for patients through the availability of a smoking-free environment policy and procedure and proper signage according to laws and regulations. The policy should include any exceptions, penalties, and the designated smoking area outside the building. All staff should be aware of the smoking-free environment policy.",
+  "ar": "ويضمن المستشفى بيئة خالية من التدخين للمرضى من خلال توافر سياسة وإجراء للبيئة الخالية من التدخين ولافتات مناسبة وفق القوانين واللوائح. وينبغي أن تتضمن السياسة أي استثناءات وعقوبات ومنطقة التدخين المخصصة خارج المبنى. وينبغي أن يكون جميع العاملين على دراية بسياسة البيئة الخالية من التدخين.",
+  "n": 104
+ },
+ {
+  "code": "EFS.05",
+  "type": "دليل عملية المراجعة",
+  "page": 228,
+  "en": "GAHAR surveyor may review the hospital's smoking-free policy, followed by interviewing staff members and/or patients to check their awareness of hospital policy.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على سياسة المستشفى لمنع التدخين، ثم يقابل العاملين و/أو المرضى للتحقق من إلمامهم بسياسة المستشفى.",
+  "n": 105
+ },
+ {
+  "code": "EFS.05",
+  "type": "دليل عملية المراجعة",
+  "page": 228,
+  "en": "GAHAR surveyor may observe the locations of the designated smoking areas.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ مواقع مناطق التدخين المخصصة.",
+  "n": 106
+ },
+ {
+  "code": "EFS.05",
+  "type": "دليل عملية المراجعة",
+  "page": 228,
+  "en": "GAHAR surveyor may observe to check the presence of cigarette remnants, cigarette packs, and any other evidence of non-compliance with the hospital's policy, especially in remote areas.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ للتحقق من وجود أعقاب السجائر وعلب السجائر وأي دليل آخر على عدم الالتزام بسياسة المستشفى، ولا سيما في المناطق النائية.",
+  "n": 107
+ },
+ {
+  "code": "EFS.05",
+  "type": "دليل عملية المراجعة",
+  "page": 228,
+  "en": "GAHAR surveyor may observe and review to ensure appropriate consequences and action taken in case of non-compliance with the hospital's policy.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ ويطّلع للتأكد من اتخاذ العواقب والإجراءات المناسبة عند عدم الالتزام بسياسة المستشفى.",
+  "n": 108
+ },
+ {
+  "code": "EFS.05",
+  "type": "دليل التطابق",
+  "page": 228,
+  "en": "The hospital has an approved smoking-free policy.",
+  "ar": "لدى المستشفى سياسة معتمدة لمنع التدخين.",
+  "n": 109
+ },
+ {
+  "code": "EFS.05",
+  "type": "دليل التطابق",
+  "page": 228,
+  "en": "The hospital's staff members, patients, and visitors are aware of the hospital policy.",
+  "ar": "العاملون في المستشفى والمرضى والزوار على دراية بسياسة المستشفى.",
+  "n": 110
+ },
+ {
+  "code": "EFS.05",
+  "type": "دليل التطابق",
+  "page": 228,
+  "en": "Occupants, according to laws and regulations, do not smoke in all areas except designated areas.",
+  "ar": "لا يدخّن شاغلو المبنى، وفق القوانين واللوائح، في جميع المناطق باستثناء المناطق المخصصة.",
+  "n": 111
+ },
+ {
+  "code": "EFS.05",
+  "type": "دليل التطابق",
+  "page": 228,
+  "en": "The hospital monitors compliance with the smoking-free policy.",
+  "ar": "يتابع المستشفى الالتزام بسياسة منع التدخين.",
+  "n": 112
+ },
+ {
+  "code": "EFS.05",
+  "type": "دليل التطابق",
+  "page": 228,
+  "en": "The hospital documents penalties and corrective actions for policy violations.",
+  "ar": "يوثّق المستشفى العقوبات والإجراءات التصحيحية لمخالفات السياسة.",
+  "n": 113
+ },
+ {
+  "code": "EFS.05",
+  "type": "معايير مرتبطة",
+  "page": 228,
+  "en": "EFS.03 Fire and smoke safety, EFS.07 Safety Management Plan, EFS.01 Hospital environment and facility safety management, QPI.9 Risk Management Program",
+  "ar": "EFS.03 السلامة من الحريق والدخان؛ EFS.07 خطة إدارة السلامة؛ EFS.01 إدارة سلامة بيئة المستشفى ومرافقها؛ QPI.09 برنامج إدارة المخاطر.",
+  "note": "طُبع في الدليل QPI.9، والمقصود QPI.09 برنامج إدارة المخاطر، وأُبقي المعنى كما هو مطبوعًا.",
+  "note_en": "Printed in the manual as QPI.9; the intended standard is QPI.09 Risk Management Program. The meaning is kept as printed.",
+  "n": 114
+ },
+ {
+  "code": "EFS.06",
+  "type": "عنوان",
+  "page": 228,
+  "en": "GSR.25 The hospital plans safe handling, storage, usage, and transportation of hazardous materials and waste management.",
+  "ar": "GSR.25 يخطط المستشفى للتعامل الآمن مع المواد الخطرة وتخزينها واستخدامها ونقلها ولإدارة النفايات.",
+  "n": 115
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض",
+  "page": 228,
+  "en": "Hazardous materials are substances that, if released or misused, can threaten the environment, life, or health. These chemicals are used in industry, agriculture, medicine, research, and consumer goods. Hazardous materials come in the form of explosives, flammable and combustible substances, poisons, and radioactive materials. These substances are most often released because of transportation accidents or chemical accidents in hospitals. As the effects of hazardous materials can be extensive and catastrophic, it is crucial for hospitals to carefully plan and create a safe working environment for the use of such materials.",
+  "ar": "المواد الخطرة مواد قد تهدد البيئة أو الحياة أو الصحة إذا تسربت أو أُسيء استخدامها. وتُستخدم هذه المواد الكيميائية في الصناعة والزراعة والطب والبحث والسلع الاستهلاكية. وتأتي المواد الخطرة في صورة متفجرات ومواد قابلة للاشتعال وللاحتراق وسموم ومواد مشعة. وفي الغالب تتسرب هذه المواد بسبب حوادث النقل أو الحوادث الكيميائية في المستشفيات. ولأن آثار المواد الخطرة قد تكون واسعة النطاق وكارثية، فمن الضروري أن تخطط المستشفيات بعناية وتوفر بيئة عمل آمنة لاستخدام هذه المواد.",
+  "n": 116
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض",
+  "page": 229,
+  "en": "Hospital waste refers to any waste produced during the diagnosis, treatment, or immunization of humans or in research within a hospital facility.",
+  "ar": "يُقصد بنفايات المستشفى أي نفايات تنتج أثناء تشخيص الإنسان أو علاجه أو تحصينه أو في الأبحاث داخل منشأة المستشفى.",
+  "n": 117
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض",
+  "page": 229,
+  "en": "According to the World Health Organization (WHO) classification, hospital waste is categorized into the following categories:",
+  "ar": "وبحسب تصنيف منظمة الصحة العالمية (WHO)، تُصنَّف نفايات المستشفى في الفئات التالية:",
+  "n": 118
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض",
+  "page": 229,
+  "en": "Infectious",
+  "ar": "معدية",
+  "n": 119
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض",
+  "page": 229,
+  "en": "Pathological and anatomical",
+  "ar": "مرضية وتشريحية",
+  "n": 120
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض",
+  "page": 229,
+  "en": "Pharmaceutical",
+  "ar": "دوائية",
+  "n": 121
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض",
+  "page": 229,
+  "en": "Chemical",
+  "ar": "كيميائية",
+  "n": 122
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض",
+  "page": 229,
+  "en": "Heavy metals",
+  "ar": "معادن ثقيلة",
+  "n": 123
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض",
+  "page": 229,
+  "en": "Pressurized containers",
+  "ar": "حاويات مضغوطة",
+  "n": 124
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض",
+  "page": 229,
+  "en": "Sharps",
+  "ar": "أدوات حادة",
+  "n": 125
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض",
+  "page": 229,
+  "en": "Genotoxic/cytotoxic",
+  "ar": "سامة للجينات/سامة للخلايا",
+  "n": 126
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض",
+  "page": 229,
+  "en": "Radioactive",
+  "ar": "مشعة",
+  "n": 127
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض",
+  "page": 229,
+  "en": "These items/ categories can be pathogenic and adversely affect the hospital environment.",
+  "ar": "وقد تكون هذه البنود/الفئات مسببة للأمراض وتؤثر سلبًا في بيئة المستشفى.",
+  "n": 128
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض",
+  "page": 229,
+  "en": "Other non-hazardous waste items generated in hospitals as a result of healthcare service provision include medication boxes, packaging for medical items and food, leftover food, and office waste.",
+  "ar": "ومن بنود النفايات الأخرى غير الخطرة الناتجة في المستشفيات عن تقديم الخدمات الصحية علب الأدوية وعبوات المستلزمات الطبية والأغذية وبقايا الطعام ونفايات المكاتب.",
+  "n": 129
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض",
+  "page": 229,
+  "en": "To ensure the safety of staff, patients, relatives, vendors, and the environment, it is crucial for the hospital to identify and manage hazardous materials and waste present throughout its premises. This involves using techniques to properly handle and dispose of waste produced by hospitals in order to prevent the spread of diseases.",
+  "ar": "ولضمان سلامة العاملين والمرضى والأقارب والموردين والبيئة، من الضروري أن يحدد المستشفى المواد والنفايات الخطرة الموجودة في جميع مرافقه ويديرها. ويتضمن ذلك استخدام تقنيات للتعامل السليم مع النفايات الناتجة عن المستشفيات والتخلص منها لمنع انتشار الأمراض.",
+  "n": 130
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض",
+  "page": 229,
+  "en": "The hospital shall develop and implement a hazardous material and waste management plan that includes, but is not limited to, the following:",
+  "ar": "وعلى المستشفى أن يضع وينفّذ خطة لإدارة المواد والنفايات الخطرة تشمل ما يلي، على سبيل المثال لا الحصر:",
+  "n": 131
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض (بند حرفي)",
+  "page": 229,
+  "en": "A current and updated inventory of hazardous materials used in the hospital; the inventory should include the material name, hazard type, location, usage, consumption rate, and responsibility.",
+  "ar": "جرد حالي ومحدَّث للمواد الخطرة المستخدمة في المستشفى؛ وينبغي أن يتضمن الجرد اسم المادة ونوع الخطر والموقع والاستخدام ومعدل الاستهلاك والمسؤولية.",
+  "label": "أ",
+  "n": 132
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض (بند حرفي)",
+  "page": 229,
+  "en": "A safety data sheet (SDS) should be available and include information such as physical data, hazardous material type (flammable, cytotoxic, corrosive, carcinogenic, etc.), safe storage, handling, spill management and exposures, first aid, and disposal.",
+  "ar": "توافر صحيفة بيانات السلامة (SDS) وتضمّنها معلومات مثل البيانات الفيزيائية ونوع المادة الخطرة (قابلة للاشتعال، سامة للخلايا، أكّالة، مسرطنة، وغيرها) والتخزين الآمن والتعامل ومعالجة الانسكابات والتعرضات والإسعافات الأولية والتخلص.",
+  "label": "ب",
+  "n": 133
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض (بند حرفي)",
+  "page": 229,
+  "en": "Appropriate labeling of hazardous materials.",
+  "ar": "الوسم المناسب للمواد الخطرة.",
+  "label": "ج",
+  "n": 134
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض (بند حرفي)",
+  "page": 229,
+  "en": "Procedure for safe usage, handling, and storage of hazardous materials.",
+  "ar": "إجراء للاستخدام الآمن للمواد الخطرة والتعامل معها وتخزينها.",
+  "label": "د",
+  "n": 135
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض (بند حرفي)",
+  "page": 229,
+  "en": "Appropriate segregation, labeling, handling, storage, transportation, and disposal of all categories of hazardous waste.",
+  "ar": "الفصل والوسم والتعامل والتخزين والنقل والتخلص المناسب لجميع فئات النفايات الخطرة.",
+  "label": "هـ",
+  "n": 136
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض (بند حرفي)",
+  "page": 229,
+  "en": "Availability of required protective equipment and spill kits.",
+  "ar": "توافر معدات الوقاية المطلوبة وحقائب معالجة الانسكاب.",
+  "label": "و",
+  "n": 137
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض (بند حرفي)",
+  "page": 229,
+  "en": "Investigation and documentation of different incidents, such as spills and exposure.",
+  "ar": "التحقيق في الحوادث المختلفة، مثل الانسكابات والتعرض، وتوثيقها.",
+  "label": "ز",
+  "n": 138
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض (بند حرفي)",
+  "page": 229,
+  "en": "Compliance with local laws and regulations.",
+  "ar": "الالتزام بالقوانين واللوائح المحلية.",
+  "label": "ح",
+  "n": 139
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض (بند حرفي)",
+  "page": 229,
+  "en": "Availability of required licenses and/or permits.",
+  "ar": "توافر التراخيص و/أو التصاريح المطلوبة.",
+  "label": "ط",
+  "n": 140
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض (بند حرفي)",
+  "page": 229,
+  "en": "Staff training and orientation.",
+  "ar": "تدريب العاملين وتهيئتهم.",
+  "label": "ي",
+  "n": 141
+ },
+ {
+  "code": "EFS.06",
+  "type": "الغرض (بند حرفي)",
+  "page": 229,
+  "en": "The plan is updated annually based on evaluation.",
+  "ar": "تُحدَّث الخطة سنويًا بناءً على التقييم.",
+  "label": "ك",
+  "n": 142
+ },
+ {
+  "code": "EFS.06",
+  "type": "دليل عملية المراجعة",
+  "page": 229,
+  "en": "GAHAR surveyor may review the hospital's hazardous materials and waste management plan to ensure that it covers all safety requirements for hazardous materials, safe storage, handling, spills, required protective equipment, and waste disposal according to local laws and regulations.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على خطة المستشفى لإدارة المواد والنفايات الخطرة للتأكد من أنها تغطي جميع متطلبات السلامة للمواد الخطرة والتخزين الآمن والتعامل والانسكابات ومعدات الوقاية المطلوبة والتخلص من النفايات وفق القوانين واللوائح المحلية.",
+  "n": 143
+ },
+ {
+  "code": "EFS.06",
+  "type": "دليل عملية المراجعة",
+  "page": 229,
+  "en": "GAHAR surveyor may review hazardous material, waste inventories, and Safety Data Sheets (SDS).",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على جرد المواد الخطرة والنفايات وصحائف بيانات السلامة (SDS).",
+  "n": 144
+ },
+ {
+  "code": "EFS.06",
+  "type": "دليل عملية المراجعة",
+  "page": 230,
+  "en": "GAHAR surveyor may observe to check hazardous material labeling and storage in addition to waste collection segregation storage and final disposal.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ للتحقق من وسم المواد الخطرة وتخزينها، إضافة إلى جمع النفايات وفصلها وتخزينها والتخلص النهائي منها.",
+  "n": 145
+ },
+ {
+  "code": "EFS.06",
+  "type": "دليل التطابق",
+  "page": 230,
+  "en": "The hospital has an approved and updated hazardous material and waste management plan that addresses all elements from a) through k) in the intent.",
+  "ar": "لدى المستشفى خطة معتمدة ومحدَّثة لإدارة المواد والنفايات الخطرة تتناول جميع العناصر من (أ) إلى (ك) في الغرض.",
+  "n": 146
+ },
+ {
+  "code": "EFS.06",
+  "type": "دليل التطابق",
+  "page": 230,
+  "en": "The hospital ensures the availability of the hospital SDS.",
+  "ar": "يضمن المستشفى توافر صحائف بيانات السلامة (SDS) الخاصة بالمستشفى.",
+  "n": 147
+ },
+ {
+  "code": "EFS.06",
+  "type": "دليل التطابق",
+  "page": 230,
+  "en": "Staff is trained on hazardous material and waste management plans.",
+  "ar": "العاملون مدرَّبون على خطط إدارة المواد والنفايات الخطرة.",
+  "n": 148
+ },
+ {
+  "code": "EFS.06",
+  "type": "دليل التطابق",
+  "page": 230,
+  "en": "The hospital ensures the safe use, handling, storage, and labeling of hazardous materials.",
+  "ar": "يضمن المستشفى الاستخدام الآمن للمواد الخطرة والتعامل معها وتخزينها ووسمها.",
+  "n": 149
+ },
+ {
+  "code": "EFS.06",
+  "type": "دليل التطابق",
+  "page": 230,
+  "en": "The hospital ensures that waste handling, storage, and labeling are according to laws and regulations.",
+  "ar": "يضمن المستشفى أن التعامل مع النفايات وتخزينها ووسمها يتم وفق القوانين واللوائح.",
+  "n": 150
+ },
+ {
+  "code": "EFS.06",
+  "type": "دليل التطابق",
+  "page": 230,
+  "en": "The hospital has an approved document for spill management, Investigation, and recording of different incidents related to hazardous materials.",
+  "ar": "لدى المستشفى وثيقة معتمدة لمعالجة الانسكابات والتحقيق في الحوادث المختلفة المتعلقة بالمواد الخطرة وتسجيلها.",
+  "n": 151
+ },
+ {
+  "code": "EFS.06",
+  "type": "معايير مرتبطة",
+  "page": 230,
+  "en": "EFS.01 Hospital environment and facility safety management, EFS.07 Safety Management Plan, DAS.09 Radiation Safety Program, DAS.23 Laboratory Safety Program, WFM.07 Orientation Program, WFM.08 Continuous Education Program, IPC.05 PPE guidelines, Physical Barriers",
+  "ar": "EFS.01 إدارة سلامة بيئة المستشفى ومرافقها؛ EFS.07 خطة إدارة السلامة؛ DAS.09 برنامج السلامة الإشعاعية؛ DAS.23 برنامج سلامة المختبر؛ WFM.07 برنامج التهيئة؛ WFM.08 برنامج التعليم المستمر؛ IPC.05 إرشادات معدات الوقاية الشخصية والحواجز المادية.",
+  "n": 152
+ },
+ {
+  "code": "EFS.07",
+  "type": "عنوان",
+  "page": 230,
+  "en": "GSR.26 A safe work environment plan addresses high-risk areas, procedures, risk mitigation requirements, tools, and responsibilities.",
+  "ar": "GSR.26 تتناول خطة بيئة العمل الآمنة المناطق عالية الخطورة والإجراءات ومتطلبات تخفيف المخاطر والأدوات والمسؤوليات.",
+  "n": 153
+ },
+ {
+  "code": "EFS.07",
+  "type": "الغرض",
+  "page": 230,
+  "en": "Health services are committed to providing a safe environment for patients, staff, and visitors. Hospital safety arrangements keep patients, staff, and visitors safe from inappropriate risks such as electricity and inappropriate behavior such as violence and aggression.",
+  "ar": "تلتزم الخدمات الصحية بتوفير بيئة آمنة للمرضى والعاملين والزوار. وترتيبات السلامة في المستشفى تحفظ المرضى والعاملين والزوار من المخاطر غير المقبولة مثل الكهرباء ومن السلوك غير المقبول مثل العنف والعدوان.",
+  "n": 154
+ },
+ {
+  "code": "EFS.07",
+  "type": "الغرض",
+  "page": 230,
+  "en": "The hospital shall develop and implement a safety plan to cover the building, property, medical equipment, and systems to ensure a safe physical environment for patients, families, staff, visitors, and vendors. The safety plan shall include at least the following:",
+  "ar": "وعلى المستشفى أن يضع وينفّذ خطة للسلامة تغطي المبنى والممتلكات والمعدات الطبية والنظم لضمان بيئة مادية آمنة للمرضى والأسر والعاملين والزوار والموردين. وتشمل خطة السلامة ما يلي على الأقل:",
+  "n": 155
+ },
+ {
+  "code": "EFS.07",
+  "type": "الغرض (بند حرفي)",
+  "page": 230,
+  "en": "Proactive risk assessment.",
+  "ar": "تقييم استباقي للمخاطر.",
+  "label": "أ",
+  "n": 156
+ },
+ {
+  "code": "EFS.07",
+  "type": "الغرض (بند حرفي)",
+  "page": 230,
+  "en": "Safety measures are based on risk assessment, such as exposure to infectious agents, electric and radioactive hazards, vibration, and noise.",
+  "ar": "تدابير السلامة مبنية على تقييم المخاطر، مثل التعرض للعوامل المعدية والأخطار الكهربائية والإشعاعية والاهتزاز والضوضاء.",
+  "label": "ب",
+  "n": 157
+ },
+ {
+  "code": "EFS.07",
+  "type": "الغرض (بند حرفي)",
+  "page": 230,
+  "en": "Identify potential risks because of system failure and/or staff behavior (for example, wet floor; water leakage from the ceiling beside electrical compartments; improper handling of sharps; non-compliance to personal protective equipment in case of working at heights, cutting, and welding, dealing with high voltage; and unsafe storage).",
+  "ar": "تحديد المخاطر المحتملة بسبب أعطال النظم و/أو سلوك العاملين (مثل الأرضية المبللة، وتسرب المياه من السقف بجوار الحجرات الكهربائية، والتعامل الخاطئ مع الأدوات الحادة، وعدم الالتزام بمعدات الوقاية الشخصية عند العمل على ارتفاعات والقطع واللحام والتعامل مع الجهد العالي، والتخزين غير الآمن).",
+  "label": "ج",
+  "n": 158
+ },
+ {
+  "code": "EFS.07",
+  "type": "الغرض (بند حرفي)",
+  "page": 230,
+  "en": "Processes for pest and rodent control.",
+  "ar": "عمليات مكافحة الآفات والقوارض.",
+  "label": "د",
+  "n": 159
+ },
+ {
+  "code": "EFS.07",
+  "type": "الغرض (بند حرفي)",
+  "page": 230,
+  "en": "Regular inspection with documentation of results, performing corrective actions, and appropriate follow-up.",
+  "ar": "فحص منتظم مع توثيق النتائج وتنفيذ الإجراءات التصحيحية والمتابعة المناسبة.",
+  "label": "هـ",
+  "n": 160
+ },
+ {
+  "code": "EFS.07",
+  "type": "الغرض (بند حرفي)",
+  "page": 230,
+  "en": "Responsibilities according to laws and regulations.",
+  "ar": "المسؤوليات وفق القوانين واللوائح.",
+  "label": "و",
+  "n": 161
+ },
+ {
+  "code": "EFS.07",
+  "type": "الغرض (بند حرفي)",
+  "page": 230,
+  "en": "Safety training depending on job hazard analysis.",
+  "ar": "تدريب على السلامة بحسب تحليل مخاطر الوظيفة.",
+  "label": "ز",
+  "n": 162
+ },
+ {
+  "code": "EFS.07",
+  "type": "الغرض (بند حرفي)",
+  "page": 230,
+  "en": "The plan is updated annually based on evaluation.",
+  "ar": "تُحدَّث الخطة سنويًا بناءً على التقييم.",
+  "label": "ح",
+  "n": 163
+ },
+ {
+  "code": "EFS.07",
+  "type": "دليل عملية المراجعة",
+  "page": 231,
+  "en": "GAHAR surveyor may review the hospital safety plan to ensure that suitable risk assessment is included.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على خطة السلامة في المستشفى للتأكد من تضمنها تقييمًا مناسبًا للمخاطر.",
+  "n": 164
+ },
+ {
+  "code": "EFS.07",
+  "type": "دليل عملية المراجعة",
+  "page": 231,
+  "en": "GAHAR surveyor may review surveillance rounds plan, checklist, different observations, and proper corrective actions when applicable.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على خطة جولات المراقبة وقائمة الفحص والملاحظات المختلفة والإجراءات التصحيحية المناسبة عند الاقتضاء.",
+  "n": 165
+ },
+ {
+  "code": "EFS.07",
+  "type": "دليل عملية المراجعة",
+  "page": 231,
+  "en": "GAHAR surveyor may observe the safety measures implementation in all areas and safety instructions posters in all high-risk areas.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ تنفيذ تدابير السلامة في جميع المناطق وملصقات تعليمات السلامة في جميع المناطق عالية الخطورة.",
+  "n": 166
+ },
+ {
+  "code": "EFS.07",
+  "type": "دليل عملية المراجعة",
+  "page": 231,
+  "en": "GAHAR surveyor may observe to check availability and ensure staff compliance with suitable personal protective equipment (PPE) in different areas like workshops and waste collection areas.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ للتحقق من توافر معدات الوقاية الشخصية المناسبة (PPE) والتأكد من التزام العاملين بها في مناطق مختلفة مثل الورش ومناطق جمع النفايات.",
+  "n": 167
+ },
+ {
+  "code": "EFS.07",
+  "type": "دليل التطابق",
+  "page": 231,
+  "en": "The hospital has an approved and updated plan to ensure a safe work environment, including all elements from a) through h) in the intent.",
+  "ar": "لدى المستشفى خطة معتمدة ومحدَّثة لضمان بيئة عمل آمنة، تشمل جميع العناصر من (أ) إلى (ح) في الغرض.",
+  "n": 168
+ },
+ {
+  "code": "EFS.07",
+  "type": "دليل التطابق",
+  "page": 231,
+  "en": "Safety instructions are posted in all high-risk areas.",
+  "ar": "تعليمات السلامة معلَّقة في جميع المناطق عالية الخطورة.",
+  "n": 169
+ },
+ {
+  "code": "EFS.07",
+  "type": "دليل التطابق",
+  "page": 231,
+  "en": "Staff are aware of safety measures based on their job hazards.",
+  "ar": "العاملون على دراية بتدابير السلامة بحسب مخاطر وظائفهم.",
+  "n": 170
+ },
+ {
+  "code": "EFS.07",
+  "type": "دليل التطابق",
+  "page": 231,
+  "en": "PPEs are available and used whenever indicated.",
+  "ar": "معدات الوقاية الشخصية متاحة وتُستخدم كلما لزم.",
+  "n": 171
+ },
+ {
+  "code": "EFS.07",
+  "type": "دليل التطابق",
+  "page": 231,
+  "en": "Safety measures are implemented in all areas.",
+  "ar": "تدابير السلامة منفَّذة في جميع المناطق.",
+  "n": 172
+ },
+ {
+  "code": "EFS.07",
+  "type": "معايير مرتبطة",
+  "page": 231,
+  "en": "EFS.01 Hospital environment and facility safety management, DAS.09 Radiation Safety Program, DAS.23 Laboratory Safety Program, EFS.03 Fire and smoke safety, EFS.06 Hazardous materials safety and waste management, QPI.9 Risk Management Program, WFM.07 Orientation Program, WFM.08 Continuous Education Program, IPC.05 PPE guidelines, Physical Barriers, EFS.08 Pre-Construction risk assessment",
+  "ar": "EFS.01 إدارة سلامة بيئة المستشفى ومرافقها؛ DAS.09 برنامج السلامة الإشعاعية؛ DAS.23 برنامج سلامة المختبر؛ EFS.03 السلامة من الحريق والدخان؛ EFS.06 سلامة المواد الخطرة وإدارة النفايات؛ QPI.09 برنامج إدارة المخاطر؛ WFM.07 برنامج التهيئة؛ WFM.08 برنامج التعليم المستمر؛ IPC.05 إرشادات معدات الوقاية الشخصية والحواجز المادية؛ EFS.08 تقييم المخاطر قبل الإنشاء.",
+  "note": "طُبع في الدليل QPI.9، والمقصود QPI.09 برنامج إدارة المخاطر، وأُبقي المعنى كما هو مطبوعًا.",
+  "note_en": "Printed in the manual as QPI.9; the intended standard is QPI.09 Risk Management Program. The meaning is kept as printed.",
+  "n": 173
+ },
+ {
+  "code": "EFS.08",
+  "type": "عنوان",
+  "page": 231,
+  "en": "The hospital performs a pre-construction risk assessment when planning for construction or renovation.",
+  "ar": "يجري المستشفى تقييمًا للمخاطر قبل الإنشاء عند التخطيط لأعمال إنشاء أو تجديد.",
+  "n": 174
+ },
+ {
+  "code": "EFS.08",
+  "type": "الغرض",
+  "page": 231,
+  "en": "The new construction or renovation of a hospital has detrimental effects on all occupants, including changes in air quality due to dust or odors, increased noise and vibration, and potential hazards from debris.",
+  "ar": "للإنشاء الجديد أو التجديد في المستشفى آثار ضارة على جميع الشاغلين، تشمل تغيّر جودة الهواء بسبب الغبار أو الروائح، وزيادة الضوضاء والاهتزاز، والأخطار المحتملة من الأنقاض.",
+  "n": 175
+ },
+ {
+  "code": "EFS.08",
+  "type": "الغرض",
+  "page": 231,
+  "en": "Upon new construction or renovation in the hospital, a pre-construction risk assessment (PCRA) should be performed and evaluated to develop a plan that will minimize associated risks. Involvement of all departments affected by construction or renovation, including project management, infection control, safety, security, housekeeping, information technology, engineering, clinical departments, and external constructors, should be ensured.",
+  "ar": "وعند الإنشاء الجديد أو التجديد في المستشفى، ينبغي إجراء تقييم للمخاطر قبل الإنشاء (PCRA) وتقييمه لوضع خطة تقلل المخاطر المرتبطة. وينبغي ضمان مشاركة جميع الأقسام المتأثرة بالإنشاء أو التجديد، بما فيها إدارة المشروع ومكافحة العدوى والسلامة والأمن والخدمات المنزلية وتقنية المعلومات والهندسة والأقسام السريرية والمقاولين الخارجيين.",
+  "n": 176
+ },
+ {
+  "code": "EFS.08",
+  "type": "الغرض",
+  "page": 231,
+  "en": "The pre-construction risk assessment includes, but is not limited to, the following:",
+  "ar": "ويشمل تقييم المخاطر قبل الإنشاء ما يلي، على سبيل المثال لا الحصر:",
+  "n": 177
+ },
+ {
+  "code": "EFS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 231,
+  "en": "Noise level",
+  "ar": "مستوى الضوضاء",
+  "label": "i",
+  "n": 178
+ },
+ {
+  "code": "EFS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 231,
+  "en": "Vibration",
+  "ar": "الاهتزاز",
+  "label": "ii",
+  "n": 179
+ },
+ {
+  "code": "EFS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 231,
+  "en": "Infection control risk assessment (ICRA)",
+  "ar": "تقييم مخاطر مكافحة العدوى (ICRA)",
+  "label": "iii",
+  "n": 180
+ },
+ {
+  "code": "EFS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 231,
+  "en": "Air quality",
+  "ar": "جودة الهواء",
+  "label": "iv",
+  "n": 181
+ },
+ {
+  "code": "EFS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 231,
+  "en": "Fire risk",
+  "ar": "خطر الحريق",
+  "label": "v",
+  "n": 182
+ },
+ {
+  "code": "EFS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 232,
+  "en": "Hazardous materials",
+  "ar": "المواد الخطرة",
+  "label": "vi",
+  "n": 183
+ },
+ {
+  "code": "EFS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 232,
+  "en": "Waste and wreckage",
+  "ar": "النفايات والحطام",
+  "label": "vii",
+  "n": 184
+ },
+ {
+  "code": "EFS.08",
+  "type": "الغرض (بند حرفي)",
+  "page": 232,
+  "en": "Any other hazards related to construction and renovation.",
+  "ar": "أي أخطار أخرى متعلقة بالإنشاء والتجديد.",
+  "label": "viii",
+  "n": 185
+ },
+ {
+  "code": "EFS.08",
+  "type": "الغرض",
+  "page": 232,
+  "en": "The hospital shall ensure monitoring and documentation of all activities, and all risks related to construction and renovation.",
+  "ar": "وعلى المستشفى ضمان متابعة جميع الأنشطة وجميع المخاطر المتعلقة بالإنشاء والتجديد وتوثيقها.",
+  "n": 186
+ },
+ {
+  "code": "EFS.08",
+  "type": "دليل عملية المراجعة",
+  "page": 232,
+  "en": "GAHAR surveyor may review the hospital pre-construction risk assessment documents.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على وثائق تقييم المخاطر قبل الإنشاء في المستشفى.",
+  "n": 187
+ },
+ {
+  "code": "EFS.08",
+  "type": "دليل عملية المراجعة",
+  "page": 232,
+  "en": "GAHAR surveyor may observe the implemented risk assessment recommendations.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ توصيات تقييم المخاطر المنفَّذة.",
+  "n": 188
+ },
+ {
+  "code": "EFS.08",
+  "type": "دليل عملية المراجعة",
+  "page": 232,
+  "en": "GAHAR surveyor may interview staff, patients, or contractors in the construction area to check their awareness of required precautions.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل العاملين أو المرضى أو المقاولين في منطقة الإنشاء للتحقق من إلمامهم بالاحتياطات المطلوبة.",
+  "n": 189
+ },
+ {
+  "code": "EFS.08",
+  "type": "دليل التطابق",
+  "page": 232,
+  "en": "The hospital performs a pre-construction risk assessment before any construction or renovation.",
+  "ar": "يجري المستشفى تقييمًا للمخاطر قبل الإنشاء قبل أي أعمال إنشاء أو تجديد.",
+  "n": 190
+ },
+ {
+  "code": "EFS.08",
+  "type": "دليل التطابق",
+  "page": 232,
+  "en": "All affected departments are involved in the risk assessment.",
+  "ar": "تشارك جميع الأقسام المتأثرة في تقييم المخاطر.",
+  "n": 191
+ },
+ {
+  "code": "EFS.08",
+  "type": "دليل التطابق",
+  "page": 232,
+  "en": "The hospital performs preventive and corrective actions whenever risks are identified.",
+  "ar": "يتخذ المستشفى إجراءات وقائية وتصحيحية كلما حُدِّدت مخاطر.",
+  "n": 192
+ },
+ {
+  "code": "EFS.08",
+  "type": "دليل التطابق",
+  "page": 232,
+  "en": "There is a mechanism, such as work permission, to empower risk assessment and recommendations.",
+  "ar": "توجد آلية، مثل تصريح العمل، لتفعيل تقييم المخاطر والتوصيات.",
+  "n": 193
+ },
+ {
+  "code": "EFS.08",
+  "type": "دليل التطابق",
+  "page": 232,
+  "en": "If a contractor is used, contractors' compliance is monitored and evaluated by the hospital.",
+  "ar": "إذا استُخدم مقاول، يتابع المستشفى التزام المقاولين ويقيّمه.",
+  "n": 194
+ },
+ {
+  "code": "EFS.08",
+  "type": "معايير مرتبطة",
+  "page": 232,
+  "en": "EFS.03 Fire and smoke safety, EFS.06 Hazardous materials safety and waste management, EFS.07 Safety Management Plan, QPI.9 Risk Management Program, IPC.02 IPC program, risk assessment, guidelines",
+  "ar": "EFS.03 السلامة من الحريق والدخان؛ EFS.06 سلامة المواد الخطرة وإدارة النفايات؛ EFS.07 خطة إدارة السلامة؛ QPI.09 برنامج إدارة المخاطر؛ IPC.02 برنامج مكافحة العدوى وتقييم المخاطر والإرشادات.",
+  "note": "طُبع في الدليل QPI.9، والمقصود QPI.09 برنامج إدارة المخاطر، وأُبقي المعنى كما هو مطبوعًا.",
+  "note_en": "Printed in the manual as QPI.9; the intended standard is QPI.09 Risk Management Program. The meaning is kept as printed.",
+  "n": 195
+ },
+ {
+  "code": "EFS.09",
+  "type": "عنوان",
+  "page": 232,
+  "en": "Security plan addresses the security of all occupants and properties, including restricted and isolated areas, with risk mitigation, control measures, tools, and responsibilities.",
+  "ar": "تتناول خطة الأمن أمن جميع الشاغلين والممتلكات، بما فيها المناطق المقيَّدة والمعزولة، مع تخفيف المخاطر وتدابير الضبط والأدوات والمسؤوليات.",
+  "n": 196
+ },
+ {
+  "code": "EFS.09",
+  "type": "الغرض",
+  "page": 232,
+  "en": "Hospitals frequently experience security concerns such as violence, aggression, theft, harassment, suicide, bomb threats, terrorism, gun violence, and child abductions.",
+  "ar": "تواجه المستشفيات كثيرًا مخاوف أمنية مثل العنف والعدوان والسرقة والتحرش والانتحار وتهديدات القنابل والإرهاب والعنف المسلح واختطاف الأطفال.",
+  "n": 197
+ },
+ {
+  "code": "EFS.09",
+  "type": "الغرض",
+  "page": 232,
+  "en": "Usually, hospitals enforce a code of behavior in place that prohibits any form of physical or verbal aggression or abuse towards staff, patients, family members, or visitors.",
+  "ar": "وعادةً ما تطبّق المستشفيات مدونة سلوك تحظر أي شكل من أشكال العدوان أو الإساءة الجسدية أو اللفظية تجاه العاملين أو المرضى أو أفراد الأسرة أو الزوار.",
+  "n": 198
+ },
+ {
+  "code": "EFS.09",
+  "type": "الغرض",
+  "page": 232,
+  "en": "In order to ensure the safety of staff, patients, and visitors, hospitals may implement various security measures such as closed-circuit television (CCTV) cameras, duress alarms for staff members, and electronic access control systems for doorways.",
+  "ar": "ولضمان سلامة العاملين والمرضى والزوار، قد تطبّق المستشفيات تدابير أمنية متنوعة مثل كاميرات المراقبة التلفزيونية المغلقة (CCTV) وإنذارات الطوارئ للعاملين ونظم التحكم الإلكتروني في الدخول عند الأبواب.",
+  "n": 199
+ },
+ {
+  "code": "EFS.09",
+  "type": "الغرض",
+  "page": 232,
+  "en": "Security staff are also employed by some hospitals to ensure the safety and protection of all individuals from various potential threats, such as violence, theft, harassment, suicide, Medical Records, bomb threats, terrorism, gun violence, and child abduction.",
+  "ar": "كما تستعين بعض المستشفيات بعاملي أمن لضمان سلامة جميع الأفراد وحمايتهم من تهديدات محتملة متنوعة، مثل العنف والسرقة والتحرش والانتحار والسجلات الطبية وتهديدات القنابل والإرهاب والعنف المسلح واختطاف الأطفال.",
+  "n": 200,
+  "note": "ورد «Medical Records» ضمن قائمة التهديدات في هذه الفقرة كما طُبع في الدليل، وتُرجم كما هو («السجلات الطبية») دون تعديل.",
+  "note_en": "“Medical Records” appears in this list of threats as printed in the manual and is translated as printed."
+ },
+ {
+  "code": "EFS.09",
+  "type": "الغرض",
+  "page": 232,
+  "en": "The hospital shall develop and implement a security plan that includes at least the following:",
+  "ar": "وعلى المستشفى أن يضع وينفّذ خطة أمن تشمل ما يلي على الأقل:",
+  "n": 201
+ },
+ {
+  "code": "EFS.09",
+  "type": "الغرض (بند حرفي)",
+  "page": 232,
+  "en": "Security risk assessment.",
+  "ar": "تقييم المخاطر الأمنية.",
+  "label": "أ",
+  "n": 202
+ },
+ {
+  "code": "EFS.09",
+  "type": "الغرض (بند حرفي)",
+  "page": 233,
+  "en": "Ensuring the identification of inpatients and staff in the hospital.",
+  "ar": "ضمان تعريف المرضى المنوَّمين والعاملين في المستشفى.",
+  "label": "ب",
+  "n": 203
+ },
+ {
+  "code": "EFS.09",
+  "type": "الغرض (بند حرفي)",
+  "page": 233,
+  "en": "Ensuring the identification of visitors and vendors/contractors with restrictions on their movement within the hospital.",
+  "ar": "ضمان تعريف الزوار والموردين/المقاولين مع قيود على حركتهم داخل المستشفى.",
+  "label": "ج",
+  "n": 204
+ },
+ {
+  "code": "EFS.09",
+  "type": "الغرض (بند حرفي)",
+  "page": 233,
+  "en": "Identification of restricted areas.",
+  "ar": "تحديد المناطق المقيَّدة.",
+  "label": "د",
+  "n": 205
+ },
+ {
+  "code": "EFS.09",
+  "type": "الغرض (بند حرفي)",
+  "page": 233,
+  "en": "Vulnerable patients such as the elderly, infants, those with mental disorders, and handicapped should be protected from abuse and the above-mentioned harms.",
+  "ar": "حماية المرضى الأكثر ضعفًا، مثل كبار السن والرضع والمصابين باضطرابات نفسية وذوي الإعاقة، من الإساءة ومن الأضرار المذكورة أعلاه.",
+  "label": "هـ",
+  "n": 206
+ },
+ {
+  "code": "EFS.09",
+  "type": "الغرض (بند حرفي)",
+  "page": 233,
+  "en": "Children should be protected from abduction.",
+  "ar": "حماية الأطفال من الاختطاف.",
+  "label": "و",
+  "n": 207
+ },
+ {
+  "code": "EFS.09",
+  "type": "الغرض (بند حرفي)",
+  "page": 233,
+  "en": "Drill for child abduction should be performed at least biannually.",
+  "ar": "إجراء تمرين لاختطاف الأطفال مرتين سنويًا على الأقل.",
+  "label": "ز",
+  "n": 208
+ },
+ {
+  "code": "EFS.09",
+  "type": "الغرض (بند حرفي)",
+  "page": 233,
+  "en": "monitoring of remote and isolated areas.",
+  "ar": "متابعة المناطق النائية والمعزولة.",
+  "label": "ح",
+  "n": 209
+ },
+ {
+  "code": "EFS.09",
+  "type": "الغرض (بند حرفي)",
+  "page": 233,
+  "en": "Workplace violence management.",
+  "ar": "إدارة العنف في مكان العمل.",
+  "label": "ط",
+  "n": 210
+ },
+ {
+  "code": "EFS.09",
+  "type": "الغرض (بند حرفي)",
+  "page": 233,
+  "en": "Staff training and orientation.",
+  "ar": "تدريب العاملين وتهيئتهم.",
+  "label": "ي",
+  "n": 211
+ },
+ {
+  "code": "EFS.09",
+  "type": "الغرض (بند حرفي)",
+  "page": 233,
+  "en": "The plan is updated annually based on evaluation.",
+  "ar": "تُحدَّث الخطة سنويًا بناءً على التقييم.",
+  "label": "ك",
+  "n": 212
+ },
+ {
+  "code": "EFS.09",
+  "type": "دليل عملية المراجعة",
+  "page": 233,
+  "en": "GAHAR surveyor may review the hospital security plan/s to ensure that they include appropriate risk assessment, surveillance, security measures for high-risk areas, and access control areas.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على خطة/خطط الأمن في المستشفى للتأكد من تضمنها تقييمًا مناسبًا للمخاطر والمراقبة وتدابير أمنية للمناطق عالية الخطورة ومناطق التحكم في الدخول.",
+  "n": 213
+ },
+ {
+  "code": "EFS.09",
+  "type": "دليل عملية المراجعة",
+  "page": 233,
+  "en": "GAHAR surveyor may review the surveillance rounds plan, checklist, different observations, and proper corrective actions, if applicable.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على خطة جولات المراقبة وقائمة الفحص والملاحظات المختلفة والإجراءات التصحيحية المناسبة، إن انطبق ذلك.",
+  "n": 214
+ },
+ {
+  "code": "EFS.09",
+  "type": "دليل عملية المراجعة",
+  "page": 233,
+  "en": "GAHAR surveyor may observe the implemented security measures, e.g., cameras, monitors, staff ID, and access-controlled areas.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ تدابير الأمن المنفَّذة، مثل الكاميرات وشاشات المراقبة وبطاقات تعريف العاملين ومناطق التحكم في الدخول.",
+  "n": 215
+ },
+ {
+  "code": "EFS.09",
+  "type": "دليل التطابق",
+  "page": 233,
+  "en": "The hospital has an approved updated security plan that includes items a) through k) in the intent.",
+  "ar": "لدى المستشفى خطة أمن معتمدة ومحدَّثة تشمل البنود من (أ) إلى (ك) في الغرض.",
+  "n": 216
+ },
+ {
+  "code": "EFS.09",
+  "type": "دليل التطابق",
+  "page": 233,
+  "en": "Involved staff members are trained on the plan.",
+  "ar": "العاملون المعنيون مدرَّبون على الخطة.",
+  "n": 217
+ },
+ {
+  "code": "EFS.09",
+  "type": "دليل التطابق",
+  "page": 233,
+  "en": "The hospital ensures the identification of occupants.",
+  "ar": "يضمن المستشفى تعريف الشاغلين.",
+  "n": 218
+ },
+ {
+  "code": "EFS.09",
+  "type": "دليل التطابق",
+  "page": 233,
+  "en": "Security measures are implemented.",
+  "ar": "تدابير الأمن منفَّذة.",
+  "n": 219
+ },
+ {
+  "code": "EFS.09",
+  "type": "دليل التطابق",
+  "page": 233,
+  "en": "Restricted and isolated areas are protected and secured.",
+  "ar": "المناطق المقيَّدة والمعزولة محمية ومؤمَّنة.",
+  "n": 220
+ },
+ {
+  "code": "EFS.09",
+  "type": "دليل التطابق",
+  "page": 233,
+  "en": "Drills for child abduction are conducted at least biannually.",
+  "ar": "تُجرى تمارين اختطاف الأطفال مرتين سنويًا على الأقل.",
+  "n": 221
+ },
+ {
+  "code": "EFS.09",
+  "type": "معايير مرتبطة",
+  "page": 233,
+  "en": "EFS.13 Disaster Plan, PCC.02 Patient and family rights, PCC.14 Patient’s belongings, QPI.9 Risk Management Program, WFM.07 Orientation Program, WFM.08 Continuous Education Program",
+  "ar": "EFS.13 خطة الكوارث؛ PCC.02 حقوق المريض والأسرة؛ PCC.14 متعلقات المريض؛ QPI.09 برنامج إدارة المخاطر؛ WFM.07 برنامج التهيئة؛ WFM.08 برنامج التعليم المستمر.",
+  "note": "طُبع في الدليل QPI.9، والمقصود QPI.09 برنامج إدارة المخاطر، وأُبقي المعنى كما هو مطبوعًا.",
+  "note_en": "Printed in the manual as QPI.9; the intended standard is QPI.09 Risk Management Program. The meaning is kept as printed.",
+  "n": 222
+ },
+ {
+  "code": "EFS.10",
+  "type": "عنوان",
+  "page": 233,
+  "en": "GSR.27 Medical equipment plan ensures selection, inspection, testing, maintenance, and safe use of medical equipment.",
+  "ar": "GSR.27 تضمن خطة المعدات الطبية اختيار المعدات الطبية وفحصها واختبارها وصيانتها واستخدامها بأمان.",
+  "n": 223
+ },
+ {
+  "code": "EFS.10",
+  "type": "الغرض",
+  "page": 233,
+  "en": "The management of medical equipment is crucial for the accurate diagnosis and effective treatment of patients. Within hospitals, a trained team of biomedical engineers oversees the entire medical equipment inventory and assumes responsibility for addressing and dealing with hazards associated with this equipment.",
+  "ar": "إدارة المعدات الطبية أمر بالغ الأهمية للتشخيص الدقيق للمرضى وعلاجهم بفعالية. وفي المستشفيات، يُشرف فريق مدرَّب من مهندسي الهندسة الطبية الحيوية على كامل جرد المعدات الطبية، ويتحمل مسؤولية معالجة الأخطار المرتبطة بهذه المعدات والتعامل معها.",
+  "n": 224
+ },
+ {
+  "code": "EFS.10",
+  "type": "الغرض",
+  "page": 234,
+  "en": "Managing such a large number of equipment can be challenging, especially when the stakes are so high. Neglecting proper monitoring and management not only results in inefficiency but also poses a serious risk to patient outcomes. For instance, neglecting maintenance raises the likelihood of equipment downtime, and inadequate servicing can have detrimental effects on both medical professionals and patients. This emphasizes the importance of implementing safety and service guidelines for medical equipment.",
+  "ar": "وإدارة هذا العدد الكبير من المعدات قد تكون صعبة، خاصةً حين تكون المخاطر عالية إلى هذا الحد. فإهمال المتابعة والإدارة السليمتين لا يؤدي إلى انخفاض الكفاءة فحسب، بل يشكّل أيضًا خطرًا جسيمًا على نتائج المرضى. فمثلًا، يرفع إهمال الصيانة احتمال توقف المعدات، ويمكن أن يكون للخدمة غير الكافية آثار ضارة على المهنيين الطبيين والمرضى معًا. ويؤكد ذلك أهمية تطبيق إرشادات السلامة والخدمة للمعدات الطبية.",
+  "n": 225
+ },
+ {
+  "code": "EFS.10",
+  "type": "الغرض",
+  "page": 234,
+  "en": "The hospital shall develop and implement a plan for medical equipment management that contains at least the following:",
+  "ar": "وعلى المستشفى أن يضع وينفّذ خطة لإدارة المعدات الطبية تتضمن ما يلي على الأقل:",
+  "n": 226
+ },
+ {
+  "code": "EFS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 234,
+  "en": "Selection, inspection, and testing of medical equipment:",
+  "ar": "اختيار المعدات الطبية وفحصها واختبارها:",
+  "label": "أ",
+  "n": 227
+ },
+ {
+  "code": "EFS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 234,
+  "en": "Developing criteria for selecting new medical equipment.",
+  "ar": "وضع معايير لاختيار المعدات الطبية الجديدة.",
+  "label": "i",
+  "n": 228
+ },
+ {
+  "code": "EFS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 234,
+  "en": "Inspection and testing of new medical equipment upon procurement and on a predefined interval basis.",
+  "ar": "فحص المعدات الطبية الجديدة واختبارها عند الشراء وعلى فترات محددة مسبقًا.",
+  "label": "ii",
+  "n": 229
+ },
+ {
+  "code": "EFS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 234,
+  "en": "Training of staff on safe usage of medical equipment upon hiring upon installation of new equipment, and on a predefined regular basis by a qualified person.",
+  "ar": "تدريب العاملين على الاستخدام الآمن للمعدات الطبية عند التعيين وعند تركيب معدات جديدة وبصورة منتظمة محددة مسبقًا على يد شخص مؤهل.",
+  "label": "iii",
+  "n": 230
+ },
+ {
+  "code": "EFS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 234,
+  "en": "Inventory of medical equipment, including availability and functionality.",
+  "ar": "جرد المعدات الطبية، بما في ذلك توافرها وعملها.",
+  "label": "iv",
+  "n": 231
+ },
+ {
+  "code": "EFS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 234,
+  "en": "Identification of critical medical equipment that should be available for the operator even through the provision of backup such as life-saving equipment, ventilator, and DC shock.",
+  "ar": "تحديد المعدات الطبية الحرجة التي يجب أن تكون متاحة للمشغّل حتى عبر توفير بدائل احتياطية، مثل معدات إنقاذ الحياة وجهاز التنفس الصناعي وجهاز الصدمات الكهربائية (DC shock).",
+  "label": "v",
+  "n": 232
+ },
+ {
+  "code": "EFS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 234,
+  "en": "Maintenance and safe use of medical equipment:",
+  "ar": "صيانة المعدات الطبية واستخدامها بأمان:",
+  "label": "ب",
+  "n": 233
+ },
+ {
+  "code": "EFS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 234,
+  "en": "Periodic preventive maintenance according to the manufacturer's recommendations, which usually recommends using tagging systems by tagging dates and due dates of periodic preventive maintenance or labeling malfunctioned equipment.",
+  "ar": "الصيانة الوقائية الدورية وفق توصيات الشركة المصنّعة، التي توصي عادةً باستخدام نظم الوسم بوضع بطاقات بتواريخ الصيانة الوقائية الدورية ومواعيد استحقاقها أو بوسم المعدات المعطلة.",
+  "label": "I",
+  "n": 234
+ },
+ {
+  "code": "EFS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 234,
+  "en": "Calibration of medical equipment according to the manufacturer's recommendations and/or its usage.",
+  "ar": "معايرة المعدات الطبية وفق توصيات الشركة المصنّعة و/أو استخدامها.",
+  "label": "II",
+  "n": 235
+ },
+ {
+  "code": "EFS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 234,
+  "en": "Malfunction and repair of medical equipment.",
+  "ar": "أعطال المعدات الطبية وإصلاحها.",
+  "label": "III",
+  "n": 236
+ },
+ {
+  "code": "EFS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 234,
+  "en": "Dealing with adverse incidents involving equipment, including actions taken, backup system, and reporting.",
+  "ar": "التعامل مع الحوادث الضارة المتعلقة بالمعدات، بما في ذلك الإجراءات المتخذة ونظام الاحتياط والإبلاغ.",
+  "label": "IV",
+  "n": 237
+ },
+ {
+  "code": "EFS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 234,
+  "en": "Updating, retiring, and/or replacing medical equipment in a planned and systematic way.",
+  "ar": "تحديث المعدات الطبية و/أو إخراجها من الخدمة و/أو استبدالها بصورة مخططة ومنهجية.",
+  "label": "V",
+  "n": 238
+ },
+ {
+  "code": "EFS.10",
+  "type": "الغرض (بند حرفي)",
+  "page": 234,
+  "en": "The plan is updated annually based on evaluation.",
+  "ar": "تُحدَّث الخطة سنويًا بناءً على التقييم.",
+  "label": "ج",
+  "n": 239
+ },
+ {
+  "code": "EFS.10",
+  "type": "دليل عملية المراجعة",
+  "page": 234,
+  "en": "GAHAR surveyor may review the hospital medical equipment management plan and related documents, e.g. (inventory of medical equipment, preventive maintenance schedule, calibration schedule, and staff training records).",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على خطة إدارة المعدات الطبية في المستشفى والوثائق المتعلقة بها، مثل (جرد المعدات الطبية وجدول الصيانة الوقائية وجدول المعايرة وسجلات تدريب العاملين).",
+  "n": 240
+ },
+ {
+  "code": "EFS.10",
+  "type": "دليل عملية المراجعة",
+  "page": 234,
+  "en": "GAHAR surveyor may observe the medical equipment functionality.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ عمل المعدات الطبية.",
+  "n": 241
+ },
+ {
+  "code": "EFS.10",
+  "type": "دليل التطابق",
+  "page": 234,
+  "en": "The hospital has an approved and updated medical equipment management plan that addresses all elements from a) through c) in the intent.",
+  "ar": "لدى المستشفى خطة معتمدة ومحدَّثة لإدارة المعدات الطبية تتناول جميع العناصر من (أ) إلى (ج) في الغرض.",
+  "n": 242
+ },
+ {
+  "code": "EFS.10",
+  "type": "دليل التطابق",
+  "page": 234,
+  "en": "The hospital has a qualified individual to oversee medical equipment management.",
+  "ar": "لدى المستشفى فرد مؤهل يُشرف على إدارة المعدات الطبية.",
+  "n": 243
+ },
+ {
+  "code": "EFS.10",
+  "type": "دليل التطابق",
+  "page": 234,
+  "en": "The hospital ensures that only trained and competent staff handles the specialized equipment(s).",
+  "ar": "يضمن المستشفى ألا يتعامل مع المعدات المتخصصة إلا عاملون مدرَّبون وأكفاء.",
+  "n": 244
+ },
+ {
+  "code": "EFS.10",
+  "type": "دليل التطابق",
+  "page": 234,
+  "en": "Records are maintained for medical equipment inventory, user training, equipment identification cards, company emergency contact, and testing on installation.",
+  "ar": "تُحفظ سجلات لجرد المعدات الطبية وتدريب المستخدمين وبطاقات تعريف المعدات وجهة اتصال الطوارئ في الشركة والاختبار عند التركيب.",
+  "n": 245
+ },
+ {
+  "code": "EFS.10",
+  "type": "دليل التطابق",
+  "page": 234,
+  "en": "Records are maintained for medical equipment, periodic preventive maintenance, calibration, and malfunction history.",
+  "ar": "تُحفظ سجلات للمعدات الطبية والصيانة الوقائية الدورية والمعايرة وتاريخ الأعطال.",
+  "n": 246
+ },
+ {
+  "code": "EFS.10",
+  "type": "دليل التطابق",
+  "page": 234,
+  "en": "Equipment adverse incidents are reported, and actions are taken.",
+  "ar": "يُبلَّغ عن الحوادث الضارة المتعلقة بالمعدات وتُتخذ إجراءات.",
+  "n": 247
+ },
+ {
+  "code": "EFS.10",
+  "type": "معايير مرتبطة",
+  "page": 235,
+  "en": "DAS.18 Laboratory Internal quality assessment, DAS.19 Laboratory external quality assessment, DAS.24 Point of care testing, OGM.10 Supply Chain Management, DAS.05 Medical imaging quality assurance and control, WFM.08 Continuous Education Program, CSS.02 Critical alarms",
+  "ar": "DAS.18 تقييم الجودة الداخلي في المختبر؛ DAS.19 تقييم الجودة الخارجي في المختبر؛ DAS.24 الفحص عند نقطة الرعاية؛ OGM.10 إدارة سلسلة الإمداد؛ DAS.05 ضمان جودة التصوير الطبي وضبطها؛ WFM.08 برنامج التعليم المستمر؛ CSS.02 الإنذارات الحرجة.",
+  "n": 248
+ },
+ {
+  "code": "EFS.11",
+  "type": "عنوان",
+  "page": 235,
+  "en": "GSR.28 Essential utility plan addresses regular inspection, maintenance, testing, and repair.",
+  "ar": "GSR.28 تتناول خطة المرافق الخدمية الأساسية الفحص والصيانة والاختبار والإصلاح المنتظم.",
+  "n": 249
+ },
+ {
+  "code": "EFS.11",
+  "type": "الغرض",
+  "page": 235,
+  "en": "As hospital's utility systems form the operational infrastructure that enables the provision of safe patient care, it is crucial for hospitals to plan and implement effective response and recovery activities in the event of a failure in their utility systems.",
+  "ar": "بما أن نظم المرافق الخدمية في المستشفى تشكّل البنية التشغيلية التي تتيح تقديم رعاية آمنة للمرضى، فمن الضروري أن تخطط المستشفيات لأنشطة استجابة وتعافٍ فعّالة وأن تنفّذها عند حدوث عطل في نظم المرافق لديها.",
+  "n": 250
+ },
+ {
+  "code": "EFS.11",
+  "type": "الغرض",
+  "page": 235,
+  "en": "Some of the essential utilities include mechanical systems (e.g., heating, ventilation, and cooling); electrical systems (e.g., normal power and emergency power); domestic hot and cold water as well as other plumbing systems; waste; technology systems, including the myriad communications and data transfer systems; vertical transportation systems; fuel systems; access control, duress alarm, and surveillance systems; medical gases, air and vacuum systems; and pneumatic tube systems.",
+  "ar": "ومن المرافق الخدمية الأساسية: النظم الميكانيكية (مثل التدفئة والتهوية والتبريد)؛ والنظم الكهربائية (مثل الطاقة العادية وطاقة الطوارئ)؛ والمياه الساخنة والباردة المنزلية ونظم السباكة الأخرى؛ والنفايات؛ ونظم التقنية، بما فيها نظم الاتصالات ونقل البيانات المتعددة؛ ونظم النقل الرأسي؛ ونظم الوقود؛ ونظم التحكم في الدخول وإنذارات الطوارئ والمراقبة؛ ونظم الغازات الطبية والهواء والتفريغ؛ ونظم الأنابيب الهوائية.",
+  "n": 251
+ },
+ {
+  "code": "EFS.11",
+  "type": "الغرض",
+  "page": 235,
+  "en": "The hospital shall have a utility management plan to ensure the efficiency and effectiveness of all utilities. The plan shall include at least the following:",
+  "ar": "وعلى المستشفى أن يكون لديه خطة لإدارة المرافق الخدمية لضمان كفاءة جميع المرافق وفعاليتها. وتشمل الخطة ما يلي على الأقل:",
+  "n": 252
+ },
+ {
+  "code": "EFS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 235,
+  "en": "Inventory of all essential utility systems, for example, electricity, water supply, medical gases, heating, ventilation and air conditioning, communication systems, sewage, fuel sources, fire alarms, and elevators.",
+  "ar": "جرد لجميع نظم المرافق الخدمية الأساسية، مثل الكهرباء وإمداد المياه والغازات الطبية والتدفئة والتهوية وتكييف الهواء ونظم الاتصالات والصرف الصحي ومصادر الوقود وإنذارات الحريق والمصاعد.",
+  "label": "أ",
+  "n": 253
+ },
+ {
+  "code": "EFS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 235,
+  "en": "Layout of the utility systems.",
+  "ar": "مخطط نظم المرافق الخدمية.",
+  "label": "ب",
+  "n": 254
+ },
+ {
+  "code": "EFS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 235,
+  "en": "Staff training on utility plan.",
+  "ar": "تدريب العاملين على خطة المرافق الخدمية.",
+  "label": "ج",
+  "n": 255
+ },
+ {
+  "code": "EFS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 235,
+  "en": "Regular inspection, testing, and corrective maintenance of utilities.",
+  "ar": "الفحص والاختبار والصيانة التصحيحية المنتظمة للمرافق الخدمية.",
+  "label": "د",
+  "n": 256
+ },
+ {
+  "code": "EFS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 235,
+  "en": "Regular testing of alarms (refrigerators, nursing call alarms, medical gases, others).",
+  "ar": "الاختبار المنتظم للإنذارات (الثلاجات، وإنذارات استدعاء التمريض، والغازات الطبية، وغيرها).",
+  "label": "هـ",
+  "n": 257
+ },
+ {
+  "code": "EFS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 235,
+  "en": "Testing of the electric generator with and without a load on a regular basis.",
+  "ar": "اختبار مولد الكهرباء بحمل وبدون حمل بصورة منتظمة.",
+  "label": "و",
+  "n": 258
+ },
+ {
+  "code": "EFS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 235,
+  "en": "Providing fuel required to operate the generator in case of an emergency.",
+  "ar": "توفير الوقود اللازم لتشغيل المولد عند الطوارئ.",
+  "label": "ز",
+  "n": 259
+ },
+ {
+  "code": "EFS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 235,
+  "en": "Cleaning and disinfecting water tanks and testing water quality with regular sampling for chemical and bacteriological examination with documentation of the results at least quarterly and/or more frequently if required by local laws and regulations or conditions of the source of water.",
+  "ar": "تنظيف خزانات المياه وتطهيرها واختبار جودة المياه بأخذ عينات منتظمة للفحص الكيميائي والبكتريولوجي مع توثيق النتائج كل ربع سنة على الأقل و/أو بوتيرة أكبر إذا اقتضت ذلك القوانين واللوائح المحلية أو ظروف مصدر المياه.",
+  "label": "ح",
+  "n": 260
+ },
+ {
+  "code": "EFS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 235,
+  "en": "Preventive maintenance plan, according to the manufacturer's recommendations.",
+  "ar": "خطة الصيانة الوقائية وفق توصيات الشركة المصنّعة.",
+  "label": "ط",
+  "n": 261
+ },
+ {
+  "code": "EFS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 235,
+  "en": "Identification of critical utility systems and ensuring backup availability.",
+  "ar": "تحديد نظم المرافق الخدمية الحرجة وضمان توافر البدائل الاحتياطية.",
+  "label": "ي",
+  "n": 262
+ },
+ {
+  "code": "EFS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 235,
+  "en": "The hospital performs regular, accurate data aggregation and analysis (for example, frequency of failure, preventive maintenance, compliance with proper monitoring, updating, and improvement of the different systems).",
+  "ar": "يجري المستشفى تجميعًا وتحليلًا منتظمًا ودقيقًا للبيانات (مثل تكرار الأعطال والصيانة الوقائية والالتزام بالمتابعة السليمة وتحديث النظم المختلفة وتحسينها).",
+  "label": "ك",
+  "n": 263
+ },
+ {
+  "code": "EFS.11",
+  "type": "الغرض (بند حرفي)",
+  "page": 235,
+  "en": "The plan is updated annually based on evaluation.",
+  "ar": "تُحدَّث الخطة سنويًا بناءً على التقييم.",
+  "label": "ل",
+  "n": 264
+ },
+ {
+  "code": "EFS.11",
+  "type": "دليل عملية المراجعة",
+  "page": 235,
+  "en": "GAHAR surveyor may review the hospital utility management plan to ensure coverage of all required measures, e.g., regular inspection, maintenance, and backup for all essential utility systems management.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على خطة إدارة المرافق الخدمية في المستشفى للتأكد من تغطيتها جميع التدابير المطلوبة، مثل الفحص المنتظم والصيانة والاحتياط لإدارة جميع نظم المرافق الخدمية الأساسية.",
+  "n": 265
+ },
+ {
+  "code": "EFS.11",
+  "type": "دليل عملية المراجعة",
+  "page": 235,
+  "en": "GAHAR surveyor may review inspection records, preventive maintenance schedule, contracts, as well as testing results of generators, tanks, and/or other essential utility systems to make sure of facility coverage 24/7.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على سجلات الفحص وجدول الصيانة الوقائية والعقود، إضافة إلى نتائج اختبار المولدات والخزانات و/أو نظم المرافق الخدمية الأساسية الأخرى، للتأكد من تغطية المنشأة على مدار الساعة طوال أيام الأسبوع.",
+  "n": 266
+ },
+ {
+  "code": "EFS.11",
+  "type": "دليل التطابق",
+  "page": 236,
+  "en": "The hospital has an approved and updated plan for utility management that includes items a) through l) in the intent.",
+  "ar": "لدى المستشفى خطة معتمدة ومحدَّثة لإدارة المرافق الخدمية تشمل البنود من (أ) إلى (ل) في الغرض.",
+  "n": 267
+ },
+ {
+  "code": "EFS.11",
+  "type": "دليل التطابق",
+  "page": 236,
+  "en": "The hospital has trained staff members to oversee utility management.",
+  "ar": "لدى المستشفى عاملون مدرَّبون يُشرفون على إدارة المرافق الخدمية.",
+  "n": 268
+ },
+ {
+  "code": "EFS.11",
+  "type": "دليل التطابق",
+  "page": 236,
+  "en": "The hospital utility management plan is implemented.",
+  "ar": "خطة إدارة المرافق الخدمية في المستشفى منفَّذة.",
+  "n": 269
+ },
+ {
+  "code": "EFS.11",
+  "type": "دليل التطابق",
+  "page": 236,
+  "en": "Records are maintained for utility systems inventory, testing, periodic preventive maintenance, and malfunction history.",
+  "ar": "تُحفظ سجلات لجرد نظم المرافق الخدمية واختبارها والصيانة الوقائية الدورية وتاريخ الأعطال.",
+  "n": 270
+ },
+ {
+  "code": "EFS.11",
+  "type": "دليل التطابق",
+  "page": 236,
+  "en": "Critical utility systems are identified, and backup availability is ensured.",
+  "ar": "نظم المرافق الخدمية الحرجة محدَّدة وتوافر البدائل الاحتياطية مضمون.",
+  "n": 271
+ },
+ {
+  "code": "EFS.11",
+  "type": "معايير مرتبطة",
+  "page": 236,
+  "en": "EFS.07 Safety Management Plan, WFM.08 Continuous Education Program, EFS.12 Water services",
+  "ar": "EFS.07 خطة إدارة السلامة؛ WFM.08 برنامج التعليم المستمر؛ EFS.12 خدمات المياه.",
+  "n": 272
+ },
+ {
+  "code": "EFS.12",
+  "type": "عنوان",
+  "page": 236,
+  "en": "Water services are managed according to laws and regulations.",
+  "ar": "تُدار خدمات المياه وفق القوانين واللوائح.",
+  "n": 273
+ },
+ {
+  "code": "EFS.12",
+  "type": "الغرض",
+  "page": 236,
+  "en": "Water delivery systems are essential components of the environment of care in hospitals that must be continually maintained safely.",
+  "ar": "نظم توصيل المياه مكوّنات أساسية في بيئة الرعاية بالمستشفيات يجب صيانتها بأمان بصورة مستمرة.",
+  "n": 274
+ },
+ {
+  "code": "EFS.12",
+  "type": "الغرض",
+  "page": 236,
+  "en": "Failure to deliver safe water will increase infection risk either directly through unsafe water consumption or use or indirectly due to the inability of healthcare professionals to comply with basic infection control measures such as hand hygiene.",
+  "ar": "وعدم توفير مياه آمنة يزيد خطر العدوى، إما مباشرةً من خلال استهلاك مياه غير آمنة أو استخدامها، وإما بصورة غير مباشرة بسبب عجز المهنيين الصحيين عن الالتزام بتدابير مكافحة العدوى الأساسية مثل نظافة اليدين.",
+  "n": 275
+ },
+ {
+  "code": "EFS.12",
+  "type": "الغرض",
+  "page": 236,
+  "en": "Using water of appropriate quality in the preparation of dialysis fluid is crucial for hemodialysis and related therapies to safeguard patients from potential adverse effects caused by known chemical and microbiological impurities found in water and improperly prepared dialysis fluid.",
+  "ar": "واستخدام مياه بجودة مناسبة في تحضير سائل الغسيل الكلوي أمر بالغ الأهمية لغسيل الدم والعلاجات المرتبطة به، لحماية المرضى من الآثار الضارة المحتملة الناجمة عن الشوائب الكيميائية والميكروبيولوجية المعروفة في المياه وعن سائل الغسيل المحضَّر على نحو غير سليم.",
+  "n": 276
+ },
+ {
+  "code": "EFS.12",
+  "type": "الغرض",
+  "page": 236,
+  "en": "The maintenance of water quality standards by the community's public water supplier, often a municipality in the hospital's area, is essential for guaranteeing safe water services.",
+  "ar": "والحفاظ على معايير جودة المياه من جانب مورّد المياه العام للمجتمع، وهو غالبًا بلدية في منطقة المستشفى، أمر أساسي لضمان خدمات مياه آمنة.",
+  "n": 277
+ },
+ {
+  "code": "EFS.12",
+  "type": "الغرض",
+  "page": 236,
+  "en": "Once the water enters the facility's distribution infrastructure, the responsibility for maintaining water quality shifts to the facility. This reflects a collaborative effort and complementary roles in infection prevention (refer to the WHO wash program).",
+  "ar": "وحالما تدخل المياه البنية التحتية لتوزيع المياه في المنشأة، تنتقل مسؤولية الحفاظ على جودة المياه إلى المنشأة. ويعكس ذلك جهدًا تعاونيًا وأدوارًا تكاملية في الوقاية من العدوى (يُرجى الرجوع إلى برنامج WASH التابع لمنظمة الصحة العالمية).",
+  "n": 278
+ },
+ {
+  "code": "EFS.12",
+  "type": "الغرض",
+  "page": 236,
+  "en": "The hospital shall develop and implement a policy and procedures guiding the management of safe water services.",
+  "ar": "وعلى المستشفى أن يضع وينفّذ سياسة وإجراءات توجّه إدارة خدمات المياه الآمنة.",
+  "n": 279
+ },
+ {
+  "code": "EFS.12",
+  "type": "الغرض",
+  "page": 236,
+  "en": "The policy shall address at least the following:",
+  "ar": "وتتناول السياسة ما يلي على الأقل:",
+  "n": 280
+ },
+ {
+  "code": "EFS.12",
+  "type": "الغرض (بند حرفي)",
+  "page": 236,
+  "en": "Routine maintenance and monitoring of water distribution and treatment systems.",
+  "ar": "الصيانة الروتينية لنظم توزيع المياه ومعالجتها ومتابعتها.",
+  "label": "أ",
+  "n": 281
+ },
+ {
+  "code": "EFS.12",
+  "type": "الغرض (بند حرفي)",
+  "page": 236,
+  "en": "Continuing training and education of operators of water treatment systems.",
+  "ar": "التدريب والتعليم المستمر لمشغّلي نظم معالجة المياه.",
+  "label": "ب",
+  "n": 282
+ },
+ {
+  "code": "EFS.12",
+  "type": "الغرض (بند حرفي)",
+  "page": 236,
+  "en": "Monitoring of water at all stages (feed, product, and dialysis water).",
+  "ar": "متابعة المياه في جميع المراحل (مياه التغذية، والمياه المنتجة، ومياه الغسيل الكلوي).",
+  "label": "ج",
+  "n": 283
+ },
+ {
+  "code": "EFS.12",
+  "type": "الغرض (بند حرفي)",
+  "page": 236,
+  "en": "Methods and frequency of measuring microbiological and chemical contaminants.",
+  "ar": "طرق قياس الملوثات الميكروبيولوجية والكيميائية وتكرارها.",
+  "label": "د",
+  "n": 284
+ },
+ {
+  "code": "EFS.12",
+  "type": "الغرض (بند حرفي)",
+  "page": 236,
+  "en": "Maximum allowable concentrations of microbiological contaminants.",
+  "ar": "الحد الأقصى المسموح به لتركيزات الملوثات الميكروبيولوجية.",
+  "label": "هـ",
+  "n": 285
+ },
+ {
+  "code": "EFS.12",
+  "type": "دليل عملية المراجعة",
+  "page": 236,
+  "en": "GAHAR surveyor may review the hospital policy guiding the safe water services management.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على سياسة المستشفى التي توجّه إدارة خدمات المياه الآمنة.",
+  "n": 286
+ },
+ {
+  "code": "EFS.12",
+  "type": "دليل عملية المراجعة",
+  "page": 236,
+  "en": "GAHAR surveyor may interview staff members to check their awareness of the hospital policy.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل العاملين للتحقق من إلمامهم بسياسة المستشفى.",
+  "n": 287
+ },
+ {
+  "code": "EFS.12",
+  "type": "دليل عملية المراجعة",
+  "page": 236,
+  "en": "GAHAR surveyor may observe the accessibility of water on all premises.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ إتاحة المياه في جميع مرافق المنشأة.",
+  "n": 288
+ },
+ {
+  "code": "EFS.12",
+  "type": "دليل عملية المراجعة",
+  "page": 237,
+  "en": "GAHAR surveyor may review chemical and bacteriological analysis reports for water services and dialysis water.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على تقارير التحليل الكيميائي والبكتريولوجي لخدمات المياه ومياه الغسيل الكلوي.",
+  "n": 289
+ },
+ {
+  "code": "EFS.12",
+  "type": "دليل عملية المراجعة",
+  "page": 237,
+  "en": "GAHAR surveyor may review corrective actions taken by the hospital and assess their implementation measures.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على الإجراءات التصحيحية التي اتخذتها المستشفى ويقيّم تدابير تنفيذها.",
+  "n": 290
+ },
+ {
+  "code": "EFS.12",
+  "type": "دليل التطابق",
+  "page": 237,
+  "en": "The hospital has an approved policy that addresses all the elements mentioned in the intent from a) through e).",
+  "ar": "لدى المستشفى سياسة معتمدة تتناول جميع العناصر المذكورة في الغرض من (أ) إلى (هـ).",
+  "n": 291
+ },
+ {
+  "code": "EFS.12",
+  "type": "دليل التطابق",
+  "page": 237,
+  "en": "The hospital has a continuous water supply.",
+  "ar": "لدى المستشفى إمداد مياه مستمر.",
+  "n": 292
+ },
+ {
+  "code": "EFS.12",
+  "type": "دليل التطابق",
+  "page": 237,
+  "en": "Regular chemical and microbiological analyses are performed and recorded for water services and dialysis water.",
+  "ar": "تُجرى تحاليل كيميائية وميكروبيولوجية منتظمة لخدمات المياه ومياه الغسيل الكلوي وتُسجَّل.",
+  "n": 293
+ },
+ {
+  "code": "EFS.12",
+  "type": "دليل التطابق",
+  "page": 237,
+  "en": "The hospital conducts appropriate corrective actions when needed.",
+  "ar": "يتخذ المستشفى إجراءات تصحيحية مناسبة عند الحاجة.",
+  "n": 294
+ },
+ {
+  "code": "EFS.12",
+  "type": "معايير مرتبطة",
+  "page": 237,
+  "en": "EFS.11 Utility Management",
+  "ar": "EFS.11 إدارة المرافق الخدمية.",
+  "n": 295
+ },
+ {
+  "code": "EFS.13",
+  "type": "عنوان",
+  "page": 237,
+  "en": "Emergency preparedness plan addresses responding to disasters that have the potential of occurring within the geographical area of the hospital.",
+  "ar": "تتناول خطة الاستعداد للطوارئ الاستجابة للكوارث التي يُحتمل وقوعها ضمن النطاق الجغرافي للمستشفى.",
+  "n": 296
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض",
+  "page": 237,
+  "en": "With climate changes, increased pollution, and technological advancements, Earth is becoming vulnerable to natural disasters. Floods, droughts, cyclones, earthquakes, and landslides are common.",
+  "ar": "مع التغيرات المناخية وزيادة التلوث والتطورات التقنية، أصبحت الأرض أكثر عرضة للكوارث الطبيعية. والفيضانات والجفاف والأعاصير والزلازل والانهيارات الأرضية شائعة.",
+  "n": 297
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض",
+  "page": 237,
+  "en": "The last few decades have witnessed an increase in the frequency of disasters, causing tremendous human casualties in terms of loss of life and disability, in addition to huge economic losses. Although these may not be totally preventable, their impact can be minimized by effective planning.",
+  "ar": "وشهدت العقود القليلة الماضية زيادة في تكرار الكوارث، مما تسبب في خسائر بشرية هائلة من حيث فقدان الأرواح والإعاقة، إضافة إلى خسائر اقتصادية ضخمة. ورغم أنه قد لا يمكن منعها كليًا، فيمكن تقليل أثرها بالتخطيط الفعّال.",
+  "n": 298
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض",
+  "page": 237,
+  "en": "Equally important are the peripheral emergencies like road, rail, and air accidents, fire, drowning and stampedes in mass gatherings, industrial accidents, explosions, and terrorist attacks that have an inherent potential to convert into mass casualty incidents. The loss of life and disability is compounded by the lack of adequate medical preparedness both qualitatively and quantitatively across the country.",
+  "ar": "ولا تقل أهمية الطوارئ الطرفية مثل حوادث الطرق والسكك الحديدية والطيران، والحرائق، والغرق والتدافع في التجمعات الكبيرة، والحوادث الصناعية، والانفجارات، والهجمات الإرهابية، التي تنطوي بطبيعتها على إمكانية التحول إلى حوادث إصابات جماعية. ويتفاقم فقدان الأرواح والإعاقة بسبب نقص الاستعداد الطبي الكافي، كيفًا وكمًا، على مستوى البلاد.",
+  "n": 299
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض",
+  "page": 237,
+  "en": "The hospital should have a risk assessment tool to prioritize potential emergencies based on probability and impact.",
+  "ar": "وينبغي أن يكون لدى المستشفى أداة لتقييم المخاطر لترتيب أولويات الطوارئ المحتملة بحسب الاحتمال والأثر.",
+  "n": 300
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض",
+  "page": 237,
+  "en": "The hospital shall develop and implement an emergency preparedness plan that includes at least the following:",
+  "ar": "وعلى المستشفى أن يضع وينفّذ خطة للاستعداد للطوارئ تشمل ما يلي على الأقل:",
+  "n": 301
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 237,
+  "en": "Risk assessment of potential emergencies, internal and external disasters, such as heavy rains, earthquakes, floods, hot weather, wars, bomb threats, terrorist attacks, traffic accidents, power failure, fire, and gas leakage.",
+  "ar": "تقييم مخاطر الطوارئ المحتملة والكوارث الداخلية والخارجية، مثل الأمطار الغزيرة والزلازل والفيضانات والطقس الحار والحروب وتهديدات القنابل والهجمات الإرهابية وحوادث المرور وانقطاع الكهرباء والحريق وتسرب الغاز.",
+  "label": "أ",
+  "n": 302
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 237,
+  "en": "Risk assessment of potential epidemics and/or pandemics.",
+  "ar": "تقييم مخاطر الأوبئة و/أو الجوائح المحتملة.",
+  "label": "ب",
+  "n": 303
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 237,
+  "en": "Degree of preparedness according to the level of risk.",
+  "ar": "درجة الاستعداد بحسب مستوى الخطر.",
+  "label": "ج",
+  "n": 304
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 237,
+  "en": "Communication strategies: Internal communication may take the form of a clear call tree that includes staff titles and contact numbers, and external communication channels may include civil defense, ambulance centers, and police.",
+  "ar": "استراتيجيات التواصل: قد يتخذ التواصل الداخلي شكل شجرة اتصال واضحة تتضمن مسميات العاملين وأرقام الاتصال بهم، وقد تشمل قنوات التواصل الخارجي الدفاع المدني ومراكز الإسعاف والشرطة.",
+  "label": "د",
+  "n": 305
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 237,
+  "en": "Clear duties and responsibilities for hospital leaders and staff.",
+  "ar": "واجبات ومسؤوليات واضحة لقادة المستشفى والعاملين.",
+  "label": "هـ",
+  "n": 306
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 238,
+  "en": "Identification of required resources such as utilities, medical equipment, medical, and nonmedical supplies, including alternative resources.",
+  "ar": "تحديد الموارد المطلوبة مثل المرافق الخدمية والمعدات الطبية والمستلزمات الطبية وغير الطبية، بما فيها الموارد البديلة.",
+  "label": "و",
+  "n": 307
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 238,
+  "en": "Business Continuity:",
+  "ar": "استمرارية الأعمال:",
+  "label": "ز",
+  "n": 308
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 238,
+  "en": "Triaging.",
+  "ar": "الفرز.",
+  "label": "i",
+  "n": 309
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 238,
+  "en": "Staff's main task is maintained in case of emergencies: management of clinical activities during a disaster, such as operating theater and intensive care units.",
+  "ar": "استمرار المهمة الرئيسية للعاملين في حالات الطوارئ: إدارة الأنشطة السريرية أثناء الكارثة، مثل غرف العمليات ووحدات العناية المركزة.",
+  "label": "ii",
+  "n": 310
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 238,
+  "en": "Alternative care sites and backup utilities.",
+  "ar": "مواقع الرعاية البديلة والمرافق الخدمية الاحتياطية.",
+  "label": "iii",
+  "n": 311
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 238,
+  "en": "Safe patient transportation in case of emergency is arranged by the hospital.",
+  "ar": "ترتيب المستشفى لنقل المرضى بأمان عند الطوارئ.",
+  "label": "iv",
+  "n": 312
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 238,
+  "en": "Drill schedule: The hospital must schedule a drill for emergencies at least bi-annually and ensure staff attendance. Proper evaluation and recording of the drill include, but are not limited to:",
+  "ar": "جدول التمارين: يجب على المستشفى جدولة تمرين للطوارئ مرتين سنويًا على الأقل وضمان حضور العاملين. ويشمل التقييم والتسجيل المناسبان للتمرين ما يلي، على سبيل المثال لا الحصر:",
+  "label": "ح",
+  "n": 313
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 238,
+  "en": "Scenario of the drill",
+  "ar": "سيناريو التمرين",
+  "label": "I",
+  "n": 314
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 238,
+  "en": "Observations on code announcement, timing, staff attendance, response, communication, triaging, and clinical management.",
+  "ar": "الملاحظات على إعلان الرمز والتوقيت وحضور العاملين والاستجابة والتواصل والفرز والإدارة السريرية.",
+  "label": "II",
+  "n": 315
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 238,
+  "en": "Clear corrective actions if needed.",
+  "ar": "إجراءات تصحيحية واضحة عند الحاجة.",
+  "label": "III",
+  "n": 316
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 238,
+  "en": "Feedback to the environmental safety committee.",
+  "ar": "تغذية راجعة إلى لجنة السلامة البيئية.",
+  "label": "IV",
+  "n": 317
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 238,
+  "en": "Debriefing.",
+  "ar": "جلسة مراجعة ما بعد التمرين.",
+  "label": "V",
+  "n": 318
+ },
+ {
+  "code": "EFS.13",
+  "type": "الغرض (بند حرفي)",
+  "page": 238,
+  "en": "The plan is updated annually based on evaluation.",
+  "ar": "تُحدَّث الخطة سنويًا بناءً على التقييم.",
+  "label": "ط",
+  "n": 319
+ },
+ {
+  "code": "EFS.13",
+  "type": "دليل عملية المراجعة",
+  "page": 238,
+  "en": "GAHAR surveyor may review the emergency preparedness plan and related records to ensure coverage of all identified risks.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على خطة الاستعداد للطوارئ والسجلات المتعلقة بها للتأكد من تغطية جميع المخاطر المحددة.",
+  "n": 320
+ },
+ {
+  "code": "EFS.13",
+  "type": "دليل عملية المراجعة",
+  "page": 238,
+  "en": "GAHAR surveyor may interview staff members to check their awareness of the hospital policy and review training documents.",
+  "ar": "يجوز لمراجع الهيئة أن يقابل العاملين للتحقق من إلمامهم بسياسة المستشفى وأن يطّلع على وثائق التدريب.",
+  "n": 321
+ },
+ {
+  "code": "EFS.13",
+  "type": "دليل عملية المراجعة",
+  "page": 238,
+  "en": "GAHAR surveyor may trace to ensure the availability of all needed equipment, medications, supplies, action cards, and others.",
+  "ar": "يجوز لمراجع الهيئة أن يتتبع للتأكد من توافر جميع المعدات والأدوية والمستلزمات وبطاقات الإجراءات وغيرها مما يلزم.",
+  "n": 322
+ },
+ {
+  "code": "EFS.13",
+  "type": "دليل التطابق",
+  "page": 238,
+  "en": "The hospital has an updated and approved hospital emergency preparedness plan that includes items a) through i) in the intent.",
+  "ar": "لدى المستشفى خطة محدَّثة ومعتمدة للاستعداد للطوارئ تشمل البنود من (أ) إلى (ط) في الغرض.",
+  "n": 323
+ },
+ {
+  "code": "EFS.13",
+  "type": "دليل التطابق",
+  "page": 238,
+  "en": "Staff members are trained on the plan.",
+  "ar": "العاملون مدرَّبون على الخطة.",
+  "n": 324
+ },
+ {
+  "code": "EFS.13",
+  "type": "دليل التطابق",
+  "page": 238,
+  "en": "The hospital performs at least one drill biannually, including items from I) to V) in the intent.",
+  "ar": "يجري المستشفى تمرينًا واحدًا على الأقل مرتين سنويًا، يشمل البنود من (I) إلى (V) في الغرض.",
+  "n": 325
+ },
+ {
+  "code": "EFS.13",
+  "type": "دليل التطابق",
+  "page": 238,
+  "en": "The hospital demonstrates preparedness for identified emergencies.",
+  "ar": "يُظهر المستشفى استعدادًا للطوارئ المحددة.",
+  "n": 326
+ },
+ {
+  "code": "EFS.13",
+  "type": "معايير مرتبطة",
+  "page": 238,
+  "en": "EFS.03 Fire and smoke safety, EFS.07 Safety Management Plan, EFS.04 Fire drills, QPI.9 Risk Management Program, WFM.08 Continuous Education Program, WFM.07 Orientation Program",
+  "ar": "EFS.03 السلامة من الحريق والدخان؛ EFS.07 خطة إدارة السلامة؛ EFS.04 تمارين الحريق؛ QPI.09 برنامج إدارة المخاطر؛ WFM.08 برنامج التعليم المستمر؛ WFM.07 برنامج التهيئة.",
+  "note": "طُبع في الدليل QPI.9، والمقصود QPI.09 برنامج إدارة المخاطر، وأُبقي المعنى كما هو مطبوعًا.",
+  "note_en": "Printed in the manual as QPI.9; the intended standard is QPI.09 Risk Management Program. The meaning is kept as printed.",
+  "n": 327
+ },
+ {
+  "code": "EFS.14",
+  "type": "عنوان",
+  "page": 239,
+  "en": "The hospital leadership supports green and sustainable activities.",
+  "ar": "تدعم قيادة المستشفى الأنشطة الخضراء والمستدامة.",
+  "n": 328
+ },
+ {
+  "code": "EFS.14",
+  "type": "الغرض",
+  "page": 239,
+  "en": "As energy deficiencies and environmental concerns escalate, adopting green practices in healthcare is no longer optional; it's essential. Sustainable solutions offer a win-win-win: Triple Win for Health, Earth Planet, and Budgets.",
+  "ar": "مع تصاعد نقص الطاقة والمخاوف البيئية، لم يعد اعتماد الممارسات الخضراء في الرعاية الصحية اختياريًا بل أصبح ضروريًا. فالحلول المستدامة تحقق مكسبًا ثلاثيًا: مكسب للصحة وللكوكب وللميزانيات.",
+  "n": 329
+ },
+ {
+  "code": "EFS.14",
+  "type": "الغرض",
+  "page": 239,
+  "en": "Hospitals strive to minimize their environmental impact while delivering quality care. The hospital leaders have to integrate environmental strategies into operations and governance, employee engagement, and resource reduction. The hospital shall develop and implement a policy and procedures guiding environmental sustainability activities; the policy includes at least the following:",
+  "ar": "تسعى المستشفيات إلى تقليل أثرها البيئي مع تقديم رعاية عالية الجودة. وعلى قادة المستشفى دمج الاستراتيجيات البيئية في التشغيل والحوكمة ومشاركة الموظفين وخفض استهلاك الموارد. وعلى المستشفى أن يضع وينفّذ سياسة وإجراءات توجّه أنشطة الاستدامة البيئية؛ وتشمل السياسة ما يلي على الأقل:",
+  "n": 330
+ },
+ {
+  "code": "EFS.14",
+  "type": "الغرض (بند حرفي)",
+  "page": 239,
+  "en": "Leadership Commitment: Leaders demonstrate commitment to environmental sustainability by including it in policies.",
+  "ar": "التزام القيادة: يُظهر القادة التزامهم بالاستدامة البيئية بإدراجها في السياسات.",
+  "label": "أ",
+  "n": 331
+ },
+ {
+  "code": "EFS.14",
+  "type": "الغرض (بند حرفي)",
+  "page": 239,
+  "en": "Employee Engagement: including activities to raise awareness, train staff on climate change and environmental practices, and encourage participation in eco-friendly initiatives.",
+  "ar": "مشاركة الموظفين: وتشمل أنشطة لرفع الوعي، وتدريب العاملين على تغير المناخ والممارسات البيئية، وتشجيع المشاركة في المبادرات الصديقة للبيئة.",
+  "label": "ب",
+  "n": 332
+ },
+ {
+  "code": "EFS.14",
+  "type": "الغرض (بند حرفي)",
+  "page": 239,
+  "en": "Waste Management: establish a comprehensive waste management system that prioritizes waste reduction and proper segregation.",
+  "ar": "إدارة النفايات: إنشاء نظام شامل لإدارة النفايات يعطي الأولوية لتقليل النفايات وفصلها السليم.",
+  "label": "ج",
+  "n": 333
+ },
+ {
+  "code": "EFS.14",
+  "type": "الغرض (بند حرفي)",
+  "page": 239,
+  "en": "Green Infrastructure: considers opportunities for green infrastructure solutions through:",
+  "ar": "البنية التحتية الخضراء: النظر في فرص حلول البنية التحتية الخضراء من خلال:",
+  "label": "د",
+  "n": 334
+ },
+ {
+  "code": "EFS.14",
+  "type": "الغرض (بند حرفي)",
+  "page": 239,
+  "en": "Prioritizing natural lighting and avoid unnecessary outside lighting,",
+  "ar": "إعطاء الأولوية للإضاءة الطبيعية وتجنب الإضاءة الخارجية غير الضرورية،",
+  "label": "i",
+  "n": 335
+ },
+ {
+  "code": "EFS.14",
+  "type": "الغرض (بند حرفي)",
+  "page": 239,
+  "en": "Efficient energy use through using LED bulbs, lighting with motion sensors, using an air conditioning system (24°C), and after-working hours’ equipment shutdowns if applicable.",
+  "ar": "الاستخدام الفعّال للطاقة من خلال استخدام لمبات LED وإضاءة بمستشعرات الحركة واستخدام نظام تكييف (24 درجة مئوية) وإيقاف تشغيل المعدات بعد ساعات العمل إن أمكن.",
+  "label": "ii",
+  "n": 336
+ },
+ {
+  "code": "EFS.14",
+  "type": "الغرض (بند حرفي)",
+  "page": 239,
+  "en": "Water-saving fixtures further enhance sustainability.",
+  "ar": "وتعزز تجهيزات توفير المياه الاستدامة أكثر.",
+  "label": "iii",
+  "n": 337
+ },
+ {
+  "code": "EFS.14",
+  "type": "الغرض (بند حرفي)",
+  "page": 239,
+  "en": "Monitoring through regular rounds to check the commitment to environmental Sustainability activities and evaluating the effectiveness of implemented strategies and activities.",
+  "ar": "المتابعة من خلال جولات منتظمة للتحقق من الالتزام بأنشطة الاستدامة البيئية وتقييم فعالية الاستراتيجيات والأنشطة المنفَّذة.",
+  "label": "هـ",
+  "n": 338
+ },
+ {
+  "code": "EFS.14",
+  "type": "دليل عملية المراجعة",
+  "page": 239,
+  "en": "GAHAR surveyor may review the hospital policy guiding environmental sustainability activities.",
+  "ar": "يجوز لمراجع الهيئة أن يطّلع على سياسة المستشفى التي توجّه أنشطة الاستدامة البيئية.",
+  "n": 339
+ },
+ {
+  "code": "EFS.14",
+  "type": "دليل عملية المراجعة",
+  "page": 239,
+  "en": "GAHAR surveyor may assess the organization's commitment to environmental sustainability through interviews with leadership and staff.",
+  "ar": "يجوز لمراجع الهيئة أن يقيّم التزام المنظمة بالاستدامة البيئية من خلال مقابلات مع القيادة والعاملين.",
+  "n": 340
+ },
+ {
+  "code": "EFS.14",
+  "type": "دليل عملية المراجعة",
+  "page": 239,
+  "en": "GAHAR surveyor may observe resource usage practices and waste management procedures.",
+  "ar": "يجوز لمراجع الهيئة أن يلاحظ ممارسات استخدام الموارد وإجراءات إدارة النفايات.",
+  "n": 341
+ },
+ {
+  "code": "EFS.14",
+  "type": "دليل التطابق",
+  "page": 239,
+  "en": "The hospital has an approved policy that addresses all elements from (a) to (e) in the intent.",
+  "ar": "لدى المستشفى سياسة معتمدة تتناول جميع العناصر من (أ) إلى (هـ) في الغرض.",
+  "n": 342
+ },
+ {
+  "code": "EFS.14",
+  "type": "دليل التطابق",
+  "page": 239,
+  "en": "Leadership participates in environmental sustainability activities.",
+  "ar": "تشارك القيادة في أنشطة الاستدامة البيئية.",
+  "n": 343
+ },
+ {
+  "code": "EFS.14",
+  "type": "دليل التطابق",
+  "page": 239,
+  "en": "Staff is aware of environmental sustainability practices.",
+  "ar": "العاملون على دراية بممارسات الاستدامة البيئية.",
+  "n": 344
+ },
+ {
+  "code": "EFS.14",
+  "type": "دليل التطابق",
+  "page": 239,
+  "en": "The hospital demonstrates green infrastructure solutions to reduce the use of energy and water.",
+  "ar": "يُظهر المستشفى حلول بنية تحتية خضراء لتقليل استخدام الطاقة والمياه.",
+  "n": 345
+ },
+ {
+  "code": "EFS.14",
+  "type": "معايير مرتبطة",
+  "page": 239,
+  "en": "WFM.08 Continuous Education Program, EFS.02 Environment and facility safety monitoring, OGM.08 Hospital leaders, EFS.06 Hazardous materials safety and waste management",
+  "ar": "WFM.08 برنامج التعليم المستمر؛ EFS.02 متابعة سلامة البيئة والمرافق؛ OGM.08 قادة المستشفى؛ EFS.06 سلامة المواد الخطرة وإدارة النفايات.",
+  "n": 346
+ }
+]
