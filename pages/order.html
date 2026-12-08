@@ -1,13 +1,13 @@
 <!doctype html><html lang="ar" dir="rtl"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>اطلب خدمة — تسلملي</title>
-<meta name="description" content="اطلب تقييمًا مبدئيًا مجانيًا أو خدمة تهيئة: اختر الخدمة، اكتب بريدك وتفاصيلك، وأرسل الطلب. لا دفع على الموقع ولا بيانات تُحفظ فيه.">
+<meta name="description" content="اطلب فحص الجاهزية الأولية أو خدمة تهيئة: اختر الخدمة، اكتب بريدك وتفاصيلك، وأرسل الطلب. لا دفع على الموقع ولا بيانات تُحفظ فيه.">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:site_name" content="تسلملي">
 <meta property="og:title" content="اطلب خدمة — تسلملي">
-<meta property="og:description" content="اطلب تقييمًا مبدئيًا مجانيًا أو خدمة تهيئة: اختر الخدمة، اكتب بريدك وتفاصيلك، وأرسل الطلب. لا دفع على الموقع ولا بيانات تُحفظ فيه.">
+<meta property="og:description" content="اطلب فحص الجاهزية الأولية أو خدمة تهيئة: اختر الخدمة، اكتب بريدك وتفاصيلك، وأرسل الطلب. لا دفع على الموقع ولا بيانات تُحفظ فيه.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://tasleemly.github.io/pages/order.html">
 <meta property="og:url" content="https://tasleemly.github.io/pages/order.html">
@@ -38,7 +38,7 @@
   <select id="svc" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px">
     <option value="">— اختر —</option><option value="gap" data-name="تقييم فجوات وقراءة أولية" data-eg="6,000–9,000" data-sa="3,000–5,000" data-ae="7,000–9,000" data-qa="7,000–9,000" data-kw="600–750">تقييم فجوات وقراءة أولية</option><option value="evidence" data-name="بناء ملف الأدلة" data-eg="25,000–40,000" data-sa="12,000–20,000" data-ae="11,000–18,000" data-qa="11,000–18,000" data-kw="900–1,500">بناء ملف الأدلة</option><option value="mock" data-name="الزيارة التقييمية" data-eg="12,000–18,000" data-sa="6,000–9,000" data-ae="9,000–15,000" data-qa="9,000–15,000" data-kw="750–1,250">الزيارة التقييمية</option><option value="analytics" data-name="تحليل بيانات ومؤشرات شهري" data-eg="4,000–7,000 / شهر" data-sa="2,000–3,500 / شهر" data-ae="2,000–4,000 / شهر" data-qa="2,000–4,000 / شهر" data-kw="170–330 / شهر">تحليل بيانات ومؤشرات شهري</option>
   </select>
-  <p style="font-size:13px;color:#5C6B68;margin:-8px 0 14px">قبل الشراء: الفحص مجاني وعن بُعد، حتى ٣١ ديسمبر ٢٠٢٦.</p>
+  <p style="font-size:13px;color:#5C6B68;margin:-8px 0 14px">قبل الشراء: فحص الجاهزية الأولية مجاني وعن بُعد، حتى ٣١ ديسمبر ٢٠٢٦.</p>
   <label for="cty" style="font-size:14px;color:#5C6B68">الدولة</label>
   <select id="cty" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px">
     <option value="eg">مصر</option>
@@ -70,6 +70,7 @@
     <button id="copy" type="button" class="btn ghost">انسخ الطلب</button></div>
   <div id="ok" style="display:none;background:#E7F3F0;border:1px solid #AFD9E8;border-radius:12px;padding:14px;margin-top:14px;color:#09486B;font-weight:700"></div>
   <p style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">النموذج يرسل طلبك إلينا مباشرة. لا يُحفظ شيء في الصفحة، ولا دفع على الموقع.</p>
+   <p style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">بإرسالك الطلب توافق على <a href="privacy.html">سياسة الخصوصية</a>.</p>
 
   </div><!-- /pane_order -->
   <div id="pane_inq" style="display:none">
@@ -88,7 +89,8 @@
   <div class="cta"><button id="qsend" type="button" class="btn primary">أرسل السؤال</button>
     <button id="qcopy" type="button" class="btn ghost">انسخ السؤال</button></div>
   <div id="qok" style="display:none;background:#E7F3F0;border:1px solid #AFD9E8;border-radius:12px;padding:14px;margin-top:14px;color:#09486B;font-weight:700"></div>
-  <p id="qnote" style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">يصلنا سؤالك على البريد، ويصلك الرد على بريدك. لا دفع على الموقع، ولا تُحفظ بيانات في الصفحة.</p>
+  <p style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">بإرسالك السؤال توافق على <a href="privacy.html">سياسة الخصوصية</a>.</p>
+   <p id="qnote" style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">يصلنا سؤالك على البريد، ويصلك الرد على بريدك. لا دفع على الموقع، ولا تُحفظ بيانات في الصفحة.</p>
   </div>
 </div></div></section>
 <script>
@@ -206,7 +208,7 @@
   <strong>تسلملي</strong> — تهيئة للاعتماد بأدلة، لا بوعود.<br>
   <a href="../pages/order.html">أرسل طلبك من النموذج</a>
   <div class="note">الأسعار نطاقات مبدئية تُثبَّت كتابة في عرض كل مهمة حسب حجم المنشأة وتخصصها.</div>
-</div><div style="margin-top:8px">تابعنا: <a href="https://www.youtube.com/@Tasleemly">يوتيوب</a> · <a href="https://www.linkedin.com/company/147066011/">لينكدإن</a> · <a href="https://www.facebook.com/tasleemly">فيسبوك</a></div></footer>
+</div><div style="margin-top:8px">تابعنا: <a href="https://www.youtube.com/@Tasleemly">يوتيوب</a> · <a href="https://www.linkedin.com/company/147066011/">لينكدإن</a> · <a href="https://www.facebook.com/tasleemly">فيسبوك</a></div><div style="margin-top:8px"><a href="privacy.html">سياسة الخصوصية</a></div></footer>
 <script src="../assets/site.js"></script>
 <script>
 (function(){
