@@ -21,8 +21,13 @@
 <a class="brand" href="../../index.html"><img src="../../assets/logo-lockup.png" alt="Tasleemly" width="153" height="50"></a>
 <nav class="links"><a href="../../index.html">Home</a><a href="../../library.html">Chapters</a><a href="../../pages/products.html">Services</a><a href="../../pages/pricing.html">Prices</a><a href="../../pages/order.html" style="color:#0D6B94">Request</a><a href="../../pages/faq.html">FAQ</a><a href="../../pages/about.html">About</a><a href="../../pages/contact.html">Contact</a><a href="../../index.html" style="font-weight:700">العربية</a></nav>
 </div></header>
-<div class="wrap hero"><h1>Request a service</h1><p>Pick the service, enter your email and details, then send. We reply to your email, and no payment is taken on this site.</p></div>
+<div class="wrap hero"><h1>Request a service</h1><p>Pick the service, enter your email and details, then send, or ask a question. We reply to your email, and no payment is taken on this site.</p></div>
 <section><div class="wrap"><div class="card" style="max-width:720px">
+  <div style="display:flex;gap:8px;margin:0 0 16px">
+    <button id="tb_order" type="button" class="btn primary" style="flex:1" aria-pressed="true">Request</button>
+    <button id="tb_inq" type="button" class="btn ghost" style="flex:1" aria-pressed="false">Question</button>
+  </div>
+  <div id="pane_order">
 <label for="svc" style="font-size:14px;color:#5C6B68">Service</label>
 <select id="svc" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px"><option value="">— choose —</option><option value="gap" data-name="Gap assessment and first read" data-eg="6,000–9,000" data-sa="3,000–5,000" data-ae="7,000–9,000" data-qa="7,000–9,000" data-kw="600–750">Gap assessment and first read</option><option value="evidence" data-name="Evidence file build" data-eg="25,000–40,000" data-sa="12,000–20,000" data-ae="11,000–18,000" data-qa="11,000–18,000" data-kw="900–1,500">Evidence file build</option><option value="mock" data-name="Assessment visit" data-eg="12,000–18,000" data-sa="6,000–9,000" data-ae="9,000–15,000" data-qa="9,000–15,000" data-kw="750–1,250">Assessment visit</option><option value="analytics" data-name="Monthly data and KPI analysis" data-eg="4,000–7,000 / month" data-sa="2,000–3,500 / month" data-ae="2,000–4,000 / month" data-qa="2,000–4,000 / month" data-kw="170–330 / month">Monthly data and KPI analysis</option></select>
 <p style="font-size:13px;color:#5C6B68;margin:-8px 0 14px">Before you buy: the preliminary assessment is free and remote, until 31 December 2026.</p>
@@ -43,6 +48,26 @@
 <div class="cta"><button id="send" type="button" class="btn primary">Send request</button><button id="copy" type="button" class="btn ghost">Copy request</button></div>
 <div id="ok" style="display:none;background:#E7F3F0;border:1px solid #AFD9E8;border-radius:12px;padding:14px;margin-top:14px;color:#09486B;font-weight:700"></div>
 <p style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">The form sends your request straight to us. Nothing is stored in the page, and no payment is taken on the site.</p>
+
+  </div><!-- /pane_order -->
+  <div id="pane_inq" style="display:none">
+  <p style="margin:0 0 14px;font-size:14.5px;color:#263B37">Write your question and we will reply to your email. For anything urgent, message us on <a href="https://m.me/tasleemly" target="_blank" rel="noopener">Messenger</a>.</p>
+  <div class="row2">
+    <div><label for="qn" style="font-size:14px;color:#5C6B68">Your name</label>
+      <input id="qn" type="text" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder=""></div>
+    <div><label for="qe" style="font-size:14px;color:#5C6B68">Your email (for our reply)</label>
+      <input id="qe" type="email" dir="ltr" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="name@example.com"></div>
+  </div>
+  <label for="qp" style="font-size:14px;color:#5C6B68">Phone (optional)</label>
+  <input id="qp" type="tel" dir="ltr" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="+20 1X XXX XXXX">
+  <label for="qq" style="font-size:14px;color:#5C6B68">Your question</label>
+  <textarea id="qq" rows="4" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="Tell us what you need to know"></textarea>
+  <div id="qerr" style="font-size:14px;color:#A3462B;min-height:20px;margin-bottom:10px"></div>
+  <div class="cta"><button id="qsend" type="button" class="btn primary">Send question</button>
+    <button id="qcopy" type="button" class="btn ghost">Copy question</button></div>
+  <div id="qok" style="display:none;background:#E7F3F0;border:1px solid #AFD9E8;border-radius:12px;padding:14px;margin-top:14px;color:#09486B;font-weight:700"></div>
+  <p id="qnote" style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">Your question reaches us by email and our reply comes to your inbox. No payment on this site, and nothing is stored in the page.</p>
+  </div>
 </div></div></section>
 <script>
 (function(){
@@ -116,4 +141,64 @@
 <a href="../../pages/order.html">Send a request</a>
 <div class="note">Prices are initial ranges, fixed in writing in each engagement&#x27;s offer based on facility size and specialty.</div></div><div style="margin-top:8px">Follow us: <a href="https://www.youtube.com/@Tasleemly">YouTube</a> · <a href="https://www.linkedin.com/company/147066011/">LinkedIn</a> · <a href="https://www.facebook.com/tasleemly">Facebook</a></div></footer>
 <script src="../../assets/site.js"></script>
+<script>
+(function(){
+  var EP="https://script.google.com/macros/s/AKfycbwWFRf37HuV6BM8vjqBzjRyc0hoenHpAbX9SGPdyB1uOUM6y98e7QHlTJof-D_q7JGg/exec", TOKEN="N8w-a6SgUGEmaiqDuqZHNp-E", CONTACT="tasleemly.team@gmail.com", T0=Date.now(), can=false;
+  var bO=document.getElementById('tb_order'), bI=document.getElementById('tb_inq'),
+      pO=document.getElementById('pane_order'), pI=document.getElementById('pane_inq');
+  if(!bO||!bI||!pO||!pI) return;
+  function paint(o){
+    bO.className='btn '+(o?'primary':'ghost'); bI.className='btn '+(o?'ghost':'primary');
+    bO.setAttribute('aria-pressed',o?'true':'false'); bI.setAttribute('aria-pressed',o?'false':'true');
+    pO.style.display=o?'':'none'; pI.style.display=o?'none':'';
+  }
+  bO.addEventListener('click',function(){ paint(true); });
+  bI.addEventListener('click',function(){ paint(false); });
+  var nm=document.getElementById('qn'), em=document.getElementById('qe'), ph=document.getElementById('qp'),
+      qq=document.getElementById('qq'), err=document.getElementById('qerr'), ok=document.getElementById('qok'),
+      send=document.getElementById('qsend'), cp=document.getElementById('qcopy'), note=document.getElementById('qnote');
+  function valid(){
+    if(!nm.value.trim()){ err.textContent='Enter your name.'; return false; }
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em.value.trim())){ err.textContent='Enter a valid email so our reply reaches you.'; return false; }
+    if(qq.value.trim().length<5){ err.textContent='Write your question.'; return false; }
+    err.textContent=''; return true;
+  }
+  function b(){
+    return { kind:'inquiry', name:nm.value.trim(), email:em.value.trim(), phone:ph.value.trim(),
+      question:qq.value.trim(), details:qq.value.trim(), source:'الموقع', token:TOKEN, t0:T0,
+      website:(document.getElementById('hp_xq28')||{value:''}).value, page:location.href };
+  }
+  function txt(){
+    var d=b(), L=['Question — Tasleemly', 'Name: '+d.name, 'Email: '+d.email];
+    if(d.phone){ L.push('Phone: '+d.phone); }
+    L.push('Question: '+d.question);
+    return L.join(String.fromCharCode(10));
+  }
+  function fallback(){
+    var t=txt();
+    if(navigator.clipboard){ navigator.clipboard.writeText(t); }
+    ok.style.display='block';
+    ok.innerHTML='Your question is ready and copied. Send it to '+'<a href="mailto:'+CONTACT+'?subject='+encodeURIComponent('Question — Tasleemly')+'&body='+encodeURIComponent(t)+'">'+CONTACT+'</a>'+' or on Messenger, and our reply will reach your inbox.';
+  }
+  function applyCap(){
+    if(!can){ send.style.display='none'; note.textContent='Direct sending from this page opens shortly. For now: copy your question and send it to '+CONTACT+' or on Messenger.'; }
+  }
+  send.addEventListener('click',function(){
+    if(!valid()) return;
+    if(!can){ fallback(); return; }
+    send.disabled=true; send.textContent='Sending…';
+    fetch(EP,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(b())})
+      .then(function(r){ return r.json(); })
+      .then(function(j){
+        send.disabled=false; send.textContent='Send question';
+        if(j && j.ok){ ok.style.display='block'; ok.textContent='Got your question. Our reply will reach '+b().email+'.'; }
+        else { err.textContent=((j&&j.message)?j.message+' ':'Could not send. ')+'You can also send it to '+CONTACT+'.'; fallback(); }
+      })
+      .catch(function(){ send.disabled=false; send.textContent='Send question'; err.textContent='Connection failed. Copy your question and send it to '+CONTACT+'.'; fallback(); });
+  });
+  cp.addEventListener('click',function(){ if(valid()) fallback(); });
+  fetch(EP,{method:'GET'}).then(function(r){ return r.json(); })
+    .then(function(j){ can=!!(j&&j.inquiry); applyCap(); }).catch(applyCap);
+})();
+</script>
 </body></html>
