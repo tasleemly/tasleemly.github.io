@@ -1,12 +1,12 @@
 <!doctype html><html lang="en" dir="ltr"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Request a service — Tasleemly</title>
-<meta name="description" content="Request a free preliminary assessment or an accreditation readiness service. No payment on the site.">
+<meta name="description" content="Request a free initial readiness check or an accreditation readiness service. No payment on the site.">
 <meta name="robots" content="index,follow">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Tasleemly">
 <meta property="og:title" content="Request a service — Tasleemly">
-<meta property="og:description" content="Request a free preliminary assessment or an accreditation readiness service. No payment on the site.">
+<meta property="og:description" content="Request a free initial readiness check or an accreditation readiness service. No payment on the site.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://tasleemly.github.io/en/pages/order.html">
 <meta property="og:url" content="https://tasleemly.github.io/en/pages/order.html">
@@ -30,7 +30,7 @@
   <div id="pane_order">
 <label for="svc" style="font-size:14px;color:#5C6B68">Service</label>
 <select id="svc" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px"><option value="">— choose —</option><option value="gap" data-name="Gap assessment and first read" data-eg="6,000–9,000" data-sa="3,000–5,000" data-ae="7,000–9,000" data-qa="7,000–9,000" data-kw="600–750">Gap assessment and first read</option><option value="evidence" data-name="Evidence file build" data-eg="25,000–40,000" data-sa="12,000–20,000" data-ae="11,000–18,000" data-qa="11,000–18,000" data-kw="900–1,500">Evidence file build</option><option value="mock" data-name="Assessment visit" data-eg="12,000–18,000" data-sa="6,000–9,000" data-ae="9,000–15,000" data-qa="9,000–15,000" data-kw="750–1,250">Assessment visit</option><option value="analytics" data-name="Monthly data and KPI analysis" data-eg="4,000–7,000 / month" data-sa="2,000–3,500 / month" data-ae="2,000–4,000 / month" data-qa="2,000–4,000 / month" data-kw="170–330 / month">Monthly data and KPI analysis</option></select>
-<p style="font-size:13px;color:#5C6B68;margin:-8px 0 14px">Before you buy: the preliminary assessment is free and remote, until 31 December 2026.</p>
+<p style="font-size:13px;color:#5C6B68;margin:-8px 0 14px">Before you buy: the initial readiness check is free and remote, until 31 December 2026.</p>
 <label for="cty" style="font-size:14px;color:#5C6B68">Country</label>
 <select id="cty" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px"><option value="eg">Egypt</option><option value="sa">Saudi Arabia</option><option value="ae">United Arab Emirates</option><option value="qa">Qatar</option><option value="kw">Kuwait</option><option value="other">Other</option></select>
 <div id="plist" style="background:#F8F6F1;border:1px solid #E4DCCF;border-radius:12px;padding:12px 14px;margin:0 0 14px;font-size:14px;color:#263B37"></div>
@@ -48,6 +48,7 @@
 <div class="cta"><button id="send" type="button" class="btn primary">Send request</button><button id="copy" type="button" class="btn ghost">Copy request</button></div>
 <div id="ok" style="display:none;background:#E7F3F0;border:1px solid #AFD9E8;border-radius:12px;padding:14px;margin-top:14px;color:#09486B;font-weight:700"></div>
 <p style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">The form sends your request straight to us. Nothing is stored in the page, and no payment is taken on the site.</p>
+   <p style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">By sending your request you agree to our <a href="privacy.html">privacy policy</a>.</p>
 
   </div><!-- /pane_order -->
   <div id="pane_inq" style="display:none">
@@ -66,7 +67,8 @@
   <div class="cta"><button id="qsend" type="button" class="btn primary">Send question</button>
     <button id="qcopy" type="button" class="btn ghost">Copy question</button></div>
   <div id="qok" style="display:none;background:#E7F3F0;border:1px solid #AFD9E8;border-radius:12px;padding:14px;margin-top:14px;color:#09486B;font-weight:700"></div>
-  <p id="qnote" style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">Your question reaches us by email and our reply comes to your inbox. No payment on this site, and nothing is stored in the page.</p>
+  <p style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">By sending your question you agree to our <a href="privacy.html">privacy policy</a>.</p>
+   <p id="qnote" style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">Your question reaches us by email and our reply comes to your inbox. No payment on this site, and nothing is stored in the page.</p>
   </div>
 </div></div></section>
 <script>
@@ -87,7 +89,7 @@
   var plist=document.getElementById('plist');
   function renderPrices(){
     var c=cty.value;
-    if(!CUR[c]){ plist.innerHTML='<b>Other country:</b> the price is set in a written offer after the free preliminary assessment.'; return; }
+    if(!CUR[c]){ plist.innerHTML='<b>Other country:</b> the price is set in a written offer after the free initial readiness check.'; return; }
     var h='<b style="color:#09486B">Service prices in '+cty.selectedOptions[0].textContent+' (ranges, fixed in writing in the offer):</b><ul style="margin:8px 0 0;padding-inline-start:20px">';
     for(var i=0;i<svc.options.length;i++){ var o=svc.options[i]; if(!o.value) continue; h+='<li>'+o.dataset.name+': <b dir="ltr">'+o.dataset[c]+'</b> '+CUR[c]+'</li>'; }
     plist.innerHTML=h+'</ul>';
@@ -97,7 +99,7 @@
   function upd(){var o=svc.selectedOptions[0],p=pr();if(!p){sum.textContent='No service selected';return;}
     var c=cty.value,t=o.dataset.name+' — ';
     if(CUR[c]&&p.n){t+='from '+fmt(p.n)+' '+CUR[c];}
-    else{t+='priced in a written offer after the free preliminary assessment';}
+    else{t+='priced in a written offer after the free initial readiness check';}
     if(active&&p.label&&CUR[c]){t+=' after '+p.label;}
     sum.textContent=t;}
   function tryApply(c){var p=find(c);if(!c||!c.trim()){active=null;pmsg.textContent='';upd();return;}
@@ -108,7 +110,7 @@
       country:cty.selectedOptions[0].textContent,promo:(active?active.code:pin.value.trim().toUpperCase()),price_value:(p&&CUR[p.c])?p.n:0,price_currency:CUR[p?p.c:'']||'',
       token:TOKEN,t0:T0,website:document.getElementById('hp_xq28').value,page:location.href};}
   function text(){var d=payload();return ['Service request — Tasleemly','Name: '+d.name,'Email: '+d.email,'Service: '+d.service,
-    'Country: '+d.country,'Quoted: '+(d.price_value?('from '+fmt(d.price_value)+' '+d.price_currency):'after the free preliminary assessment')+(d.promo?' — code '+d.promo:''),'Details: '+d.details].join(String.fromCharCode(10));}
+    'Country: '+d.country,'Quoted: '+(d.price_value?('from '+fmt(d.price_value)+' '+d.price_currency):'after the free initial readiness check')+(d.promo?' — code '+d.promo:''),'Details: '+d.details].join(String.fromCharCode(10));}
   function validate(){var d=payload();
     if(!d.service_id){err.textContent='Choose a service first.';return false;}
     if(!d.name){err.textContent='Enter your name.';return false;}
@@ -139,7 +141,7 @@
 <footer class="site"><div class="wrap">
 <strong>Tasleemly</strong> — Accreditation readiness with evidence, not promises.<br>
 <a href="../../pages/order.html">Send a request</a>
-<div class="note">Prices are initial ranges, fixed in writing in each engagement&#x27;s offer based on facility size and specialty.</div></div><div style="margin-top:8px">Follow us: <a href="https://www.youtube.com/@Tasleemly">YouTube</a> · <a href="https://www.linkedin.com/company/147066011/">LinkedIn</a> · <a href="https://www.facebook.com/tasleemly">Facebook</a></div></footer>
+<div class="note">Prices are initial ranges, fixed in writing in each engagement&#x27;s offer based on facility size and specialty.</div></div><div style="margin-top:8px">Follow us: <a href="https://www.youtube.com/@Tasleemly">YouTube</a> · <a href="https://www.linkedin.com/company/147066011/">LinkedIn</a> · <a href="https://www.facebook.com/tasleemly">Facebook</a></div><div style="margin-top:8px"><a href="privacy.html">Privacy Policy</a></div></footer>
 <script src="../../assets/site.js"></script>
 <script>
 (function(){
