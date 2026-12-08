@@ -81,7 +81,7 @@
   var plist=document.getElementById('plist');
   function renderPrices(){
     var c=cty.value;
-    if(!CUR[c]){ plist.innerHTML='<b>دولة أخرى:</b> يُحدَّد السعر في عرض مكتوب بعد التقييم المبدئي المجاني.'; return; }
+    if(!CUR[c]){ plist.innerHTML='<b>دولة أخرى:</b> يُحدَّد السعر في عرض مكتوب بعد فحص الجاهزية الأولية.'; return; }
     var h='<b style="color:#09486B">أسعار الخدمات في '+cty.selectedOptions[0].textContent+' (نطاقات تُثبَّت كتابة في العرض):</b><ul style="margin:8px 0 0;padding-inline-start:20px">';
     for(var i=0;i<svc.options.length;i++){ var o=svc.options[i]; if(!o.value) continue; h+='<li>'+o.dataset.name+': <b dir="ltr">'+o.dataset[c]+'</b> '+CUR[c]+'</li>'; }
     plist.innerHTML=h+'</ul>';
@@ -101,7 +101,7 @@
     if(!p){ sum.textContent='لم تختر خدمة بعد'; return; }
     var c=cty.value, t=o.dataset.name+' — ';
     if(CUR[c]&&p.n){ t+='يبدأ من '+fmt(p.n)+' '+CUR[c]; }
-    else { t+='يُحدَّد السعر في عرض مكتوب بعد التقييم المبدئي المجاني'; }
+    else { t+='يُحدَّد السعر في عرض مكتوب بعد فحص الجاهزية الأولية'; }
     if(active&&p.label&&CUR[c]){ t+=' (بعد خصم '+p.label+')'; }
     sum.textContent=t;
   }
@@ -125,7 +125,7 @@
   }
   function text(){
     var d=payload();
-    var prc=d.price_value?('يبدأ من '+fmt(d.price_value)+' '+d.price_currency):'يُحدَّد بعد التقييم المبدئي';
+    var prc=d.price_value?('يبدأ من '+fmt(d.price_value)+' '+d.price_currency):'يُحدَّد بعد فحص الجاهزية الأولية';
     var lines=['طلب خدمة — تسلملي','الاسم: '+d.name,'الدولة: '+d.country,'البريد: '+d.email,'الخدمة: '+d.service,
       'السعر المعروض: '+prc+(d.promo?' — كود '+d.promo:''),
       'التفاصيل: '+d.details];
