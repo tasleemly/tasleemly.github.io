@@ -74,7 +74,7 @@
 
   </div><!-- /pane_order -->
   <div id="pane_inq" style="display:none">
-  <p style="margin:0 0 14px;font-size:14.5px;color:#263B37">اكتب سؤالك، وسيصلك ردّنا على بريدك. وللتواصل العاجل، راسلنا على <a href="https://m.me/tasleemly" target="_blank" rel="noopener">ماسنجر</a>.</p>
+  <p style="margin:0 0 14px;font-size:14.5px;color:#263B37">اكتب سؤالك، وسيصلك ردّنا على بريدك.</p>
   <div class="row2">
     <div><label for="qn" style="font-size:14px;color:#5C6B68">اسمك</label>
       <input id="qn" type="text" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="الاسم كما تحب أن نناديك"></div>
@@ -244,10 +244,10 @@
     var t=txt();
     if(navigator.clipboard){ navigator.clipboard.writeText(t); }
     ok.style.display='block';
-    ok.innerHTML='السؤال جاهز ومنسوخ. أرسله إلينا على '+'<a href="mailto:'+CONTACT+'?subject='+encodeURIComponent('استفسار — تسلملي')+'&body='+encodeURIComponent(t)+'">'+CONTACT+'</a>'+' أو على ماسنجر، وسيصلك ردّنا على بريدك.';
+    ok.innerHTML='السؤال جاهز ومنسوخ. أرسله إلينا على '+'<a href="mailto:'+CONTACT+'?subject='+encodeURIComponent('استفسار — تسلملي')+'&body='+encodeURIComponent(t)+'">'+CONTACT+'</a>'+'، وسيصلك ردّنا على بريدك.';
   }
   function applyCap(){
-    if(!can){ send.style.display='none'; note.textContent='الإرسال المباشر من الصفحة سيُتاح قريبًا. حاليًا: انسخ سؤالك وأرسله إلى '+CONTACT+' أو على ماسنجر.'; }
+    if(!can){ send.style.display='none'; note.textContent='الإرسال المباشر من الصفحة سيُتاح قريبًا. حاليًا: انسخ سؤالك وأرسله إلى '+CONTACT+'.'; }
   }
   send.addEventListener('click',function(){
     if(!valid()) return;
