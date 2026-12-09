@@ -22,4 +22,10 @@
   <url><loc>https://tasleemly.github.io/hosp-apc.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://tasleemly.github.io/hosp-gsr.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://tasleemly.github.io/instruments/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://tasleemly.github.io/instruments/apc.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://tasleemly.github.io/instruments/ipc.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://tasleemly.github.io/instruments/qpi.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://tasleemly.github.io/instruments/gsr.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://tasleemly.github.io/instruments/wfm.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://tasleemly.github.io/instruments/mms.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>
