@@ -9,7 +9,7 @@
     ar: {
       appTitle: 'مقر تسلملي الافتراضي', preview: 'معاينة', role: 'الدور',
       roleOwner: 'المالك (حسام)', roleTeam: 'عضو فريق', roleClient: 'عميل',
-      view3d: 'المكتب ٣D', view2d: 'لوحة 2D',
+      view3d: 'المكتب 3D', view2d: 'لوحة 2D',
       storage: 'البيانات محفوظة على الجهاز ده فقط في المتصفح (localStorage). مفيش مزامنة بين الأجهزة ولا قاعدة بيانات سحابية في النسخة دي. تقدر تصدّر نسخة JSON من الإعدادات.',
       tabs: { office: 'المكتب', team: 'الفريق', tasks: 'المهام', today: 'اليوم', leads: 'عملاء محتملون', settings: 'الإعدادات' },
       hint: 'اسحب للدوران · عجلة الماوس للتقريب · اضغط على أي شخص أو قسم',
@@ -17,6 +17,7 @@
       quickNav: 'تنقل سريع',
       pickSomeone: 'اضغط على شخص أو قسم في المكتب، أو اختار من التنقل السريع.',
       dept: 'القسم', people: 'الأشخاص', openTasks: 'مهام مفتوحة',
+      entrance: 'المدخل', corridor: 'الممر', tasksTitle: 'لوحة المهام',
       responsibilities: 'المسؤوليات', deliverable: 'اللي بيسلّمه', lastUpdate: 'آخر تحديث',
       availability: 'التوفر', currentTasks: 'المهام الحالية',
       availAvailable: 'متاح', availBusy: 'مشغول', availAway: 'خارج المكتب',
@@ -36,7 +37,7 @@
       settings: 'الإعدادات', company: 'بيانات الشركة', companyName: 'اسم الشركة', tagline: 'الوصف المختصر',
       departments: 'الأقسام', teamMembers: 'الفريق', permissions: 'الصلاحيات', data: 'البيانات', integrations: 'التكاملات', about: 'عن النسخة',
       exportJson: 'تصدير JSON', importJson: 'استيراد JSON', clearDemo: 'امسح البيانات التجريبية', wipe: 'امسح كل البيانات',
-      demoBadge: 'تجريبي', demoNote: 'البيانات المعلّمة «تجريبي» بتتزود مع النسخة الأولى، وبتتمسح بزر واحد من الإعدادات.',
+      demoBadge: 'تجريبي', demoData: 'بيانات تجريبية', demoNote: 'البيانات المعلّمة «تجريبي» بتتزود مع النسخة الأولى، وبتتمسح بزر واحد من الإعدادات.',
       roleOwnerDesc: 'المالك: يعدّل الإعدادات والأقسام والأشخاص والصلاحيات وكل المهام.',
       roleTeamDesc: 'عضو فريق: يشوف المكتب والفريق والمهام، ويحدّث حالة مهامه هو بس.',
       roleClientDesc: 'عميل: يشوف مهام مشروعه هو بس، للقراءة فقط.',
@@ -65,6 +66,7 @@
       quickNav: 'Quick nav',
       pickSomeone: 'Click a person or a department in the office, or use quick nav.',
       dept: 'Department', people: 'People', openTasks: 'Open tasks',
+      entrance: 'Entrance', corridor: 'Corridor', tasksTitle: 'Task board',
       responsibilities: 'Responsibilities', deliverable: 'Deliverable', lastUpdate: 'Last update',
       availability: 'Availability', currentTasks: 'Current tasks',
       availAvailable: 'Available', availBusy: 'Busy', availAway: 'Away',
@@ -84,7 +86,7 @@
       settings: 'Settings', company: 'Company', companyName: 'Company name', tagline: 'Tagline',
       departments: 'Departments', teamMembers: 'Team', permissions: 'Permissions', data: 'Data', integrations: 'Integrations', about: 'About this version',
       exportJson: 'Export JSON', importJson: 'Import JSON', clearDemo: 'Clear demo data', wipe: 'Erase all data',
-      demoBadge: 'Demo', demoNote: 'Records marked Demo ship with the first version and can be cleared with one button in Settings.',
+      demoBadge: 'Demo', demoData: 'Demo data', demoNote: 'Records marked Demo ship with the first version and can be cleared with one button in Settings.',
       roleOwnerDesc: 'Owner: edits settings, departments, people, permissions and every task.',
       roleTeamDesc: 'Team member: sees the office, the team and the board, and updates status on their own tasks only.',
       roleClientDesc: 'Client: sees only their own project tasks, read-only.',
@@ -153,7 +155,7 @@
       role: 'owner',
       teamMemberId: 'p-sam',
       clientProject: '',
-      view: '3d',
+      view: '2d',
       company: { name: 'تسلملي', tagline: 'تهيئة المنشآت الصحية لاعتماد GAHAR' },
       office: { floor: '#F3ECE0', wall: '#FBF7F0', labels: true },
       departments: [
@@ -169,14 +171,14 @@
         { id: 'd-project', name: 'المشروع والجرد', color: '#3F6B4A', x: 18, z: -6 }
       ],
       people: [
-        { id: 'p-sam', name: 'سام', title: 'التنسيق والتنفيذ', deptId: 'd-coord', kind: 'persona', availability: 'available', responsibilities: ['واجهة حسام', 'توزيع الشغل ومتابعته', 'متابعة كل الأدوار والتقارير'], deliverable: 'تقرير يومي ٦:٣٠ص + لوحة تحديث', lastUpdate: 'آخر تقرير: ' + fmtDate(addDays(-1)), demo: true },
-        { id: 'p-qa', name: 'مراجعة الجودة', title: 'مراجعة كل محتوى أو صفحة قبل النشر', deptId: 'd-qa', kind: 'persona', availability: 'busy', responsibilities: ['مراجعة الصفحات والسكربتات قبل النشر', 'تدقيق المصطلحات والمعايير'], deliverable: '«معتمد» أو قائمة ملاحظات', lastUpdate: 'راجعت صفحة الأسعار: ' + fmtDate(addDays(-1)), demo: true },
-        { id: 'p-form', name: 'الفورم والاستفسارات', title: 'صيانة فورم الطلب والردود', deptId: 'd-form', kind: 'persona', availability: 'available', responsibilities: ['صيانة فورم الطلب', 'ردود الاستفسارات', 'تاب الاستفسارات في الشيت'], deliverable: 'فورم شغال + رد على كل استفسار', lastUpdate: 'آخر رد: ' + fmtDate(addDays(-1)), demo: true },
-        { id: 'p-channels', name: 'القنوات والنشر', title: 'يوتيوب ولينكدإن وفيسبوك', deptId: 'd-channels', kind: 'persona', availability: 'available', responsibilities: ['جدول النشر اليومي', 'الإعلان المتبادل بين القنوات'], deliverable: 'منشور/فيديو منشور + جدول محدّث', lastUpdate: 'نشر حلقة ١١: ' + fmtDate(addDays(-1)), demo: true },
-        { id: 'p-research', name: 'البحث والاستهداف', title: 'قوائم المنشآت وبيانات التواصل', deptId: 'd-research', kind: 'persona', availability: 'available', responsibilities: ['قائمة المنشآت الطبية', 'التحقق من الإيميلات'], deliverable: 'قائمة محدّثة بإيميلات مؤكدة', lastUpdate: '٢٤ منشأة مؤكدة', demo: true },
-        { id: 'p-follow', name: 'المتابعات', title: 'دفعات الإيميل المعتمدة', deptId: 'd-follow', kind: 'persona', availability: 'busy', responsibilities: ['دفعات متابعة بحد أقصى ٣ يوميًا', 'تسجيل الردود في سجل العملاء'], deliverable: 'سجل ردود + دفعة معتمدة', lastUpdate: '٣ متابعات يوم ' + fmtDate(addDays(-1)), demo: true },
-        { id: 'p-content', name: 'المحتوى والفيديو', title: 'سلسلة «جودة في دقيقة»', deptId: 'd-content', kind: 'persona', availability: 'busy', responsibilities: ['سكربت وصوت ورندر الحلقات', 'بوسترات وأغلفة'], deliverable: 'حلقة جاهزة للنشر', lastUpdate: 'حلقة ١٢ في الرندر', demo: true },
-        { id: 'p-project', name: 'المشروع والجرد', title: 'جرد المهام والنسخ الاحتياطي', deptId: 'd-project', kind: 'persona', availability: 'available', responsibilities: ['جرد المهام الخمسين', 'النسخ الاحتياطي ودليل التشغيل'], deliverable: 'نسخة احتياطية + جرد محدّث', lastUpdate: 'آخر نسخة: ' + fmtDate(addDays(-2)), demo: true }
+        { id: 'p-sam', name: 'سام', title: 'التنسيق والتنفيذ', deptId: 'd-coord', kind: 'persona', availability: 'available', responsibilities: ['واجهة حسام', 'توزيع الشغل ومتابعته', 'متابعة كل الأدوار والتقارير'], deliverable: 'تقرير يومي ٦:٣٠ص + لوحة تحديث', lastUpdate: 'تقرير يومي — ' + fmtDate(addDays(-1)), demo: true },
+        { id: 'p-qa', name: 'مروان', title: 'مراجعة كل محتوى أو صفحة قبل النشر', deptId: 'd-qa', kind: 'persona', availability: 'busy', responsibilities: ['مراجعة الصفحات والسكربتات قبل النشر', 'تدقيق المصطلحات والمعايير'], deliverable: '«معتمد» أو قائمة ملاحظات', lastUpdate: 'راجعت صفحة الأسعار: ' + fmtDate(addDays(-1)), demo: true },
+        { id: 'p-form', name: 'نور', title: 'صيانة فورم الطلب والردود', deptId: 'd-form', kind: 'persona', availability: 'available', responsibilities: ['صيانة فورم الطلب', 'ردود الاستفسارات', 'تاب الاستفسارات في الشيت'], deliverable: 'فورم شغال + رد على كل استفسار', lastUpdate: 'آخر رد: ' + fmtDate(addDays(-1)), demo: true },
+        { id: 'p-channels', name: 'ريم', title: 'يوتيوب ولينكدإن وفيسبوك', deptId: 'd-channels', kind: 'persona', availability: 'available', responsibilities: ['جدول النشر اليومي', 'الإعلان المتبادل بين القنوات'], deliverable: 'منشور/فيديو منشور + جدول محدّث', lastUpdate: 'نشر حلقة ١١: ' + fmtDate(addDays(-1)), demo: true },
+        { id: 'p-research', name: 'طارق', title: 'قوائم المنشآت وبيانات التواصل', deptId: 'd-research', kind: 'persona', availability: 'available', responsibilities: ['قائمة المنشآت الطبية', 'التحقق من الإيميلات'], deliverable: 'قائمة محدّثة بإيميلات مؤكدة', lastUpdate: '٢٤ منشأة مؤكدة', demo: true },
+        { id: 'p-follow', name: 'سارة', title: 'دفعات الإيميل المعتمدة', deptId: 'd-follow', kind: 'persona', availability: 'busy', responsibilities: ['دفعات متابعة بحد أقصى ٣ يوميًا', 'تسجيل الردود في سجل العملاء'], deliverable: 'سجل ردود + دفعة معتمدة', lastUpdate: '٣ متابعات يوم ' + fmtDate(addDays(-1)), demo: true },
+        { id: 'p-content', name: 'كريم', title: 'سلسلة «جودة في دقيقة»', deptId: 'd-content', kind: 'persona', availability: 'busy', responsibilities: ['سكربت وصوت ورندر الحلقات', 'بوسترات وأغلفة'], deliverable: 'حلقة جاهزة للنشر', lastUpdate: 'حلقة ١٢ في الرندر', demo: true },
+        { id: 'p-project', name: 'ياسمين', title: 'جرد المهام والنسخ الاحتياطي', deptId: 'd-project', kind: 'persona', availability: 'available', responsibilities: ['جرد المهام الخمسين', 'النسخ الاحتياطي ودليل التشغيل'], deliverable: 'نسخة احتياطية + جرد محدّث', lastUpdate: 'آخر نسخة: ' + fmtDate(addDays(-2)), demo: true }
       ],
       tasks: [
         { id: 't1', title: 'تسليم تقرير الجاهزية — مستشفى النور', project: 'اعتماد مستشفى النور', ownerId: 'p-sam', deptId: 'd-coord', due: t0, status: 'doing', output: 'تقرير ١٠ صفحات + ملخص تنفيذي', needsOwner: false, demo: true, history: [], updatedAt: t0 },
@@ -229,6 +231,12 @@
       var raw = localStorage.getItem(KEY);
       S = raw ? normalize(JSON.parse(raw)) : seed();
     } catch (e) { S = seed(); }
+    var NAME_FIX = { 'مراجعة الجودة': 'مروان', 'الفورم والاستفسارات': 'نور', 'القنوات والنشر': 'ريم', 'البحث والاستهداف': 'طارق', 'المتابعات': 'سارة', 'المحتوى والفيديو': 'كريم', 'المشروع والجرد': 'ياسمين' };
+    var fixed = false;
+    (S.people || []).forEach(function (p) {
+      if (NAME_FIX[p.name]) { p.name = NAME_FIX[p.name]; fixed = true; }
+    });
+    if (fixed) save();
     if (!localStorage.getItem(KEY)) save();
     LANG = S.lang || 'ar';
   }
@@ -483,7 +491,7 @@
       '<div class="small"><b>' + esc(t('lastUpdate')) + ':</b> ' + esc(p.lastUpdate || t('none')) + '</div>' +
       '<div style="margin-top:10px"><b class="small">' + esc(t('currentTasks')) + ' (' + tasks.length + ')</b>' +
       (tasks.length ? tasks.map(function (x) {
-        return '<button class="oi" data-open-task="' + x.id + '" style="margin-bottom:4px"><span><b>' + esc(x.title) + '</b><br><span>' + esc(statusLabel(x.status)) + ' · ' + esc(fmtDate(x.due)) + '</span></span></button>';
+        return '<button class="oi" data-open-task="' + x.id + '" style="margin-bottom:4px"><span><b>' + esc(x.title) + '</b><br><span>' + esc(statusLabel(x.status)) + ' · ' + esc(fmtDate(x.due)) + (x.demo ? ' · ' + esc(t('demoBadge')) : '') + '</span></span></button>';
       }).join('') : '<div class="empty">' + esc(t('emptyList')) + '</div>') + '</div>';
     if (canManage() || (isTeam() && S.teamMemberId === p.id)) {
       html += '<div class="row" style="margin-top:10px">' +
@@ -791,12 +799,37 @@
       loop();
     }
 
+    var fitRv = 48;
+
+    function computeFitR() {
+      if (!camera) return 48;
+      var sp = Math.sin(cam.phi), cp = Math.cos(cam.phi);
+      var pts = [], xs = [-27, 27], zs = [-19, 19], ys = [0, 5];
+      for (var i = 0; i < 2; i++) for (var j = 0; j < 2; j++) for (var k = 0; k < 2; k++) {
+        pts.push(new THREE.Vector3(xs[i], ys[k], zs[j]));
+      }
+      for (var r = 44; r <= 120; r += 2) {
+        camera.position.set(cam.tx + r * sp * Math.sin(cam.theta), cam.ty + r * cp, cam.tz + r * sp * Math.cos(cam.theta));
+        camera.lookAt(cam.tx, cam.ty, cam.tz);
+        camera.updateMatrixWorld();
+        var ok = true;
+        for (var p = 0; p < pts.length; p++) {
+          var v = pts[p].clone().project(camera);
+          if (Math.abs(v.x) > 0.93 || Math.abs(v.y) > 0.93) { ok = false; break; }
+        }
+        if (ok) return r;
+      }
+      return 120;
+    }
+
     function applyCam() {
       var sp = Math.sin(cam.phi), cp = Math.cos(cam.phi);
+      var rr = cam.r;
+      if (!goal && cam.r >= 44) rr = Math.max(cam.r, fitRv);
       camera.position.set(
-        cam.tx + cam.r * sp * Math.sin(cam.theta),
-        cam.ty + cam.r * cp,
-        cam.tz + cam.r * sp * Math.cos(cam.theta)
+        cam.tx + rr * sp * Math.sin(cam.theta),
+        cam.ty + rr * cp,
+        cam.tz + rr * sp * Math.cos(cam.theta)
       );
       camera.lookAt(cam.tx, cam.ty, cam.tz);
     }
@@ -805,10 +838,13 @@
       requestAnimationFrame(loop);
       if (!built) return;
       if (canvas.clientWidth && (canvas.clientWidth !== lastW || canvas.clientHeight !== lastH)) {
+        var first = lastW === 0;
         lastW = canvas.clientWidth; lastH = canvas.clientHeight;
         renderer.setSize(lastW, lastH, false);
         camera.aspect = lastW / Math.max(1, lastH);
         camera.updateProjectionMatrix();
+        if (first && camera.aspect < 1.75) { cam.phi = 0.62; }
+        fitRv = computeFitR();
       }
       if (goal) {
         ['theta', 'phi', 'r', 'tx', 'ty', 'tz'].forEach(function (k) {
@@ -904,70 +940,243 @@
     return { ensure: ensure, rebuild: rebuild, focus: focus, focusPerson: focusPerson, failed: function () { return failed; } };
   })();
 
-  /* ---------------- 2D floor plan ---------------- */
-  function planLayout() {
-    var narrow = window.innerWidth < 760;
-    var pos = {};
-    if (!narrow) {
-      S.departments.forEach(function (d) {
-        pos[d.id] = { left: ((d.x + 27) / 54) * 100, top: ((d.z + 19) / 38) * 100, w: 20, h: 21 };
-      });
-    } else {
-      S.departments.forEach(function (d, i) {
-        if (d.id === 'd-reception' || d.id === 'd-meeting') {
-          pos[d.id] = { left: d.id === 'd-reception' ? 72 : 26, top: 11, w: 44, h: 15 };
-        }
-      });
-      var work = S.departments.filter(function (d) { return d.id !== 'd-reception' && d.id !== 'd-meeting'; });
-      work.forEach(function (d, i) {
-        var col = i % 2, row = Math.floor(i / 2);
-        pos[d.id] = { left: col ? 72 : 26, top: 30 + row * 18, w: 44, h: 15 };
-      });
+  /* ---------------- 2D floor plan (SVG) ---------------- */
+  var FLOOR = {
+    wide: {
+      vb: '0 0 1180 700',
+      wall: { x: 14, y: 14, w: 1152, h: 652 },
+      corr: { x: 252, y: 272, w: 908, h: 96 },
+      corrLabel: { x: 902, y: 332, rot: 0 },
+      entrance: { x: 96, y: 666, w: 92 },
+      board: { x: 424, y: 278, w: 200, h: 58 },
+      fs: { name: 15, count: 11.5, ini: 10, pname: 9.5 },
+      rooms: [
+        { id: 'd-reception', x: 28, y: 28, w: 208, h: 624, door: { side: 'right', at: 0.55 }, furn: 'reception' },
+        { id: 'd-meeting', x: 268, y: 28, w: 244, h: 228, door: { side: 'bottom', at: 0.5 }, furn: 'meeting' },
+        { id: 'd-qa', x: 528, y: 28, w: 264, h: 228, door: { side: 'bottom', at: 0.5 } },
+        { id: 'd-channels', x: 808, y: 28, w: 168, h: 228, door: { side: 'bottom', at: 0.5 } },
+        { id: 'd-content', x: 984, y: 28, w: 168, h: 228, door: { side: 'bottom', at: 0.5 } },
+        { id: 'd-coord', x: 268, y: 384, w: 236, h: 260, door: { side: 'top', at: 0.5 } },
+        { id: 'd-form', x: 520, y: 384, w: 236, h: 260, door: { side: 'top', at: 0.5 } },
+        { id: 'd-research', x: 772, y: 384, w: 190, h: 120, door: { side: 'top', at: 0.7 }, door2: { side: 'bottom', at: 0.3 } },
+        { id: 'd-follow', x: 772, y: 520, w: 190, h: 124, door: { side: 'top', at: 0.3 } },
+        { id: 'd-project', x: 978, y: 384, w: 174, h: 260, door: { side: 'top', at: 0.5 } }
+      ]
+    },
+    narrow: {
+      vb: '0 0 440 932',
+      wall: { x: 10, y: 10, w: 420, h: 880 },
+      corr: { x: 196, y: 22, w: 48, h: 854 },
+      corrLabel: { x: 220, y: 470, rot: -90 },
+      entrance: { x: 60, y: 890, w: 88 },
+      board: { x: 32, y: 736, w: 148, h: 54 },
+      fs: { name: 15, count: 11, ini: 10, pname: 0 },
+      rooms: [
+        { id: 'd-meeting', x: 22, y: 22, w: 162, h: 148, door: { side: 'right', at: 0.5 }, furn: 'meeting' },
+        { id: 'd-qa', x: 22, y: 186, w: 162, h: 148, door: { side: 'right', at: 0.5 } },
+        { id: 'd-coord', x: 22, y: 350, w: 162, h: 148, door: { side: 'right', at: 0.5 } },
+        { id: 'd-form', x: 22, y: 514, w: 162, h: 148, door: { side: 'right', at: 0.5 } },
+        { id: 'd-reception', x: 22, y: 678, w: 162, h: 198, door: { side: 'right', at: 0.42 }, furn: 'reception' },
+        { id: 'd-channels', x: 248, y: 22, w: 170, h: 158, door: { side: 'left', at: 0.5 } },
+        { id: 'd-content', x: 248, y: 196, w: 170, h: 158, door: { side: 'left', at: 0.5 } },
+        { id: 'd-research', x: 248, y: 370, w: 170, h: 158, door: { side: 'left', at: 0.5 } },
+        { id: 'd-follow', x: 248, y: 544, w: 170, h: 158, door: { side: 'left', at: 0.5 } },
+        { id: 'd-project', x: 248, y: 718, w: 170, h: 158, door: { side: 'left', at: 0.5 } }
+      ]
     }
-    return { narrow: narrow, pos: pos };
+  };
+
+  function floorLayout() {
+    if (window.innerWidth < 760) return FLOOR.narrow;
+    if (window.innerWidth < 1020) {
+      var f = {};
+      for (var k in FLOOR.wide) f[k] = FLOOR.wide[k];
+      f.fs = { name: 19, count: 14, ini: 13, pname: 0 };
+      return f;
+    }
+    return FLOOR.wide;
   }
 
-  function roomHTML(d, p) {
+  function wrapLines(str, maxUnits, fs) {
+    var words = String(str || '').split(/\s+/), lines = [], cur = '';
+    var cw = fs * 0.54;
+    for (var i = 0; i < words.length; i++) {
+      var test = cur ? cur + ' ' + words[i] : words[i];
+      if (test.length * cw > maxUnits && cur) { lines.push(cur); cur = words[i]; }
+      else cur = test;
+    }
+    if (cur) lines.push(cur);
+    return lines;
+  }
+
+  function openCountLabel(n) {
+    if (LANG === 'ar') {
+      if (n === 0) return 'لا مهام مفتوحة';
+      if (n === 1) return 'مهمة واحدة مفتوحة';
+      if (n === 2) return 'مهمتان مفتوحتان';
+      if (n <= 10) return n + ' مهام مفتوحة';
+      return n + ' مهمة مفتوحة';
+    }
+    return n + ' ' + t('openTasks');
+  }
+
+  function doorGap(room, d, F) {
+    var g = 30, cx, cy, r = '';
+    if (d.side === 'top' || d.side === 'bottom') {
+      var y = d.side === 'top' ? room.y : room.y + room.h;
+      cx = room.x + room.w * d.at;
+      r = '<rect class="gap" x="' + (cx - g / 2) + '" y="' + (y - 4) + '" width="' + g + '" height="8"/>' +
+        '<path class="door" d="M' + (cx - g / 2) + ',' + y + ' L' + (cx - g / 2) + ',' + (y + (d.side === 'top' ? -g : g)) +
+        ' A' + g + ',' + g + ' 0 0 ' + (d.side === 'top' ? 0 : 1) + ' ' + (cx + g / 2) + ',' + y + '"/>';
+    } else {
+      var x = d.side === 'left' ? room.x : room.x + room.w;
+      cy = room.y + room.h * d.at;
+      r = '<rect class="gap" x="' + (x - 4) + '" y="' + (cy - g / 2) + '" width="8" height="' + g + '"/>' +
+        '<path class="door" d="M' + x + ',' + (cy - g / 2) + ' L' + (x + (d.side === 'left' ? g : -g)) + ',' + (cy - g / 2) +
+        ' A' + g + ',' + g + ' 0 0 ' + (d.side === 'left' ? 1 : 0) + ' ' + x + ',' + (cy + g / 2) + '"/>';
+    }
+    return r;
+  }
+
+  function roomSVG(d, F) {
+    var room = null;
+    for (var i = 0; i < F.rooms.length; i++) if (F.rooms[i].id === d.id) room = F.rooms[i];
+    if (!room) return '';
     var ppl = S.people.filter(function (x) { return x.deptId === d.id; });
     var open = S.tasks.filter(function (x) { return x.deptId === d.id && x.status !== 'done'; }).length;
-    return '<div class="room" data-dept="' + d.id + '" role="button" tabindex="0" style="left:' + p.left + '%;top:' + p.top +
-      '%;width:' + p.w + '%;height:' + p.h + '%;--c:' + d.color + '">' +
-      '<span class="rn">' + esc(d.name) + '</span>' +
-      '<span class="rc">' + open + ' ' + esc(t('openTasks')) + '</span>' +
-      '<span class="rp">' + ppl.map(function (x) {
-        return '<span class="dot av-' + x.availability + '" data-person="' + x.id + '" title="' + esc(x.name) + '" style="background:' + d.color + '">' + esc(initials(x.name)) + '</span>';
-      }).join('') + '</span></div>';
+    var fs = F.fs;
+    var nameLines = wrapLines(d.name, room.w - 22, fs.name);
+    if (nameLines.length > 2) nameLines = [nameLines[0], nameLines.slice(1).join(' ')];
+    var y = room.y + 24;
+    var out = '<g class="rm" data-dept="' + d.id + '" role="button" tabindex="0" aria-label="' + esc(d.name) + '">' +
+      '<rect class="body" x="' + room.x + '" y="' + room.y + '" width="' + room.w + '" height="' + room.h + '" rx="5"/>' +
+      '<rect class="accent" x="' + (room.x + 1) + '" y="' + (room.y + 1) + '" width="' + (room.w - 2) + '" height="5" fill="' + d.color + '"/>' +
+      '<rect class="tint" x="' + (room.x + 3) + '" y="' + (room.y + 3) + '" width="' + (room.w - 6) + '" height="' + (room.h - 6) + '" rx="4" fill="' + d.color + '" opacity="0.05"/>';
+    nameLines.forEach(function (ln) {
+      out += '<text class="rn" x="' + (room.x + room.w / 2) + '" y="' + y + '" font-size="' + fs.name + '">' + esc(ln) + '</text>';
+      y += fs.name * 1.18;
+    });
+    out += '<text class="rc" x="' + (room.x + room.w / 2) + '" y="' + y + '" font-size="' + fs.count + '">' +
+      esc(openCountLabel(open)) + '</text>';
+
+    if (room.furn === 'meeting') {
+      var tw = Math.min(room.w - 56, 150), th = room.h < 190 ? 40 : 46;
+      var tx = room.x + (room.w - tw) / 2, ty = room.y + room.h - th - 32;
+      out += '<rect class="furn" x="' + tx + '" y="' + ty + '" width="' + tw + '" height="' + th + '" rx="10"/>';
+      for (var c = 0; c < 3; c++) {
+        out += '<rect class="chair" x="' + (tx + 16 + c * ((tw - 32) / 2) - 11) + '" y="' + (ty - 15) + '" width="22" height="11" rx="3"/>';
+        if (ty + th + 15 < room.y + room.h - 2) {
+          out += '<rect class="chair" x="' + (tx + 16 + c * ((tw - 32) / 2) - 11) + '" y="' + (ty + th + 4) + '" width="22" height="11" rx="3"/>';
+        }
+      }
+      if (room.h >= 190) {
+        out += '<rect class="furn" x="' + (room.x + 14) + '" y="' + (room.y + 14) + '" width="12" height="56" rx="3"/>';
+      }
+    } else if (room.furn === 'reception') {
+      var tallL = room.h > 300;
+      var cw2 = room.w - 56, cx2 = room.x + 28;
+      var cyc = room.y + room.h - (tallL ? 150 : 60);
+      out += '<rect class="furn" x="' + cx2 + '" y="' + cyc + '" width="' + cw2 + '" height="16" rx="6"/>';
+      for (var k = 0; k < 3; k++) {
+        out += '<rect class="chair" x="' + (cx2 + 12 + k * 34) + '" y="' + (cyc + 24) + '" width="22" height="22" rx="5"/>';
+      }
+      if (tallL) {
+        var ly = room.y + room.h * 0.34;
+        out += '<rect class="furn" x="' + (room.x + 20) + '" y="' + ly + '" width="' + (room.w - 40) + '" height="26" rx="8"/>';
+        out += '<rect class="chair" x="' + (room.x + 26) + '" y="' + (ly - 24) + '" width="34" height="20" rx="6"/>';
+        out += '<rect class="chair" x="' + (room.x + room.w - 60) + '" y="' + (ly - 24) + '" width="34" height="20" rx="6"/>';
+        out += '<circle class="furn" cx="' + (room.x + room.w / 2) + '" cy="' + (ly + 13) + '" r="9"/>';
+      }
+      out += '<rect class="furn" x="' + (room.x + 16) + '" y="' + (room.y + 16) + '" width="12" height="' + (tallL ? 70 : 34) + '" rx="3"/>';
+      out += '<rect class="furn" x="' + (room.x + room.w - 28) + '" y="' + (room.y + 16) + '" width="12" height="' + (tallL ? 70 : 34) + '" rx="3"/>';
+    } else {
+      if (room.h >= 180 && room.w >= 180) {
+        var tw2 = Math.min(room.w - 90, 96), th2 = 34;
+        var tx2 = room.x + (room.w - tw2) / 2, ty2 = room.y + room.h * 0.44;
+        out += '<rect class="furn" x="' + tx2 + '" y="' + ty2 + '" width="' + tw2 + '" height="' + th2 + '" rx="8"/>';
+        out += '<rect class="chair" x="' + (tx2 + tw2 / 2 - 11) + '" y="' + (ty2 - 14) + '" width="22" height="11" rx="3"/>';
+        out += '<rect class="chair" x="' + (tx2 + tw2 / 2 - 11) + '" y="' + (ty2 + th2 + 3) + '" width="22" height="11" rx="3"/>';
+      }
+      var sh = Math.min(46, room.h * 0.24);
+      out += '<rect class="furn" x="' + (room.x + 9) + '" y="' + (room.y + room.h * 0.44) + '" width="12" height="' + sh + '" rx="3"/>';
+      out += '<rect class="furn" x="' + (room.x + room.w - 21) + '" y="' + (room.y + room.h * 0.44) + '" width="12" height="' + sh + '" rx="3"/>';
+      out += '<circle class="plant" cx="' + (room.x + 18) + '" cy="' + (room.y + room.h - 16) + '" r="7"/>';
+    }
+
+    if (ppl.length) {
+      var n = ppl.length, span = Math.min(room.w - 40, 92 * n), step = span / n;
+      var tall = room.h >= 180 && F.fs.pname;
+      var py = room.y + room.h - (tall ? 62 : 46);
+      ppl.forEach(function (x, idx) {
+        var px = room.x + (room.w - span) / 2 + step * (idx + 0.5);
+        out += '<g class="pp" data-person="' + x.id + '" role="button" tabindex="0" aria-label="' + esc(x.name) + '">' +
+          '<rect class="desk" x="' + (px - 26) + '" y="' + (py + 6) + '" width="52" height="18" rx="4"/>' +
+          '<circle class="av av-' + x.availability + '" cx="' + px + '" cy="' + py + '" r="14" fill="' + d.color + '"/>' +
+          '<text class="ini" x="' + px + '" y="' + (py + 4) + '" font-size="' + fs.ini + '">' + esc(initials(x.name)) + '</text>' +
+          (tall ? '<text class="pname" x="' + px + '" y="' + (py + 32) + '" font-size="' + fs.pname + '">' + esc(x.name) + '</text>' : '') +
+          '<title>' + esc(x.name) + '</title></g>';
+      });
+    }
+    out += doorGap(room, room.door, F) + (room.door2 ? doorGap(room, room.door2, F) : '') + '</g>';
+    return out;
   }
 
-  function boardTileHTML() {
-    var cols = [['new', '#8FB8CC'], ['doing', '#E9A13B'], ['review', '#A79BD4'], ['done', '#7FBFA0']];
-    return '<div class="boardtile" data-goto-tasks="1" role="button" tabindex="0" style="left:50%;top:11%">' +
-      cols.map(function (c) {
-        var n = S.tasks.filter(function (x) { return x.status === c[0]; }).length;
-        return '<span class="bc"><b>' + esc(statusLabel(c[0])) + '</b><em style="color:' + c[1] + '">' + n + '</em></span>';
-      }).join('') + '</div>';
+  function boardPanelSVG(F) {
+    var b = F.board, cols = [['new', '#8FB8CC'], ['doing', '#E9A13B'], ['review', '#A79BD4'], ['done', '#7FBFA0']];
+    var f1 = Math.round(b.h * 0.2), f2 = Math.round(b.h * 0.29), f3 = Math.round(b.h * 0.15);
+    var shortLbl = LANG === 'ar' ? ['جديدة', 'تنفيذ', 'مراجعة', 'منجزة'] : ['New', 'Doing', 'Review', 'Done'];
+    var out = '<g class="bd" data-goto-tasks="1" role="button" tabindex="0" aria-label="' + esc(t('tasksTitle') || 'board') + '">' +
+      '<rect class="body" x="' + b.x + '" y="' + b.y + '" width="' + b.w + '" height="' + b.h + '" rx="6"/>' +
+      '<text class="rbl" x="' + (b.x + b.w / 2) + '" y="' + (b.y + b.h * 0.27) + '" font-size="' + f1 + '">' + esc(t('tasksTitle') || '') + '</text>';
+    var cw = b.w / 4;
+    cols.forEach(function (c, i) {
+      var n = S.tasks.filter(function (x) { return x.status === c[0]; }).length;
+      var cx = b.x + cw * (i + 0.5);
+      out += '<text class="rbn" x="' + cx + '" y="' + (b.y + b.h * 0.64) + '" font-size="' + f2 + '" fill="' + c[1] + '">' + n + '</text>' +
+        '<text class="rbs" x="' + cx + '" y="' + (b.y + b.h * 0.88) + '" font-size="' + f3 + '">' + esc(shortLbl[i]) + '</text>';
+    });
+    return out + '</g>';
+  }
+
+  function floorSVG(F) {
+    var w = F.wall, e = F.entrance, c = F.corr;
+    var out = '<svg class="floor" viewBox="' + F.vb + '" role="img" aria-label="' + esc(t('planTitle')) + '">' +
+      '<rect class="ground" x="0" y="0" width="100%" height="100%"/>' +
+      '<rect class="corr" x="' + c.x + '" y="' + c.y + '" width="' + c.w + '" height="' + c.h + '"/>' +
+      S.departments.map(function (d) { return roomSVG(d, F); }).join('') +
+      boardPanelSVG(F) +
+      '<rect class="wall" x="' + w.x + '" y="' + w.y + '" width="' + w.w + '" height="' + w.h + '" rx="6"/>' +
+      '<rect class="gap" x="' + e.x + '" y="' + (e.y - 8) + '" width="' + e.w + '" height="16"/>' +
+      '<path class="entrline" d="M' + (e.x + e.w / 2) + ',' + e.y + ' L' + (e.x + e.w / 2) + ',' + (e.y + 10) + '"/>' +
+      '<text class="entr" x="' + (e.x + e.w / 2) + '" y="' + (e.y + 24) + '" font-size="11">' + esc(t('entrance') || '') + '</text>' +
+      '<text class="corrlbl" x="' + F.corrLabel.x + '" y="' + F.corrLabel.y + '" font-size="11"' +
+      (F.corrLabel.rot ? ' transform="rotate(' + F.corrLabel.rot + ' ' + F.corrLabel.x + ' ' + F.corrLabel.y + ')"' : '') + '>' +
+      esc(t('corridor') || '') + '</text>' +
+      '</svg>';
+    return out;
   }
 
   function renderBoard2D() {
     var el = $('#board2d');
-    var L = planLayout();
-    var html = '<div class="section-head"><h2>' + esc(t('planTitle')) + '</h2>' +
-      '<span class="small muted">' + esc(t('tapHint')) + '</span></div>' +
-      '<div class="plan ' + (L.narrow ? 'narrow' : 'wide') + '">' +
-      '<div class="corridor"></div>' +
-      boardTileHTML() +
-      S.departments.map(function (d) { return roomHTML(d, L.pos[d.id] || { left: 50, top: 50, w: 20, h: 18 }); }).join('') +
-      '<span class="legend2">' + esc(S.company.name) + '</span></div>';
-    el.innerHTML = html;
-    $$('[data-dept]', el).forEach(function (r) {
-      r.onclick = function () { openDeptCard(r.dataset.dept); };
+    var F = floorLayout();
+    var anyDemo = S.tasks.some(function (x) { return x.demo; }) || S.people.some(function (x) { return x.demo; });
+    el.innerHTML = '<div class="section-head"><h2>' + esc(t('planTitle')) + '</h2>' +
+      '<span class="row" style="gap:6px;align-items:center">' +
+      (anyDemo ? '<button class="chip demo" id="demoJump" title="' + esc(t('demoNote')) + '">' + esc(t('demoBadge')) + ' · ' + esc(t('clearDemo')) + '</button>' : '') +
+      '<span class="small muted">' + esc(t('tapHint')) + '</span></span></div>' +
+      '<div class="plan-wrap">' + floorSVG(F) + '</div>';
+    $$('[data-dept]', el).forEach(function (g) {
+      g.onclick = function () { openDeptCard(g.dataset.dept); };
+      g.onkeydown = function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); openDeptCard(g.dataset.dept); } };
     });
-    $$('[data-person]', el).forEach(function (dot) {
-      dot.onclick = function (e) { e.stopPropagation(); openPersonCard(dot.dataset.person); };
+    $$('[data-person]', el).forEach(function (g) {
+      g.onclick = function (ev) { ev.stopPropagation(); openPersonCard(g.dataset.person); };
+      g.onkeydown = function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); ev.stopPropagation(); openPersonCard(g.dataset.person); } };
     });
-    $$('[data-goto-tasks]', el).forEach(function (b) {
-      b.onclick = function () { setTab('tasks'); };
+    $$('[data-goto-tasks]', el).forEach(function (g) {
+      g.onclick = function (ev) { ev.stopPropagation(); setTab('tasks'); };
     });
+    if ($('#demoJump', el)) $('#demoJump', el).onclick = function () { setTab('settings'); };
   }
 
   /* ---------------- open instructions bar ---------------- */
@@ -999,7 +1208,8 @@
       (uniq.length ? uniq.slice(0, 6).map(function (x) {
         return '<button class="oi" data-open-task="' + x.id + '"><span><b>' + esc(x.title) + '</b><br><span>' +
           esc(personName(x.ownerId)) + ' · ' + esc(statusLabel(x.status)) + ' · ' + esc(fmtDate(x.due)) + '</span></span>' +
-          '<span>' + (x.needsOwner ? '<span class="chip owner-flag">' + esc(t('ownerDecision')) + '</span>' : '') + '</span></button>';
+          '<span>' + (x.demo ? '<span class="chip demo">' + esc(t('demoBadge')) + '</span>' : '') +
+          (x.needsOwner ? '<span class="chip owner-flag">' + esc(t('ownerDecision')) + '</span>' : '') + '</span></button>';
       }).join('') : '<div class="empty-line">' + esc(t('emptyList')) + '</div>') + '</div>';
     el.innerHTML = html;
     $$('[data-open-filter]', el).forEach(function (b2) {
@@ -1506,6 +1716,7 @@
     var html = '<div class="sheet-head"><h3>' + esc(x.title) + '</h3>' +
       '<div class="chips">' +
       '<span class="chip s-' + x.status + '">' + esc(statusLabel(x.status)) + '</span>' +
+      (x.demo ? '<span class="chip">' + esc(t('demoBadge')) + '</span>' : '') +
       (x.project ? '<span class="chip">' + esc(x.project) + '</span>' : '') +
       '<span class="chip">' + esc(deptName(x.deptId)) + '</span>' +
       '<span class="chip' + (late ? ' owner-flag' : '') + '">' + esc(fmtDate(x.due)) + '</span>' +
@@ -1606,12 +1817,17 @@
   /* ---------------- boot ---------------- */
   function boot() {
     load();
-    if (!localStorage.getItem(KEY + ':viewChosen') && window.innerWidth < 820) S.view = '2d';
+    var forcedView = (/[?&]view=(2d|3d)/.exec(location.search) || [])[1];
+    if (forcedView) S.view = forcedView;
+    else if (!localStorage.getItem(KEY + ':view2dDefault')) {
+      try { localStorage.setItem(KEY + ':view2dDefault', '1'); } catch (e) {}
+      S.view = '2d';
+    }
     if (S.role === 'client' && !S.clientProject) S.clientProject = projects()[0] || '';
     initShell();
     renderStoreBar();
     setTab(tabList()[0]);
-    if (window.innerWidth < 820) setView(S.view);
+    if (forcedView) setView(S.view);
     var rs = $('#roleSel');
     if (rs) rs.addEventListener('change', function () { localStorage.setItem(KEY + ':viewChosen', '1'); });
   }

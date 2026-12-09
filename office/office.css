@@ -133,6 +133,8 @@ main{padding:16px; max-width:1400px; margin:0 auto}
 .chip.s-doing{background:#FDF3E2; border-color:#F0D6A8; color:#8A5A0B}
 .chip.s-review{background:#F0EDF9; border-color:#D8D0EE; color:#4B3A86}
 .chip.s-done{background:#EAF6EF; border-color:#C3E4D2; color:#146B4A}
+.chip.demo{background:#FDF3E2;border-color:#F0D6A8;color:#8A5A0B;font-weight:800}
+button.chip{font-family:inherit;cursor:pointer}
 .chip.av-available{background:#EAF6EF; border-color:#C3E4D2; color:#146B4A}
 .chip.av-busy{background:#FDF3E2; border-color:#F0D6A8; color:#8A5A0B}
 .chip.av-away{background:#F3F1ED; border-color:#E1DCD2; color:#6E6A62}
@@ -213,7 +215,7 @@ table.tbl td input,table.tbl td select{width:100%}
 }
 
 /* ---------- 2D board ---------- */
-.board2d{display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:12px; margin-top:14px}
+.board2d{display:block; margin-top:14px}
 .dept-card{background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:12px; box-shadow:var(--shadow); border-top:4px solid var(--primary)}
 .dept-card h3{font-size:15px; display:flex; justify-content:space-between; gap:8px; align-items:center}
 .dept-card .who-list{display:flex; flex-direction:column; gap:6px; margin-top:8px}
@@ -235,7 +237,7 @@ table.tbl td input,table.tbl td select{width:100%}
   .brand-txt strong{font-size:15px}
   .board{grid-template-columns:1fr}
   .form-grid{grid-template-columns:1fr}
-  .stage canvas{height:48vh}
+  .stage canvas{height:clamp(230px, 64vw, 340px)}
   .stage-hint{display:none}
   .legend{font-size:11px; padding:4px 8px}
   .tabs{padding:8px 10px 0; flex-wrap:wrap; overflow-x:visible; row-gap:4px}
@@ -262,6 +264,55 @@ table.tbl td input,table.tbl td select{width:100%}
 .openlist .empty-line{font-size:12.5px;color:var(--muted)}
 
 /* ---------- floor plan (2D office) ---------- */
+.plan-wrap{background:#EFE7DA;border:1px solid var(--line);border-radius:16px;padding:6px;box-shadow:var(--shadow);margin-top:2px}
+svg.floor{display:block;width:100%;height:auto;border-radius:12px;overflow:hidden}
+svg.floor text{text-anchor:middle;font-family:inherit;direction:rtl}
+svg.floor .ground{fill:#EFE7DA}
+svg.floor .corr{fill:#F7F2E8;stroke:#DCD3C3;stroke-width:1}
+svg.floor .wall{fill:none;stroke:#C6BCAC;stroke-width:11;stroke-linejoin:round}
+svg.floor .gap{fill:#F6F1E7}
+svg.floor .door{stroke:#B3A793;stroke-width:1.4;fill:none}
+svg.floor .rm{cursor:pointer;outline:none}
+svg.floor .rm rect.body{fill:#fff;stroke:#D5CCBE;stroke-width:1.6;transition:fill .15s, stroke .15s}
+svg.floor .rm:hover rect.body,svg.floor .rm:focus-visible rect.body{fill:#F6FBFD;stroke:#0D6B94}
+svg.floor .rn{fill:#0B2B33;font-weight:800}
+svg.floor .rc{fill:#7A736A;font-weight:600}
+svg.floor .furn{fill:#EFE9DE;stroke:#D5CCBE;stroke-width:1}
+svg.floor .chair{fill:#F6F1E7;stroke:#D5CCBE;stroke-width:1}
+svg.floor .desk{fill:#EFE9DE;stroke:#D5CCBE;stroke-width:1}
+svg.floor .av{stroke:#fff;stroke-width:2.5}
+svg.floor .av-busy{stroke:#E9A13B;stroke-width:2.5}
+svg.floor .av-away{stroke:#9AA0A6;stroke-width:2.5;opacity:.8}
+svg.floor .ini{fill:#fff;font-weight:800;pointer-events:none}
+svg.floor .pp{cursor:pointer;outline:none}
+svg.floor .pp:hover circle.av,svg.floor .pp:focus-visible circle.av{stroke:#0D6B94;stroke-width:3.5}
+svg.floor .bd{cursor:pointer;outline:none}
+svg.floor .bd rect.body{fill:#0B2B33;stroke:#0B2B33}
+svg.floor .bd:hover rect.body{fill:#0D6B94}
+svg.floor .rbl{fill:#CFE3EC;font-weight:700}
+svg.floor .rbn{font-weight:800}
+svg.floor .rbs{fill:#CFE3EC;font-weight:600}
+svg.floor .entr{fill:#6E6A62;font-weight:700}
+svg.floor .entrline{stroke:#C6BCAC;stroke-width:2;fill:none}
+svg.floor .plant{fill:#D3E3D6;stroke:#A9C9B0;stroke-width:1}
+svg.floor .pname{fill:#6E6A62;font-weight:700}
+svg.floor .rm rect.tint{stroke:none}
+svg.floor .corrlbl{fill:#8C8478;font-weight:700;letter-spacing:.5px}
+.note{background:#FBF8F2;border:1px solid var(--line);border-radius:10px;padding:7px 9px;margin-bottom:6px}
+.note b{font-size:12px;color:var(--dark)}
+.note p{font-size:13px;margin:2px 0 0;color:#2E3F45}
+.note span{font-size:10.5px;color:var(--muted)}
+.localnote{font-size:12.8px;color:var(--muted);margin-top:4px;line-height:1.5}
+.wa-row{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+@media (max-width:640px){
+  .room{padding:4px 6px;border-radius:10px}
+  .room .rn{font-size:11px}
+  .room .rc{font-size:9.5px}
+  .dot{width:19px;height:19px;font-size:8.5px}
+}
+
+/* legacy 2D card-map rules, kept so this stylesheet works with the previous office.js */
+/* ---------- floor plan (2D office) ---------- */
 .plan{position:relative;background:#EFE7DA;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin-top:2px}
 .plan.wide{aspect-ratio:54/38}
 .plan.narrow{aspect-ratio:3/4}
@@ -282,18 +333,3 @@ table.tbl td input,table.tbl td select{width:100%}
 .boardtile .bc{text-align:center}
 .plan .legend2{position:absolute;inset-inline-start:8px;bottom:6px;font-size:10.5px;color:#6E6A62;background:rgba(255,255,255,.8);border-radius:8px;padding:2px 7px}
 
-/* ---------- task sheet ---------- */
-.sheet-head{display:flex;flex-direction:column;gap:6px;margin-bottom:10px}
-.sheet-head h3{font-size:17px}
-.note{background:#FBF8F2;border:1px solid var(--line);border-radius:10px;padding:7px 9px;margin-bottom:6px}
-.note b{font-size:12px;color:var(--dark)}
-.note p{font-size:13px;margin:2px 0 0;color:#2E3F45}
-.note span{font-size:10.5px;color:var(--muted)}
-.localnote{font-size:10.5px;color:var(--muted);margin-top:4px}
-.wa-row{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
-@media (max-width:640px){
-  .room{padding:4px 6px;border-radius:10px}
-  .room .rn{font-size:11px}
-  .room .rc{font-size:9.5px}
-  .dot{width:19px;height:19px;font-size:8.5px}
-}
