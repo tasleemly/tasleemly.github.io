@@ -70,7 +70,7 @@
     <button id="copy" type="button" class="btn ghost">انسخ الطلب</button></div>
   <div id="ok" style="display:none;background:#E7F3F0;border:1px solid #AFD9E8;border-radius:12px;padding:14px;margin-top:14px;color:#09486B;font-weight:700"></div>
   <p style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">النموذج يرسل طلبك إلينا مباشرة. لا يُحفظ شيء في الصفحة، ولا دفع على الموقع.</p>
-   <p style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">بإرسالك الطلب توافق على <a href="privacy.html">سياسة الخصوصية</a>.</p>
+   <p style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">بإرسالك الطلب توافق على <a href="privacy.html">سياسة الخصوصية</a>، وعلى تخزين بياناتك على Google (Apps Script وGoogle Sheets) لمعالجة طلبك.</p>
 
   </div><!-- /pane_order -->
   <div id="pane_inq" style="display:none">
@@ -81,15 +81,13 @@
     <div><label for="qe" style="font-size:14px;color:#5C6B68">بريدك (للرد)</label>
       <input id="qe" type="email" dir="ltr" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="name@example.com"></div>
   </div>
-  <label for="qp" style="font-size:14px;color:#5C6B68">رقم للتواصل (اختياري)</label>
-  <input id="qp" type="tel" dir="ltr" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="+20 1X XXX XXXX">
   <label for="qq" style="font-size:14px;color:#5C6B68">سؤالك</label>
   <textarea id="qq" rows="4" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="اكتب سؤالك بالتفصيل"></textarea>
   <div id="qerr" style="font-size:14px;color:#A3462B;min-height:20px;margin-bottom:10px"></div>
   <div class="cta"><button id="qsend" type="button" class="btn primary">أرسل السؤال</button>
     <button id="qcopy" type="button" class="btn ghost">انسخ السؤال</button></div>
   <div id="qok" style="display:none;background:#E7F3F0;border:1px solid #AFD9E8;border-radius:12px;padding:14px;margin-top:14px;color:#09486B;font-weight:700"></div>
-  <p style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">بإرسالك السؤال توافق على <a href="privacy.html">سياسة الخصوصية</a>.</p>
+  <p style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">بإرسالك السؤال توافق على <a href="privacy.html">سياسة الخصوصية</a>، وعلى تخزين بياناتك على Google (Apps Script وGoogle Sheets) للرد على سؤالك.</p>
    <p id="qnote" style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">يصلنا سؤالك على البريد، ويصلك الرد على بريدك. لا دفع على الموقع، ولا تُحفظ بيانات في الصفحة.</p>
   </div>
 </div></div></section>
@@ -223,7 +221,7 @@
   }
   bO.addEventListener('click',function(){ paint(true); });
   bI.addEventListener('click',function(){ paint(false); });
-  var nm=document.getElementById('qn'), em=document.getElementById('qe'), ph=document.getElementById('qp'),
+  var nm=document.getElementById('qn'), em=document.getElementById('qe'),
       qq=document.getElementById('qq'), err=document.getElementById('qerr'), ok=document.getElementById('qok'),
       send=document.getElementById('qsend'), cp=document.getElementById('qcopy'), note=document.getElementById('qnote');
   function valid(){
@@ -233,13 +231,12 @@
     err.textContent=''; return true;
   }
   function b(){
-    return { kind:'inquiry', name:nm.value.trim(), email:em.value.trim(), phone:ph.value.trim(),
+    return { kind:'inquiry', name:nm.value.trim(), email:em.value.trim(),
       question:qq.value.trim(), details:qq.value.trim(), source:'الموقع', token:TOKEN, t0:T0,
       website:(document.getElementById('hp_xq28')||{value:''}).value, page:location.href };
   }
   function txt(){
     var d=b(), L=['استفسار — تسلملي', 'الاسم: '+d.name, 'البريد: '+d.email];
-    if(d.phone){ L.push('للتواصل: '+d.phone); }
     L.push('السؤال: '+d.question);
     return L.join(String.fromCharCode(10));
   }
