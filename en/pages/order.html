@@ -48,7 +48,7 @@
 <div class="cta"><button id="send" type="button" class="btn primary">Send request</button><button id="copy" type="button" class="btn ghost">Copy request</button></div>
 <div id="ok" style="display:none;background:#E7F3F0;border:1px solid #AFD9E8;border-radius:12px;padding:14px;margin-top:14px;color:#09486B;font-weight:700"></div>
 <p style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">The form sends your request straight to us. Nothing is stored in the page, and no payment is taken on the site.</p>
-   <p style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">By sending your request you agree to our <a href="privacy.html">privacy policy</a>.</p>
+   <p style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">By sending your request you agree to our <a href="privacy.html">privacy policy</a>, and to your data being stored on Google (Apps Script and Google Sheets) to process it.</p>
 
   </div><!-- /pane_order -->
   <div id="pane_inq" style="display:none">
@@ -59,15 +59,13 @@
     <div><label for="qe" style="font-size:14px;color:#5C6B68">Your email (for our reply)</label>
       <input id="qe" type="email" dir="ltr" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="name@example.com"></div>
   </div>
-  <label for="qp" style="font-size:14px;color:#5C6B68">Phone (optional)</label>
-  <input id="qp" type="tel" dir="ltr" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="+20 1X XXX XXXX">
   <label for="qq" style="font-size:14px;color:#5C6B68">Your question</label>
   <textarea id="qq" rows="4" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="Tell us what you need to know"></textarea>
   <div id="qerr" style="font-size:14px;color:#A3462B;min-height:20px;margin-bottom:10px"></div>
   <div class="cta"><button id="qsend" type="button" class="btn primary">Send question</button>
     <button id="qcopy" type="button" class="btn ghost">Copy question</button></div>
   <div id="qok" style="display:none;background:#E7F3F0;border:1px solid #AFD9E8;border-radius:12px;padding:14px;margin-top:14px;color:#09486B;font-weight:700"></div>
-  <p style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">By sending your question you agree to our <a href="privacy.html">privacy policy</a>.</p>
+  <p style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">By sending your question you agree to our <a href="privacy.html">privacy policy</a>, and to your data being stored on Google (Apps Script and Google Sheets) so we can reply.</p>
    <p id="qnote" style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">Your question reaches us by email and our reply comes to your inbox. No payment on this site, and nothing is stored in the page.</p>
   </div>
 </div></div></section>
@@ -156,7 +154,7 @@
   }
   bO.addEventListener('click',function(){ paint(true); });
   bI.addEventListener('click',function(){ paint(false); });
-  var nm=document.getElementById('qn'), em=document.getElementById('qe'), ph=document.getElementById('qp'),
+  var nm=document.getElementById('qn'), em=document.getElementById('qe'),
       qq=document.getElementById('qq'), err=document.getElementById('qerr'), ok=document.getElementById('qok'),
       send=document.getElementById('qsend'), cp=document.getElementById('qcopy'), note=document.getElementById('qnote');
   function valid(){
@@ -166,13 +164,12 @@
     err.textContent=''; return true;
   }
   function b(){
-    return { kind:'inquiry', name:nm.value.trim(), email:em.value.trim(), phone:ph.value.trim(),
+    return { kind:'inquiry', name:nm.value.trim(), email:em.value.trim(),
       question:qq.value.trim(), details:qq.value.trim(), source:'الموقع', token:TOKEN, t0:T0,
       website:(document.getElementById('hp_xq28')||{value:''}).value, page:location.href };
   }
   function txt(){
     var d=b(), L=['Question — Tasleemly', 'Name: '+d.name, 'Email: '+d.email];
-    if(d.phone){ L.push('Phone: '+d.phone); }
     L.push('Question: '+d.question);
     return L.join(String.fromCharCode(10));
   }
