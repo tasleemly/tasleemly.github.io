@@ -52,7 +52,7 @@
 
   </div><!-- /pane_order -->
   <div id="pane_inq" style="display:none">
-  <p style="margin:0 0 14px;font-size:14.5px;color:#263B37">Write your question and we will reply to your email. For anything urgent, message us on <a href="https://m.me/tasleemly" target="_blank" rel="noopener">Messenger</a>.</p>
+  <p style="margin:0 0 14px;font-size:14.5px;color:#263B37">Write your question and we will reply to your email.</p>
   <div class="row2">
     <div><label for="qn" style="font-size:14px;color:#5C6B68">Your name</label>
       <input id="qn" type="text" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder=""></div>
@@ -177,10 +177,10 @@
     var t=txt();
     if(navigator.clipboard){ navigator.clipboard.writeText(t); }
     ok.style.display='block';
-    ok.innerHTML='Your question is ready and copied. Send it to '+'<a href="mailto:'+CONTACT+'?subject='+encodeURIComponent('Question — Tasleemly')+'&body='+encodeURIComponent(t)+'">'+CONTACT+'</a>'+' or on Messenger, and our reply will reach your inbox.';
+    ok.innerHTML='Your question is ready and copied. Send it to '+'<a href="mailto:'+CONTACT+'?subject='+encodeURIComponent('Question — Tasleemly')+'&body='+encodeURIComponent(t)+'">'+CONTACT+'</a>'+', and our reply will reach your inbox.';
   }
   function applyCap(){
-    if(!can){ send.style.display='none'; note.textContent='Direct sending from this page opens shortly. For now: copy your question and send it to '+CONTACT+' or on Messenger.'; }
+    if(!can){ send.style.display='none'; note.textContent='Direct sending from this page opens shortly. For now: copy your question and send it to '+CONTACT+'.'; }
   }
   send.addEventListener('click',function(){
     if(!valid()) return;
