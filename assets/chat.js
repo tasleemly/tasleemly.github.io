@@ -34,7 +34,7 @@ var TL = (function () {
     ] },
     { id: 'legal', w: [
       ['قانوني', 3], ['تعاقدي', 3], ['عقد', 2], ['مسؤوليه', 2], ['مسؤولية', 2], ['تعويض', 3], ['سريه', 2], ['سرية', 2],
-      ['ملكيه الملفات', 3], ['ملكية الملفات', 3], ['ndа', 3], ['nda', 3], ['liability', 3], ['contract', 3], ['confidential', 2], ['legal', 3]
+      ['ملكيه الملفات', 3], ['ملكية الملفات', 3], ['اتفاقيه عدم الافصاح', 3], ['عدم الافصاح', 3], ['non-disclosure', 3], ['nda agreement', 3], ['sign an nda', 3], ['liability', 3], ['contract', 3], ['confidential', 2], ['legal', 3]
     ] }
   ];
 
@@ -96,6 +96,12 @@ var TL = (function () {
       ['مين انتم', 3], ['who are you', 3], ['about you', 2], ['about tasleemly', 3], ['what is tasleemly', 3],
       ['what do you do', 3], ['tell me about you', 3], ['عن الشركه', 2], ['عن الشركة', 2], ['خبرتكم', 2]
     ] },
+    { id: 'founder', w: [
+      ['مين حسام', 3], ['من هو حسام', 3], ['حسام غلاب', 3], ['مين المؤسس', 3], ['المؤسس', 2],
+      ['مين اللي ورا تسلملي', 3], ['مين ورا تسلملي', 3], ['اللي ورا تسلملي', 3], ['مين صاحب تسلملي', 3],
+      ['مؤسس تسلملي', 3], ['حسام', 2], ['who is hossam', 3], ['founder', 3], ['who founded', 3],
+      ['who is behind tasleemly', 3]
+    ] },
     { id: 'facility_needs', w: [
       ['محتاجين من المنشاه', 3], ['محتاجين من المنشأة', 3], ['المطلوب من المنشاه', 3], ['المطلوب من المنشأة', 3],
       ['ايه المطلوب مننا', 3], ['إيه المطلوب مننا', 3], ['المستندات المطلوبه', 3], ['المستندات المطلوبة', 3],
@@ -142,6 +148,8 @@ var TL = (function () {
       emailAsk: 'بريدك أنت (للرد عليك)',
       emailBtn: 'ابعت السؤال',
       emailSent: 'وصل سؤالك لفريق تسلملي، والرد يصلك على بريدك.',
+      emailSending: 'ثانية واحدة، ببعت سؤالك…',
+      emailFail: 'تعذّر الإرسال دلوقتي. جرّب تاني، أو ابعت سؤالك من صفحة الطلب.',
       invite: 'تحب نبدأ بفحص جاهزية أولي مجاني؟',
       emailBad: 'اكتب بريدًا صحيحًا.',
       emailOwn: 'اكتب بريدك أنت للرد عليك، مش بريد تسلملي.',
@@ -169,6 +177,7 @@ var TL = (function () {
         contact: 'الطلبات والأسئلة تصل عبر النموذج في صفحة الطلب، ويصلك الرد على البريد الذي تكتبه. لا ننشر رقم هاتف على الموقع.',
         hours: 'مواعيد الرد من ٩ صباحًا إلى ٩ مساءً بتوقيت القاهرة، من السبت إلى الخميس.',
         training: 'الزيارة التقييمية تشمل تدريب ساعة لفريق المنشأة.',
+        founder: 'د. حسام غلاب، مؤسس تسلملي. خبرته في الجودة والاعتماد (جهار) في وحدات الرعاية الأولية والمستشفيات، ودارس دبلومة اعتماد جهار.',
         identity: 'تسلملي خدمة متخصصة في تهيئة المنشآت الصحية للاعتماد وفق معايير GAHAR، وفي تحليل بيانات التشغيل والمؤشرات. تعمل من مصر وتخدم مصر والخليج، والعمل يقوم به فريق من خبراء الاعتماد والجودة، بخبرة عملية من داخل القطاع الصحي الحكومي.',
         facility_needs: 'في الفحص الأولي: تقييمكم الذاتي أو إجابات عشرة أسئلة عن الوضع الحالي. وبعد كده، سياستكم وسجلاتكم الحالية هي أساس ملف الأدلة، ولا نطلب أي بيانات مرضى.',
         who: 'تسلملي خدمة متخصصة في تهيئة المنشآت الصحية للاعتماد وفق معايير GAHAR، وفي تحليل بيانات التشغيل والمؤشرات. تعمل من مصر وتخدم مصر والخليج، بفريق من خبراء الاعتماد والجودة من داخل القطاع الصحي الحكومي.',
@@ -192,6 +201,8 @@ var TL = (function () {
       emailAsk: 'Your email (we reply to you)',
       emailBtn: 'Send the question',
       emailSent: 'Your question reached the Tasleemly team, and the reply will come to your email.',
+      emailSending: 'One moment, sending your question…',
+      emailFail: 'Could not send just now. Try again, or send it from the request page.',
       invite: 'Shall we start with a free readiness check?',
       emailBad: 'Please enter a valid email.',
       emailOwn: 'Please enter your own email for the reply, not a Tasleemly address.',
@@ -219,6 +230,7 @@ var TL = (function () {
         contact: 'Requests and questions reach us through the form on the request page, and the reply comes to the email you enter. We do not publish a phone number on the site.',
         hours: 'Reply hours are 9:00 AM to 9:00 PM Cairo time, Saturday to Thursday.',
         training: 'The assessment visit includes a one-hour training session for your team.',
+        founder: 'Tasleemly is founded by Dr. Hossam Ghallab. His experience is in quality and GAHAR accreditation in primary care units and hospitals, and he is a GAHAR accreditation diploma student.',
         identity: 'Tasleemly prepares healthcare facilities for GAHAR accreditation and analyses operational data and indicators. It works from Egypt and serves Egypt and the Gulf, and the work is done by a team of accreditation and quality experts with hands-on experience from inside the public health sector.',
         facility_needs: 'For the first check: your self-assessment or answers to ten questions about your current state. After that, your existing policies and records are the base of the evidence file, and we ask for no patient data.',
         who: 'Tasleemly prepares healthcare facilities for GAHAR accreditation and analyses operational data and indicators. It works from Egypt and serves Egypt and the Gulf, with a team of accreditation and quality experts from inside the public health sector.',
@@ -286,6 +298,20 @@ var TL = (function () {
     } catch (e) {}
   }
 
+  /* سؤال ببريد: بيتبعت بنفس مسار «استفسار» اللي في صفحة الطلب، فبيوصل للفريق
+     ومعاه البريد والسؤال والصفحة. الرد بييجي من إنسان، مش من المساعد. */
+  function inquire(question, email, done) {
+    var payload = {
+      kind: 'inquiry', name: '', email: email, question: String(question).slice(0, 900),
+      details: String(question).slice(0, 900), source: 'مساعد الموقع', lang: lang(),
+      page: location.href, token: TOKEN, t0: Date.now() - 4000
+    };
+    fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload) })
+      .then(function (r) { return r.json(); })
+      .then(function (j) { done(!!(j && j.ok)); })
+      .catch(function () { done(false); });
+  }
+
   function build() {
     var t = T();
     var wrap = document.createElement('div');
@@ -349,8 +375,11 @@ var TL = (function () {
         if (/tasleemly/i.test(v.split('@')[1] || '') || /^tasleemly\.team@/i.test(v)) { bubble(T().emailOwn, 'bot'); return; }
         box.parentNode.removeChild(box);
         log(kind, id, question, v);
-        bubble(T().emailSent, 'bot');
-        formLink(T().formBtn);
+        bubble(T().emailSending, 'bot');
+        inquire(question, v, function (ok) {
+          bubble(ok ? T().emailSent : T().emailFail, 'bot');
+          if (ok) formLink(T().formBtn);
+        });
       });
     }
 
