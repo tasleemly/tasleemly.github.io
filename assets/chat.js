@@ -320,7 +320,7 @@ var TL = (function () {
    "منشاه صغيره",
    "عدد الاسره"
   ],
-  "a": "ينفع. {{HOSP_STATE}} — والسعر بيتحدد بحجم المنشأة وتخصصها مش بعدد الأسرّة.",
+  "a": "ينفع. {{HOSP_STATE}} — والسعر بيتحدد بحجم المنشأة وتخصصها.",
   "s": "hosp.html + pages/pricing.html"
  },
  {
@@ -763,10 +763,271 @@ var TL = (function () {
  }
 ];
 
-  function scoreFaq(text) {
+
+  /* ---------- English Q&A (first 10, mirrors the Arabic answers) ---------- */
+  var FAQ_EN = [
+ {
+  "k": ["gahar", "what is gahar", "general authority for healthcare accreditation", "who accredits"],
+  "a": "GAHAR is the General Authority for Healthcare Accreditation and Regulation, the body that accredits healthcare facilities in Egypt and publishes the standards on its official site.",
+  "s": "library.html"
+ },
+ {
+  "k": ["small hospital", "bed count", "number of beds", "small facility", "how many beds"],
+  "a": "Yes. {{HOSP_STATE}} — and price is set by the size and specialty of the facility.",
+  "s": "hosp.html + pages/pricing.html"
+ },
+ {
+  "k": ["where do you work", "do you have an office", "which countries", "where are you based"],
+  "a": "Remotely, in Egypt and the Gulf: Saudi Arabia, the UAE, Qatar and Kuwait. There is no field office, and the assessment visit is arranged case by case.",
+  "s": "pages/faq.html + pages/order.html"
+ },
+ {
+  "k": ["how much", "how much does it cost", "price", "cost", "pricing", "your fees"],
+  "a": "Price is a range set by the size and specialty of the facility. It shows in the request form once you pick the country, and it is fixed in writing in the offer before work starts. There is no payment on the site.",
+  "s": "pages/pricing.html + pages/order.html"
+ },
+ {
+  "k": ["free assessment", "is it really free", "free of charge", "free"],
+  "a": "{{FREE_ANSWER}}",
+  "s": "pages/pricing.html + pages/faq.html"
+ },
+ {
+  "k": ["until when", "when does it end", "deadline", "offer ends", "last date"],
+  "a": "{{FREE_UNTIL}}",
+  "s": "pages/pricing.html"
+ },
+ {
+  "k": ["do you guarantee accreditation", "guarantee accreditation", "guarantee", "is it guaranteed"],
+  "a": "No. The accreditation decision is GAHAR's alone. What we guarantee is that the evidence file matches the published standards, and that the gaps are known and ranked before the review.",
+  "s": "pages/faq.html"
+ },
+ {
+  "k": ["difference between you", "accreditation office", "self-service platforms", "why you and not"],
+  "a": "Platforms give you tools and leave you to execute. We write the policies, build the evidence file, and review in the surveyor's logic, with experience from inside the public healthcare sector.",
+  "s": "pages/faq.html"
+ },
+ {
+  "k": ["how long does it take", "how long", "duration", "timeline"],
+  "a": "Gap assessment {{DUR_GAP}}, evidence file build {{DUR_EVID}}, assessment visit {{DUR_MOCK}}. The monthly analysis is a subscription.",
+  "s": "pages/pricing.html"
+ },
+ {
+  "k": ["patient data", "patient records", "patient information"],
+  "a": "No. There is no patient data at all: the work is on policies, registers and aggregated indicators, and the files stay with you and are handed over to you complete.",
+  "s": "pages/faq.html"
+ },
+ {
+  "k": ["do you train", "team training", "training"],
+  "a": "The assessment visit includes a review in the surveyor's logic, a one-hour training for the facility's team, and a correction plan before the real visit.",
+  "s": "pages/products.html"
+ },
+ {
+  "k": ["who is behind tasleemly", "who are you", "who is behind"],
+  "a": "Tasleemly is run by a team of accreditation and quality experts, with practical experience from inside the public healthcare sector. The site does not publish the team's names — if you need to know who will do the work on your facility, write your question and the team will reply.",
+  "s": "pages/about.html"
+ },
+ {
+  "k": ["not your work", "your limits", "what you do not do"],
+  "a": "We have no official status, we do not issue certificates, and we do not guarantee a decision. If a request needs a professional licence or legal liability, we decline it and say why.",
+  "s": "pages/about.html + pages/products.html"
+ },
+ {
+  "k": ["preparation and accreditation", "difference between preparation", "readiness and accreditation"],
+  "a": "Preparation is our work: getting the facility and its evidence file ready under the published standards. Accreditation is GAHAR's decision alone, and we do not issue it.",
+  "s": "pages/faq.html"
+ },
+ {
+  "k": ["clinics", "primary care centres", "hospitals only", "primary care"],
+  "a": "Both: the hospital guide, 2025 edition ({{HOSP_CH}} chapters), and the primary care centres and units guide, second edition 2025 ({{PHC_CH}} chapters).",
+  "s": "hosp.html + phc.html"
+ },
+ {
+  "k": ["laboratory", "lab", "radiology centre", "imaging centre"],
+  "a": "Our published work covers the two guides: hospitals, and primary care centres and units. If your facility type is different, send it in the form and we will answer for your case.",
+  "s": "library.html"
+ },
+ {
+  "k": ["cbahi", "saudi standards", "spahi"],
+  "a": "Readiness support on CBAHI standards from the published official sources, with the same method, and it is not an official assessment. The accreditation decision belongs to the awarding body.",
+  "s": "pages/faq.html"
+ },
+ {
+  "k": ["how do i start", "get started", "how to start"],
+  "a": "From the request form: you pick the service and the country, write your details, and the reply reaches your email. There is no payment on the site.",
+  "s": "pages/order.html"
+ },
+ {
+  "k": ["contract", "written agreement", "is there a contract", "signed offer"],
+  "a": "Every engagement has a written offer stating scope and price before work starts, written weekly deliverables, and a regular follow-up meeting.",
+  "s": "pages/pricing.html + pages/faq.html"
+ },
+ {
+  "k": ["what do you deliver", "deliverables", "what do i get"],
+  "a": "A {{REPORT_PAGES}}-page report with the largest gaps ranked by severity and a closure plan, or a policy and procedure file with standard codes, its attachments, and a complete evidence checklist.",
+  "s": "pages/products.html"
+ },
+ {
+  "k": ["paper or electronic", "editable files", "file format"],
+  "a": "Delivered in editable and printable formats, and the files stay with you and are handed over to you complete at the end.",
+  "s": "pages/products.html + pages/faq.html"
+ },
+ {
+  "k": ["why are prices not", "why not listed", "no prices on the site"],
+  "a": "Because they are ranges set by the size and specialty of the facility. They show in full in the form once you pick the country, and they are fixed in writing in the offer.",
+  "s": "pages/pricing.html"
+ },
+ {
+  "k": ["another country", "different country", "currency", "which currency"],
+  "a": "Yes. Pick the country in the form and the four services show in that country's currency.",
+  "s": "pages/pricing.html + pages/order.html"
+ },
+ {
+  "k": ["installments", "instalments", "payment in stages", "split payments"],
+  "a": "Project payments are split across delivery stages, and the monthly subscription is due at the start of each month.",
+  "s": "pages/faq.html"
+ },
+ {
+  "k": ["how do you pay", "payment method", "visa", "bank transfer"],
+  "a": "Payment comes after a written offer setting out the scope and the price. There is no payment on the site at all.",
+  "s": "pages/faq.html + pages/order.html"
+ },
+ {
+  "k": ["invoice", "hidden line", "extra charge"],
+  "a": "A price written before the work starts. No vague invoice and no line that appears after delivery.",
+  "s": "pages/pricing.html"
+ },
+ {
+  "k": ["discount", "promo code", "coupon"],
+  "a": "There is an optional discount-code field in the request form, if you have a code.",
+  "s": "pages/order.html"
+ },
+ {
+  "k": ["which standards", "what standards", "which edition", "gahar edition"],
+  "a": "The GAHAR hospital accreditation guide, 2025 edition (accreditation period: December 2024 to December 2028), and the second edition of the primary care guide, 2025.",
+  "s": "hosp.html + phc.html"
+ },
+ {
+  "k": ["is your guide approved", "official guide", "is the guide accredited"],
+  "a": "The official guide is the reference. The standards published on the site go back to the official guide's text with its edition and date, and the guide is the reference in any disagreement.",
+  "s": "pages/about.html + library.html"
+ },
+ {
+  "k": ["how do chapters relate", "guide text", "official guide text"],
+  "a": "The chapters on the site are a practical reading of the published standards, with the reference text each item relies on. The content is not a substitute for the official guide, and the guide is the reference in any disagreement.",
+  "s": "pages/about.html + library.html"
+ },
+ {
+  "k": ["how many chapters", "all chapters", "chapters complete", "missing chapters"],
+  "a": "Hospitals: {{HOSP_STATE}}. Primary care: {{PHC_STATE}}.",
+  "s": "hosp.html + phc.html"
+ },
+ {
+  "k": ["english version", "in english", "arabic only"],
+  "a": "Yes, the hospital chapters are available in English as full pages, and the primary care chapters are published in Arabic only. Every English page has a link to the Arabic version.",
+  "s": "en/chapters.html"
+ },
+ {
+  "k": ["templates", "tools", "ready-made forms", "checklists"],
+  "a": "The tools page has {{TOOLS_N}} printable work tools (APC · GSR · IPC · MMS · QPI · WFM) for internal review. Not every chapter has one — the tools page lists which do.",
+  "s": "instruments/index.html"
+ },
+ {
+  "k": ["mock survey", "mock inspection", "assessment visit", "practice visit"],
+  "a": "No — it is a review in the surveyor's logic before the real visit: where the surveyor will stand, what they will ask, and what loses points. It comes with a conformity report and an expected result.",
+  "s": "pages/products.html"
+ },
+ {
+  "k": ["dashboard", "indicators", "kpi"],
+  "a": "Yes, in the monthly analysis: an operational indicators dashboard, a written monthly reading, quality indicators linked to the standards, and an early warning when an indicator drifts.",
+  "s": "pages/products.html"
+ },
+ {
+  "k": ["what fails most", "why do facilities fail", "gsr", "safety requirements"],
+  "a": "Safety is the first thing tested in the corridor, not on paper. The safety requirements (GSR) are not a chapter like the chapters: they are assessed inside the chapters they belong to, and a single \"not met\" requirement stops the whole accreditation decision. The GSR page explains this rule and has a self-assessment checklist.",
+  "s": "hosp-gsr.html"
+ },
+ {
+  "k": ["do you write the policies", "policies", "procedures"],
+  "a": "We write them: policies and procedures with the standard codes, with attachments and registers for each policy, and a complete checklist.",
+  "s": "pages/products.html"
+ },
+ {
+  "k": ["our data", "where is it stored", "privacy"],
+  "a": "The files stay with you and are handed over to you complete, and there is no patient data in the work to begin with.",
+  "s": "pages/faq.html"
+ },
+ {
+  "k": ["phone", "phone number", "whatsapp", "call you"],
+  "a": "There is no published phone number. Contact is through the form or the email tasleemly.team@gmail.com.",
+  "s": "pages/contact.html"
+ },
+ {
+  "k": ["when do you reply", "reply hours", "response time"],
+  "a": "Reply hours are {{HOURS}}.",
+  "s": "pages/contact.html"
+ },
+ {
+  "k": ["new facility", "haven't started", "just starting"],
+  "a": "Yes. The initial readiness check is free and remote: you send your self-assessment or answers to ten questions, and we come back with the three largest gaps and a plan to close them.",
+  "s": "pages/pricing.html"
+ },
+ {
+  "k": ["how long is accreditation", "accreditation duration", "how long does accreditation take"],
+  "a": "The accreditation duration is GAHAR's decision, not ours. What we state is our own work durations: assessment {{DUR_GAP}}, evidence file {{DUR_EVID}}, visit {{DUR_MOCK}}.",
+  "s": "pages/pricing.html"
+ },
+ {
+  "k": ["will we pass", "pass the review", "pass the survey"],
+  "a": "No one can guarantee the authority's decision. What we guarantee is that the gaps are known and ranked, and that the evidence file matches the published standards.",
+  "s": "pages/faq.html"
+ },
+ {
+  "k": ["on site", "onsite", "do you come to the facility", "remote work"],
+  "a": "The base is remote: the gap assessment, building the file and the analysis. Only the assessment visit is on site, and it is arranged case by case.",
+  "s": "pages/faq.html"
+ },
+ {
+  "k": ["past work", "examples of work", "client names", "references"],
+  "a": "We do not name the facilities we have worked with. What we can show is the method: the published chapters, the tools, and the way the offer and the delivery work.",
+  "s": "pages/about.html"
+ },
+ {
+  "k": ["uae", "qatar", "kuwait", "gulf", "saudi arabia"],
+  "a": "Yes, remotely across the Gulf: Saudi Arabia, the UAE, Qatar and Kuwait, and prices show in the form once you pick the country.",
+  "s": "pages/order.html + pages/faq.html"
+ },
+ {
+  "k": ["follow-up", "after we finish", "monthly follow-up"],
+  "a": "There is monthly follow-up after preparation: an indicators analysis and a written report every month.",
+  "s": "pages/pricing.html"
+ },
+ {
+  "k": ["experience", "your team", "team experience", "background"],
+  "a": "A team of accreditation and quality experts, with practical experience from inside the public healthcare sector: quality management, preparing primary care units and hospitals, and building complete accreditation files.",
+  "s": "pages/about.html"
+ },
+ {
+  "k": ["maintain accreditation", "renew accreditation", "renewal"],
+  "a": "The APC requirements cover continued compliance after accreditation, and the monthly analysis keeps the indicators up after accreditation.",
+  "s": "hosp.html + pages/products.html"
+ },
+ {
+  "k": ["do you refuse work", "refuse", "decline work"],
+  "a": "If a request needs a professional licence or legal liability, we decline it and say why. And we do not claim official status with GAHAR or guarantee an accreditation decision.",
+  "s": "pages/products.html + pages/about.html"
+ },
+ {
+  "k": ["talk to someone", "contact the team", "human", "speak to a person"],
+  "a": "Yes: write your question in the form or send it to tasleemly.team@gmail.com, and the reply reaches your email.",
+  "s": "pages/contact.html"
+ }
+ ];
+
+  function faqList() { return (typeof document !== 'undefined' && lang() === 'en') ? FAQ_EN : FAQ; }
+  function scoreFaq(text, arr) {
     var best = { i: -1, s: 0 };
-    for (var i = 0; i < FAQ.length; i++) {
-      var sc = 0, ks = FAQ[i].k;
+    for (var i = 0; i < arr.length; i++) {
+      var sc = 0, ks = arr[i].k;
       for (var j = 0; j < ks.length; j++) {
         if (ks[j] && text.indexOf(ks[j]) !== -1) sc += (ks[j].indexOf(' ') !== -1 ? 3 : 1);
       }
@@ -780,14 +1041,44 @@ var TL = (function () {
     if (!text) return { type: 'empty' };
     var h = score(text, HOSSAM);
     if (h.s >= 3) return { type: 'hossam', id: h.id, score: h.s };
-    var arPage = typeof document !== 'undefined' && lang() === 'ar';
-    var f = arPage ? scoreFaq(text) : { i: -1, s: 0 };
+    var f = typeof document !== 'undefined' ? scoreFaq(text, faqList()) : { i: -1, s: 0 };
     if (f.s >= 3) return { type: 'faq', id: 'faq' + f.i, score: f.s, faq: f.i };
     var a = score(text, INTENTS);
     if (a.s >= 2 && a.s - a.second >= 1) return { type: 'answer', id: a.id, score: a.s, second: a.second };
     if (f.s >= 2) return { type: 'faq', id: 'faq' + f.i, score: f.s, faq: f.i };
     return { type: 'team', score: a.s, second: a.second, near: a.id };
   }
+
+  var INTENT_SRC = {
+  "quote": "pages/order.html",
+  "complaint": "pages/contact.html",
+  "appointment": "pages/order.html",
+  "legal": "pages/faq.html",
+  "services": "pages/products.html",
+  "prices": "pages/pricing.html",
+  "guarantee": "pages/faq.html",
+  "gahar_status": "pages/faq.html",
+  "free_assessment": "pages/pricing.html",
+  "durations": "pages/pricing.html",
+  "patient_data": "pages/faq.html",
+  "payment": "pages/pricing.html + pages/faq.html",
+  "gulf": "pages/order.html",
+  "remote": "pages/faq.html",
+  "cbahi": "pages/faq.html",
+  "platform_diff": "pages/faq.html",
+  "contact": "pages/contact.html",
+  "hours": "pages/contact.html",
+  "training": "pages/products.html",
+  "identity": "pages/about.html",
+  "founder": "pages/about.html",
+  "facility_needs": "pages/pricing.html",
+  "limits": "pages/about.html",
+  "files": "pages/products.html",
+  "start": "pages/order.html",
+  "facility_status": "pages/products.html",
+  "phc_en": "en/chapters.html",
+  "analytics": "pages/products.html"
+  };
 
   var BYID = {};
   for (var _i = 0; _i < INTENTS.length; _i++) BYID[INTENTS[_i].id] = INTENTS[_i];
@@ -829,7 +1120,7 @@ var TL = (function () {
     }
     var ca = (CNT && CNT.ar && CNT.ar.phc) || c;
     var n = ca ? (ca.pages - (ca.safety || 0)) : 0;
-    if (en) return n ? ('primary care chapters are available in Arabic only (' + n + ' chapters)') : 'primary care chapters are available in Arabic only';
+    if (en) return n ? (n + ' chapters, published in Arabic only') : 'published in Arabic only';
     if (!ca) return 'فصول الرعاية الأولية منشورة على صفحة المكتبة';
     return num(n) + ' فصل عربي منشور' + (ca.safety ? '، وصفحة متطلبات السلامة \u2066' + (ca.safetyCodes || []).join('') + '\u2069' : '');
   }
@@ -1073,6 +1364,15 @@ var TL = (function () {
       logEl.appendChild(a);
       logEl.scrollTop = logEl.scrollHeight;
     }
+    /* صفحات الإنجليزي بتطلع «Standard statement» مرتين و«Intent» ملزوقة في نص الجملة.
+       تنظيف للعرض بس: نفس الكلمات، من غير التكرار واللزق. */
+    function cleanExcerpt(x) {
+      var t = String(x || '');
+      t = t.replace(/^(Standard statement:\s*){2,}/, 'Standard statement: ');
+      t = t.replace(/(^|[.!?]\s)Intent\s+/g, '$1Intent: ');
+      t = t.replace(/\s{2,}/g, ' ');
+      return t;
+    }
     function showHits(hits) {
       bubble(T().hitsHead, 'bot');
       hits.forEach(function (h) {
@@ -1094,7 +1394,7 @@ var TL = (function () {
         var e = h.e, ttl = (e.c ? e.c + ' — ' : '') + e.t;
         var d = bubble(ttl, 'bot');
         d.className += ' tl-hit';
-        if (e.x) bubble(String(e.x).slice(0, 190) + (e.x.length > 190 ? '…' : ''), 'bot');
+        if (e.x) { var xt = cleanExcerpt(e.x); bubble(xt.slice(0, 190) + (xt.length > 190 ? '…' : ''), 'bot'); }
         pageLink(h.ch.u + (e.a || ''), T().readMore + (e.c ? ' ' + e.c : ''));
         if (h.ch.yt) {
           var a = document.createElement('a');
@@ -1161,11 +1461,12 @@ var TL = (function () {
       if (r.type === 'answer') {
         fillTokens(String(T().answers[r.id] || T()[r.id] || ''), function (txt) {
           txt.split('\n\n').forEach(function (part) { if (part) bubble(part, 'bot'); });
+          if (INTENT_SRC[r.id]) srcLink(INTENT_SRC[r.id]);
+          bubble(T().invite, 'bot');
+          if (BYID[r.id] && BYID[r.id].link) formLink(T().formBtn);
         });
-        bubble(T().invite, 'bot');
-        if (BYID[r.id] && BYID[r.id].link) formLink(T().formBtn);
       } else if (r.type === 'faq') {
-        showFaq(FAQ[r.faq]);
+        showFaq(faqList()[r.faq]);
       } else if (r.type === 'hossam') {
         bubble(T().toTeam[r.id], 'bot');
         askEmail('hossam', r.id, q);
