@@ -1,0 +1,633 @@
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Chapter IMT — Information Management and Technology (hospital standards) | Tasleemly</title>
+
+<link rel="canonical" href="https://tasleemly.github.io/en/hosp-imt.html">
+<link rel="alternate" hreflang="ar" href="https://tasleemly.github.io/hosp-imt.html">
+<link rel="alternate" hreflang="en" href="https://tasleemly.github.io/en/hosp-imt.html">
+<link rel="alternate" hreflang="x-default" href="https://tasleemly.github.io/hosp-imt.html">
+<link rel="icon" href="../assets/favicon-heart.png">
+<meta name="description" content="GAHAR hospital chapter IMT — information management and technology: information management processes, the information plan, document control, confidentiality and security, medical record management, system evaluation, downtime and data backup. All 12 standards, with intent, survey process guide and evidence of compliance.">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Tasleemly">
+<meta property="og:title" content="Chapter IMT — Information Management and Technology (hospital standards) | Tasleemly">
+<meta property="og:description" content="GAHAR hospital chapter IMT — information management and technology: information management processes, the information plan, document control, confidentiality and security, medical record management, system evaluation, downtime and data backup. All 12 standards, with intent, survey process guide and evidence of compliance.">
+<meta property="og:url" content="https://tasleemly.github.io/en/hosp-imt.html">
+<meta property="og:image" content="https://tasleemly.github.io/assets/og-lockup.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--primary:#0D6B94;--dark:#09486B;--accent:#E9A13B;--ink:#12242E;--sand:#F5F1EA;--line:#E4DCCF;--muted:#5C6B68;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",system-ui,sans-serif;font-size:17px;line-height:1.8}
+.wrap{max-width:none;margin:0;padding:0 clamp(16px,4vw,72px)}
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;flex-wrap:wrap}
+.brand{font-weight:800;font-size:21px;color:var(--dark);text-decoration:none}
+nav.links{display:flex;gap:16px;flex-wrap:wrap}
+nav.links a{text-decoration:none;color:var(--ink);font-size:15.5px;font-weight:600}
+nav.links a:hover{color:var(--primary)}
+.lang{border:1px solid var(--line);border-radius:10px;padding:5px 12px;text-decoration:none;color:var(--primary);font-weight:700;font-size:14px}
+.hero{padding:56px 0 30px}
+.hero h1{font-size:38px;line-height:1.4;margin:0 0 14px;color:var(--dark);font-weight:800;max-width:820px}
+.hero p{font-size:19px;color:#33413F;max-width:760px;margin:0 0 26px}
+.btn{display:inline-block;text-decoration:none;padding:13px 24px;border-radius:12px;font-weight:700;font-size:16.5px;background:var(--primary);color:#fff}
+.btn.ghost{background:#fff;color:var(--dark);border:1.5px solid var(--dark)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.stat b{font-size:34px;color:var(--primary);display:block;line-height:1.1}
+.stat span{font-weight:700;display:block;margin:6px 0 2px}
+.stat small{color:var(--muted);font-size:13px}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:20px 0 8px}
+.step{background:#fff;border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:12px;padding:14px;font-size:14.5px}
+.step b{display:block;color:var(--dark);margin-bottom:4px}
+.step .n{display:inline-block;background:var(--dark);color:#fff;border-radius:50%;width:24px;height:24px;text-align:center;line-height:24px;font-size:13px;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}
+.chapter{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.chapter .code{display:inline-block;background:var(--primary);color:#fff;border-radius:8px;padding:2px 10px;font-weight:800;font-size:14px;letter-spacing:1px}
+.chapter b{display:block;margin:8px 0 4px;color:var(--dark)}
+.chapter p{margin:0;font-size:14.5px;color:#33413F}
+h2.sec{font-size:27px;color:var(--dark);margin:44px 0 6px}
+p.sub{color:var(--muted);margin:0 0 8px;max-width:780px}
+.aud{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}
+.aud span{background:#EAF3F8;border:1px solid #CFE3EE;border-radius:10px;padding:8px 14px;font-size:14.5px;font-weight:600;color:var(--dark)}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;margin:14px 0}
+th{background:var(--dark);color:#fff;padding:11px 12px;font-size:14.5px;text-align:start}
+td{padding:11px 12px;border-top:1px solid var(--line);font-size:15px;vertical-align:top}
+.free{background:linear-gradient(135deg,#0D6B94,#09486B);color:#fff;border-radius:16px;padding:22px;margin:16px 0}
+.free b{font-size:20px}
+.free .tagf{background:var(--accent);color:#12242E;border-radius:8px;padding:2px 12px;font-weight:800;font-size:14px;margin-inline-start:10px}
+.small{font-size:13.5px;color:var(--muted)}
+.gauge{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;margin:18px 0}
+.q{margin:14px 0;padding:12px;border:1px solid var(--line);border-radius:12px}
+.q b{display:block;margin-bottom:6px;font-size:15.5px}
+.q label{margin-inline-end:16px;font-size:15px;cursor:pointer}
+#result{border-radius:14px;padding:18px;margin-top:14px;display:none}
+.vidnote{border:1.5px dashed var(--line);border-radius:14px;padding:18px;text-align:center;color:var(--muted);margin:26px 0}
+.dash{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px 10px;margin:22px auto;max-width:980px}
+.tabs{margin:22px 0;max-width:900px}
+.tabs>input{position:absolute;opacity:0;pointer-events:none}
+.tabs .tnav{display:flex;flex-wrap:wrap;gap:6px;border-bottom:2px solid var(--line);margin-bottom:20px}
+.tabs .tnav label{padding:10px 16px;font-weight:700;color:var(--muted);cursor:pointer;font-size:15px;border-radius:10px 10px 0 0;border:1px solid transparent;border-bottom:none}
+.tpanel{display:none;padding:4px 2px}
+#t1:checked~.p1,#t2:checked~.p2,#t3:checked~.p3,#t4:checked~.p4,#t5:checked~.p5{display:block}
+#t1:checked~.tnav label[for=t1],#t2:checked~.tnav label[for=t2],#t3:checked~.tnav label[for=t3],#t4:checked~.tnav label[for=t4],#t5:checked~.tnav label[for=t5]{background:#fff;color:var(--dark);border-color:var(--line)}
+.viz{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
+.viz figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:8px}
+.mistake{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-inline-start:4px solid #C0504D;border-radius:12px;padding:12px 16px;margin:10px 0}
+.mistake svg{flex:0 0 auto;margin-top:2px}
+
+.tl{margin:26px 0;max-width:760px}
+.tl .trow{display:flex;gap:18px;align-items:flex-start;margin:0 0 26px}
+.tl .tn{flex:0 0 52px;height:52px;border-radius:50%;background:var(--dark);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px}
+.tl .tb{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;flex:1}
+.tl .tb b{display:block;color:var(--dark);font-size:17px}
+.tl .tb span{font-size:15px;color:#33413F}
+.feature{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;max-width:760px}
+.feature .code{display:inline-block;background:var(--primary);color:#fff;border-radius:8px;padding:3px 14px;font-weight:800;letter-spacing:1px}
+
+
+footer{border-top:1px solid var(--line);margin-top:50px;padding:22px 0;color:var(--muted);font-size:14px}
+@media(max-width:860px){.stats,.grid{grid-template-columns:repeat(2,1fr)}.flow{grid-template-columns:1fr 1fr}}
+
+.app h4{font-size:17.5px;color:var(--dark);margin:22px 0 6px;font-weight:800}
+.app ul{margin:0 0 6px;padding-inline-start:22px}
+.app li{margin:0 0 7px;line-height:1.75}
+.app li.sub{margin-inline-start:18px;color:#33413F;font-size:16px}
+</style><style>h4[id]{scroll-margin-top:98px}@media(max-width:740px){h4[id]{scroll-margin-top:142px}}@media(max-width:600px){h4[id]{scroll-margin-top:186px}}.toc{border:1px solid var(--line);border-radius:14px;padding:12px 18px 14px;margin:18px 0 10px;background:#fff}.toc>b{display:block;margin-bottom:6px;font-size:16px}.toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:0 30px}@media(min-width:760px){.toc ol{grid-template-columns:repeat(2,1fr)}}.toc li{display:flex;gap:8px;align-items:baseline;font-size:15px;line-height:1.95}.toc .n{color:var(--muted);font-weight:800;font-size:14px;min-width:28px;letter-spacing:.02em}.toc a{color:var(--primary);text-decoration:none;font-weight:600}.toc a:hover{text-decoration:underline}</style><style>h4[id]{scroll-margin-top:98px}@media(max-width:740px){h4[id]{scroll-margin-top:142px}}@media(max-width:600px){h4[id]{scroll-margin-top:186px}}.toc{border:1px solid var(--line);border-radius:14px;padding:12px 18px 14px;margin:18px 0 10px;background:#fff}.toc>b{display:block;margin-bottom:6px;font-size:16px}.toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:0 30px}@media(min-width:760px){.toc ol{grid-template-columns:repeat(2,1fr)}}.toc li{display:flex;gap:8px;align-items:baseline;font-size:15px;line-height:1.95}.toc .n{color:var(--muted);font-weight:800;font-size:14px;min-width:28px;letter-spacing:.02em}.toc a{color:var(--primary);text-decoration:none;font-weight:600}.toc a:hover{text-decoration:underline}</style><style>
+.authored{background:#FFFBF2;border:1px solid var(--line);border-inline-start:5px solid var(--accent);border-radius:16px;padding:10px 22px 14px;margin:30px 0 10px}
+.authored h3{margin:10px 0 8px;font-size:19px;color:var(--dark)}
+.authored ul{margin:0 0 10px;padding-inline-start:22px}
+.authored li{margin:0 0 7px;line-height:1.8}
+.authbadge{display:inline-block;background:#fff;border:1px solid var(--accent);border-radius:999px;padding:4px 14px;font-size:13.5px;font-weight:700;color:#8a5a12;margin:12px 0 2px}
+.ref{color:var(--muted);font-size:12.5px;font-weight:700;margin-inline-start:8px;white-space:nowrap}
+.authref{color:var(--muted);font-size:12.5px;font-weight:700;margin:2px 0 10px;line-height:2}
+</style><style>@media (max-width:760px){.vidblk>div{flex-direction:column!important;align-items:stretch!important;gap:16px!important}.vidblk [style*=flex-direction:column]{text-align:center!important;align-items:center!important}.vidblk .vidcol{flex:0 0 auto!important;max-width:320px!important;margin:0 auto!important;width:100%}}</style><style>.app li.sub{list-style:none}</style><style>.app li.sub{list-style:none}.app li.sub>.lab{font-weight:700;color:var(--primary);margin-inline-end:6px}</style><style>ul.nest{list-style:none;margin:6px 0 2px;padding-inline-start:26px}ul.nest>li.sub{font-size:15px;color:#3A4A48}ul.nest>li.sub .lab{color:#0D6B94}</style><style>ul.nest{list-style:none;margin:6px 0 2px;padding-inline-start:26px}ul.nest>li.sub{font-size:15px;color:#3A4A48}ul.nest>li.sub .lab{color:#0D6B94}</style><style>ul.nest{list-style:none;margin:6px 0 2px;padding-inline-start:26px}ul.nest>li.sub{font-size:15px;color:#3A4A48}ul.nest>li.sub .lab{color:#0D6B94}</style>
+<link rel="stylesheet" href="../assets/chat.css">
+</head><body><header class="site"><div class="wrap nav">
+<a class="brand" href="index.html"><img src="../assets/logo-lockup.png" alt="Tasleemly" width="153" height="50"></a>
+<nav class="links"><a href="index.html">Home</a><a href="library.html">Chapters</a><a href="pages/products.html">Services</a><a href="pages/pricing.html">Prices</a><a href="pages/order.html">Request</a><a href="pages/faq.html">FAQ</a><a href="pages/about.html">About</a><a href="pages/contact.html">Contact</a><a href="../hosp-imt.html" style="font-weight:700">العربية</a></nav>
+</div></header>
+<main class="wrap">
+<p class="chrome" style="margin:0 0 4px"><a href="library.html" style="color:var(--primary);font-weight:700;font-size:15px">→ Standards library</a></p>
+<h2 class="sec">Chapter IMT — Information Management and Technology</h2>
+<p class="chrome" style="color:var(--muted);font-weight:700">Hospital accreditation standards — 2025 edition — accreditation period: December 2024 to December 2028</p>
+<div class="gauge"><b>Sub-section headings in this chapter</b>
+<p>Effective information management processes</p>
+<p>An effective quality management system</p>
+<p>Confidentiality and security of patient-centred information</p>
+<p>Availability of patient information</p>
+<p>Effective health care information technology</p>
+</div>
+<div class="gauge"><b>Section three and chapter introduction</b>
+<p>Information management and technology</p>
+<p>Purpose of the chapter:</p>
+<p>Information management and technology (IMT) has emerged as a fundamental pillar of modern health care delivery. Its effectiveness in making appropriate information available at the right time to decision-makers is indispensable for improving patient care. At the heart of information management and technology lies the management of clinical, administrative and organisational data. Despite the enormous potential that information management and technology offers for improving health care outcomes, it also imposes significant challenges, centred mainly on the confidentiality of patient information and the possibility of errors due to misinterpretation. The confidentiality of patient information is critical in health care; disclosing personal and medical information without the patient&#x27;s explicit consent is a serious ethical and legal breach. The integration of technology into health care has increased this problem because of the growing exposure of sensitive data, so strong security measures must exist to protect patient information. Another critical issue is the use of abbreviations in medical documentation, as they can lead to misunderstanding and errors that may be catastrophic. To mitigate this risk, hospitals must adhere to standardised abbreviation lists, such as those issued by the Institute for Safe Medication Practices (ISMP). Most importantly, these lists must be translated into local languages to ensure understanding by everyone. The health care landscape is evolving rapidly with the adoption of technologies such as telemedicine, artificial intelligence and clinical decision support systems. These developments hold promise for improving patient care, raising efficiency and achieving better outcomes, but their successful implementation requires the allocation of significant resources to ensure patient safety, continuity of care and data security.</p>
+<p>During the authority&#x27;s visit, the surveyors should be able to measure how hospitals implement information management systems and technologies, through reviewing the documents relating to this chapter, conducting patient tracers and interviews with staff. The leadership interview session may also address this topic.</p>
+<p>Purposes of the chapter:</p>
+<p>This chapter reviews the objectives of information management and technology in the hospital. The chapter addresses the following objectives:</p>
+<p>(1) Addressing effective information management processes.</p>
+<p>(2) Maintaining the confidentiality and security of information.</p>
+<p>(3) Ensuring the availability of patients&#x27; medical records.</p>
+<p>(4) Describing effective information technology in health care.</p>
+<p>The standards in this chapter apply to paper and electronic data and information.</p>
+</div>
+<nav class="toc chrome" aria-label="Chapter contents"><b>Chapter contents</b><ol>
+<li><span class="n">1.</span><a href="#IMT01">IMT.01 — Information management processes are implemented according to applicable laws and regulations.</a></li>
+<li><span class="n">2.</span><a href="#IMT02">IMT.02 — Information management plan meets information needs.</a></li>
+<li><span class="n">3.</span><a href="#IMT03">IMT.03 — The hospital establishes a document control system for its key functions.</a></li>
+<li><span class="n">4.</span><a href="#IMT04">IMT.04 — The hospital defines standardised symbols and abbreviations.</a></li>
+<li><span class="n">5.</span><a href="#IMT05">IMT.05 — The hospital maintains the confidentiality and security of data and information.</a></li>
+<li><span class="n">6.</span><a href="#IMT06">IMT.06 — The patient&#x27;s medical record and information are protected from loss, destruction, tampering, and unauthorised access or use.</a></li>
+<li><span class="n">7.</span><a href="#IMT07">IMT.07 — Retention time of records, data, and information is performed according to applicable laws and regulations.</a></li>
+<li><span class="n">8.</span><a href="#IMT08">IMT.08 — The patient&#x27;s medical record is managed to ensure effectiveness.</a></li>
+<li><span class="n">9.</span><a href="#IMT09">IMT.09 — The hospital establishes the patient&#x27;s medical record review process.</a></li>
+<li><span class="n">10.</span><a href="#IMT10">IMT.10 — Health information technology systems are assessed and tested before implementation.</a></li>
+<li><span class="n">11.</span><a href="#IMT11">IMT.11 — Response to planned and unplanned downtime of data systems is tested and evaluated.</a></li>
+<li><span class="n">12.</span><a href="#IMT12">IMT.12 — Data backup process is defined.</a></li>
+</ol></nav>
+<h3 id="IMT01">IMT.01 — Information management processes are implemented according to applicable laws and regulations.</h3>
+<div class="app">
+<h4 id="IMT01-1">Intent</h4>
+<ul>
+<li>The management information system is a system that provides managers with the information they need to make decisions about the facility&#x27;s operations. The system&#x27;s processes gather data primarily from various sources and processes to provide information designed to meet the needs of managers and their staff. Local laws and regulations address topics related to the information management process, including the confidentiality and disclosure of patient information, the retention period of documents, and the reporting of specific information to regulatory and oversight bodies. The hospital must make the necessary efforts and take steps to comply with the relevant laws and regulations in the field of information management.
+</li>
+</ul>
+<h4 id="IMT01-2">Survey process guide</h4>
+<ul>
+<li>The surveyor may conduct an interactive interview with the staff, asking them to present the information management process and its compliance with the requirements of the applicable laws and regulations, and then review the relevant documents, including the response to the reports required by the regulatory and oversight bodies.
+</li>
+<li>The surveyor may review the necessary reports received from external or regulatory bodies, as well as the timeliness of the responses and the actions taken in reply to their inquiries.
+</li>
+</ul>
+<h4 id="IMT01-3">Evidence of compliance</h4>
+<ol>
+<li>The hospital&#x27;s leadership and the staff responsible for information management are aware of the requirements of the laws and regulations.
+</li>
+<li>The hospital retains all its records and information in accordance with laws and regulations.
+</li>
+<li>The hospital responds in a timely manner to any reports required by the regulatory and oversight bodies.
+</li>
+<li>Where gaps are identified, steps and interventions are required to comply with laws and regulations.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> IMT.02 Information management plan, OGM.04 Hospital director, IMT.07 Retention of data and information, IMT.05 Confidentiality and security of data and information</p>
+</div>
+<h3 id="IMT02">IMT.02 — Information management plan meets information needs.</h3>
+<div class="app">
+<h4 id="IMT02-4">Intent</h4>
+<ul>
+<li>The information plan includes identifying the information needs of the different departments and of external bodies and entities, and implementing a process to meet them. The aim of the information plan is to provide accurate, meaningful, comprehensive and timely information to support information-based decision-making. The International Classification of Diseases (ICD) and the International Classification of Health Interventions (ICHI) provide a common language that enables health professionals to exchange standardised information worldwide. Coding is used to convert the descriptions of diagnoses or medical procedures into a standardised statistical code in a process known as clinical coding. Diagnosis classifications include diagnosis codes, which are used to track diseases and other health conditions. Procedure classifications include procedure codes, which are used to record intervention data. Health care providers, government health programmes, private health insurance companies, workers&#x27; compensation companies, software developers and others use these diagnosis and procedure codes for various applications in medicine, public health and medical informatics. The hospital must develop an information management landscape in response to the identified needs, and a qualified individual oversees the health information system. Developing an effective information management plan includes at least the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> The identified information needs of the clinical and administrative leaders in the hospital.
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> The information needs and requirements of external bodies and entities.
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> The type and volume of the services the hospital provides.
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> Clinical coding (diagnosis and procedure codes).
+</li>
+<li class="sub" data-l="e"><span class="lab">(e)</span> The appropriate timeframe required for the information dissemination process (internal or external dissemination).
+</li>
+<li class="sub" data-l="f"><span class="lab">(f)</span> Educating and training staff according to their responsibilities, job descriptions and their data and information needs.
+</li>
+</ul>
+<h4 id="IMT02-5">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the information management plan, then verify its implementation through an interactive interview with the staff, asking them to present the process of assessing information needs and the actions taken to meet the identified needs.
+</li>
+<li>The surveyor may review the patient&#x27;s medical record to confirm that it matches the clinical code provided by the health authorities and/or a third party.
+</li>
+<li>The surveyor may review the file of the individual responsible for overseeing the health information system (HIS).
+</li>
+</ul>
+<h4 id="IMT02-6">Evidence of compliance</h4>
+<ol>
+<li>The hospital has an assessment of information needs.
+</li>
+<li>The hospital has an approved and effective information management plan covering the items from (a) to (f) in the intent.
+</li>
+<li>The hospital&#x27;s leadership ensures that actions are taken to meet the identified information needs.
+</li>
+<li>A qualified individual oversees the health information system.
+</li>
+<li>The clinical codes match those provided by the health authorities and/or third-party insurance payers.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> IMT.01 Information management processes, IMT.03 Document control, IMT.10 Health information technology evaluation, OGM.08 Hospital leaders, OGM.09 Department management, OGM.12 Billing system, WFM.05 Verification of qualifications, WFM.08 Continuing education programme, WFM.06 Staff files</p>
+</div>
+<h3 id="IMT03">IMT.03 — The hospital establishes a document control system for its key functions.</h3>
+<div class="app">
+<h4 id="IMT03-7">Intent</h4>
+<ul>
+<li>The hospital establishes a uniform and consistent method for developing its documents (such as policies, plans, programmes, procedures, guidelines and others), approving them, tracking them and revising them, to prevent duplication, variation, omission, misunderstanding and misinterpretation. A document issue and change-tracking system enables staff to identify the policies, procedures, programmes, plans and guidelines relevant to them easily, and ensures that staff are informed of policies that have changed. The hospital must set and implement a policy and procedures for the document control system covering at least the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> Uniform formatting of documents.
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> A document control system to track versions and changes/amendments.
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> The system allows each document to be identified by its title, issue date, edition and/or current revision date, number of pages, who is authorised to issue and/or review it, and the identification of changes from the previous version.
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> The required policies, procedures, plans, programmes and guidelines are available and distributed to the relevant staff.
+</li>
+<li class="sub" data-l="e"><span class="lab">(e)</span> Staff understand how to access the documents relevant to their responsibilities.
+</li>
+<li class="sub" data-l="f"><span class="lab">(f)</span> Withdrawal of documents from circulation.
+</li>
+</ul>
+<h4 id="IMT03-8">Survey process guide</h4>
+<ul>
+<li>The surveyor may carry out a documentary review of the policy, then verify its implementation by reviewing the relevant documents, including the hospital&#x27;s policies and procedures, to confirm that they have a uniform format, a tracking system, a specified approving authority, and an issue and revision date.
+</li>
+<li>The surveyor may meet the relevant staff to verify their familiarity with the process of developing, approving, tracking and revising documents.
+</li>
+<li>The surveyor may meet the staff to verify their familiarity with accessing the relevant documents, tracking changes in documents, and the process of managing the withdrawal of documents from circulation.
+</li>
+</ul>
+<h4 id="IMT03-9">Evidence of compliance</h4>
+<ol>
+<li>The hospital has an approved document control policy covering at least the elements from (a) to (f) in the intent.
+</li>
+<li>The hospital&#x27;s leadership, heads of services and the relevant process owners are aware of this policy.
+</li>
+<li>Staff are able to access the documents relevant to their responsibilities.
+</li>
+<li>Only the latest updated versions of documents are available and distributed to staff.
+</li>
+<li>Policies and procedures are revised at least every three years, and each type of document has a specified validity period.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> IMT.02 Information management plan, QPI.02 Quality improvement plans, IMT.07 Retention of data and information, IMT.10 Health information technology evaluation</p>
+</div>
+<h3 id="IMT04">IMT.04 — The hospital defines standardised symbols and abbreviations.</h3>
+<div class="app">
+<h4 id="IMT04-10">Intent</h4>
+<ul>
+<li>Symbols and abbreviations are usually used to fit a large amount of writing into a small space, and this can lead to poor communication between health professionals and to potential errors in patient care. The hospital must set and implement a policy and procedures for approved and unapproved symbols and abbreviations according to the scope of the hospital&#x27;s services and the official communication language approved within the hospital, covering at least the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> The list of approved symbols/abbreviations.
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> The list of symbols/abbreviations whose use is prohibited is guided by reliable references, such as the Institute for Safe Medication Practices (ISMP) list.
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> Non-English abbreviations and illegible handwriting.
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> The situations in which symbols and abbreviations must not be used (even those on the approved list), such as informed consent and any record that patients and their families receive from the hospital about the patient&#x27;s care.
+</li>
+</ul>
+<h4 id="IMT04-11">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the hospital&#x27;s policy on abbreviations.
+</li>
+<li>The surveyor may review a sample of medical records to verify the symbols/abbreviations used in medication orders and in the medical records of inpatients.
+</li>
+<li>The surveyor may meet the medical staff to verify their familiarity with the requirements for symbols/abbreviations.
+</li>
+</ul>
+<h4 id="IMT04-12">Evidence of compliance</h4>
+<ol>
+<li>The hospital has an approved policy covering all the elements from (a) to (d) in the intent.
+</li>
+<li>All staff who record in the patient&#x27;s medical record are aware of the policy requirements.
+</li>
+<li>Symbols and abbreviations, including the approved list, are used according to the policy.
+</li>
+<li>Use of symbols/abbreviations on the prohibited list is monitored, and corrective actions are taken.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> IMT.08 Management of the patient&#x27;s medical record, OGM.12 Billing system, IMT.09 Medical record review, PCC.08 Informed consent, MMS.11 Ordering, prescribing and transcribing</p>
+</div>
+<h3 id="IMT05">IMT.05 — The hospital maintains the confidentiality and security of data and information.</h3>
+<div class="app">
+<h4 id="IMT05-13">Intent</h4>
+<ul>
+<li>Information security is the protection of information and information systems from unauthorised access, use, disclosure, disruption, modification or destruction. Information security is achieved by ensuring the confidentiality, integrity and availability of information. Confidentiality means that health information is not made available or disclosed to unauthorised persons or processes. Integrity means that health information has not been altered or destroyed in an unauthorised manner. Availability means that health information is accessible and usable on request by an authorised person. The hospital determines who is authorised to view and manage health information, or clarifies and improves how and when health information is provided to patients or to other health entities. All staff must commit to the confidentiality and security of information by signing an agreement in which they acknowledge that they understand the details of the confidentiality policy and its procedures and know their roles well. The hospital must set and implement a policy and procedures to ensure the confidentiality and security of information covering at least the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> Determining who can access which type of data and information.
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> The circumstances in which access is granted.
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> Confidentiality agreements with everyone who has access to patient data.
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> Procedures to ensure the privacy of patient information and its cybersecurity.
+</li>
+<li class="sub" data-l="e"><span class="lab">(e)</span> Procedures to secure the confidentiality of patient information transferred by email or mobile devices. (Such as end-to-end encryption for email and messaging services, the use of secure email platforms or services designed specifically for health communication, the use of secure messaging applications that comply with health care privacy regulations, and others)
+</li>
+<li class="sub" data-l="f"><span class="lab">(f)</span> Training staff in the proper handling of patient information, the risks associated with insecure communication methods, and how to use secure communication tools effectively.
+</li>
+<li class="sub" data-l="g"><span class="lab">(g)</span> The procedures to be followed if a breach of information confidentiality or security occurs.
+</li>
+</ul>
+<h4 id="IMT05-14">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the hospital policy governing the confidentiality and security of information, then verify implementation by reviewing the relevant documents, such as the list of persons authorised to access the patient&#x27;s medical record and a signed confidentiality agreement in each staff member&#x27;s file.
+</li>
+<li>The surveyor may observe the implementation of confidentiality measures, including keeping patients&#x27; medical records in a place with restricted access, each staff member using passwords, and staff not accessing information unrelated to their work.
+</li>
+<li>The surveyor may meet the staff to assess their familiarity with confidentiality measures.
+</li>
+</ul>
+<h4 id="IMT05-15">Evidence of compliance</h4>
+<ol>
+<li>The hospital has an approved policy covering all the items from (a) to (g) in the intent.
+</li>
+<li>All staff are aware of the policy requirements.
+</li>
+<li>A list exists of the persons authorised to access the patient&#x27;s medical record.
+</li>
+<li>Only authorised persons access patients&#x27; medical records.
+</li>
+<li>A signed confidentiality agreement exists in each staff member&#x27;s file.
+</li>
+<li>The procedures are followed if a breach of information confidentiality or security occurs.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> PCC.02 Patient and family rights, WFM.06 Staff files, IMT.08 Management of the patient&#x27;s medical record, IMT.02 Information management plan, ATH.09 Patient rights in research, IMT.07 Retention of data and information, IMT.10 Health information technology evaluation, IMT.09 Medical record review</p>
+</div>
+<h3 id="IMT06">IMT.06 — The patient&#x27;s medical record and information are protected from loss, destruction, tampering, and unauthorised access or use.</h3>
+<div class="app">
+<h4 id="IMT06-16">Intent</h4>
+<ul>
+<li>Data integrity is a critical aspect of the design, implementation and use of any information system that stores, processes or retrieves data, because it reflects the maintenance, accuracy, consistency and assurance of the data throughout its entire life cycle. Any unintended changes to data resulting from a storage, retrieval or processing operation, including malicious intent, unexpected hardware failure and human error, are a failure of data integrity. Patients&#x27; medical records and information are protected at all times and in all places, including protection from water, fire or any other damage, and from unauthorised access. Security policies are kept up to date, and the likelihood and/or impact of electronic health information being subjected to unauthorised access, use, disclosure, disruption, modification or destruction is reduced. The places where medical records and data are kept are assured to be secure and accessible only to those who need them. The places where medical records are kept and the server rooms must apply protective measures, such as access control and appropriate types of fire extinguisher.
+</li>
+</ul>
+<h4 id="IMT06-17">Survey process guide</h4>
+<ul>
+<li>The surveyor may meet the staff to assess the process of protecting information from loss, destruction, tampering, and unauthorised access or use.
+</li>
+<li>The surveyor may observe the protective measures for patients&#x27; medical records (including the appropriate type of fire extinguisher, protection from water, access control and others) in the archiving and storage places, the computer areas and others, including the medical records.
+</li>
+</ul>
+<h4 id="IMT06-18">Evidence of compliance</h4>
+<ol>
+<li>Medical records and information are secured and protected at all times.
+</li>
+<li>Medical records and information are secured in all the places that handle medical records, including patient care areas and the medical records department.
+</li>
+<li>The medical records department and the server room apply measures to ensure the integrity of medical information.
+</li>
+<li>When an integrity problem is identified, actions are taken to maintain integrity.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> IMT.05 Confidentiality and security of data and information, IMT.01 Information management processes, IMT.10 Health information technology evaluation, EFS.03 Fire and smoke safety</p>
+</div>
+<h3 id="IMT07">IMT.07 — Retention time of records, data, and information is performed according to applicable laws and regulations.</h3>
+<div class="app">
+<h4 id="IMT07-19">Intent</h4>
+<ul>
+<li>Medical records, data and information are essential to patient care, legal documentation, continuity of care, research and education, so the hospital must retain them for a sufficient period. The different data retention policies balance legal, privacy and economic considerations and need-to-know requirements to determine the retention period, the archiving procedures, the data formats, and the accepted methods of storage, access and encryption. The hospital must set and implement a policy and procedures for the retention of data and information covering at least the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> The retention period for each type of document.
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> The confidentiality of information must be maintained throughout the retention period.
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> The conditions of retention, the archiving rules, the data formats, and the permitted means of storage, access and encryption.
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> The procedures for destroying data.
+</li>
+</ul>
+<h4 id="IMT07-20">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the hospital policy on the retention period of data and information.
+</li>
+<li>The surveyor may review the list of retention periods for the different types of information.
+</li>
+<li>The surveyor may meet the staff to verify their familiarity with the rules for archiving records and the process of retaining and destroying and/or removing records, data and information.
+</li>
+<li>The surveyor may observe the record/log of document destruction and/or removal.
+</li>
+<li>The surveyor may observe the storage area of patients&#x27; medical records, including access control and cameras, to confirm the confidentiality of information, and verify that the archiving rules of the hospital are followed.
+</li>
+</ul>
+<h4 id="IMT07-21">Evidence of compliance</h4>
+<ol>
+<li>The hospital has an approved policy covering all the items from (a) to (d) in the intent.
+</li>
+<li>The relevant staff are aware of the policy requirements.
+</li>
+<li>The confidentiality of information is maintained throughout the retention period.
+</li>
+<li>Data are archived according to the policy.
+</li>
+<li>Records, data and information are destroyed and/or removed according to the law, the regulations and the hospital&#x27;s policies and procedures.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> IMT.05 Confidentiality and security of data and information, IMT.01 Information management processes, IMT.08 Management of the patient&#x27;s medical record, IMT.03 Document control</p>
+</div>
+<h3 id="IMT08">IMT.08 — The patient&#x27;s medical record is managed to ensure effectiveness.</h3>
+<div class="app">
+<h4 id="IMT08-22">Intent</h4>
+<ul>
+<li>Patients&#x27; medical records are available to help the health professional reach the patient&#x27;s information quickly and to promote continuity of care and patient satisfaction. Every patient assessed or treated in the hospital has a medical record. The record is assigned a unique patient number that is used to link the patient to their health record. A single record with a unique number allows the hospital to locate the patient&#x27;s medical record easily and to document the patient&#x27;s care over time. The contents and the order of the patient&#x27;s medical record must be uniform. The main purpose of developing a uniform structure for the patient&#x27;s medical record is to facilitate the availability of data and information in order to deliver more effective and efficient care. The hospital must set and implement a policy and procedures for managing medical records covering at least the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> Managing the movement of the medical record; initiating the patient&#x27;s medical record, generating unique identifiers, tracking, filing, and making it available to health professionals when needed,
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> Standardising the contents and order of the medical record.
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> The uniform use of the medical record.
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> Disclosure of the patient&#x27;s medical record.
+</li>
+<li class="sub" data-l="e"><span class="lab">(e)</span> Managing large-volume patients&#x27; medical records.
+</li>
+</ul>
+<h4 id="IMT08-23">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the hospital policy on managing medical records.
+</li>
+<li>The surveyor may verify that every patient has a unique identifier in their medical record, and check the contents of the medical record, the format and position of the entries, and the medical records movement log.
+</li>
+<li>The surveyor may observe the availability of the patient&#x27;s medical record when health professionals need it, and that it contains up-to-date information within an appropriate timeframe.
+</li>
+<li>The surveyor may meet the staff to assess their familiarity with managing patients&#x27; medical records in the hospital.
+</li>
+</ul>
+<h4 id="IMT08-24">Evidence of compliance</h4>
+<ol>
+<li>The hospital has an approved policy for managing medical records covering all the items from (a) to (e) in the intent.
+</li>
+<li>All staff who use patients&#x27; medical records are aware of the policy requirements.
+</li>
+<li>The patient&#x27;s medical record is initiated with a unique identifier for every patient assessed or treated.
+</li>
+<li>The contents of the patient&#x27;s medical record, its format and the position of the entries are uniform.
+</li>
+<li>The patient&#x27;s medical record is available when the health professional needs it.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> IMT.03 Document control, IMT.04 Abbreviations, IMT.05 Confidentiality and security of data and information, IMT.07 Retention of data and information, IMT.09 Medical record review</p>
+</div>
+<h3 id="IMT09">IMT.09 — The hospital establishes the patient&#x27;s medical record review process.</h3>
+<div class="app">
+<h4 id="IMT09-25">Intent</h4>
+<ul>
+<li>Through medical record review the hospital ensures that medical records are accurate, up to date, clinically relevant, complete and easily available, in order to ensure the continuity of the patient&#x27;s care process. Legal medical requirements and medical research recommend that action be taken when problems arise relating to medical records and to the medical record service. The hospital must set and implement a policy and procedures for assessing the content and completeness of the patient&#x27;s medical record, covering at least the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> Taking random samples and selecting about 5% of patients&#x27; medical records.
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> Reviewing a sample representative of all the services.
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> Reviewing a sample representative of all the specialties/staff.
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> The participation of representatives of all the specialties that record entries.
+</li>
+<li class="sub" data-l="e"><span class="lab">(e)</span> Reviewing the completeness and legibility of the entries.
+</li>
+<li class="sub" data-l="f"><span class="lab">(f)</span> The review is carried out at least every three months.
+</li>
+</ul>
+<h4 id="IMT09-26">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the policy for the patient&#x27;s medical record review.
+</li>
+<li>The surveyor may meet the staff to assess their familiarity with the patients&#x27; medical record review process.
+</li>
+<li>The surveyor may review the process and verify the results of medical record completeness, the reporting and the actions taken to improve performance.
+</li>
+</ul>
+<h4 id="IMT09-27">Evidence of compliance</h4>
+<ol>
+<li>The hospital has an approved policy covering all the items from (a) to (f) in the intent.
+</li>
+<li>All staff who use patients&#x27; medical records are aware of the policy requirements.
+</li>
+<li>The results of the medical record review are reported to the hospital&#x27;s leadership.
+</li>
+<li>Corrective interventions are taken when needed.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> IMT.03 Document control, IMT.04 Abbreviations, IMT.05 Confidentiality and security of data and information, IMT.08 Management of the patient&#x27;s medical record, QPI.05 Performance measures</p>
+</div>
+<h3 id="IMT10">IMT.10 — Health information technology systems are assessed and tested before implementation.</h3>
+<div class="app">
+<h4 id="IMT10-28">Intent</h4>
+<ul>
+<li>Hospitals should consider investing in health information technology as a valuable resource. Implementing health information technology systems can facilitate workflow coordination and improve the quality and safety of patient care. Selecting and implementing health information technology systems requires coordination among all the relevant stakeholders to ensure proper integration with all the interacting processes. After implementation, the system&#x27;s ease of use and effectiveness must be continuously assessed.
+</li>
+</ul>
+<h4 id="IMT10-29">Survey process guide</h4>
+<ul>
+<li>The surveyor may conduct an interactive interview with the staff, asking them to explain the information technology selection, implementation and assessment processes.
+</li>
+<li>The surveyor may verify that the assessment processes are followed by reviewing the relevant documents, which may include the results of the system assessments and the hospital leadership&#x27;s support for the identified problems relating to patient safety and the quality of work.
+</li>
+</ul>
+<h4 id="IMT10-30">Evidence of compliance</h4>
+<ol>
+<li>Health information technology stakeholders participate in the selection, implementation and assessment of information technology.
+</li>
+<li>Health information technology systems are assessed and tested before implementation.
+</li>
+<li>Health information technology systems are assessed after implementation in terms of ease of use, effectiveness and patient safety.
+</li>
+<li>Corrective actions are taken when malfunction problems are detected.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> IMT.02 Information management plan, IMT.05 Confidentiality and security of data and information, IMT.03 Document control</p>
+</div>
+<h3 id="IMT11">IMT.11 — Response to planned and unplanned downtime of data systems is tested and evaluated.</h3>
+<div class="app">
+<h4 id="IMT11-31">Intent</h4>
+<ul>
+<li>A downtime event is any event in which a health information technology system is unavailable or fails to work as designed. Downtime may be scheduled (planned) for the purposes of maintenance or system upgrade, or unplanned because of an unexpected failure. These events can threaten the safety of care delivery and significantly disrupt the facility&#x27;s operations, in addition to the risk of data loss. The hospital must set and implement a programme to ensure the continuity of safe patient care operations during planned and unplanned downtime, including the alternative paper forms and other resources required. The programme includes the downtime recovery process to ensure data integrity. Unplanned events are documented and investigated to determine corrective actions. All staff receive training on moving to the downtime environment in order to respond to immediate patient care needs.
+</li>
+</ul>
+<h4 id="IMT11-32">Survey process guide</h4>
+<ul>
+<li>The surveyor may carry out a documentary review of the programme for planned and unplanned downtime, then verify the implementation of the process by reviewing the relevant documents, which include the workflow in the departments and the work instructions for planned and unplanned downtime, the stock of the forms needed for use during downtime, and the result of the annual test of the programme.
+</li>
+<li>The surveyor may review the documented events of unplanned downtime events and the actions taken.
+</li>
+<li>The surveyor may meet the staff to assess their familiarity with responding to planned and unplanned downtime.
+</li>
+</ul>
+<h4 id="IMT11-33">Evidence of compliance</h4>
+<ol>
+<li>A programme exists for responding to planned and unplanned downtime.
+</li>
+<li>The programme includes a downtime recovery process.
+</li>
+<li>Staff receive training on responding to the downtime programme.
+</li>
+<li>The hospital tests the programme at least annually to confirm its effectiveness.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> IMT.02 Information management plan, IMT.03 Document control, IMT.10 Health information technology evaluation</p>
+</div>
+<h3 id="IMT12">IMT.12 — Data backup process is defined.</h3>
+<div class="app">
+<h4 id="IMT12-34">Intent</h4>
+<ul>
+<li>A data backup is a copy of the data kept in a location separate from the original, and it may be used to restore the original after a data loss event, so having a backup is fundamental to protecting data. Backups must be carried out regularly to prevent data loss, and the backup data may be kept inside or outside the hospital. In either case, the hospital ensures the security of the backup information and that it is accessible only to those authorised to use it to restore lost data.
+</li>
+</ul>
+<h4 id="IMT12-35">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the process by questioning the stakeholders and verifying the implementation of the data backup process.
+</li>
+</ul>
+<h4 id="IMT12-36">Evidence of compliance</h4>
+<ol>
+<li>A data backup process exists, covering the type of data, the backup frequency and its location.
+</li>
+<li>Backups are carried out according to a schedule that meets the users&#x27; requirements.
+</li>
+<li>Backup schedules are set for all new systems, and restoration is tested.
+</li>
+<li>Backup data are secured during extraction, transfer, storage and retrieval.
+</li>
+<li>The backup log is reviewed frequently to identify exceptions/failures.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> IMT.07 Retention of data and information, IMT.05 Confidentiality and security of data and information, IMT.11 Downtime of data systems</p>
+</div>
+<section class="authored">
+<p class="authbadge chrome">From Tasleemly — a practical reading, not the text of the guide and not a requirement of the authority</p>
+<h3>On the ground</h3>
+<p style="max-width:820px">The document control policy carries a title, an issue date, an edition and a page count, but the &quot;approving authority&quot; field is empty in nine policies out of ten. The document looks controlled because its format is uniform, and it collapses at the first question: who approved it, and when?</p>
+<p style="max-width:820px">The list of persons authorised to access the medical record is posted in the records department, but it carries three names of employees who moved to other departments six months ago, and two names who never signed a confidentiality agreement. The list exists; the evidence does not stand.</p>
+<p style="max-width:820px">The medical record review is carried out every three months on 5% of the records, and its minutes are signed. But everyone present is from the records department, and nobody is from the medicine or nursing staff who write the entries. The sample is sound; the review is incomplete.</p>
+<p style="max-width:820px">The downtime programme was tested in December, and the report says &quot;the test succeeded&quot;. The report mentions neither a data restore nor the restore time, and it does not mention the paper forms that were used. The test took place; the evidence of recovery does not exist.</p>
+<p style="max-width:820px"><span class="ref">↳ IMT.03 · Evidence of compliance 1 · p334 · IMT.05 · Evidence of compliance 3 · p337 · IMT.09 · Evidence of compliance 1 · p340 · IMT.11 · Evidence of compliance 4 · p342</span></p>
+<p class="authbadge chrome">From Tasleemly — a practical reading, not the text of the guide and not a requirement of the authority</p>
+<h3>Implementation steps</h3>
+<ul>
+<li>Start with a single table that brings together every law or regulation applicable to information management: the name of the law, what it asks of the hospital, who is responsible for meeting it, and the evidence that proves it is met. That table itself becomes the first evidence of compliance in front of the surveyor.<span class="ref">↳ IMT.01 · Evidence of compliance 1 · p332</span></li>
+<li>Collect the information needs in writing from every department and from every external body that requests reports: what is requested, in what format, how often, and to whom. The plan written after this collection differs from a plan written in the administration office and then circulated.<span class="ref">↳ IMT.02 · Evidence of compliance 1 · p333</span></li>
+<li>Adopt a single template for every document containing: the title, the issue date, the edition or revision date, the number of pages, who authorised the issue, who reviewed it, and the change log. Then prevent any policy from being issued outside it.<span class="ref">↳ IMT.03 · Evidence of compliance 1 · p334</span></li>
+<li>Print the prohibited abbreviations list and post it at every recording point: the emergency room, intensive care, the medication unit and the operating room. A list in a file on the network does not stop a single abbreviation.<span class="ref">↳ IMT.04 · Evidence of compliance 3 · p335</span></li>
+<li>Walk through the server room and the records store yourself: the type of fire extinguisher, the leak detection, the entry control, and who holds the key. Write in the report what you saw, not what the plan says.<span class="ref">↳ IMT.06 · Evidence of compliance 3 · p337</span></li>
+<li>Write a single retention table for each type of document: the medical record, the staff file, the financial record, the radiology images and the quality records. Two columns must never be left empty: the period, and the party that destroys the document after it.<span class="ref">↳ IMT.07 · Evidence of compliance 1 · p338</span></li>
+<li>Do not buy a system before writing its selection criteria: who will use it, which processes it will integrate with, and how you will measure its effectiveness after it goes live. Testing before implementation saves you a test after failure.<span class="ref">↳ IMT.10 · Evidence of compliance 1 · p341</span></li>
+<li>Define four things for the backup in writing: the type of data, the backup frequency, the location of the copy, and who can restore it. Then actually run one restore and time it.<span class="ref">↳ IMT.12 · Evidence of compliance 1 · p342</span></li>
+</ul>
+<p class="authbadge chrome">From Tasleemly — a practical reading, not the text of the guide and not a requirement of the authority</p>
+<h3>Mistakes that cost compliance evidence</h3>
+<ul>
+<li>The hospital keeps records &quot;until further notice&quot; because nobody asked about the period. The absence of a specified period means retention is not organised, and the surveyor reads the absence the way they read an error.<span class="ref">↳ IMT.01 · Evidence of compliance 2 · p332</span></li>
+<li>The plan was written three years ago and was not updated after two new departments were added, and their needs are not mentioned in it. A plan that does not know the hospital&#x27;s current departments cannot serve as evidence.<span class="ref">↳ IMT.02 · Evidence of compliance 2 · p333</span></li>
+<li>The prohibited abbreviations list is approved and posted, but the medication orders in the records still use abbreviations prohibited on the list, such as international unit and daily dose abbreviations. The list exists, the violation is not detected, so the evidence falls.<span class="ref">↳ IMT.04 · Evidence of compliance 4 · p335</span></li>
+<li>All staff signed a confidentiality agreement on the day of hiring, and nobody signed after the policy was amended. The old agreement attests to a policy that no longer exists.<span class="ref">↳ IMT.05 · Evidence of compliance 5 · p337</span></li>
+<li>The medical records are archived in a basement with no camera and no entry control, and the door is locked with a single key shared with every department in the hospital. Storage exists; protection does not.<span class="ref">↳ IMT.07 · Evidence of compliance 3 · p338</span></li>
+<li>The medical record starts with the patient number, but its contents differ from department to department, and the position of the entries is not uniform. Standardising the contents and the order is a separate item in the intent, and the existence of the number does not satisfy it.<span class="ref">↳ IMT.08 · Evidence of compliance 4 · p339</span></li>
+<li>The assessment of the system after implementation was limited to user complaints, and measured neither effectiveness nor patient safety. Complaints detect what people noticed, not what they missed.<span class="ref">↳ IMT.10 · Evidence of compliance 3 · p341</span></li>
+<li>The backup log is reviewed once a year, and it contains four consecutive failures that nobody read. The log exists, the frequent review is absent, so the failures were not addressed.<span class="ref">↳ IMT.12 · Evidence of compliance 5 · p343</span></li>
+</ul>
+</section>
+<p class="chrome" style="color:var(--muted);font-size:14.5px;border-top:1px solid var(--line);padding-top:14px;margin-top:26px">This chapter is a faithful translation of the text of the hospital accreditation guide, 2025 edition, in English, and the English text is the reference where they differ, except for the sections marked from Tasleemly.</p>
+</main>
+<footer style='border-top:1px solid var(--line);background:transparent'><div class='wrap' style='color:var(--muted)'>Tasleemly © 2026 — GAHAR accreditation readiness. Standards content is educational, from official published sources.</div><div class='wrap' style="margin-top:8px">Follow us: <a href="https://www.youtube.com/@Tasleemly">YouTube</a> · <a href="https://www.linkedin.com/company/147066011/">LinkedIn</a> · <a href="https://www.facebook.com/tasleemly">Facebook</a> · <a href="https://tasleemly.github.io/">Website</a></div></footer><script src="../assets/chat.js"></script>
+</body></html>
