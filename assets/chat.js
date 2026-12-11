@@ -170,6 +170,7 @@ var TL = (function () {
       searching: 'بدور في فصول المكتبة…',
       noHits: 'مالقيتش ده في الفصول المنشورة. الفريق يجاوبك عليه:',
       searchOff: 'البحث في الفصول مش شغال عندي دلوقتي. الفريق يجاوبك:',
+      dataOff: 'مش قادر أقرأ بيانات الموقع دلوقتي، ومش هخمّن رقم. الفريق يجاوبك على السؤال ده:',
       hitsHead: 'لقيت ده في المكتبة:',
       readMore: 'افتح المعيار',
       openChapter: 'افتح الفصل',
@@ -193,12 +194,12 @@ var TL = (function () {
       },
       formBtn: 'افتح النموذج',
       answers: {
-        services: 'لدينا أربع خدمات محددة النطاق: تقييم فجوات وقراءة أولية (تقرير ٨–١٢ صفحة بأكبر الفجوات مرتبة بالخطورة وخطة إغلاق)، بناء ملف الأدلة (سياسات وإجراءات بأكواد المعايير مع مرفقاتها وقائمة تحقق)، الزيارة التقييمية (مراجعة بمنطق مراجع الهيئة وتدريب ساعة لفريق المنشأة)، وتحليل بيانات ومؤشرات شهري.',
+        services: 'لدينا أربع خدمات محددة النطاق: تقييم فجوات وقراءة أولية (تقرير {{REPORT_PAGES}} صفحة بأكبر الفجوات مرتبة بالخطورة وخطة إغلاق)، بناء ملف الأدلة (سياسات وإجراءات بأكواد المعايير مع مرفقاتها وقائمة تحقق)، الزيارة التقييمية (مراجعة بمنطق مراجع الهيئة وتدريب ساعة لفريق المنشأة)، وتحليل بيانات ومؤشرات شهري.',
         prices: 'الأسعار نطاقات تظهر داخل نموذج الطلب بعد اختيار الدولة، وتُثبَّت كتابة في عرض قبل البدء. لا ألتزم برقم هنا.',
         guarantee: 'لا نضمن قرار الاعتماد، فهو قرار GAHAR وحدها. الذي نضمنه أن ملف الأدلة مطابق للمعايير المنشورة، وأن الفجوات معروفة ومرتبة قبل المراجعة.',
         gahar_status: 'لا، ولا ندّعي ذلك. نقدّم تهيئة واستعدادًا للزيارة التقييمية، ولا نصدر قرار اعتماد؛ القرار يبقى لـGAHAR وحدها.',
-        free_assessment: 'فحص الجاهزية الأولية مجاني وعن بُعد حتى ' + FREE_UNTIL.ar + ': ترسل تقييمك الذاتي أو إجابات عشرة أسئلة عن الوضع الحالي، ونعود إليك بأكبر ثلاث فجوات متوقعة وخطة إغلاقها. لا يشمل زيارة ميدانية.',
-        durations: 'المدد المعلنة: تقييم الفجوات ٥–٧ أيام، بناء ملف الأدلة ٣–٥ أسابيع، الزيارة التقييمية ٣–٥ أيام، والتحليل الشهري اشتراك شهري. كل مدة تُثبَّت في العرض المكتوب قبل البدء.',
+        free_assessment: '{{FREE_ANSWER}}',
+        durations: 'المدد المعلنة: تقييم الفجوات {{DUR_GAP}}، بناء ملف الأدلة {{DUR_EVID}}، الزيارة التقييمية {{DUR_MOCK}}، والتحليل الشهري اشتراك شهري. كل مدة تُثبَّت في العرض المكتوب قبل البدء.',
         patient_data: 'لا نطلب أي بيانات مرضى. العمل كله على السياسات والسجلات والمؤشرات المجمعة، والملفات تبقى في حوزتك وتُسلَّم لك كاملة في النهاية.',
         payment: 'الدفع بعد عرض مكتوب يوضح النطاق والسعر: المشاريع تُقسم دفعاتها على مراحل التسليم، والاشتراك الشهري في أول كل شهر. لا دفع على الموقع.',
         gulf: 'نعم، في الخليج عن بُعد: تقييم الفجوات وبناء ملف الأدلة وتحليل البيانات تُنجز عن بُعد، والزيارة التقييمية تُرتَّب حسب الحالة.',
@@ -207,7 +208,7 @@ var TL = (function () {
         cbahi: 'نعم كدعم تهيئة لا كتقييم رسمي: نعمل من المصادر الرسمية المنشورة لمعايير CBAHI بنفس المنهج — تقييم فجوات وبناء ملف السياسات والأدلة وزيارة تقييمية — وقرار الاعتماد يبقى للجهة المانحة وحدها.',
         platform_diff: 'المنصة تعطيك أدوات وتترك التنفيذ لك. نحن ننفذ معك: نكتب السياسات ونبني ملف الأدلة ونراجع بمنطق مراجع الهيئة.',
         contact: 'الطلبات والأسئلة تصل عبر النموذج في صفحة الطلب، ويصلك الرد على البريد الذي تكتبه. لا ننشر رقم هاتف على الموقع.',
-        hours: 'مواعيد الرد من ٩ صباحًا إلى ٩ مساءً بتوقيت القاهرة، من السبت إلى الخميس.',
+        hours: 'مواعيد الرد {{HOURS}}.',
         training: 'الزيارة التقييمية تشمل تدريب ساعة لفريق المنشأة.',
         founder: 'تسلملي بيشتغل عليها فريق من خبراء الاعتماد والجودة، بخبرة عملية من داخل القطاع الصحي الحكومي: إدارة الجودة، وتهيئة وحدات الرعاية الأولية والمستشفيات، وبناء ملفات أدلة كاملة. الموقع مش بينشر أسماء الفريق؛ لو محتاج تفاصيل عن اللي هيعمل الشغل على منشأتك، اكتب سؤالك والفريق يرد عليك.',
         identity: 'تسلملي خدمة متخصصة في تهيئة المنشآت الصحية للاعتماد وفق معايير GAHAR، وفي تحليل بيانات التشغيل والمؤشرات. تعمل من مصر وتخدم مصر والخليج، والعمل يقوم به فريق من خبراء الاعتماد والجودة، بخبرة عملية من داخل القطاع الصحي الحكومي.',
@@ -215,7 +216,7 @@ var TL = (function () {
         who: 'تسلملي خدمة متخصصة في تهيئة المنشآت الصحية للاعتماد وفق معايير GAHAR، وفي تحليل بيانات التشغيل والمؤشرات. تعمل من مصر وتخدم مصر والخليج، بفريق من خبراء الاعتماد والجودة من داخل القطاع الصحي الحكومي.',
         limits: 'لا ندّعي صفة رسمية لدى GAHAR ولا نضمن قرار الاعتماد، ولا نطلب بيانات مرضى، ولا نذكر أسماء منشآت عملنا معها، ولا نكتب معلومة لم يذكرها العميل.',
         files: 'الملفات تبقى في حوزتك وتُسلَّم لك كاملة في النهاية، بصيغ قابلة للتعديل والطباعة.',
-        start: 'أرسل طلبك من النموذج: تختار الخدمة والدولة وتكتب تفاصيلك، ونعود إليك بعرض مكتوب يوضح النطاق والسعر. الفحص الأولي مجاني وعن بُعد حتى ' + FREE_UNTIL.ar + '.',
+        start: 'أرسل طلبك من النموذج: تختار الخدمة والدولة وتكتب تفاصيلك، ونعود إليك بعرض مكتوب يوضح النطاق والسعر. الفحص الأولي ' + freeOfferText() + '.',
         facility_status: 'لا أستطيع الحكم على حالة منشأة بعينها من غير فحص. أستطيع أن أشرح ما يشمله تقييم الفجوات، وفريق تسلملي يرد على حالتك بعد أن ترسل تفاصيلها.',
         analytics: 'تحليل البيانات والمؤشرات خدمة شهرية: لوحة مؤشرات تشغيلية وقراءة شهرية مكتوبة تحوّل سجلات المنشأة إلى قرارات (إشغال، عدوى، شكاوى، التزام بالسجلات)، مع مؤشرات جودة مرتبطة بالمعايير وتنبيه مبكر عند انحراف مؤشر.'
       }
@@ -233,6 +234,7 @@ var TL = (function () {
       searching: 'Searching the library…',
       noHits: 'I could not find this in the published chapters. The team can answer it:',
       searchOff: 'Chapter search is not available to me right now. The team can answer:',
+      dataOff: 'I cannot read the site data right now, and I will not guess a number. The team can answer:',
       hitsHead: 'Found in the library:',
       readMore: 'Open the standard',
       openChapter: 'Open the chapter',
@@ -256,12 +258,12 @@ var TL = (function () {
       },
       formBtn: 'Open the form',
       answers: {
-        services: 'We have four scoped services: a gap assessment and first read (an 8–12 page report with the largest gaps ranked by severity and a closure plan), building the evidence file (policies and procedures coded to the standards with attachments and a checklist), the assessment visit (a review in the surveyor\'s logic plus a one-hour team training), and a monthly data and KPI review.',
+        services: 'We have four scoped services: a gap assessment and first read (a {{REPORT_PAGES}}-page report with the largest gaps ranked by severity and a closure plan), building the evidence file (policies and procedures coded to the standards with attachments and a checklist), the assessment visit (a review in the surveyor\'s logic plus a one-hour team training), and a monthly data and KPI review.',
         prices: 'Prices are ranges shown inside the request form once you pick your country, and they are fixed in writing in an offer before work starts. I cannot commit to a number here.',
         guarantee: 'We do not guarantee the accreditation decision; that decision is GAHAR\'s alone. What we guarantee is that the evidence file matches the published standards and that your gaps are known and ordered before the survey.',
         gahar_status: 'No, and we do not claim otherwise. We prepare facilities for the assessment visit; we do not issue an accreditation decision. That stays with GAHAR alone.',
-        free_assessment: 'The preliminary readiness assessment is free and remote until ' + FREE_UNTIL.en + ': you send your self-assessment or answers to ten questions, and we come back with the three largest expected gaps and a plan to close them. It does not include an on-site visit.',
-        durations: 'Published durations: gap assessment 5–7 days, evidence file 3–5 weeks, assessment visit 3–5 days, monthly analysis a monthly subscription. Every duration is fixed in the written offer before work starts.',
+        free_assessment: '{{FREE_ANSWER}}',
+        durations: 'Published durations: gap assessment {{DUR_GAP}}, evidence file {{DUR_EVID}}, assessment visit {{DUR_MOCK}}, monthly analysis a monthly subscription. Every duration is fixed in the written offer before work starts.',
         patient_data: 'We ask for no patient data. All work is on policies, records and aggregated indicators, and the files stay with you and are handed over complete.',
         payment: 'Payment comes after a written offer stating scope and price: projects are split into payments by delivery stage, and the monthly subscription is paid at the start of each month. No payment is taken on the site.',
         gulf: 'Yes, in the Gulf remotely: the gap assessment, the evidence file and the data analysis are all delivered remotely, and the assessment visit is arranged case by case.',
@@ -270,7 +272,7 @@ var TL = (function () {
         cbahi: 'Yes, as readiness support rather than an official assessment: we work from the published official CBAHI sources with the same method, and the accreditation decision stays with the awarding body alone.',
         platform_diff: 'A platform gives you tools and leaves the execution to you. We execute with you: we write the policies, build the evidence file and review in the surveyor\'s logic.',
         contact: 'Requests and questions reach us through the form on the request page, and the reply comes to the email you enter. We do not publish a phone number on the site.',
-        hours: 'Reply hours are 9:00 AM to 9:00 PM Cairo time, Saturday to Thursday.',
+        hours: 'Reply hours are {{HOURS}}.',
         training: 'The assessment visit includes a one-hour training session for your team.',
         founder: 'Tasleemly is run by a team of accreditation and quality experts with hands-on experience from inside the public health sector: quality management, preparing primary care units and hospitals, and building complete evidence files. The site does not publish the team names; if you need to know who will do the work, send your question and the team will answer.',
         identity: 'Tasleemly prepares healthcare facilities for GAHAR accreditation and analyses operational data and indicators. It works from Egypt and serves Egypt and the Gulf, and the work is done by a team of accreditation and quality experts with hands-on experience from inside the public health sector.',
@@ -278,7 +280,7 @@ var TL = (function () {
         who: 'Tasleemly prepares healthcare facilities for GAHAR accreditation and analyses operational data and indicators. It works from Egypt and serves Egypt and the Gulf, with a team of accreditation and quality experts from inside the public health sector.',
         limits: 'We do not claim official standing with GAHAR and do not guarantee the accreditation decision. We ask for no patient data, we do not name the facilities we have worked with, and we do not write anything the client did not state.',
         files: 'The files stay with you and are handed over complete, in editable and printable formats.',
-        start: 'Send your request through the form: pick the service and country, write your details, and we come back with a written offer stating scope and price. The preliminary assessment is free and remote until ' + FREE_UNTIL.en + '.',
+        start: 'Send your request through the form: pick the service and country, write your details, and we come back with a written offer stating scope and price. The preliminary assessment is ' + freeOfferText() + '.',
         facility_status: 'I cannot judge the status of a specific facility without an assessment. I can explain what the gap assessment covers, and the Tasleemly team will answer for your case once you send its details.',
         analytics: 'The data and KPI service is monthly: an operational dashboard and a written monthly read that turn your records into decisions (occupancy, infection, complaints, record compliance), with quality indicators tied to the standards and an early warning when an indicator drifts.'
       }
@@ -349,8 +351,15 @@ var TL = (function () {
    "بجد مجاني",
    "مجاني"
   ],
-  "a": "مجاني وعن بُعد حتى ٣١ ديسمبر ٢٠٢٦: تبعت تقييمك الذاتي أو إجابات ١٠ أسئلة، ونرجعلك بأكبر ٣ فجوات وخطة إغلاقها. بلا زيارة ميدانية وبلا التزام.",
+  "a": "{{FREE_ANSWER}}",
   "s": "pages/pricing.html + pages/faq.html"
+ },
+ {
+  "k": [
+   "لحد امتي","لحد امتى","امتى ينتهي","امتى بيخلص","العرض لحد","الفحص المجاني لحد","آخر ميعاد"
+  ],
+  "a": "{{FREE_UNTIL}}",
+  "s": "pages/pricing.html"
  },
  {
   "k": [
@@ -376,7 +385,7 @@ var TL = (function () {
    "المده",
    "بياخد وقت"
   ],
-  "a": "تقييم الفجوات ٥–٧ أيام، بناء ملف الأدلة ٣–٥ أسابيع، الزيارة التقييمية ٣–٥ أيام. التحليل الشهري اشتراك.",
+  "a": "تقييم الفجوات {{DUR_GAP}}، بناء ملف الأدلة {{DUR_EVID}}، الزيارة التقييمية {{DUR_MOCK}}. التحليل الشهري اشتراك.",
   "s": "pages/pricing.html"
  },
  {
@@ -428,7 +437,7 @@ var TL = (function () {
    "مراكز رعايه اوليه",
    "مستشفيات بس"
   ],
-  "a": "مع الاتنين: دليل المستشفيات إصدار ٢٠٢٥ (١٦ فصل)، ودليل مراكز وحدات الرعاية الأولية الإصدار الثاني ٢٠٢٥ (١٤ فصل).",
+  "a": "مع الاتنين: دليل المستشفيات إصدار ٢٠٢٥ ({{HOSP_CH}} فصل)، ودليل مراكز وحدات الرعاية الأولية الإصدار الثاني ٢٠٢٥ ({{PHC_CH}} فصل).",
   "s": "hosp.html + phc.html"
  },
  {
@@ -473,7 +482,7 @@ var TL = (function () {
    "التسليم",
    "بتسلموا"
   ],
-  "a": "تقرير ٨–١٢ صفحة بأكبر الفجوات مرتبة بالخطورة وخطة إغلاق، أو ملف سياسات وإجراءات بأكواد المعايير مع مرفقاته وقائمة تحقق مكتملة.",
+  "a": "تقرير {{REPORT_PAGES}} صفحة بأكبر الفجوات مرتبة بالخطورة وخطة إغلاق، أو ملف سياسات وإجراءات بأكواد المعايير مع مرفقاته وقائمة تحقق مكتملة.",
   "s": "pages/products.html"
  },
  {
@@ -588,7 +597,7 @@ var TL = (function () {
    "قوالب",
    "نماذج جاهزه"
   ],
-  "a": "في صفحة الأدوات: ست أدوات عمل جاهزة للطباعة (APC · GSR · IPC · MMS · QPI · WFM)، تستخدمها في المراجعة الداخلية. مش لكل فصول المكتبة — اللي ليه أداة مذكور في صفحة الأدوات.",
+  "a": "في صفحة الأدوات: {{TOOLS_N}} أدوات عمل جاهزة للطباعة (APC · GSR · IPC · MMS · QPI · WFM)، تستخدمها في المراجعة الداخلية. مش لكل فصول المكتبة — اللي ليه أداة مذكور في صفحة الأدوات.",
   "s": "instruments/index.html"
  },
  {
@@ -651,7 +660,7 @@ var TL = (function () {
    "مواعيد الرد",
    "وقت الرد"
   ],
-  "a": "مواعيد الرد من ٩ صباحًا لـ٩ مساءً بتوقيت القاهرة، من السبت للخميس.",
+  "a": "مواعيد الرد {{HOURS}}.",
   "s": "pages/contact.html"
  },
  {
@@ -668,7 +677,7 @@ var TL = (function () {
    "الاعتماد بياخد وقت",
    "مده الاعتماد"
   ],
-  "a": "مدة الاعتماد قرار جهار مش قرارنا. اللي بنقوله مدد شغلنا: تقييم ٥–٧ أيام، ملف الأدلة ٣–٥ أسابيع، الزيارة ٣–٥ أيام.",
+  "a": "مدة الاعتماد قرار جهار مش قرارنا. اللي بنقوله مدد شغلنا: تقييم {{DUR_GAP}}، ملف الأدلة {{DUR_EVID}}، الزيارة {{DUR_MOCK}}.",
   "s": "pages/pricing.html"
  },
  {
@@ -887,17 +896,66 @@ var TL = (function () {
     var arr = (c && c.withVideo) || [];
     return '\u2066' + arr.join(' · ') + '\u2069';
   }
+  /* ---------- حقائق الموقع: من نفس ملف الأعداد ---------- */
+  function fact(k) { var f = CNT && CNT.facts; return (f && f[k]) || ''; }
+  function fv(arKey, enKey) { return fact(lang() === 'en' ? enKey : arKey); }
+  function freeDateText() { return fv('freeUntilAr', 'freeUntilEn') || FREE_UNTIL[lang()]; }
+  function freeActive() {
+    var iso = fact('freeUntilISO');
+    if (!iso) return null;
+    var p = iso.split('-');
+    if (p.length !== 3) return null;
+    var end = new Date(+p[0], +p[1] - 1, +p[2], 23, 59, 59);
+    return end.getTime() >= Date.now();
+  }
+  function freeOfferText() {
+    var en = lang() === 'en', on = freeActive();
+    if (on === false) return en ? 'free and remote until ' + freeDateText() + ', and that offer has ended'
+                               : 'كان مجانيًا وعن بُعد لحد ' + freeDateText() + '، والعرض ده انتهى';
+    return en ? 'free and remote' : 'مجاني وعن بُعد';
+  }
+  function freeUntilText() {
+    var en = lang() === 'en', on = freeActive();
+    if (on === null) return en ? 'The free assessment is available now.' : 'العرض المجاني متاح حاليًا.';
+    if (on === false) return en ? 'The free assessment offer ended on ' + freeDateText() + '.'
+                               : 'العرض المجاني انتهى في ' + freeDateText() + '.';
+    return en ? 'The free assessment is available now, until ' + freeDateText() + '.'
+              : 'العرض المجاني متاح حاليًا لحد ' + freeDateText() + '.';
+  }
+  function freeAnswerText() {
+    var en = lang() === 'en', on = freeActive();
+    if (on === false) {
+      return en
+        ? 'The free preliminary assessment was part of an offer that ended on ' + freeDateText() + '. Send your question here and the team will tell you what is available now.'
+        : 'الفحص الأولي المجاني كان ضمن عرض انتهى في ' + freeDateText() + '. اكتب سؤالك هنا والفريق يقولك المتاح دلوقتي.';
+    }
+    return en
+      ? 'free and remote: you send your self-assessment or answers to ten questions, and we come back with the three largest gaps and a plan to close them. No on-site visit and no commitment.'
+      : 'مجاني وعن بُعد: تبعت تقييمك الذاتي أو إجابات ١٠ أسئلة، ونرجعلك بأكبر ٣ فجوات وخطة إغلاقها. بلا زيارة ميدانية وبلا التزام.';
+  }
   function subst(txt) {
     return String(txt)
       .replace(/\{\{HOSP_STATE\}\}/g, stateText('hosp'))
       .replace(/\{\{PHC_STATE\}\}/g, stateText('phc'))
-      .replace(/\{\{VIDEO_CODES\}\}/g, videoCodes());
+      .replace(/\{\{VIDEO_CODES\}\}/g, videoCodes())
+      .replace(/\{\{REPORT_PAGES\}\}/g, fv('reportAr', 'reportEn'))
+      .replace(/\{\{DUR_GAP\}\}/g, fv('durGapAr', 'durGapEn'))
+      .replace(/\{\{DUR_EVID\}\}/g, fv('durEvidAr', 'durEvidEn'))
+      .replace(/\{\{DUR_MOCK\}\}/g, fv('durMockAr', 'durMockEn'))
+      .replace(/\{\{TOOLS_N\}\}/g, fv('toolsAr', 'toolsEn'))
+      .replace(/\{\{HOURS\}\}/g, fv('hoursAr', 'hoursEn'))
+      .replace(/\{\{HOSP_CH\}\}/g, String((famC('hosp') || {}).chapters || ''))
+      .replace(/\{\{PHC_CH\}\}/g, String((famC('phc') || {}).chapters || ''))
+      .replace(/\{\{FREE_DATE\}\}/g, freeDateText())
+      .replace(/\{\{FREE_OFFER\}\}/g, freeOfferText())
+      .replace(/\{\{FREE_UNTIL\}\}/g, freeUntilText())
+      .replace(/\{\{FREE_ANSWER\}\}/g, freeAnswerText());
   }
   function fillTokens(txt, cb) {
-    txt = String(txt).replace(/\{\{FREE\}\}/g, FREE_UNTIL[lang()]);
+    txt = String(txt).replace(/\{\{FREE\}\}/g, freeDateText());
     if (txt.indexOf('{{') === -1) { cb(txt); return; }
     var done = false;
-    function go() { if (done) return; done = true; cb(subst(txt)); }
+    function go() { if (done) return; done = true; cb(CNT ? subst(txt) : T().dataOff); }
     loadCounts().then(go);
     setTimeout(go, 1500);
   }
@@ -977,12 +1035,27 @@ var TL = (function () {
       var i = u.indexOf('assets/chat.js');
       return i > -1 ? u.slice(0, i) : '';
     }
+    var PAGE_NAMES = {
+      'library.html': ['صفحة المكتبة', 'Library'],
+      'hosp.html': ['فصول المستشفيات', 'Hospital chapters'],
+      'phc.html': ['فصول الرعاية الأولية', 'Primary care chapters'],
+      'hosp-gsr.html': ['متطلبات السلامة', 'Safety requirements'],
+      'pages/pricing.html': ['صفحة الأسعار', 'Pricing'],
+      'pages/faq.html': ['الأسئلة الشائعة', 'FAQ'],
+      'pages/products.html': ['صفحة الخدمات', 'Services'],
+      'pages/order.html': ['نموذج الطلب', 'Request form'],
+      'pages/about.html': ['صفحة عن الشركة', 'About'],
+      'pages/contact.html': ['صفحة التواصل', 'Contact'],
+      'en/chapters.html': ['فهرس الفصول الإنجليزي', 'English chapter index'],
+      'instruments/index.html': ['صفحة الأدوات', 'Tools page']
+    };
     function srcLink(path) {
       var a = document.createElement('a');
       a.className = 'tl-link';
       var first = String(path).split('+')[0].trim();
+      var nm = PAGE_NAMES[first];
       a.href = rootUrl() + first;
-      a.textContent = 'المصدر: ' + first;
+      a.textContent = (lang() === 'en' ? 'Source: ' : 'المصدر: ') + (nm ? nm[lang() === 'en' ? 1 : 0] : first);
       logEl.appendChild(a);
       logEl.scrollTop = logEl.scrollHeight;
     }
