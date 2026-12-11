@@ -1,6 +1,6 @@
 :root{
   --primary:#0D6B94; --dark:#09486B; --light:#AFD9E8; --accent:#E9A13B;
-  --ink:#12242E; --sand:#F5F1EA; --line:#E4DCCF; --muted:#5C6B68;
+  --ink:#12242E; --sand:#F6F1E8; --line:#E4DCCF; --muted:#5C6B68;
   --ok:#1B7F5A; --warn:#B4690E; --bad:#B3261E; --card:#FFFFFF;
   --radius:14px; --shadow:0 6px 22px rgba(9,72,107,.08);
 }
@@ -287,7 +287,7 @@ svg.floor .furn{fill:#EFE9DE;stroke:#D5CCBE;stroke-width:1}
 svg.floor .chair{fill:#F6F1E7;stroke:#D5CCBE;stroke-width:1}
 svg.floor .desk{fill:#EFE9DE;stroke:#D5CCBE;stroke-width:1}
 svg.floor .av{stroke:#fff;stroke-width:2.5}
-svg.floor .av-busy{stroke:#E9A13B;stroke-width:2.5}
+svg.floor .av-busy{stroke:var(--primary);stroke-width:2.5}
 svg.floor .av-away{stroke:#9AA0A6;stroke-width:2.5;opacity:.8}
 svg.floor .ini{fill:#fff;font-weight:800;pointer-events:none}
 svg.floor .pp{cursor:pointer;outline:none}
