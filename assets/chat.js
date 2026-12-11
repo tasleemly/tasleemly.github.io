@@ -71,14 +71,14 @@ var TL = (function () {
     { id: 'remote', w: [
       ['عن بعد', 3], ['عن بُعد', 3], ['اونلاين', 2], ['أونلاين', 2], ['remote', 3], ['online', 2]
     ] },
-    { id: 'hossam_bio', w: [
-      ['حسام', 2], ['دكتور حسام', 3], ['مين المؤسس', 3], ['مين صاحب', 3], ['founder', 3], ['who is hossam', 3], ['من هو حسام', 3]
-    ] },
+    /* hossam_bio: موقوف بقرار المالك — اسم المؤسس غير منشور على الموقع، فأي سؤال عنه يتحوّل لفريق تسلملي. */
     { id: 'cbahi', w: [
       ['cbahi', 3], ['سباهي', 3], ['sabahi', 3]
     ] },
     { id: 'platform_diff', w: [
-      ['الفرق بينكم', 3], ['difference', 2], ['منصه', 1], ['منصة', 1], ['platform', 2], ['self service', 3], ['خدمه ذاتيه', 2], ['خدمة ذاتية', 2]
+      ['الفرق بينكم', 3], ['difference', 2], ['منصه', 1], ['منصة', 1], ['platform', 2], ['self service', 3], ['خدمه ذاتيه', 2], ['خدمة ذاتية', 2],
+      ['الفرق بين جاهار', 3], ['الفرق بين GAHAR', 3], ['الفرق بين الاعتماد', 3], ['جاهار والاستعداد', 3], ['GAHAR والاستعداد', 3],
+      ['الاعتماد والاستعداد', 3], ['difference between gahar', 3], ['readiness vs', 3]
     ] },
     { id: 'contact', w: [
       ['تواصل', 2], ['contact', 2], ['تليفون', 3], ['رقم', 2], ['phone', 3], ['واتساب', 2], ['whatsapp', 2], ['ماسنجر', 2], ['messenger', 2], ['بريد', 1], ['email', 1]
@@ -89,8 +89,17 @@ var TL = (function () {
     { id: 'training', w: [
       ['تدريب', 3], ['بتدربوا', 3], ['بتدربون', 3], ['تدربوا', 2], ['تدريب الفريق', 3], ['training', 3], ['workshop', 2]
     ] },
-    { id: 'who', w: [
-      ['مين انتوا', 3], ['من انتم', 3], ['مين انتم', 3], ['who are you', 3], ['about you', 2], ['عن الشركه', 2], ['عن الشركة', 2], ['خبرتكم', 2]
+    { id: 'identity', w: [
+      ['من انت', 3], ['من أنت', 3], ['مين انت', 3], ['مين أنت', 3], ['انت مين', 3], ['انتوا مين', 3], ['انتو مين', 3],
+      ['مين تسلملي', 3], ['تسلملي بتعمل ايه', 3], ['تسلملي بتعمل إيه', 3], ['بتعملوا ايه', 2], ['بتعملوا إيه', 2],
+      ['عايز اعرف عنكم', 3], ['عايز أعرف عنكم', 3], ['عرفني بنفسك', 3], ['تعريف عنكم', 3], ['مين انتوا', 3], ['من انتم', 3],
+      ['مين انتم', 3], ['who are you', 3], ['about you', 2], ['about tasleemly', 3], ['what is tasleemly', 3],
+      ['what do you do', 3], ['tell me about you', 3], ['عن الشركه', 2], ['عن الشركة', 2], ['خبرتكم', 2]
+    ] },
+    { id: 'facility_needs', w: [
+      ['محتاجين من المنشاه', 3], ['محتاجين من المنشأة', 3], ['المطلوب من المنشاه', 3], ['المطلوب من المنشأة', 3],
+      ['ايه المطلوب مننا', 3], ['إيه المطلوب مننا', 3], ['المستندات المطلوبه', 3], ['المستندات المطلوبة', 3],
+      ['ايه اللي محتاجينه', 3], ['إيه اللي محتاجينه', 3], ['what do you need from us', 3], ['requirements from the facility', 3]
     ] },
     { id: 'limits', w: [
       ['مش بتعملوا ايه', 3], ['ما لا تفعلونه', 3], ['what you do not do', 3], ['حدود الخدمه', 2], ['حدود الخدمة', 2]
@@ -110,7 +119,15 @@ var TL = (function () {
     ] }
   ];
 
-  /* ---------- نصوص الردود ---------- */
+  /* ---------- نصوص الردود ----------
+     مصدر الأرقام والمدد في الردود (لو اتغيرت على الموقع، تتغير هنا):
+       أربع خدمات + ٨–١٢ صفحة + تدريب ساعة  → index.html (قسم الخدمات)
+       المدد ٥–٧ أيام / ٣–٥ أسابيع / ٣–٥ أيام → pages/pricing.html
+       الفحص المجاني حتى ٣١ ديسمبر ٢٠٢٦ + عشرة أسئلة → index.html و pages/order.html
+       فريق من خبراء الاعتماد والجودة        → pages/about.html
+     ممنوع في أي رد: «معتمدون» أو «نضمن الاعتماد» أو «شركاء GAHAR»، أو اسم أي منشأة عميل.
+     قاعدة: أي رقم أو مدة في أي رد لازم يطابق الموقع بالحرف. المرجع هو الموقع مش المساعد؛
+     لو رقم اتغير على الموقع يتغير هنا في نفس اليوم، ولو مش متأكد من رقم متكتبوش. */
   var A = {
     ar: {
       greeting: 'مرحبًا، أنا مساعد تسلملي. اسأل عن الخدمات أو الأسعار أو الاعتماد، وأجيب من محتوى الموقع.',
@@ -121,16 +138,18 @@ var TL = (function () {
       title: 'مساعد تسلملي',
       close: 'إغلاق',
       teamEmail: 'tasleemly.team@gmail.com',
-      toTeam: 'هذا السؤال يحتاج ردًا من فريق تسلملي. يمكنك مراسلتنا على tasleemly.team@gmail.com، أو كتابة بريدك هنا وسأرسله إليهم.',
-      emailAsk: 'بريدك (للرد)',
+      askTeam: 'هذا السؤال يحتاج ردًا من فريق تسلملي. يمكنك مراسلتنا على tasleemly.team@gmail.com، أو كتابة بريدك هنا وسأرسله إليهم.',
+      emailAsk: 'بريدك أنت (للرد عليك)',
       emailBtn: 'ابعت السؤال',
       emailSent: 'وصل سؤالك لفريق تسلملي، والرد يصلك على بريدك.',
+      invite: 'تحب نبدأ بفحص جاهزية أولي مجاني؟',
       emailBad: 'اكتب بريدًا صحيحًا.',
-      toHossam: {
-        quote: 'وصلتني تفاصيلك. هذا يحتاج عرضًا مكتوبًا من حسام نفسه، وسيصلك على بريدك.',
-        complaint: 'أنا آسف على ذلك. سأرفع شكواك إلى حسام مباشرة، وسيتواصل معك.',
-        appointment: 'هذا يحتاج ترتيب موعد مع حسام. سأرفع طلبك إليه الآن.',
-        legal: 'هذا سؤال تعاقدي ويحتاج حسام نفسه. سأرفعه إليه.'
+      emailOwn: 'اكتب بريدك أنت للرد عليك، مش بريد تسلملي.',
+      toTeam: {
+        quote: 'وصلتني تفاصيلك. هذا يحتاج عرضًا مكتوبًا من فريق تسلملي، وسيصلك على بريدك.',
+        complaint: 'أنا آسف على ذلك. سأرفع شكواك إلى فريق تسلملي، وسيتواصل معك.',
+        appointment: 'هذا يحتاج ترتيب موعد. سأرفع طلبك إلى فريق تسلملي الآن.',
+        legal: 'هذا سؤال تعاقدي، وسأرفعه إلى فريق تسلملي.'
       },
       formBtn: 'افتح النموذج',
       answers: {
@@ -150,6 +169,8 @@ var TL = (function () {
         contact: 'الطلبات والأسئلة تصل عبر النموذج في صفحة الطلب، ويصلك الرد على البريد الذي تكتبه. لا ننشر رقم هاتف على الموقع.',
         hours: 'مواعيد الرد من ٩ صباحًا إلى ٩ مساءً بتوقيت القاهرة، من السبت إلى الخميس.',
         training: 'الزيارة التقييمية تشمل تدريب ساعة لفريق المنشأة.',
+        identity: 'تسلملي خدمة متخصصة في تهيئة المنشآت الصحية للاعتماد وفق معايير GAHAR، وفي تحليل بيانات التشغيل والمؤشرات. تعمل من مصر وتخدم مصر والخليج، والعمل يقوم به فريق من خبراء الاعتماد والجودة، بخبرة عملية من داخل القطاع الصحي الحكومي.',
+        facility_needs: 'في الفحص الأولي: تقييمكم الذاتي أو إجابات عشرة أسئلة عن الوضع الحالي. وبعد كده، سياستكم وسجلاتكم الحالية هي أساس ملف الأدلة، ولا نطلب أي بيانات مرضى.',
         who: 'تسلملي خدمة متخصصة في تهيئة المنشآت الصحية للاعتماد وفق معايير GAHAR، وفي تحليل بيانات التشغيل والمؤشرات. تعمل من مصر وتخدم مصر والخليج، بفريق من خبراء الاعتماد والجودة من داخل القطاع الصحي الحكومي.',
         limits: 'لا ندّعي صفة رسمية لدى GAHAR ولا نضمن قرار الاعتماد، ولا نطلب بيانات مرضى، ولا نذكر أسماء منشآت عملنا معها، ولا نكتب معلومة لم يذكرها العميل.',
         files: 'الملفات تبقى في حوزتك وتُسلَّم لك كاملة في النهاية، بصيغ قابلة للتعديل والطباعة.',
@@ -167,16 +188,18 @@ var TL = (function () {
       title: 'Tasleemly assistant',
       close: 'Close',
       teamEmail: 'tasleemly.team@gmail.com',
-      toTeam: 'This question needs a reply from the Tasleemly team. You can email us at tasleemly.team@gmail.com, or enter your email here and I will send it to them.',
-      emailAsk: 'Your email (for the reply)',
+      askTeam: 'This question needs a reply from the Tasleemly team. You can email us at tasleemly.team@gmail.com, or enter your email here and I will send it to them.',
+      emailAsk: 'Your email (we reply to you)',
       emailBtn: 'Send the question',
       emailSent: 'Your question reached the Tasleemly team, and the reply will come to your email.',
+      invite: 'Shall we start with a free readiness check?',
       emailBad: 'Please enter a valid email.',
-      toHossam: {
-        quote: 'I have your details. This needs a written quote from Hossam himself, and it will reach your email.',
-        complaint: 'I am sorry about that. I will raise your complaint to Hossam directly and he will get in touch.',
-        appointment: 'This needs a date arranged with Hossam. I will raise your request to him now.',
-        legal: 'This is a contractual question that Hossam needs to answer himself. I will raise it to him.'
+      emailOwn: 'Please enter your own email for the reply, not a Tasleemly address.',
+      toTeam: {
+        quote: 'I have your details. This needs a written quote from the Tasleemly team, and it will reach your email.',
+        complaint: 'I am sorry about that. I will raise your complaint to the Tasleemly team and they will get in touch.',
+        appointment: 'This needs a date arranged with the Tasleemly team. I will raise your request now.',
+        legal: 'This is a contractual question and I will raise it to the Tasleemly team.'
       },
       formBtn: 'Open the form',
       answers: {
@@ -196,6 +219,8 @@ var TL = (function () {
         contact: 'Requests and questions reach us through the form on the request page, and the reply comes to the email you enter. We do not publish a phone number on the site.',
         hours: 'Reply hours are 9:00 AM to 9:00 PM Cairo time, Saturday to Thursday.',
         training: 'The assessment visit includes a one-hour training session for your team.',
+        identity: 'Tasleemly prepares healthcare facilities for GAHAR accreditation and analyses operational data and indicators. It works from Egypt and serves Egypt and the Gulf, and the work is done by a team of accreditation and quality experts with hands-on experience from inside the public health sector.',
+        facility_needs: 'For the first check: your self-assessment or answers to ten questions about your current state. After that, your existing policies and records are the base of the evidence file, and we ask for no patient data.',
         who: 'Tasleemly prepares healthcare facilities for GAHAR accreditation and analyses operational data and indicators. It works from Egypt and serves Egypt and the Gulf, with a team of accreditation and quality experts from inside the public health sector.',
         limits: 'We do not claim official standing with GAHAR and do not guarantee the accreditation decision. We ask for no patient data, we do not name the facilities we have worked with, and we do not write anything the client did not state.',
         files: 'The files stay with you and are handed over complete, in editable and printable formats.',
@@ -321,6 +346,7 @@ var TL = (function () {
         e.preventDefault();
         var v = em.value.trim();
         if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) { bubble(T().emailBad, 'bot'); return; }
+        if (/tasleemly/i.test(v.split('@')[1] || '') || /^tasleemly\.team@/i.test(v)) { bubble(T().emailOwn, 'bot'); return; }
         box.parentNode.removeChild(box);
         log(kind, id, question, v);
         bubble(T().emailSent, 'bot');
@@ -346,12 +372,13 @@ var TL = (function () {
       var r = classify(q);
       if (r.type === 'answer') {
         String(T().answers[r.id]).split('\n\n').forEach(function (part) { if (part) bubble(part, 'bot'); });
+        bubble(T().invite, 'bot');
         if (BYID[r.id] && BYID[r.id].link) formLink(T().formBtn);
       } else if (r.type === 'hossam') {
-        bubble(T().toHossam[r.id], 'bot');
+        bubble(T().toTeam[r.id], 'bot');
         askEmail('hossam', r.id, q);
       } else {
-        bubble(T().toTeam, 'bot');
+        bubble(T().askTeam, 'bot');
         mailLink(T().teamEmail);
         askEmail('team', '', q);
       }
