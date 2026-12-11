@@ -401,6 +401,16 @@ var TL = (function () {
       var r = classify(q);
       if (r.type === 'answer') {
         String(T().answers[r.id]).split('\n\n').forEach(function (part) { if (part) bubble(part, 'bot'); });
+        if (r.id === 'founder') {
+          var fa = document.createElement('a');
+          fa.className = 'tl-link';
+          fa.href = 'https://www.linkedin.com/in/hossamghallab/';
+          fa.target = '_blank';
+          fa.rel = 'noopener';
+          fa.textContent = 'https://www.linkedin.com/in/hossamghallab/';
+          logEl.appendChild(fa);
+          logEl.scrollTop = logEl.scrollHeight;
+        }
         bubble(T().invite, 'bot');
         if (BYID[r.id] && BYID[r.id].link) formLink(T().formBtn);
       } else if (r.type === 'hossam') {
