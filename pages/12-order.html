@@ -1,0 +1,272 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اطلب خدمة — تسلملي</title>
+<meta name="description" content="اطلب فحص الجاهزية الأولية أو خدمة تهيئة: اختر الخدمة، اكتب بريدك وتفاصيلك، وأرسل الطلب. لا دفع على الموقع ولا بيانات تُحفظ فيه.">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="تسلملي">
+<meta property="og:title" content="اطلب خدمة — تسلملي">
+<meta property="og:description" content="اطلب فحص الجاهزية الأولية أو خدمة تهيئة: اختر الخدمة، اكتب بريدك وتفاصيلك، وأرسل الطلب. لا دفع على الموقع ولا بيانات تُحفظ فيه.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://tasleemly.github.io/pages/order.html">
+<link rel="alternate" hreflang="ar" href="https://tasleemly.github.io/pages/order.html">
+<link rel="alternate" hreflang="en" href="https://tasleemly.github.io/en/pages/order.html">
+<link rel="alternate" hreflang="x-default" href="https://tasleemly.github.io/pages/order.html">
+<meta property="og:url" content="https://tasleemly.github.io/pages/order.html">
+<meta property="og:image" content="https://tasleemly.github.io/assets/og-lockup.png">
+<meta property="og:image:alt" content="تسلملي">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "تسلملي", "alternateName": "Tasleemly", "description": "تسلملي خدمة متخصصة في تهيئة المنشآت الصحية للاعتماد وفق معايير GAHAR، وفي تحليل بيانات التشغيل والمؤشرات داخل المنشأة. يقودها متخصص جودة من داخل القطاع الصحي الحكومي، خبير في وحدات الرعاية الأولية والمستشفيات.", "areaServed": [{"@type": "Country", "name": "Egypt"}, {"@type": "Country", "name": "Saudi Arabia"}, {"@type": "Country", "name": "United Arab Emirates"}, {"@type": "Country", "name": "Kuwait"}, {"@type": "Country", "name": "Qatar"}], "knowsLanguage": ["ar", "en"], "image": "https://tasleemly.github.io/assets/og-lockup.png", "url": "https://tasleemly.github.io/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://tasleemly.github.io/"}, {"@type": "ListItem", "position": 2, "name": "اطلب خدمة", "item": "https://tasleemly.github.io/pages/order.html"}]}</script>
+<link rel="icon" href="../assets/favicon-heart.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/chat.css">
+</head><body>
+<header class="site"><div class="wrap nav">
+  <a class="brand" href="../index.html"><img src="../assets/logo-lockup.png" alt="تسلملي" width="153" height="50"></a>
+  <button class="toggle" aria-label="القائمة">☰</button>
+  <nav class="links"><a href="../index.html">الرئيسية</a><a href="../library.html">الفصول</a><a href="../pages/products.html">الخدمات</a><a href="../pages/pricing.html">الأسعار</a><a href="../pages/order.html">اطلب</a><a href="../pages/faq.html">أسئلة شائعة</a><a href="../pages/about.html">عن الشركة</a><a href="../pages/contact.html">تواصل</a><a href="../en/pages/order.html" style="font-weight:700">English</a></nav>
+</div></header>
+<div class="wrap crumb"><a href="../index.html">الرئيسية</a><span> / </span><span>اطلب خدمة</span></div>
+<div class="wrap hero"><h1>اطلب خدمة</h1><p>اختر الخدمة، اكتب بريدك وتفاصيلك، ثم أرسل الطلب، أو اسأل سؤالًا. يصلك رد على بريدك، ولا دفع على الموقع.</p></div>
+<section><div class="wrap"><div class="card" style="max-width:720px">
+  <div style="display:flex;gap:8px;margin:0 0 16px">
+    <button id="tb_order" type="button" class="btn primary" style="flex:1" aria-pressed="true">طلب</button>
+    <button id="tb_inq" type="button" class="btn ghost" style="flex:1" aria-pressed="false">استفسار</button>
+  </div>
+  <div id="pane_order">
+  <label for="svc" style="font-size:14px;color:#5C6B68">الخدمة</label>
+  <select id="svc" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px">
+    <option value="">— اختر —</option><option value="gap" data-name="تقييم فجوات وقراءة أولية" data-eg="6,000–9,000" data-sa="3,000–5,000" data-ae="7,000–9,000" data-qa="7,000–9,000" data-kw="600–750">تقييم فجوات وقراءة أولية</option><option value="evidence" data-name="بناء ملف الأدلة" data-eg="25,000–40,000" data-sa="12,000–20,000" data-ae="11,000–18,000" data-qa="11,000–18,000" data-kw="900–1,500">بناء ملف الأدلة</option><option value="mock" data-name="الزيارة التقييمية" data-eg="12,000–18,000" data-sa="6,000–9,000" data-ae="9,000–15,000" data-qa="9,000–15,000" data-kw="750–1,250">الزيارة التقييمية</option><option value="analytics" data-name="تحليل بيانات ومؤشرات شهري" data-eg="4,000–7,000 / شهر" data-sa="2,000–3,500 / شهر" data-ae="2,000–4,000 / شهر" data-qa="2,000–4,000 / شهر" data-kw="170–330 / شهر">تحليل بيانات ومؤشرات شهري</option>
+  </select>
+  <p style="font-size:13px;color:#5C6B68;margin:-8px 0 14px">قبل الشراء: فحص الجاهزية الأولية مجاني وعن بُعد، حتى ٣١ ديسمبر ٢٠٢٦.</p>
+  <label for="cty" style="font-size:14px;color:#5C6B68">الدولة</label>
+  <select id="cty" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px">
+    <option value="eg">مصر</option>
+    <option value="sa">السعودية</option>
+    <option value="ae">الإمارات</option>
+    <option value="qa">قطر</option>
+    <option value="kw">الكويت</option>
+    <option value="other">دولة أخرى</option>
+  </select>
+  <div id="plist" style="background:#F8F6F1;border:1px solid #E4DCCF;border-radius:12px;padding:12px 14px;margin:0 0 14px;font-size:14px;color:#263B37"></div>
+  <div class="row2">
+    <div><label for="nm" style="font-size:14px;color:#5C6B68">اسمك</label>
+      <input id="nm" type="text" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="الاسم كما تحب أن نناديك"></div>
+    <div><label for="em" style="font-size:14px;color:#5C6B68">بريدك (للرد)</label>
+      <input id="em" type="email" dir="ltr" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="name@example.com"></div>
+  </div>
+  <label for="dt" style="font-size:14px;color:#5C6B68">تفاصيل الطلب</label>
+  <textarea id="dt" rows="4" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="ما تحتاجه، ومتى تحتاجه، وأي رابط أو ملف مفيد"></textarea>
+  <label for="promo" style="font-size:14px;color:#5C6B68">كود خصم (اختياري)</label>
+  <input id="hp_xq28" type="text" tabindex="-1" autocomplete="off" data-lpignore="true" data-1p-ignore data-form-type="other" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap" aria-hidden="true">
+  <div style="display:flex;gap:8px;margin:6px 0 6px">
+    <input id="promo" type="text" dir="ltr" style="flex:1;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit" placeholder="كود الخصم">
+    <button id="apply" type="button" class="btn ghost" style="padding:11px 18px">تطبيق</button>
+  </div>
+  <div id="pmsg" style="font-size:13.5px;min-height:20px;margin-bottom:12px;color:#5C6B68"></div>
+  <div id="sum" style="background:#F1F6F4;border:1px solid #D9E3E0;border-radius:12px;padding:14px;margin-bottom:14px;color:#09486B;font-weight:700">لم تختر خدمة بعد</div>
+  <div id="err" style="font-size:14px;color:#A3462B;min-height:20px;margin-bottom:10px"></div>
+  <div class="cta"><button id="send" type="button" class="btn primary">أرسل الطلب</button>
+    <button id="copy" type="button" class="btn ghost">انسخ الطلب</button></div>
+  <div id="ok" style="display:none;background:#E7F3F0;border:1px solid #AFD9E8;border-radius:12px;padding:14px;margin-top:14px;color:#09486B;font-weight:700"></div>
+  <p style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">النموذج يرسل طلبك إلينا مباشرة. لا يُحفظ شيء في الصفحة، ولا دفع على الموقع.</p>
+   <p style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">بإرسالك الطلب توافق على <a href="privacy.html">سياسة الخصوصية</a>، وعلى تخزين بياناتك على Google (Apps Script وGoogle Sheets) لمعالجة طلبك.</p>
+
+  </div><!-- /pane_order -->
+  <div id="pane_inq" style="display:none">
+  <p style="margin:0 0 14px;font-size:14.5px;color:#263B37">اكتب سؤالك، وسيصلك ردّنا على بريدك.</p>
+  <div class="row2">
+    <div><label for="qn" style="font-size:14px;color:#5C6B68">اسمك</label>
+      <input id="qn" type="text" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="الاسم كما تحب أن نناديك"></div>
+    <div><label for="qe" style="font-size:14px;color:#5C6B68">بريدك (للرد)</label>
+      <input id="qe" type="email" dir="ltr" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="name@example.com"></div>
+  </div>
+  <label for="qq" style="font-size:14px;color:#5C6B68">سؤالك</label>
+  <textarea id="qq" rows="4" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="اكتب سؤالك بالتفصيل"></textarea>
+  <div id="qerr" style="font-size:14px;color:#A3462B;min-height:20px;margin-bottom:10px"></div>
+  <div class="cta"><button id="qsend" type="button" class="btn primary">أرسل السؤال</button>
+    <button id="qcopy" type="button" class="btn ghost">انسخ السؤال</button></div>
+  <div id="qok" style="display:none;background:#E7F3F0;border:1px solid #AFD9E8;border-radius:12px;padding:14px;margin-top:14px;color:#09486B;font-weight:700"></div>
+  <p style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">بإرسالك السؤال توافق على <a href="privacy.html">سياسة الخصوصية</a>، وعلى تخزين بياناتك على Google (Apps Script وGoogle Sheets) للرد على سؤالك.</p>
+   <p id="qnote" style="margin:14px 0 0;font-size:13.5px;color:#6C7A78">يصلنا سؤالك على البريد، ويصلك الرد على بريدك. لا دفع على الموقع، ولا تُحفظ بيانات في الصفحة.</p>
+  </div>
+</div></div></section>
+<script>
+(function(){
+  var PROMOS=[{"code": "WELCOME10", "type": "percent", "value": 10, "note": "خصم إطلاق 10% — استخدام واحد فقط"}, {"code": "REF10", "type": "percent", "value": 10, "note": "خصم إحالة 10% — يُفعَّل بعد تأكيد المحيل"}, {"code": "GULF10", "type": "percent", "value": 10, "gulf": true, "note": "خصم 10% لمنشآت الخليج — استخدام واحد فقط"}, {"code": "EARLY10", "type": "percent", "value": 10, "note": "خصم حجز مبكر 10% — استخدام واحد فقط"}], ENDPOINT="https://script.google.com/macros/s/AKfycbwWFRf37HuV6BM8vjqBzjRyc0hoenHpAbX9SGPdyB1uOUM6y98e7QHlTJof-D_q7JGg/exec", TOKEN="N8w-a6SgUGEmaiqDuqZHNp-E";
+  var T0=Date.now(), CONTACT='tasleemly.team@gmail.com';
+  var svc=document.getElementById('svc'), nm=document.getElementById('nm'), em=document.getElementById('em'),
+      dt=document.getElementById('dt'), pin=document.getElementById('promo'), pmsg=document.getElementById('pmsg'),
+      apply=document.getElementById('apply'), sum=document.getElementById('sum'), err=document.getElementById('err'),
+      ok=document.getElementById('ok'), send=document.getElementById('send'), copy=document.getElementById('copy'),
+      cty=document.getElementById('cty');
+  var active=null;
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+  function mailtoLink(){ return '<a href="mailto:'+CONTACT+'?subject='+encodeURIComponent('طلب خدمة — تسلملي')+'">'+CONTACT+'</a>'; }
+  function num(x){ var m=String(x).replace(/,/g,'').match(/\d+(\.\d+)?/); return m?Number(m[0])||0:0; }
+  function fmt(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,','); }
+  function find(code){ code=(code||'').trim().toUpperCase(); for(var i=0;i<PROMOS.length;i++){ if(PROMOS[i].code===code) return PROMOS[i]; } return null; }
+  var CUR={eg:'جنيه',sa:'ريال سعودي',ae:'درهم إماراتي',qa:'ريال قطري',kw:'دينار كويتي'};
+  var plist=document.getElementById('plist');
+  function renderPrices(){
+    var c=cty.value;
+    if(!CUR[c]){ plist.innerHTML='<b>دولة أخرى:</b> يُحدَّد السعر في عرض مكتوب بعد فحص الجاهزية الأولية.'; return; }
+    var h='<b style="color:#09486B">أسعار الخدمات في '+cty.selectedOptions[0].textContent+' (نطاقات تُثبَّت كتابة في العرض):</b><ul style="margin:8px 0 0;padding-inline-start:20px">';
+    for(var i=0;i<svc.options.length;i++){ var o=svc.options[i]; if(!o.value) continue; h+='<li>'+o.dataset.name+': <b dir="ltr">'+o.dataset[c]+'</b> '+CUR[c]+'</li>'; }
+    plist.innerHTML=h+'</ul>';
+  }
+  function pr(){
+    var o=svc.selectedOptions[0]; if(!o||!o.value) return null;
+    var c=cty.value, raw=CUR[c]?o.dataset[c]:'', n=num(raw), r={n:n,c:c,label:''};
+    if(active&&n){
+      if(active.type==='percent'){ r.n=Math.round(n*(100-active.value)/100); }
+      else if(c==='eg'){ r.n=Math.max(0,n-active.value); }
+      r.label=active.code;
+    }
+    return r;
+  }
+  function upd(){
+    var o=svc.selectedOptions[0], p=pr();
+    if(!p){ sum.textContent='لم تختر خدمة بعد'; return; }
+    var c=cty.value, t=o.dataset.name+' — ';
+    if(CUR[c]&&p.n){ t+='يبدأ من '+fmt(p.n)+' '+CUR[c]; }
+    else { t+='يُحدَّد السعر في عرض مكتوب بعد فحص الجاهزية الأولية'; }
+    if(active&&p.label&&CUR[c]){ t+=' (بعد خصم '+p.label+')'; }
+    sum.textContent=t;
+  }
+  function tryApply(code){
+    var p=find(code);
+    if(!code||!code.trim()){ active=null; pmsg.textContent=''; upd(); return; }
+    if(p&&p.gulf&&!(cty.value==='sa'||cty.value==='ae'||cty.value==='qa'||cty.value==='kw')){ active=null; pmsg.style.color='#A3462B'; pmsg.textContent='هذا الكود لمنشآت الخليج فقط — اختر دولتك أولًا.'; }
+    else if(p){ active=p; pmsg.style.color='#09486B'; pmsg.textContent='تم تطبيق '+p.code+' — '+p.note; }
+    else { active=null; pmsg.style.color='#5C6B68'; pmsg.textContent='سيُراجَع الكود مع طلبك، ويُثبَّت الخصم في العرض المكتوب إن كان صالحًا.'; }
+    upd();
+  }
+  function payload(){
+    var o=svc.selectedOptions[0], p=pr();
+    return {
+      name:nm.value.trim(), email:em.value.trim(), details:dt.value.trim(),
+      service:o?o.dataset.name:'', service_id:svc.value, promo:(active?active.code:pin.value.trim().toUpperCase()),
+      country:cty.selectedOptions[0].textContent, price_value:(p&&CUR[p.c])?p.n:0, price_currency:CUR[p?p.c:'']||'',
+      token:TOKEN, t0:T0, website:document.getElementById('hp_xq28').value,
+      page:location.href
+    };
+  }
+  function text(){
+    var d=payload();
+    var prc=d.price_value?('يبدأ من '+fmt(d.price_value)+' '+d.price_currency):'يُحدَّد بعد فحص الجاهزية الأولية';
+    var lines=['طلب خدمة — تسلملي','الاسم: '+d.name,'الدولة: '+d.country,'البريد: '+d.email,'الخدمة: '+d.service,
+      'السعر المعروض: '+prc+(d.promo?' — كود '+d.promo:''),
+      'التفاصيل: '+d.details];
+    return lines.join(String.fromCharCode(10));
+  }
+  function validate(){
+    var d=payload();
+    if(!d.service_id){ err.textContent='اختر الخدمة أولًا.'; return false; }
+    if(!d.name){ err.textContent='اكتب اسمك.'; return false; }
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)){ err.textContent='اكتب بريدًا صحيحًا ليصلك الرد.'; return false; }
+    if(d.details.length<10){ err.textContent='اكتب سطرين عن طلبك على الأقل.'; return false; }
+    err.textContent=''; return true;
+  }
+  function offerCopy(){
+    var t=text();
+    if(navigator.clipboard){ navigator.clipboard.writeText(t); }
+    ok.style.display='block';
+    ok.innerHTML='الطلب جاهز ومنسوخ. أرسله إلينا على '+mailtoLink()+' وسنؤكده على بريدك: '+esc(em.value.trim());
+  }
+  send.addEventListener('click',function(){
+    if(!validate()) return;
+    if(!ENDPOINT){ err.textContent='إرسال النموذج غير متاح الآن. انسخ الطلب وأرسله إلينا على '+CONTACT+'.'; offerCopy(); return; }
+    send.disabled=true; send.textContent='جارٍ الإرسال…';
+    fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload())})
+      .then(function(r){ return r.json(); })
+      .then(function(j){
+        send.disabled=false; send.textContent='أرسل الطلب';
+        if(j && j.ok){ ok.style.display='block'; ok.textContent='تم استلام طلبك. الرد يصلك على '+payload().email+' خلال يوم عمل.'; }
+        else { err.textContent=((j&&j.message)?j.message+' ':'تعذّر الإرسال. ')+'ويمكنك أيضًا نسخ الطلب وإرساله إلى '+CONTACT+'.'; offerCopy(); }
+      })
+      .catch(function(){ send.disabled=false; send.textContent='أرسل الطلب'; err.textContent='تعذّر الاتصال. انسخ الطلب وأرسله إلينا على '+CONTACT+'.'; offerCopy(); });
+  });
+  copy.addEventListener('click',function(){
+    if(!validate()) return;
+    offerCopy();
+  });
+  apply.addEventListener('click',function(){ tryApply(pin.value); });
+  pin.addEventListener('keydown',function(ev){ if(ev.key==='Enter'){ ev.preventDefault(); tryApply(pin.value); } });
+  svc.addEventListener('change',upd);
+  cty.addEventListener('change',function(){ tryApply(pin.value); renderPrices(); });
+  var q=new URLSearchParams(location.search), qc=q.get('promo'), qs=q.get('svc'), qy=q.get('cty');
+  if(qs){ for(var i=0;i<svc.options.length;i++){ if(svc.options[i].value===qs) svc.selectedIndex=i; } }
+  if(qy){ for(var j=0;j<cty.options.length;j++){ if(cty.options[j].value===qy) cty.selectedIndex=j; } }
+  if(qc){ pin.value=qc; tryApply(qc); } else { upd(); }
+  renderPrices();
+})();
+</script>
+<footer class="site"><div class="wrap">
+  <strong>تسلملي</strong> — تهيئة للاعتماد بأدلة، لا بوعود.<br>
+  <a href="../pages/order.html">أرسل طلبك من النموذج</a>
+  <div class="note">الأسعار نطاقات مبدئية تُثبَّت كتابة في عرض كل مهمة حسب حجم المنشأة وتخصصها.</div>
+</div><div class='wrap' style="margin-top:8px">تابعنا: <a href="https://www.youtube.com/@Tasleemly">يوتيوب</a> · <a href="https://www.linkedin.com/company/147066011/">لينكدإن</a> · <a href="https://www.facebook.com/tasleemly">فيسبوك</a> · <a href="https://tasleemly.github.io/">الموقع</a></div><div style="margin-top:8px"><a href="privacy.html">سياسة الخصوصية</a></div></footer>
+<script src="../assets/site.js"></script>
+<script>
+(function(){
+  var EP="https://script.google.com/macros/s/AKfycbwWFRf37HuV6BM8vjqBzjRyc0hoenHpAbX9SGPdyB1uOUM6y98e7QHlTJof-D_q7JGg/exec", TOKEN="N8w-a6SgUGEmaiqDuqZHNp-E", CONTACT="tasleemly.team@gmail.com", T0=Date.now(), can=false;
+  var bO=document.getElementById('tb_order'), bI=document.getElementById('tb_inq'),
+      pO=document.getElementById('pane_order'), pI=document.getElementById('pane_inq');
+  if(!bO||!bI||!pO||!pI) return;
+  function paint(o){
+    bO.className='btn '+(o?'primary':'ghost'); bI.className='btn '+(o?'ghost':'primary');
+    bO.setAttribute('aria-pressed',o?'true':'false'); bI.setAttribute('aria-pressed',o?'false':'true');
+    pO.style.display=o?'':'none'; pI.style.display=o?'none':'';
+  }
+  bO.addEventListener('click',function(){ paint(true); });
+  bI.addEventListener('click',function(){ paint(false); });
+  var nm=document.getElementById('qn'), em=document.getElementById('qe'),
+      qq=document.getElementById('qq'), err=document.getElementById('qerr'), ok=document.getElementById('qok'),
+      send=document.getElementById('qsend'), cp=document.getElementById('qcopy'), note=document.getElementById('qnote');
+  function valid(){
+    if(!nm.value.trim()){ err.textContent='اكتب اسمك.'; return false; }
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em.value.trim())){ err.textContent='اكتب بريدًا صحيحًا ليصلك الرد.'; return false; }
+    if(qq.value.trim().length<5){ err.textContent='اكتب سؤالك.'; return false; }
+    err.textContent=''; return true;
+  }
+  function b(){
+    return { kind:'inquiry', name:nm.value.trim(), email:em.value.trim(),
+      question:qq.value.trim(), details:qq.value.trim(), source:'الموقع', token:TOKEN, t0:T0,
+      website:(document.getElementById('hp_xq28')||{value:''}).value, page:location.href };
+  }
+  function txt(){
+    var d=b(), L=['استفسار — تسلملي', 'الاسم: '+d.name, 'البريد: '+d.email];
+    L.push('السؤال: '+d.question);
+    return L.join(String.fromCharCode(10));
+  }
+  function fallback(){
+    var t=txt();
+    if(navigator.clipboard){ navigator.clipboard.writeText(t); }
+    ok.style.display='block';
+    ok.innerHTML='السؤال جاهز ومنسوخ. أرسله إلينا على '+'<a href="mailto:'+CONTACT+'?subject='+encodeURIComponent('استفسار — تسلملي')+'&body='+encodeURIComponent(t)+'">'+CONTACT+'</a>'+'، وسيصلك ردّنا على بريدك.';
+  }
+  function applyCap(){
+    if(!can){ send.style.display='none'; note.textContent='الإرسال المباشر من الصفحة سيُتاح قريبًا. حاليًا: انسخ سؤالك وأرسله إلى '+CONTACT+'.'; }
+  }
+  send.addEventListener('click',function(){
+    if(!valid()) return;
+    if(!can){ fallback(); return; }
+    send.disabled=true; send.textContent='جارٍ الإرسال…';
+    fetch(EP,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(b())})
+      .then(function(r){ return r.json(); })
+      .then(function(j){
+        send.disabled=false; send.textContent='أرسل السؤال';
+        if(j && j.ok){ ok.style.display='block'; ok.textContent='وصلنا سؤالك. الرد يصلك على '+b().email+'.'; }
+        else { err.textContent=((j&&j.message)?j.message+' ':'تعذّر الإرسال. ')+'ويمكنك أيضًا إرساله إلى '+CONTACT+'.'; fallback(); }
+      })
+      .catch(function(){ send.disabled=false; send.textContent='أرسل السؤال'; err.textContent='تعذّر الاتصال. انسخ سؤالك وأرسله إلى '+CONTACT+'.'; fallback(); });
+  });
+  cp.addEventListener('click',function(){ if(valid()) fallback(); });
+  fetch(EP,{method:'GET'}).then(function(r){ return r.json(); })
+    .then(function(j){ can=!!(j&&j.inquiry); applyCap(); }).catch(applyCap);
+})();
+</script>
+<script src="../assets/chat.js"></script>
+</body></html>
