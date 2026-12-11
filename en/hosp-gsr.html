@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en"><head><meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/><title>Safety requirements (GSR) — hospital standards | Tasleemly</title>
+<link href="https://tasleemly.github.io/hosp-gsr.html" rel="canonical"/>
+<link href="https://tasleemly.github.io/hosp-gsr.html" hreflang="ar" rel="alternate"/>
+<link href="https://tasleemly.github.io/hosp-gsr.html" hreflang="x-default" rel="alternate"/>
+<link href="../assets/favicon-heart.png" rel="icon"/>
+<meta content="أي متطلبات سلامة تُسقط الاعتماد كله، وكيف تُختبر في الممر لا في الورق: المتطلبات في خمس عائلات، وثلاثة اختبارات، والفجوة بين السياسة والوردية الليلية. إعداد تسلملي." name="description"/>
+<meta content="index,follow" name="robots"/>
+<meta content="article" property="og:type"/>
+<meta content="ar_AR" property="og:locale"/>
+<meta content="تسلملي" property="og:site_name"/>
+<meta content="أي متطلبات السلامة تُسقط الاعتماد كله، وكيف تُختبر في الممر لا في الورق؟ | تسلملي" property="og:title"/>
+<meta content="قراءة عملية في متطلبات السلامة GSR: العائلات الخمس، وثلاثة اختبارات في الممر، والفجوة بين ما في السياسة وما يحدث في الوردية الليلية. إعداد تسلملي." property="og:description"/>
+<meta content="https://tasleemly.github.io/hosp-gsr.html" property="og:url"/>
+<meta content="https://tasleemly.github.io/assets/og-lockup.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<style>
+:root{--primary:#0D6B94;--dark:#09486B;--accent:#E9A13B;--ink:#12242E;--sand:#F6F1E8;--line:#E4DCCF;--muted:#5C6B68;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",system-ui,sans-serif;font-size:17px;line-height:1.8}
+.wrap{max-width:none;margin:0;padding:0 clamp(16px,4vw,72px)}
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;flex-wrap:wrap}
+.brand{font-weight:800;font-size:21px;color:var(--dark);text-decoration:none}
+nav.links{display:flex;gap:16px;flex-wrap:wrap}
+nav.links a{text-decoration:none;color:var(--ink);font-size:15.5px;font-weight:600}
+nav.links a:hover{color:var(--primary)}
+.lang{border:1px solid var(--line);border-radius:10px;padding:5px 12px;text-decoration:none;color:var(--primary);font-weight:700;font-size:14px}
+.hero{padding:56px 0 30px}
+.hero h1{font-size:38px;line-height:1.4;margin:0 0 14px;color:var(--dark);font-weight:800;max-width:820px}
+.hero p{font-size:19px;color:#33413F;max-width:760px;margin:0 0 26px}
+.btn{display:inline-block;text-decoration:none;padding:13px 24px;border-radius:12px;font-weight:700;font-size:16.5px;background:var(--primary);color:#fff}
+.btn.ghost{background:#fff;color:var(--dark);border:1.5px solid var(--dark)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.stat b{font-size:34px;color:var(--primary);display:block;line-height:1.1}
+.stat span{font-weight:700;display:block;margin:6px 0 2px}
+.stat small{color:var(--muted);font-size:13px}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:20px 0 8px}
+.step{background:#fff;border:1px solid var(--line);border-top:4px solid var(--primary);border-radius:12px;padding:14px;font-size:14.5px}
+.step b{display:block;color:var(--dark);margin-bottom:4px}
+.step .n{display:inline-block;background:var(--dark);color:#fff;border-radius:50%;width:24px;height:24px;text-align:center;line-height:24px;font-size:13px;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}
+.chapter{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.chapter .code{display:inline-block;background:var(--primary);color:#fff;border-radius:8px;padding:2px 10px;font-weight:800;font-size:14px;letter-spacing:1px}
+.chapter b{display:block;margin:8px 0 4px;color:var(--dark)}
+.chapter p{margin:0;font-size:14.5px;color:#33413F}
+h2.sec{font-size:27px;color:var(--dark);margin:44px 0 6px}
+p.sub{color:var(--muted);margin:0 0 8px;max-width:780px}
+.aud{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}
+.aud span{background:#EAF3F8;border:1px solid #CFE3EE;border-radius:10px;padding:8px 14px;font-size:14.5px;font-weight:600;color:var(--dark)}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;margin:14px 0}
+th{background:var(--dark);color:#fff;padding:11px 12px;font-size:14.5px;text-align:start}
+td{padding:11px 12px;border-top:1px solid var(--line);font-size:15px;vertical-align:top}
+.free{background:linear-gradient(135deg,#0D6B94,#09486B);color:#fff;border-radius:16px;padding:22px;margin:16px 0}
+.free b{font-size:20px}
+.free .tagf{background:var(--accent);color:#12242E;border-radius:8px;padding:2px 12px;font-weight:800;font-size:14px;margin-inline-start:10px}
+.small{font-size:13.5px;color:var(--muted)}
+.gauge{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;margin:18px 0}
+.q{margin:14px 0;padding:12px;border:1px solid var(--line);border-radius:12px}
+.q b{display:block;margin-bottom:6px;font-size:15.5px}
+.q label{margin-inline-end:16px;font-size:15px;cursor:pointer}
+#result{border-radius:14px;padding:18px;margin-top:14px;display:none}
+.vidnote{border:1.5px dashed var(--line);border-radius:14px;padding:18px;text-align:center;color:var(--muted);margin:26px 0}
+.dash{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px 10px;margin:22px auto;max-width:980px}
+.tabs{margin:22px 0;max-width:900px}
+.tabs>input{position:absolute;opacity:0;pointer-events:none}
+.tabs .tnav{display:flex;flex-wrap:wrap;gap:6px;border-bottom:2px solid var(--line);margin-bottom:20px}
+.tabs .tnav label{padding:10px 16px;font-weight:700;color:var(--muted);cursor:pointer;font-size:15px;border-radius:10px 10px 0 0;border:1px solid transparent;border-bottom:none}
+.tpanel{display:none;padding:4px 2px}
+#t1:checked~.p1,#t2:checked~.p2,#t3:checked~.p3,#t4:checked~.p4,#t5:checked~.p5{display:block}
+#t1:checked~.tnav label[for=t1],#t2:checked~.tnav label[for=t2],#t3:checked~.tnav label[for=t3],#t4:checked~.tnav label[for=t4],#t5:checked~.tnav label[for=t5]{background:#fff;color:var(--dark);border-color:var(--line)}
+.viz{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
+.viz figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:8px}
+.mistake{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-inline-start:4px solid #C0504D;border-radius:12px;padding:12px 16px;margin:10px 0}
+.mistake svg{flex:0 0 auto;margin-top:2px}
+
+.tl{margin:26px 0;max-width:760px}
+.tl .trow{display:flex;gap:18px;align-items:flex-start;margin:0 0 26px}
+.tl .tn{flex:0 0 52px;height:52px;border-radius:50%;background:var(--dark);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px}
+.tl .tb{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;flex:1}
+.tl .tb b{display:block;color:var(--dark);font-size:17px}
+.tl .tb span{font-size:15px;color:#33413F}
+.feature{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;max-width:760px}
+.feature .code{display:inline-block;background:var(--primary);color:#fff;border-radius:8px;padding:3px 14px;font-weight:800;letter-spacing:1px}
+
+
+footer{border-top:1px solid var(--line);margin-top:50px;padding:22px 0;color:var(--muted);font-size:14px}
+@media(max-width:860px){.stats,.grid{grid-template-columns:repeat(2,1fr)}.flow{grid-template-columns:1fr 1fr}}
+
+.list{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:20px 0 6px}
+.row{display:flex;align-items:center;gap:14px;padding:13px 18px;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.row:last-child{border-bottom:0}
+.row .rt{flex:1;min-width:0}
+.row .rt b{display:block;font-size:17px;color:var(--dark);font-weight:800;line-height:1.45}
+.row .rt span{display:block;font-size:13.5px;color:var(--muted);line-height:1.5}
+.row .rs{font-size:13.5px;font-weight:700;color:var(--primary);white-space:nowrap;flex:0 0 auto}
+.row .rc{color:var(--primary);font-size:19px;line-height:1;font-weight:700;flex:0 0 auto}
+.row.off{background:#FBF9F5}
+.row.off .rt b{color:#43514E;font-weight:700}
+.row.off .rs{color:var(--muted);font-weight:600}
+.cc{display:inline-block;background:var(--primary);color:#fff;border-radius:7px;padding:1px 8px;font-weight:800;font-size:12.5px;letter-spacing:1px;min-width:44px;text-align:center;flex:0 0 auto}
+@media(max-width:520px){
+  .row{padding:8px 12px;gap:9px}
+  .row .rt b{font-size:14.5px;line-height:1.35}
+  .row .rt span{font-size:11.5px;line-height:1.4}
+  .row .rs{font-size:11.5px}
+  .cc{min-width:34px;font-size:11px;padding:1px 5px}
+  .list{margin:14px 0 4px;border-radius:14px}
+  h2.sec{font-size:19px;margin:16px 0 4px;line-height:1.4}
+  p.sub{font-size:15px;line-height:1.7}
+  .nav{padding:8px 0;gap:6px}
+  nav.links{gap:9px}
+  nav.links a{font-size:13px}
+  .lang{padding:3px 9px;font-size:12px}
+  .brand img{height:40px;width:auto}
+  h2.sec{font-size:19px;line-height:1.4}
+  .wrap{padding:0 14px}
+}
+.navtog{display:none}
+.toggle{display:none;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:20px;line-height:1;cursor:pointer;color:var(--dark);flex:0 0 auto}
+@media(max-width:640px){.toggle{display:inline-flex}nav.links{display:none;width:100%;flex-direction:column;gap:0;padding:4px 0 0}nav.links a{padding:10px 2px;border-top:1px solid var(--line)}.navtog:checked~nav.links{display:flex}}
+</style><style id="mobile-fix">
+@media (max-width:600px){
+  html,body{max-width:100%}
+  .wrap{padding-left:14px!important;padding-right:14px!important}
+  header.site .nav{flex-wrap:wrap;gap:8px}
+  nav.links{flex-wrap:wrap;gap:10px}
+  h1{font-size:26px!important;line-height:1.35}
+  h2.sec{font-size:22px!important}
+  h1,h2,h3,h4,p,li,td,th,blockquote{overflow-wrap:anywhere;word-break:break-word}
+  a{overflow-wrap:anywhere}
+  table{display:block;width:100%;overflow-x:auto}
+  img,video,iframe,svg{max-width:100%;height:auto}
+  .stats,.grid,.flow{grid-template-columns:1fr 1fr!important}
+  .toc ol{grid-template-columns:1fr!important}
+  .card,.row2,form,fieldset,input,select,textarea,button{max-width:100%!important;box-sizing:border-box}
+  .row2{display:flex;flex-wrap:wrap;gap:10px}
+}
+</style>
+<link href="../assets/chat.css" rel="stylesheet"/>
+</head><body><header class="site"><div class="wrap nav">
+<a class="brand" href="index.html"><img alt="Tasleemly" height="50" src="../assets/logo-lockup.png" width="153"/></a>
+<input aria-label="Menu" class="navtog" id="navtog" type="checkbox"/><label class="toggle" for="navtog">☰</label><nav class="links"><a href="index.html">Home</a><a href="library.html">Chapters</a><a href="pages/products.html">Services</a><a href="pages/pricing.html">Prices</a><a href="pages/order.html">Request</a><a href="pages/faq.html">FAQ</a><a href="pages/about.html">About</a><a href="pages/contact.html">Contact</a><a href="../hosp-gsr.html" style="font-weight:700">العربية</a></nav>
+</div></header><main class="wrap"><p style="margin:0 0 4px"><a href="library.html" style="color:var(--primary);font-weight:700;font-size:15px">→ Chapter library</a></p><h2 class="sec">Which safety requirements bring down the whole accreditation, and how are they tested in the corridor rather than on paper?</h2><p style="color:var(--muted);font-weight:700">The authority's safety requirements (GSR) · Hospital accreditation standards — 2025 edition — accreditation cycle: December 2024 to December 2028 · last reviewed: 9 December 2026</p><div style="background:#FFFBF2;border:1px solid var(--line);border-inline-start:5px solid var(--primary);border-radius:16px;padding:10px 22px 14px;margin:26px 0 10px"><p class="authbadge">Prepared by Tasleemly — analysis and a practical reading</p><nav aria-label="محتويات الصفحة" style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin:14px 0 6px"><b style="display:block;margin-bottom:6px">Page contents</b><p style="margin:0">Why this set is different · The requirements in five families · What is tested in the corridor: three tests · The gap between what is in the policy and what happens on the night shift · Self-check list · What we do not guarantee</p></nav><h3 id="sec1" style="font-size:20px;color:var(--dark);margin:26px 0 8px">Why this set is different</h3><p>The safety requirements (GSR) are not a chapter like the chapters: they do not assess independent standards, but assess requirements inside the chapters they belong to. Yet they are the only set that governs the outcome by a rule that does not change with grade: the accreditation decision rule in the 2025 edition prevents any safety requirement assessed as not met at every decision grade: one requirement in that state moves the decision to refusal. A requirement is assessed as not met if the average of its evidence is below 50%. As for partly met, it does not bring the decision down, but it lowers its chapter average and brings the facility closer to a lower grade. So a weak chapter lowers the grade, and an unmet requirement alone stops the decision.</p><p>Because the requirement is assessed inside its chapter, its failure does not appear as weakness in a safety chapter, but lowers the average of the chapter it belongs to and stops the decision at the same time. That is what makes the risk invisible in reports: whoever looks at chapter averages sees an acceptable picture, and does not see the single requirement that carries the whole decision. That is why we begin every preparation with an inventory of the twenty-nine requirements before anything else, not to prepare them all, but to know which ones we cannot prove today.</p><p>So the practical question is not how many safety requirements do we have? but which of them can we not prove today? and whoever answers the first question quickly usually does not know the answer to the second. The set is twenty-nine requirements in the 2025 edition, distributed in the guide across seven groups according to department: general patient safety, diagnostic and ancillary services, surgical and procedural safety, medication, infection control, facilities, and information management. That distribution is useful for indexing and not useful for preparation, because whoever prepares wants to know who owns each requirement.</p><h3 id="sec2" style="font-size:20px;color:var(--dark);margin:26px 0 8px">The requirements in five families</h3><p>We classify the requirements here by who owns them and where they are tested, not by department, into five families.</p><p>The practitioner-at-the-point-of-care family is the largest: nine requirements tested at the bedside or in the clinic, from patient identification and hand hygiene to falls prevention, pressure ulcers and thrombosis, alarms, misconnections, recognising deterioration, and resuscitation. Their owner is the person who works, not the person who plans.</p><p>The family of communication between staff: four requirements tested by interviewing two people who are not on the same shift, namely verbal and telephone orders, critical results, handover of cases, and approved abbreviations.</p><p>The family of procedures and operations: four tested in the procedure room, not in the quality office, namely surgical site marking, the pre-surgery checklist, the time-out before starting, and prevention of retained items.</p><p>The medication family: four tested in the store and the preparation area, namely medication reconciliation and best possible medication history, storage and labelling, high-alert medications and concentrates, and look-alike or sound-alike medications. These four are the same as MMS.04, 06, 07 and 10, and have tools and an order of work in the medication chapter.</p><p>The facility and ancillary services family: eight tested in the corridor, the store and the technical room, from radiation safety and laboratory safety to fire, evacuation drills, hazardous materials, safety plans, medical equipment and utilities.</p><p>A practical decision comes out of this classification: the family with no owner takes priority over the weak family. Weakness can be explained during the visit, but the absence of an owner cannot: no record, no name, and nobody to answer. What we see is that two families are most often left without an owner: facility and ancillary services, because they are seen as an engineering matter rather than a quality matter, and communication between staff, because it has no department and no office.</p><p>The practical result of the classification: seventeen of twenty-nine are tested at the point of care or in the facility. That is, more than half the set is not tested in a specialist department or a management office, and whoever prepares the requirements in their office prepares half of them in the wrong place, and the correct order of preparation starts from the corridor and ends at the file, not the reverse.</p><h3 id="sec3" style="font-size:20px;color:var(--dark);margin:26px 0 8px">What is tested in the corridor: three tests</h3><p>The corridor tests what a paper does not fix: a habit people work by, or a procedure kept for the visit. The three tests below are ours, all are done in minutes, and they expose what a policy review does not.</p><p>The first test is patient identification (GSR.01): the surveyor stands at a room or clinic, asks two separate staff members for the patient's name and date of birth or number, then compares their answers with what is written on the wristband or the file. What it exposes is not the worker's memory but whether identification is a daily habit or a procedure in a policy. What fails most here is identification being correct in one department and abandoned in another.</p><p>The second test is the alarm (GSR.08): they ask a nurse what they do when a device in their room alarms, then walk to the device itself to look at its settings: are its limits understood, is it silenced, who silenced it and when. What it exposes is that an alarm enabled on paper may be silenced on the shift because its sound is annoying, and that does not show in any policy.</p><p>The third test is the emergency exit on the night shift (GSR.23 and GSR.24): they ask a worker on the night shift about their exit and the assembly point, then walk the route themselves: does the door open, is the corridor free of storage, does the lighting work. What it exposes is that an evacuation plan written by day may be a blocked route by night, and that the evacuation drill was recorded during working hours, not at the time of danger.</p><p>The three tests are recorded on one sheet per test: what we did, what we saw, what we will do, who owns it, and the review date. A sheet written a day later loses half its value, because what is not written at the time is written from memory, and memory tidies things up. Nothing is fixed before it is written, because fixing first erases the evidence that the facility knew.</p><h3 id="sec4" style="font-size:20px;color:var(--dark);margin:26px 0 8px">The gap between what is in the policy and what happens on the night shift</h3><p>The policy is written in the language of day: who calls, who fetches medicine from the locked store, who opens the emergency door, who signs for the handover. Night has fewer people, less supervision, a locked store, and a corridor whose lighting may be inadequate. So a policy that works at nine in the morning may not work at three in the morning, and nobody knows that until the person who was there is asked.</p><p>The gap is not exposed by asking about the policy, but by three night-time pieces of evidence: the shift record itself, the incident record if one exists, and the response time in a known incident. Whoever lacks these three does not know whether their policy works at night; they only know it is written. Here the difference shows between a facility that explains and a facility that knows.</p><p>Night tests three things by name: who answers if a patient deteriorates, who opens the store if a medicine is urgently needed, and who knows where the key to the emergency exit is. These three do not show in a policy written by day, but in a shift record and a surprise question. A facility that knows its answers knows itself, and one that does not knows only its paper.</p><p>The solution is not writing a second night policy, but one test before the visit: one requirement tried on a night shift, and what happened written without embellishment. The resulting sheet is stronger than ten copies of a policy, because it proves the facility knows where it fails, and that is what the whole chapter builds: that risk is known and managed, not denied.</p><h3 id="sec5" style="font-size:20px;color:var(--dark);margin:26px 0 8px">Self-check list</h3><ol><li>Every safety requirement has one named owner in the facility, not a committee and not management.</li><li>Every requirement has a record or trace that can be read by date, not a copy of a policy in a file.</li><li>Patient identification by two identifiers was tested this month on a sample of departments, and the result was written.</li><li>Alarms are set to understood limits, and no alarm is silenced without a written reason and the name of whoever silenced it.</li><li>High-alert medications are separated and labelled, and the look-alike/sound-alike list is posted in the preparation area, not in the pharmacist's office.</li><li>The pre-surgery checklist and the time-out are completed in the room before starting, not after leaving it.</li><li>The emergency exit route was cleared and its door opened in the last week, and that was recorded with its date.</li><li>Every requirement was tried at least once on a night shift, and what actually happened was written.</li></ol><p>The list is read with one answer per item: yes or no. An item with no answer is the same item with no owner, and it is where work starts. If the list comes out with three nos, preparation starts with them and not with reviewing policies: what is tested and not proven is fixed in the corridor, and what is not tested at all is fixed by appointing a name, not by writing a paper.</p><h3 id="sec6" style="font-size:20px;color:var(--dark);margin:26px 0 8px">What we do not guarantee</h3><p>This page is analysis prepared by Tasleemly, and is not a substitute for the official version of the authority's guide. It does not list the twenty-nine requirements one by one, nor judge any particular facility. The classification, the tests and the check list are tools we prepared and our own observations, not text from the guide. The reference the reader works from is the Hospital Accreditation Standards guide, 2025 edition, issued by the General Authority for Healthcare Accreditation and Regulation. Judgements are updated, and the date this page was last reviewed is stated above.</p></div><p style="color:var(--muted);font-size:14.5px;border-top:1px solid var(--line);padding-top:14px;margin-top:26px"><p>A summary and analysis prepared by Tasleemly. The official reference: Hospital Accreditation Standards guide, 2025 edition, <a dir="ltr" href="https://admin.gahar.gov.eg/uploads/media/gahar-handbook-for-hospital-accreditation-standards-2025--v3.pdf">https://admin.gahar.gov.eg/uploads/media/gahar-handbook-for-hospital-accreditation-standards-2025--v3.pdf</a></p><p>Tasleemly is not an accreditation body, and has no official relationship with the General Authority for Healthcare Accreditation and Regulation. Standard names and codes belong to the authority.</p></p></main><footer style="border-top:1px solid var(--line);background:transparent"><div class="wrap" style="color:var(--muted)">Tasleemly © 2026 — GAHAR accreditation readiness. Standards content is educational, from official published sources.</div><div class="wrap" style="margin-top:8px"><a href="../instruments/index.html">Tools</a></div><div class="wrap" style="margin-top:8px">Follow us:<a href="https://www.youtube.com/@Tasleemly">YouTube</a> · <a href="https://www.linkedin.com/company/147066011/">LinkedIn</a> · <a href="https://www.facebook.com/tasleemly">Facebook</a> · <a href="https://tasleemly.github.io/">Website</a></div></footer><script src="../assets/chat.js"></script>
+</body></html>
