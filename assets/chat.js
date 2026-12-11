@@ -1080,6 +1080,15 @@ var TL = (function () {
   "analytics": "pages/products.html"
   };
 
+  /* مصادر خارجية: القناة والحسابات نفسها، مش صفحة داخل الموقع */
+  var INTENT_EXT = {
+    videos: [{ url: 'https://www.youtube.com/@Tasleemly', ar: 'قناة يوتيوب', en: 'YouTube channel' }],
+    posts: [
+      { url: 'https://www.linkedin.com/company/147066011/', ar: 'لينكدإن', en: 'LinkedIn' },
+      { url: 'https://www.facebook.com/tasleemly', ar: 'فيسبوك', en: 'Facebook' }
+    ]
+  };
+
   var BYID = {};
   for (var _i = 0; _i < INTENTS.length; _i++) BYID[INTENTS[_i].id] = INTENTS[_i];
 
@@ -1350,6 +1359,19 @@ var TL = (function () {
       logEl.appendChild(a);
       logEl.scrollTop = logEl.scrollHeight;
     }
+    function extSrc(links) {
+      for (var i = 0; i < links.length; i++) {
+        var l = links[i];
+        var a = document.createElement('a');
+        a.className = 'tl-link';
+        a.href = l.url;
+        a.target = '_blank';
+        a.rel = 'noopener';
+        a.textContent = (lang() === 'en' ? 'Source: ' : 'المصدر: ') + (lang() === 'en' ? l.en : l.ar);
+        logEl.appendChild(a);
+        logEl.scrollTop = logEl.scrollHeight;
+      }
+    }
     function showFaq(it) {
       fillTokens(String(it.a), function (txt) {
         txt.split('\n\n').forEach(function (part) { if (part) bubble(part, 'bot'); });
@@ -1364,13 +1386,16 @@ var TL = (function () {
       logEl.appendChild(a);
       logEl.scrollTop = logEl.scrollHeight;
     }
-    /* صفحات الإنجليزي بتطلع «Standard statement» مرتين و«Intent» ملزوقة في نص الجملة.
-       تنظيف للعرض بس: نفس الكلمات، من غير التكرار واللزق. */
+    /* صفحات المعايير بتطلع عنوان «Intent» / «الغرض» ملزوق في نص الجملة.
+       العنوان بيتحط في سطر لوحده في اللغتين — النص نفسه مايتغيرش. */
     function cleanExcerpt(x) {
       var t = String(x || '');
       t = t.replace(/^(Standard statement:\s*){2,}/, 'Standard statement: ');
-      t = t.replace(/(^|[.!?]\s)Intent\s+/g, '$1Intent: ');
-      t = t.replace(/\s{2,}/g, ' ');
+      t = t.replace(/([.!?])\s+Intent\s+/g, '$1\nIntent\n');
+      t = t.replace(/^Intent\s+/, 'Intent\n');
+      t = t.replace(/([.،؛])\s+الغرض\s+/g, '$1\nالغرض\n');
+      t = t.replace(/^الغرض\s+/, 'الغرض\n');
+      t = t.replace(/[ \t]{2,}/g, ' ');
       return t;
     }
     function showHits(hits) {
@@ -1461,7 +1486,8 @@ var TL = (function () {
       if (r.type === 'answer') {
         fillTokens(String(T().answers[r.id] || T()[r.id] || ''), function (txt) {
           txt.split('\n\n').forEach(function (part) { if (part) bubble(part, 'bot'); });
-          if (INTENT_SRC[r.id]) srcLink(INTENT_SRC[r.id]);
+          if (INTENT_EXT[r.id]) extSrc(INTENT_EXT[r.id]);
+          else if (INTENT_SRC[r.id]) srcLink(INTENT_SRC[r.id]);
           bubble(T().invite, 'bot');
           if (BYID[r.id] && BYID[r.id].link) formLink(T().formBtn);
         });
