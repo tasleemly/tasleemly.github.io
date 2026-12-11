@@ -175,7 +175,7 @@ var TL = (function () {
       readMore: 'افتح المعيار',
       openChapter: 'افتح الفصل',
       videoOf: 'فيديو الفصل على يوتيوب',
-      videos: 'عندنا سلسلة فيديوهات لكل فصل على يوتيوب، والقناة كلها هنا: https://www.youtube.com/@Tasleemly\n\nالفصول اللي ليها فيديو منشور لحد الآن: {{VIDEO_CODES}}',
+      videos: 'على يوتيوب: {{VIDEO_N}} فصل من فصول المستشفيات، وكل فيديو بيتشغّل جوّه صفحة فصله كمان:\n{{VIDEO_CODES}}\n\n{{VIDEO_EXTRA}}\n\nالقناة: https://www.youtube.com/@Tasleemly',
       posts: 'بننشر على لينكدإن وفيسبوك بنفس ترتيب الفصول:\nhttps://www.linkedin.com/company/147066011/\nhttps://www.facebook.com/tasleemly',
       phc_en: 'فصول المستشفيات منشورة بالإنجليزي كمان. فصول الرعاية الأولية منشورة بالعربي بس، وكل صفحة إنجليزية فيها لينك للنسخة العربية.',
       emailAsk: 'بريدك أنت (للرد عليك)',
@@ -239,7 +239,7 @@ var TL = (function () {
       readMore: 'Open the standard',
       openChapter: 'Open the chapter',
       videoOf: 'Chapter video on YouTube',
-      videos: 'Every chapter has a video in the YouTube series. The channel: https://www.youtube.com/@Tasleemly\n\nChapters with a published video so far: {{VIDEO_CODES}}',
+      videos: 'On YouTube: {{VIDEO_N}} hospital chapters, and each video also plays inside its chapter page:\n{{VIDEO_CODES}}\n\n{{VIDEO_EXTRA}}\n\nChannel: https://www.youtube.com/@Tasleemly',
       posts: 'We post on LinkedIn and Facebook in the same chapter order:\nhttps://www.linkedin.com/company/147066011/\nhttps://www.facebook.com/tasleemly',
       phc_en: 'Hospital chapters are published in English as well. Primary care chapters are published in Arabic only, and every English page links to the Arabic version.',
       emailAsk: 'Your email (we reply to you)',
@@ -1196,6 +1196,44 @@ var TL = (function () {
     var arr = (c && c.withVideo) || [];
     return '\u2066' + arr.join(' · ') + '\u2069';
   }
+  /* الفيديوهات نوعين: منشور على يوتيوب، ومتضمّن جوّه صفحة الموقع. مش نفس الحاجة. */
+  /* جذر الموقع من مسار السكربت نفسه — متاح بره نطاق الواجهة كمان */
+  function rootBase() {
+    try {
+      var ss = document.querySelectorAll('script[src*="chat.js"]');
+      var u = ss.length ? ss[ss.length - 1].src : '';
+      var i = u.indexOf('assets/chat.js');
+      return i > -1 ? u.slice(0, i) : '';
+    } catch (e) { return ''; }
+  }
+  function videoN() {
+    var c = famC('hosp');
+    var arr = (c && c.withVideo) || [];
+    return num(arr.length);
+  }
+  function videoExtra() {
+    try { return videoExtra2(); } catch (e) { return ''; }
+  }
+  function videoExtra2() {
+    var f = (CNT && CNT.facts) || {};
+    var en = lang() === 'en';
+    var out = [];
+    var sh = f.videoShorts || [];
+    for (var i = 0; i < sh.length; i++) {
+      if (sh[i].live === false) continue;
+      out.push(en
+        ? ('From primary care, chapter ' + sh[i].code + ' has a short on the channel: ' + sh[i].url)
+        : ('ومن الرعاية الأولية فيديو قصير لفصل ' + sh[i].code + ' على القناة: ' + sh[i].url));
+    }
+    var em = f.videoEmbed || [];
+    for (var j = 0; j < em.length; j++) {
+      var u = rootBase() + em[j].page;
+      out.push(en
+        ? ('Embedded on the site (not published on YouTube): chapter ' + em[j].code + ', the video is inside its page: ' + u)
+        : ('متضمّن في الموقع (مش منشور على يوتيوب): فصل ' + em[j].code + '، الفيديو جوّه صفحته: ' + u));
+    }
+    return out.join('\n\n');
+  }
   /* ---------- حقائق الموقع: من نفس ملف الأعداد ---------- */
   function fact(k) { var f = CNT && CNT.facts; return (f && f[k]) || ''; }
   function fv(arKey, enKey) { return fact(lang() === 'en' ? enKey : arKey); }
@@ -1238,6 +1276,8 @@ var TL = (function () {
       .replace(/\{\{HOSP_STATE\}\}/g, stateText('hosp'))
       .replace(/\{\{PHC_STATE\}\}/g, stateText('phc'))
       .replace(/\{\{VIDEO_CODES\}\}/g, videoCodes())
+      .replace(/\{\{VIDEO_N\}\}/g, videoN())
+      .replace(/\{\{VIDEO_EXTRA\}\}/g, videoExtra())
       .replace(/\{\{REPORT_PAGES\}\}/g, fv('reportAr', 'reportEn'))
       .replace(/\{\{DUR_GAP\}\}/g, fv('durGapAr', 'durGapEn'))
       .replace(/\{\{DUR_EVID\}\}/g, fv('durEvidAr', 'durEvidEn'))
@@ -1317,8 +1357,16 @@ var TL = (function () {
       d.className = 'tl-msg ' + who;
       d.textContent = text;
       logEl.appendChild(d);
-      logEl.scrollTop = logEl.scrollHeight;
+      scrollBottom();
       return d;
+    }
+    /* الارتفاع مايكونش اتحسب لحظة الإضافة، فبنعيد التمرير بعد ما المتصفح يرسم */
+    function scrollBottom() {
+      logEl.scrollTop = logEl.scrollHeight;
+      if (typeof requestAnimationFrame === 'function') {
+        requestAnimationFrame(function () { logEl.scrollTop = logEl.scrollHeight; });
+      }
+      setTimeout(function () { logEl.scrollTop = logEl.scrollHeight; }, 0);
     }
     function formLink(label) {
       var a = document.createElement('a');
@@ -1376,6 +1424,7 @@ var TL = (function () {
       fillTokens(String(it.a), function (txt) {
         txt.split('\n\n').forEach(function (part) { if (part) bubble(part, 'bot'); });
         srcLink(it.s);
+        scrollBottom();
       });
     }
     function pageLink(href, label) {
@@ -1490,6 +1539,7 @@ var TL = (function () {
           else if (INTENT_SRC[r.id]) srcLink(INTENT_SRC[r.id]);
           bubble(T().invite, 'bot');
           if (BYID[r.id] && BYID[r.id].link) formLink(T().formBtn);
+          scrollBottom();
         });
       } else if (r.type === 'faq') {
         showFaq(faqList()[r.faq]);
