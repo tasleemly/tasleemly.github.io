@@ -815,8 +815,8 @@ var TL = (function () {
     var c = famC(f), en = lang() === 'en';
     if (f === 'hosp') {
       if (!c) return en ? 'the library page shows exactly what is published' : 'صفحة المكتبة بتوضّح المنشور بالتفصيل';
-      if (en) return c.pages + ' pages published: ' + c.full + ' in full standard-by-standard text, ' + c.article + ' as analysis pages, and ' + c.safety + ' safety-requirements page (' + (c.safetyCodes || []).join('') + ')';
-      return num(c.pages) + ' صفحة منشورة: ' + num(c.full) + ' بالنص الكامل معيارًا بمعيار، و' + num(c.article) + ' فصول بصفحات تحليل عملية، وصفحة متطلبات السلامة \u2066' + (c.safetyCodes || []).join('') + '\u2069';
+      if (en) return c.pages - (c.safety || 0) + ' chapters: ' + c.full + ' in full standard-by-standard text, ' + c.article + ' as analysis pages, and a separate safety-requirements page (' + (c.safetyCodes || []).join('') + ')';
+      return num(c.pages - (c.safety || 0)) + ' فصلًا: ' + num(c.full) + ' بالنص الكامل معيارًا بمعيار و' + num(c.article) + ' بصفحات تحليل عملية، وصفحة مستقلة لمتطلبات السلامة \u2066' + (c.safetyCodes || []).join('') + '\u2069';
     }
     var ca = (CNT && CNT.ar && CNT.ar.phc) || c;
     var n = ca ? (ca.pages - (ca.safety || 0)) : 0;
