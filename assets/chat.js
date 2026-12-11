@@ -1211,6 +1211,12 @@ var TL = (function () {
     var arr = (c && c.withVideo) || [];
     return num(arr.length);
   }
+  /* اسم الدليل جنب أي كود فصل — نفس الكود موجود في الدليلين (PCC مثلاً) */
+  function guideLabel(g) {
+    var en = lang() === 'en';
+    if (g === 'phc') return en ? 'the primary care guide' : 'دليل الرعاية الأولية';
+    return en ? 'the hospital guide' : 'دليل المستشفيات';
+  }
   function videoExtra() {
     try { return videoExtra2(); } catch (e) { return ''; }
   }
@@ -1222,15 +1228,15 @@ var TL = (function () {
     for (var i = 0; i < sh.length; i++) {
       if (sh[i].live === false) continue;
       out.push(en
-        ? ('From primary care, chapter ' + sh[i].code + ' has a short on the channel: ' + sh[i].url)
-        : ('ومن الرعاية الأولية فيديو قصير لفصل ' + sh[i].code + ' على القناة: ' + sh[i].url));
+        ? ('From ' + guideLabel(sh[i].guide) + ', chapter ' + sh[i].code + ' has a short on the channel: ' + sh[i].url)
+        : ('ومن ' + guideLabel(sh[i].guide) + ' فيديو قصير لفصل ' + sh[i].code + ' على القناة: ' + sh[i].url));
     }
     var em = f.videoEmbed || [];
     for (var j = 0; j < em.length; j++) {
       var u = rootBase() + em[j].page;
       out.push(en
-        ? ('Embedded on the site (not published on YouTube): chapter ' + em[j].code + ', the video is inside its page: ' + u)
-        : ('متضمّن في الموقع (مش منشور على يوتيوب): فصل ' + em[j].code + '، الفيديو جوّه صفحته: ' + u));
+        ? ('Embedded on the site (not published on YouTube): chapter ' + em[j].code + ' of ' + guideLabel(em[j].guide) + ', the video is inside its page: ' + u)
+        : ('متضمّن في الموقع (مش منشور على يوتيوب): فصل ' + em[j].code + ' في ' + guideLabel(em[j].guide) + '، الفيديو جوّه صفحته: ' + u));
     }
     return out.join('\n\n');
   }
