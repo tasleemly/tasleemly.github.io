@@ -92,7 +92,8 @@ footer{border-top:1px solid var(--line);margin-top:50px;padding:22px 0;color:var
 .navtog{display:none}
 .toggle{display:none;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:20px;line-height:1;cursor:pointer;color:var(--dark);flex:0 0 auto}
 @media(max-width:640px){.toggle{display:inline-flex}nav.links{display:none;width:100%;flex-direction:column;gap:0;padding:4px 0 0}nav.links a{padding:10px 2px;border-top:1px solid var(--line)}.navtog:checked~nav.links{display:flex}}
-</style></head>
+</style><link href="../assets/chat.css" rel="stylesheet"/>
+</head>
 <body>
 <header class="site"><div class="wrap nav">
 <a class="brand" href="index.html"><img src="../assets/logo-lockup.png" alt="Tasleemly" width="153" height="50"></a>
@@ -109,4 +110,5 @@ footer{border-top:1px solid var(--line);margin-top:50px;padding:22px 0;color:var
 <script>
 (function(){var a=document.querySelectorAll('a[href^="hosp-"]');var s=document.querySelectorAll('a[href^="hosp-"][data-kind="standards"]').length;var n=a.length-s;var e=document.getElementById("chcount");if(e&&n)e.textContent=n;})();
 </script>
+<script src="../assets/chat.js"></script>
 </body></html>
