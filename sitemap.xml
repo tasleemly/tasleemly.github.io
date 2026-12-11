@@ -41,12 +41,12 @@
   <url><loc>https://tasleemly.github.io/hosp.html</loc></url>
   <url><loc>https://tasleemly.github.io/hosp-act.html</loc></url>
   <url><loc>https://tasleemly.github.io/hosp-apc.html</loc></url>
-  <url><loc>https://tasleemly.github.io/hosp-ath.html</loc></url>
-  <url><loc>https://tasleemly.github.io/hosp-cai.html</loc></url>
+  <url><loc>https://tasleemly.github.io/hosp-ath.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://tasleemly.github.io/hosp-ath.html"/><xhtml:link rel="alternate" hreflang="en" href="https://tasleemly.github.io/en/hosp-ath.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://tasleemly.github.io/hosp-ath.html"/></url>
+  <url><loc>https://tasleemly.github.io/hosp-cai.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://tasleemly.github.io/hosp-cai.html"/><xhtml:link rel="alternate" hreflang="en" href="https://tasleemly.github.io/en/hosp-cai.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://tasleemly.github.io/hosp-cai.html"/></url>
   <url><loc>https://tasleemly.github.io/hosp-css.html</loc></url>
   <url><loc>https://tasleemly.github.io/hosp-efs.html</loc></url>
   <url><loc>https://tasleemly.github.io/hosp-gsr.html</loc></url>
-  <url><loc>https://tasleemly.github.io/hosp-icd.html</loc></url>
+  <url><loc>https://tasleemly.github.io/hosp-icd.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://tasleemly.github.io/hosp-icd.html"/><xhtml:link rel="alternate" hreflang="en" href="https://tasleemly.github.io/en/hosp-icd.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://tasleemly.github.io/hosp-icd.html"/></url>
   <url><loc>https://tasleemly.github.io/hosp-imt.html</loc></url>
   <url><loc>https://tasleemly.github.io/hosp-ipc.html</loc></url>
   <url><loc>https://tasleemly.github.io/hosp-mms.html</loc></url>
@@ -70,4 +70,7 @@
   <url><loc>https://tasleemly.github.io/instruments/mms.html</loc></url>
   <url><loc>https://tasleemly.github.io/instruments/qpi.html</loc></url>
   <url><loc>https://tasleemly.github.io/instruments/wfm.html</loc></url>
+  <url><loc>https://tasleemly.github.io/en/hosp-icd.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://tasleemly.github.io/hosp-icd.html"/><xhtml:link rel="alternate" hreflang="en" href="https://tasleemly.github.io/en/hosp-icd.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://tasleemly.github.io/hosp-icd.html"/></url>
+  <url><loc>https://tasleemly.github.io/en/hosp-ath.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://tasleemly.github.io/hosp-ath.html"/><xhtml:link rel="alternate" hreflang="en" href="https://tasleemly.github.io/en/hosp-ath.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://tasleemly.github.io/hosp-ath.html"/></url>
+  <url><loc>https://tasleemly.github.io/en/hosp-cai.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://tasleemly.github.io/hosp-cai.html"/><xhtml:link rel="alternate" hreflang="en" href="https://tasleemly.github.io/en/hosp-cai.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://tasleemly.github.io/hosp-cai.html"/></url>
 </urlset>
