@@ -1,5 +1,5 @@
 
-:root{--primary:#0D6B94;--dark:#09486B;--light:#AFD9E8;--accent:#E9A13B;--ink:#12242E;--sand:#F5F1EA;--line:#E4DCCF;--muted:#5C6B68}
+:root{--primary:#0D6B94;--dark:#09486B;--light:#AFD9E8;--accent:#E9A13B;--ink:#12242E;--sand:#F6F1E8;--line:#E4DCCF;--muted:#5C6B68}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--sand);color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",system-ui,sans-serif;font-size:17px;line-height:1.8}
