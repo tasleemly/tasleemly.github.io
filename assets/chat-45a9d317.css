@@ -1,0 +1,27 @@
+/* تسلملي — مساعد الموقع (ستايل) */
+#tl-chat{position:fixed;inset-inline-end:20px;bottom:20px;z-index:9000;font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",sans-serif}
+#tl-open{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;background:#0D6B94;color:#fff;font:inherit;font-weight:700;font-size:15px;padding:12px 18px;cursor:pointer;box-shadow:0 6px 18px rgba(9,72,107,.25)}
+#tl-open:hover{background:#09486B}
+#tl-open .tl-dot{width:9px;height:9px;border-radius:50%;background:#7FD3B6;display:inline-block}
+#tl-panel{position:absolute;inset-inline-end:0;bottom:60px;width:min(360px,calc(100vw - 32px));max-height:min(520px,calc(100vh - 120px));background:#fff;border:1px solid #E4DCCF;border-radius:16px;box-shadow:0 18px 40px rgba(9,72,107,.18);display:flex;flex-direction:column;overflow:hidden}
+#tl-panel[hidden]{display:none}
+.tl-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px;background:#09486B;color:#fff;font-size:15px}
+.tl-head button{background:transparent;border:0;color:#fff;font-size:22px;line-height:1;cursor:pointer;padding:0 4px}
+.tl-warn{padding:8px 14px;background:#F6F1E8;color:#7A5A2E;font-size:12.5px;border-bottom:1px solid #E4DCCF}
+#tl-log{padding:12px 14px 18px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;flex:1;min-height:120px;background:#FBF9F5}
+.tl-msg{max-width:88%;padding:9px 12px;border-radius:14px;font-size:14px;line-height:1.55;white-space:pre-wrap}
+.tl-msg.bot{background:#fff;border:1px solid #E4DCCF;color:#263B37;align-self:flex-start}
+.tl-msg.me{background:#0D6B94;color:#fff;align-self:flex-end}
+.tl-link{display:inline-block;align-self:flex-start;background:#E7F3F0;border:1px solid #AFD9E8;color:#09486B;font-weight:700;font-size:13.5px;text-decoration:none;padding:8px 12px;border-radius:10px}
+.tl-link:hover{background:#DCEFEA}
+#tl-form{display:flex;gap:8px;padding:10px;border-top:1px solid #E4DCCF;background:#fff}
+#tl-q{flex:1;min-width:0;padding:10px 12px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;font-size:14px;color:#263B37}
+#tl-q:focus{outline:2px solid #AFD9E8;outline-offset:1px}
+#tl-form button{border:0;border-radius:10px;background:#0D6B94;color:#fff;font:inherit;font-weight:700;font-size:14px;padding:10px 14px;cursor:pointer}
+#tl-form button:hover{background:#09486B}
+@media (max-width:520px){#tl-chat{inset-inline-end:12px;bottom:12px}#tl-panel{width:calc(100vw - 24px)}}
+.tl-ask{display:flex;gap:8px;align-self:stretch;padding:0 0 2px;margin-bottom:6px;flex-wrap:wrap}
+.tl-ask button{white-space:nowrap}
+.tl-ask input{flex:1;min-width:0;padding:9px 11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;font-size:13.5px;color:#263B37}
+.tl-ask button{border:0;border-radius:10px;background:#0F7A5A;color:#fff;font:inherit;font-weight:700;font-size:13.5px;padding:9px 12px;cursor:pointer}
+.tl-ask button:hover{background:#0B6349}
