@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en"><head><meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/><title>Chapter CSS — Critical and Special Care Services (hospital standards) | Tasleemly</title>
+<link href="https://tasleemly.github.io/en/hosp-css.html" rel="canonical"/>
+<link href="https://tasleemly.github.io/hosp-css.html" hreflang="ar" rel="alternate"/>
+<link href="https://tasleemly.github.io/en/hosp-css.html" hreflang="en" rel="alternate"/>
+<link href="https://tasleemly.github.io/hosp-css.html" hreflang="x-default" rel="alternate"/>
+<link href="../assets/favicon-heart.png" rel="icon"/>
+<meta content="GAHAR hospital chapter CSS — critical and special care services: critical care, critical alarms, catheter and tubing misconnections, end-of-life care, cardiopulmonary arrest, dialysis, chemotherapy, radiotherapy, childbirth, rehabilitation care, mental health, restraint and seclusion, substance use disorders and organ transplantation. All 14 standards, with intent, survey process guide and evidence of compliance." name="description"/>
+<meta content="index,follow" name="robots"/>
+<meta content="article" property="og:type"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="Tasleemly" property="og:site_name"/>
+<meta content="Chapter CSS — Critical and Special Care Services (hospital standards) | Tasleemly" property="og:title"/>
+<meta content="GAHAR hospital chapter CSS — critical and special care services: critical care, critical alarms, catheter and tubing misconnections, end-of-life care, cardiopulmonary arrest, dialysis, chemotherapy, radiotherapy, childbirth, rehabilitation care, mental health, restraint and seclusion, substance use disorders and organ transplantation. All 14 standards, with intent, survey process guide and evidence of compliance." property="og:description"/>
+<meta content="https://tasleemly.github.io/en/hosp-css.html" property="og:url"/>
+<meta content="https://tasleemly.github.io/assets/og-lockup.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<style>
+:root{--primary:#0D6B94;--dark:#09486B;--accent:#E9A13B;--ink:#12242E;--sand:#F6F1E8;--line:#E4DCCF;--muted:#5C6B68;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",system-ui,sans-serif;font-size:17px;line-height:1.8}
+.wrap{max-width:none;margin:0;padding:0 clamp(16px,4vw,72px)}
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;flex-wrap:wrap}
+.brand{font-weight:800;font-size:21px;color:var(--dark);text-decoration:none}
+nav.links{display:flex;gap:16px;flex-wrap:wrap}
+nav.links a{text-decoration:none;color:var(--ink);font-size:15.5px;font-weight:600}
+nav.links a:hover{color:var(--primary)}
+.lang{border:1px solid var(--line);border-radius:10px;padding:5px 12px;text-decoration:none;color:var(--primary);font-weight:700;font-size:14px}
+.hero{padding:56px 0 30px}
+.hero h1{font-size:38px;line-height:1.4;margin:0 0 14px;color:var(--dark);font-weight:800;max-width:820px}
+.hero p{font-size:19px;color:#33413F;max-width:760px;margin:0 0 26px}
+.btn{display:inline-block;text-decoration:none;padding:13px 24px;border-radius:12px;font-weight:700;font-size:16.5px;background:var(--primary);color:#fff}
+.btn.ghost{background:#fff;color:var(--dark);border:1.5px solid var(--dark)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.stat b{font-size:34px;color:var(--primary);display:block;line-height:1.1}
+.stat span{font-weight:700;display:block;margin:6px 0 2px}
+.stat small{color:var(--muted);font-size:13px}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:20px 0 8px}
+.step{background:#fff;border:1px solid var(--line);border-top:4px solid var(--primary);border-radius:12px;padding:14px;font-size:14.5px}
+.step b{display:block;color:var(--dark);margin-bottom:4px}
+.step .n{display:inline-block;background:var(--dark);color:#fff;border-radius:50%;width:24px;height:24px;text-align:center;line-height:24px;font-size:13px;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}
+.chapter{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.chapter .code{display:inline-block;background:var(--primary);color:#fff;border-radius:8px;padding:2px 10px;font-weight:800;font-size:14px;letter-spacing:1px}
+.chapter b{display:block;margin:8px 0 4px;color:var(--dark)}
+.chapter p{margin:0;font-size:14.5px;color:#33413F}
+h2.sec{font-size:27px;color:var(--dark);margin:44px 0 6px}
+p.sub{color:var(--muted);margin:0 0 8px;max-width:780px}
+.aud{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}
+.aud span{background:#EAF3F8;border:1px solid #CFE3EE;border-radius:10px;padding:8px 14px;font-size:14.5px;font-weight:600;color:var(--dark)}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;margin:14px 0}
+th{background:var(--dark);color:#fff;padding:11px 12px;font-size:14.5px;text-align:start}
+td{padding:11px 12px;border-top:1px solid var(--line);font-size:15px;vertical-align:top}
+.free{background:linear-gradient(135deg,#0D6B94,#09486B);color:#fff;border-radius:16px;padding:22px;margin:16px 0}
+.free b{font-size:20px}
+.free .tagf{background:var(--accent);color:#12242E;border-radius:8px;padding:2px 12px;font-weight:800;font-size:14px;margin-inline-start:10px}
+.small{font-size:13.5px;color:var(--muted)}
+.gauge{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;margin:18px 0}
+.q{margin:14px 0;padding:12px;border:1px solid var(--line);border-radius:12px}
+.q b{display:block;margin-bottom:6px;font-size:15.5px}
+.q label{margin-inline-end:16px;font-size:15px;cursor:pointer}
+#result{border-radius:14px;padding:18px;margin-top:14px;display:none}
+.vidnote{border:1.5px dashed var(--line);border-radius:14px;padding:18px;text-align:center;color:var(--muted);margin:26px 0}
+.dash{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px 10px;margin:22px auto;max-width:980px}
+.tabs{margin:22px 0;max-width:900px}
+.tabs>input{position:absolute;opacity:0;pointer-events:none}
+.tabs .tnav{display:flex;flex-wrap:wrap;gap:6px;border-bottom:2px solid var(--line);margin-bottom:20px}
+.tabs .tnav label{padding:10px 16px;font-weight:700;color:var(--muted);cursor:pointer;font-size:15px;border-radius:10px 10px 0 0;border:1px solid transparent;border-bottom:none}
+.tpanel{display:none;padding:4px 2px}
+#t1:checked~.p1,#t2:checked~.p2,#t3:checked~.p3,#t4:checked~.p4,#t5:checked~.p5{display:block}
+#t1:checked~.tnav label[for=t1],#t2:checked~.tnav label[for=t2],#t3:checked~.tnav label[for=t3],#t4:checked~.tnav label[for=t4],#t5:checked~.tnav label[for=t5]{background:#fff;color:var(--dark);border-color:var(--line)}
+.viz{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
+.viz figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:8px}
+.mistake{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-inline-start:4px solid #C0504D;border-radius:12px;padding:12px 16px;margin:10px 0}
+.mistake svg{flex:0 0 auto;margin-top:2px}
+
+.tl{margin:26px 0;max-width:760px}
+.tl .trow{display:flex;gap:18px;align-items:flex-start;margin:0 0 26px}
+.tl .tn{flex:0 0 52px;height:52px;border-radius:50%;background:var(--dark);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px}
+.tl .tb{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;flex:1}
+.tl .tb b{display:block;color:var(--dark);font-size:17px}
+.tl .tb span{font-size:15px;color:#33413F}
+.feature{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;max-width:760px}
+.feature .code{display:inline-block;background:var(--primary);color:#fff;border-radius:8px;padding:3px 14px;font-weight:800;letter-spacing:1px}
+
+
+footer{border-top:1px solid var(--line);margin-top:50px;padding:22px 0;color:var(--muted);font-size:14px}
+@media(max-width:860px){.stats,.grid{grid-template-columns:repeat(2,1fr)}.flow{grid-template-columns:1fr 1fr}}
+
+.app h4{font-size:17.5px;color:var(--dark);margin:22px 0 6px;font-weight:800}
+.app ul{margin:0 0 6px;padding-inline-start:22px}
+.app li{margin:0 0 7px;line-height:1.75}
+.app li.sub{margin-inline-start:18px;color:#33413F;font-size:16px}
+.navtog{display:none}
+.toggle{display:none;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:20px;line-height:1;cursor:pointer;color:var(--dark);flex:0 0 auto}
+@media(max-width:640px){.toggle{display:inline-flex}nav.links{display:none;width:100%;flex-direction:column;gap:0;padding:4px 0 0}nav.links a{padding:10px 2px;border-top:1px solid var(--line)}.navtog:checked~nav.links{display:flex}}
+</style><style>h4[id]{scroll-margin-top:98px}@media(max-width:740px){h4[id]{scroll-margin-top:142px}}@media(max-width:600px){h4[id]{scroll-margin-top:186px}}.toc{border:1px solid var(--line);border-radius:14px;padding:12px 18px 14px;margin:18px 0 10px;background:#fff}.toc>b{display:block;margin-bottom:6px;font-size:16px}.toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:0 30px}@media(min-width:760px){.toc ol{grid-template-columns:repeat(2,1fr)}}.toc li{display:flex;gap:8px;align-items:baseline;font-size:15px;line-height:1.95}.toc .n{color:var(--muted);font-weight:800;font-size:14px;min-width:28px;letter-spacing:.02em}.toc a{color:var(--primary);text-decoration:none;font-weight:600}.toc a:hover{text-decoration:underline}</style><style>h4[id]{scroll-margin-top:98px}@media(max-width:740px){h4[id]{scroll-margin-top:142px}}@media(max-width:600px){h4[id]{scroll-margin-top:186px}}.toc{border:1px solid var(--line);border-radius:14px;padding:12px 18px 14px;margin:18px 0 10px;background:#fff}.toc>b{display:block;margin-bottom:6px;font-size:16px}.toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:0 30px}@media(min-width:760px){.toc ol{grid-template-columns:repeat(2,1fr)}}.toc li{display:flex;gap:8px;align-items:baseline;font-size:15px;line-height:1.95}.toc .n{color:var(--muted);font-weight:800;font-size:14px;min-width:28px;letter-spacing:.02em}.toc a{color:var(--primary);text-decoration:none;font-weight:600}.toc a:hover{text-decoration:underline}</style><style>
+.authored{background:#FFFBF2;border:1px solid var(--line);border-inline-start:5px solid var(--primary);border-radius:16px;padding:10px 22px 14px;margin:30px 0 10px}
+.authored h3{margin:10px 0 8px;font-size:19px;color:var(--dark)}
+.authored ul{margin:0 0 10px;padding-inline-start:22px}
+.authored li{margin:0 0 7px;line-height:1.8}
+.authbadge{display:inline-block;background:#fff;border:1px solid var(--accent);border-radius:999px;padding:4px 14px;font-size:13.5px;font-weight:700;color:#8a5a12;margin:12px 0 2px}
+.ref{color:var(--muted);font-size:12.5px;font-weight:700;margin-inline-start:8px;white-space:nowrap}
+.authref{color:var(--muted);font-size:12.5px;font-weight:700;margin:2px 0 10px;line-height:2}
+</style><style>@media (max-width:760px){.vidblk>div{flex-direction:column!important;align-items:stretch!important;gap:16px!important}.vidblk [style*=flex-direction:column]{text-align:center!important;align-items:center!important}.vidblk .vidcol{flex:0 0 auto!important;max-width:320px!important;margin:0 auto!important;width:100%}}</style><style>.app li.sub{list-style:none}</style><style>.app li.sub{list-style:none}.app li.sub>.lab{font-weight:700;color:var(--primary);margin-inline-end:6px}</style><style>ul.nest{list-style:none;margin:6px 0 2px;padding-inline-start:26px}ul.nest>li.sub{font-size:15px;color:#3A4A48}ul.nest>li.sub .lab{color:#0D6B94}</style>
+<link href="../assets/chat.css" rel="stylesheet"/>
+</head><body><header class="site"><div class="wrap nav">
+<a class="brand" href="index.html"><img alt="Tasleemly" height="50" src="../assets/logo-lockup.png" width="153"/></a>
+<input aria-label="Menu" class="navtog" id="navtog" type="checkbox"/><label class="toggle" for="navtog">☰</label><nav class="links"><a href="index.html">Home</a><a href="library.html">Chapters</a><a href="hosp.html">Hospitals</a><a href="pages/products.html">Services</a><a href="pages/pricing.html">Prices</a><a href="pages/order.html">Request</a><a href="pages/faq.html">FAQ</a><a href="pages/about.html">About</a><a href="pages/contact.html">Contact</a><a href="../hosp-css.html" style="font-weight:700">العربية</a></nav>
+</div></header>
+<main class="wrap">
+<p class="chrome" style="margin:0 0 4px"><a href="library.html" style="color:var(--primary);font-weight:700;font-size:15px">→ Standards library</a></p>
+<h2 class="sec">Chapter CSS — Critical and Special Care Services</h2>
+<p class="chrome" style="color:var(--muted);font-weight:700">Hospital accreditation standards — 2025 edition — accreditation period: December 2024 to December 2028</p>
+<section aria-label="Chapter video" class="vidblock" style="margin:20px 0 8px"><div style="width:100%;max-width:400px;margin:0 auto"><div style="position:relative;width:100%;padding-top:177.78%;border-radius:16px;overflow:hidden;background:#0b1a1f;border:1px solid var(--line)"><iframe allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/NWbawoLyuhI" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0" title="Chapter video (Arabic)"></iframe></div><p style="margin:8px 0 0;font-size:14px;text-align:center"><a href="https://youtu.be/NWbawoLyuhI" style="color:var(--primary);font-weight:700">Watch on YouTube</a></p></div></section>
+<div class="gauge"><b>Section one introduction</b>
+<p>Critical and special care services</p>
+<p>Purpose of the chapter:</p>
+<p>This group of standards focuses on critical and special care services, and addresses the unique needs of those who need intensive, specialised or complex medical care. These standards aim to ensure the delivery of high-quality, evidence-based care in settings such as intensive care units (ICU), cardiac care units (CCU), neonatal intensive care units (NICU) and other specialised care units.</p>
+<p>Special care services include a diverse range of health interventions designed to meet specific needs and medical conditions. These services are designed to provide targeted care and support to those who need specialised treatments and interventions such as haemodialysis, chemotherapy, radiotherapy, childbirth, rehabilitation care and mental health.</p>
+<p>This chapter requires the establishment and implementation of clinical care programmes for the critical and special services available in and provided by the hospital. A clinical care programme refers to an organised and coordinated approach to delivering health care that includes multiple components and processes to provide comprehensive, patient-centred care. It is a systematic framework designed to improve the quality, safety and effectiveness of health care services within a defined field of practice or specialty.</p>
+<p>Clinical care programmes usually integrate multiple specialties and health professionals, including doctors, nurses, therapists, pharmacists and other specialists, working together to provide care for those with specific medical conditions or needs. These programmes often follow evidence-based guidelines, best practice and approved protocols, to ensure uniform and consistent care.</p>
+<p>The components of a clinical care programme may differ according to the field of practice and the patient group. However, common elements include assessment and diagnosis, treatment planning, care coordination, delivering the intervention and treatment, monitoring and evaluation, and patient education and support. Clinical care programmes give priority to patient education and support continuous quality improvement by monitoring outcomes and identifying areas for improvement.</p>
+<p>Purposes of the chapter:</p>
+<p>The standards of this chapter help to:</p>
+<p>(1) Provide a framework for decision-making, and ensure patients receive comprehensive and coordinated care throughout their journey in critical and special care services.</p>
+<p>(2) Strengthen care coordination, improve patient outcomes, and optimise the use of resources.</p>
+<p>(3) Strengthen a consistent standard of care.</p>
+</div>
+<nav aria-label="Chapter contents" class="toc chrome"><b>Chapter contents</b><ol>
+<li><span class="n">1.</span><a href="#CSS01">CSS.01 — Critical care services are provided in accordance with laws, regulations and clinical guidelines.</a></li>
+<li><span class="n">2.</span><a href="#CSS02">CSS.02 — GSR.08 The hospital has an approved policy and procedures for managing critical medical alarms.</a></li>
+<li><span class="n">3.</span><a href="#CSS03">CSS.03 — GSR.09 A system is in place to prevent catheter and tubing misconnections.</a></li>
+<li><span class="n">4.</span><a href="#CSS04">CSS.04 — The needs of patients in the final stages of illness are assessed and managed.</a></li>
+<li><span class="n">5.</span><a href="#CSS05">CSS.05 — GSR.11 The response to cardiopulmonary arrest in the hospital is managed for both adult and paediatric patients alike.</a></li>
+<li><span class="n">6.</span><a href="#CSS06">CSS.06 — The dialysis service is provided and managed in accordance with laws, regulations and clinical guidelines.</a></li>
+<li><span class="n">7.</span><a href="#CSS07">CSS.07 — The chemotherapy service is provided in accordance with laws, regulations and clinical guidelines/protocols.</a></li>
+<li><span class="n">8.</span><a href="#CSS08">CSS.08 — The radiotherapy service is provided in accordance with laws, regulations and clinical guidelines/protocols.</a></li>
+<li><span class="n">9.</span><a href="#CSS09">CSS.09 — Childbirth services are provided in accordance with clinical guidelines.</a></li>
+<li><span class="n">10.</span><a href="#CSS10">CSS.10 — Rehabilitation care services are provided in accordance with professional practice guidelines.</a></li>
+<li><span class="n">11.</span><a href="#CSS11">CSS.11 — Care is provided to patients with a mental illness in accordance with applicable laws and regulations.</a></li>
+<li><span class="n">12.</span><a href="#CSS12">CSS.12 — Restraint and seclusion are used in accordance with defined standards, laws and regulations, and in a way that respects the patient's rights.</a></li>
+<li><span class="n">13.</span><a href="#CSS13">CSS.13 — Care is provided to patients with substance use disorders in accordance with applicable laws and regulations.</a></li>
+<li><span class="n">14.</span><a href="#CSS14">CSS.14 — Human organ and tissue transplantation services are carried out in accordance with applicable laws, regulations and clinical guidelines.</a></li>
+</ol></nav>
+<h3 id="CSS01">CSS.01 — Critical care services are provided in accordance with laws, regulations and clinical guidelines.</h3>
+<div class="app">
+<h4 id="CSS01-1">Intent</h4>
+<ul>
+<li>Critical care services address immediately life-threatening conditions, where vital organs are at risk of failure.
+</li>
+<li>Using advanced therapeutic, monitoring and diagnostic techniques, these services aim to preserve organ function and stabilise patients for further treatment.
+</li>
+<li>Specialised health teams provide these essential services, which makes critical care units central in acute care hospitals.
+</li>
+<li>Critical care services are costly and limited at the same time. When units are overwhelmed by a sudden rise in patient numbers, this may lead to cancelled operations and to longer waiting times in the emergency department.
+</li>
+<li>A hospital may have more than one critical care unit, such as an intensive care unit (ICU), a cardiac care unit (CCU), a neonatal intensive care unit (NICU) or a paediatric intensive care unit (PICU), according to its scope and the population it serves.
+</li>
+<li>A clinical care programme refers to an organised and coordinated approach to delivering health care services and managing the care of patients or individuals with specific medical conditions in line with clinical guidelines and protocols.
+</li>
+<li>The clinical care programme for intensive care units (ICU) includes specialised care and management for patients in critical conditions who need intensive monitoring and treatment, and includes the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> A multidisciplinary team.
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> Admission and discharge criteria.
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> Initial assessment requirements, including circulation, respiration and oxygenation.
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> Continuous monitoring and life support.
+</li>
+<li class="sub" data-l="e"><span class="lab">(e)</span> Care planning and goal setting.
+</li>
+<li class="sub" data-l="f"><span class="lab">(f)</span> Clinical guidelines/protocols covering at least the following:
+<ul class="nest">
+<li class="sub sub2" data-l="-"><span class="lab">-</span>Resuscitation and stabilisation.</li>
+<li class="sub sub2" data-l="-"><span class="lab">-</span>Ventilatory and respiratory support.</li>
+<li class="sub sub2" data-l="-"><span class="lab">-</span>Invasive procedures and interventional techniques.</li>
+<li class="sub sub2" data-l="-"><span class="lab">-</span>Rehabilitation care and early mobilisation.</li>
+</ul>
+</li>
+<li class="sub" data-l="g"><span class="lab">(g)</span> Nutritional support.
+</li>
+<li class="sub" data-l="h"><span class="lab">(h)</span> Psychosocial support and family involvement, as applicable.
+</li>
+</ul>
+<h4 id="CSS01-2">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the hospital's clinical care programme for critical care units.
+</li>
+<li>The surveyor may meet the relevant health professionals to verify their familiarity with the hospital's programme.
+</li>
+<li>The surveyor may review a sample of patients' medical records to confirm that the assessment, the care plan and progress monitoring are documented.
+</li>
+<li>The surveyor may review the critical care unit shift schedules and the corresponding doctors' files to confirm that at least one doctor trained in advanced cardiac life support is present on every shift.
+</li>
+<li>The surveyor may review a sample of the files of the relevant health professionals to verify the assessment of their competencies.
+</li>
+</ul>
+<h4 id="CSS01-3">Evidence of compliance</h4>
+<ol>
+<li>The hospital has a clinical care programme for critical care units covering all the elements set out in the intent, from (a) to (h).
+</li>
+<li>The health professionals involved in critical care are competent in handling the programme.
+</li>
+<li>At least one doctor on every shift is trained in advanced cardiac life support.
+</li>
+<li>Critical care services are managed and used in line with clinical guidelines.
+</li>
+<li>The assessment, the care plan and progress monitoring are documented in the patient's medical record.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> ACT.13 Access to special care units; ICD.16 Adaptation and adoption of clinical practice guidelines; CSS.02 Critical alarms; ACT.11 Multidisciplinary management; ICD.15 Care plan.</p>
+</div>
+<h3 id="CSS02">CSS.02 — GSR.08 The hospital has an approved policy and procedures for managing critical medical alarms.</h3>
+<div class="app">
+<h4 id="CSS02-4">Intent</h4>
+<ul>
+<li>Medical devices, especially those relating to vital functions, are fitted with alarms that alert staff to device faults or to the patient's critical condition.
+</li>
+<li>Loss of this function exposes patients to an increased risk of morbidity and mortality.
+</li>
+<li>The purpose of alarms is to drive staff to take immediate appropriate action, either to check a device fault or to start an action that restores the condition.
+</li>
+<li>This can be assured when all staff are fully aware of the alarm settings (values and volume) and their meanings, and are trained in the actions required when they sound.
+</li>
+<li>An annual competency test for staff is required to ensure the safe use of monitoring devices and other devices with critical alarm systems.
+</li>
+<li>The hospital must set and implement policies and procedures for the management and safe use of critical alarms. The policy covers at least the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> Inventory and preventive maintenance of critical alarms.
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> Testing critical alarms and activating them with appropriate settings.
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> Priorities of competing alarms, authorising staff to silence alarms or change their settings, and monitoring the response when an alarm sounds.
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> Staff responsibility, control measures and the corrective action.
+</li>
+<li class="sub" data-l="e"><span class="lab">(e)</span> Alarms being audible enough, taking account of distances and noise crowding within the unit.
+</li>
+<li class="sub" data-l="f"><span class="lab">(f)</span> The required documentation, including evidence of the responsible staff, the responsible company, the schedule, the agreed settings, and evidence that the alarm works.
+</li>
+<li class="sub" data-l="g"><span class="lab">(g)</span> Reporting faults and the corrective action.
+</li>
+</ul>
+<h4 id="CSS02-5">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the hospital's policy directing the management and safe use of critical alarms, and may also review the inventory of all devices with critical alarms, including the setting guidance.
+</li>
+<li>The surveyor may review alarm testing schedules and the documentation of the settings currently active in the different care areas.
+</li>
+<li>The surveyor may meet staff about devices with critical alarms to verify their knowledge of critical alarm settings and their response when they sound, and may also meet maintenance staff to verify their knowledge of critical alarm settings.
+</li>
+<li>Surveyors may observe (listen to) or trigger critical alarms to verify that the alarm volume suits the work area.
+</li>
+<li>The surveyor may review maintenance records to verify evidence of the responsible staff, the responsible company, the schedule, the agreed settings, evidence that the alarm works, fault reporting and the corrective action.
+</li>
+</ul>
+<h4 id="CSS02-6">Evidence of compliance</h4>
+<ol>
+<li>The hospital has an approved policy covering all the elements set out in the intent, from (a) to (g).
+</li>
+<li>Competent individuals take responsibility for managing and using critical alarms.
+</li>
+<li>Critical alarms are managed and used in line with the approved policy.
+</li>
+<li>The management and use of critical alarms is recorded in line with the policy.
+</li>
+<li>Alarm events and their faults are reported, and action is taken to maintain the safety of clinical alarms.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> CSS.01 Critical care; EFS.10 Medical equipment plan; WFM.09 Staff performance appraisal.</p>
+</div>
+<h3 id="CSS03">CSS.03 — GSR.09 A system is in place to prevent catheter and tubing misconnections.</h3>
+<div class="app">
+<h4 id="CSS03-7">Intent</h4>
+<ul>
+<li>Tubing and catheters are important steps in the daily provision of health care for delivering medications and fluids to patients.
+</li>
+<li>Patients, especially in critical and specialised care areas, are connected to many tubes and catheters, each of which has a special function (monitoring, access or drainage).
+</li>
+<li>During care, these tubes and catheters may be misconnected, which leads to the administration of the wrong material through the wrong route, with grave consequences.
+</li>
+<li>When purchasing new catheters and tubing, the hospital has documented acceptance testing and risk assessment to identify the potential for misconnection.
+</li>
+<li>The hospital must set and implement policies and procedures directing the prevention of misconnections between catheters and tubing.
+</li>
+<li>The policy covers at least the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> Non-clinical staff, family members or visitors should not be responsible for connecting and disconnecting tubes.
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> Labelling high-risk catheters (such as arterial, epidural and intrathecal), and avoiding the use of catheters with injection ports for these applications.
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> Tracing all lines from their origin to the connection port to verify the connections before any connection, reconnection, or administration of medications, solutions or other products.
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> Matching of standardised lines, the re-verification process and catheter maps, as part of handover communication.
+</li>
+<li class="sub" data-l="e"><span class="lab">(e)</span> Acceptance testing and risk assessment to identify the potential for misconnection when purchasing new catheters and tubing.
+</li>
+</ul>
+<h4 id="CSS03-8">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the hospital's policy directing the prevention of misconnections between catheters and tubing.
+</li>
+<li>The surveyor may meet the responsible staff to describe the processes of connecting catheters and tubing.
+</li>
+<li>The surveyor may review a sample of patients' medical records to verify the records of managing and using tubes and catheters, and the existence of a record monitoring the safe use of tube connections.
+</li>
+<li>The surveyor may review a sample of the files of the responsible staff to verify the assessment of their competencies.
+</li>
+</ul>
+<h4 id="CSS03-9">Evidence of compliance</h4>
+<ol>
+<li>The hospital has an approved policy covering all the elements set out in the intent, from (a) to (e).
+</li>
+<li>Competent individuals are responsible for managing and using tubes and catheters.
+</li>
+<li>Tubes and catheters are managed and used in line with the hospital's policy.
+</li>
+<li>The management and use of tubes and catheters is recorded in patients' medical records.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> ACT.08 Handover of care; OGM.10 Supply chain management.</p>
+</div>
+<h3 id="CSS04">CSS.04 — The needs of patients in the final stages of illness are assessed and managed.</h3>
+<div class="app">
+<h4 id="CSS04-10">Intent</h4>
+<ul>
+<li>After a critical illness, many patients suffer a decline in the quality of life and its length.
+</li>
+<li>Intensive interventional treatments often cause great pain and suffering, and may prolong the dying process instead of preserving life.
+</li>
+<li>When the burdens of these treatments exceed their benefits, moving to palliative care may be in the patient's interest.
+</li>
+<li>Palliative care gives priority to symptom management, psychosocial support for patients and their families, and aligning treatments with individual goals, values and preferences.
+</li>
+<li>In the final days or hours of life, treatment goals should shift to a focus on comfort and dignity, withdrawing interventions that do not contribute to these two goals.
+</li>
+<li>Relief of the symptoms of pain, shortness of breath, anxiety and agitation should be managed with medications carefully titrated on the basis of explicit assessments.
+</li>
+<li>The needs of patients and families to stay beside the dying should be met as far as possible, drawing on religious expertise where appropriate.
+</li>
+<li>The hospital must set and implement policies and procedures to assess the group of patients in the final stages, reassess them and manage their care.
+</li>
+<li>The policy covers at least the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> The principles of palliative care and end-of-life care.
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> Care centred on the patient, designed according to their needs, preferences, values and goals.
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> Shared decision-making with the participation of the patient and/or the family.
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> Pain management in end-of-life care.
+</li>
+<li class="sub" data-l="e"><span class="lab">(e)</span> Providing guidance and support to the patient and family to meet psychological, social, emotional, cultural and spiritual needs.
+</li>
+<li class="sub" data-l="f"><span class="lab">(f)</span> The multidisciplinary team approach, including health professionals, care providers, patients and their families.
+</li>
+</ul>
+<h4 id="CSS04-11">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the hospital's policy directing the assessment and reassessment of the group of patients in the final stages and the management of their care.
+</li>
+<li>The surveyor may meet the responsible staff to confirm their familiarity with the hospital's policy.
+</li>
+<li>The surveyor may meet the families of patients in the final stages to confirm their participation in decisions and care.
+</li>
+<li>The surveyor may review a sample of patients' medical records to verify the documentation of the assessment, the reassessment and the management.
+</li>
+<li>The surveyor may review a sample of the files of the responsible staff to verify the assessment of their competencies.
+</li>
+</ul>
+<h4 id="CSS04-12">Evidence of compliance</h4>
+<ol>
+<li>The hospital has an approved policy covering all the elements set out in the intent, from (a) to (f).
+</li>
+<li>Competent individuals are responsible for assessing patients in the final stages and managing their care.
+</li>
+<li>Patients in the final stages are assessed and receive appropriate management of symptoms, including pain and depression.
+</li>
+<li>Patients and families take part in decisions and care.
+</li>
+<li>The assessment of patients in the final stages, their reassessment and the management of their care are documented in the patient's medical record.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> PCC.12 Patient needs; PCC.13 Patient dignity, privacy and confidentiality; PCC.07 Patient and family education process; ICD.06 Medical patient assessments.</p>
+</div>
+<h3 id="CSS05">CSS.05 — GSR.11 The response to cardiopulmonary arrest in the hospital is managed for both adult and paediatric patients alike.</h3>
+<div class="app">
+<h4 id="CSS05-13">Intent</h4>
+<ul>
+<li>Any patient receiving care inside the hospital is exposed to a medical emergency requiring a rapid and effective response.
+</li>
+<li>Time and skills are two essential elements in the emergency service to ensure satisfactory outcomes.
+</li>
+<li>Staff trained at least in basic life support should therefore be available during working hours and ready to respond to any emergency situation.
+</li>
+<li>The availability of adequate and functioning equipment and supplies is also always the cornerstone of resuscitating patients in emergency cases.
+</li>
+<li>The hospital must set and implement policies and procedures to ensure the safe management of cardiopulmonary arrest cases.
+</li>
+<li>The policy covers at least the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> Defined criteria for recognising cardiopulmonary arrest, including adults and children.
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> The required qualifications and advanced life support training for the hospital's response teams.
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> Educating staff in the defined criteria.
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> Defining the relevant staff who will respond.
+</li>
+<li class="sub" data-l="e"><span class="lab">(e)</span> Mechanisms for calling staff to respond, including codes that can be used to call an emergency.
+</li>
+<li class="sub" data-l="f"><span class="lab">(f)</span> The timeframe for the response.
+</li>
+<li class="sub" data-l="g"><span class="lab">(g)</span> The response being uniform over 24 hours and seven days a week.
+</li>
+<li class="sub" data-l="h"><span class="lab">(h)</span> Recording the response and the management.
+</li>
+<li class="sub" data-l="i"><span class="lab">(i)</span> Managing emergency equipment and supplies, including:
+<ul class="nest">
+<li class="sub sub2" data-l="i"><span class="lab">(i)</span> Defining the list of emergency equipment and supplies required in line with laws, regulations and standards of practice.</li>
+<li class="sub sub2" data-l="ii"><span class="lab">(ii)</span> The availability of emergency equipment and supplies throughout the hospital and their daily checking to confirm readiness.</li>
+<li class="sub sub2" data-l="iii"><span class="lab">(iii)</span> Emergency equipment and supplies being age-appropriate.</li>
+<li class="sub sub2" data-l="iv"><span class="lab">(iv)</span> Replacing emergency equipment and supplies immediately after use, or when they expire or are damaged.</li>
+</ul>
+</li>
+</ul>
+<h4 id="CSS05-14">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the hospital's policy directing the safe management of cardiopulmonary arrest cases, and may meet the relevant staff to confirm their familiarity with the hospital's policy.
+</li>
+<li>The surveyor may review a sample of patients' medical records to verify the records of managing cardiopulmonary arrest cases.
+</li>
+<li>The surveyor may review the files of the relevant staff to verify their qualifications and training records.
+</li>
+<li>Surveyors may assess the availability of age-appropriate emergency equipment, medications and supplies, and their fitness for operation, throughout the hospital.
+</li>
+</ul>
+<h4 id="CSS05-15">Evidence of compliance</h4>
+<ol>
+<li>The hospital has an approved policy covering all the elements set out in the intent, from (a) to (i).
+</li>
+<li>All staff involved in cardiopulmonary resuscitation are familiar with the hospital's policy.
+</li>
+<li>Staff trained in basic life support start the process immediately, while those trained in advanced life support start within a maximum of 5 minutes.
+</li>
+<li>Age-appropriate emergency equipment, medications and supplies are available throughout the hospital.
+</li>
+<li>Emergency equipment and supplies are checked daily and replaced after use.
+</li>
+<li>The management of cardiopulmonary arrest cases is recorded in the patient's medical record.
+</li>
+</ol>
+<div class="srcnote" style="font-size:13px;color:var(--muted);max-width:820px"><span style="color:var(--primary)">Source note:</span> The manual prints CCS.01 Critical care; this refers to CSS.01 Critical care. The printed text is kept as is.</div>
+<p class="rel"><b>Related standards:</b> ICD.22 Recognition of and response to clinical deterioration; CCS.01 Critical care; MMS.05 Emergency medications.</p>
+</div>
+<h3 id="CSS06">CSS.06 — The dialysis service is provided and managed in accordance with laws, regulations and clinical guidelines.</h3>
+<div class="app">
+<h4 id="CSS06-16">Intent</h4>
+<ul>
+<li>Dialysis is a life-preserving treatment for individuals with end-stage kidney disease (ESKD) or severe impairment of kidney function, and it acts as renal replacement therapy.
+</li>
+<li>A clinical care programme refers to an organised and coordinated approach to delivering health care services and managing the care of patients or individuals with specific medical conditions.
+</li>
+<li>The hospital must set and implement a clinical care programme to ensure the safe and effective use of the dialysis service, covering at least the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> Pre-dialysis assessment.
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> National/international clinical guidelines defining the following:
+<ul class="nest">
+<li class="sub sub2" data-l="i"><span class="lab">(i)</span> Choosing the mode of dialysis on the basis of an assessment of the individual's condition.</li>
+<li class="sub sub2" data-l="ii"><span class="lab">(ii)</span> The timing of starting dialysis being based on clinical manifestations and laboratory test results.</li>
+<li class="sub sub2" data-l="iii"><span class="lab">(iii)</span> Managing vascular access to ensure dialysis is delivered optimally.</li>
+<li class="sub sub2" data-l="iv"><span class="lab">(iv)</span> Preventing and managing complications arising from dialysis.</li>
+<li class="sub sub2" data-l="v"><span class="lab">(v)</span> Cardiopulmonary collapse and urgent medical conditions during dialysis.</li>
+<li class="sub sub2" data-l="vi"><span class="lab">(vi)</span> Infection control precautions.</li>
+<li class="sub sub2" data-l="vii"><span class="lab">(vii)</span> Vaccinating the patient in line with laws and regulations.</li>
+</ul>
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> Close monitoring of the patient during dialysis sessions.
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> Medication management to control the chronic complications of end-stage kidney disease and dialysis.
+</li>
+<li class="sub" data-l="e"><span class="lab">(e)</span> Periodic laboratory tests and clinical assessment to optimise the dialysis prescription.
+</li>
+<li class="sub" data-l="f"><span class="lab">(f)</span> Patient education and support, including managing food and fluids.
+</li>
+</ul>
+<h4 id="CSS06-17">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the hospital's clinical care programme for the safe and effective use of the dialysis service.
+</li>
+<li>The surveyor may meet the relevant staff to confirm their familiarity.
+</li>
+<li>The surveyor may review a sample of patients' medical records to verify the documentation of the assessment, the care plan and progress monitoring.
+</li>
+<li>The surveyor may review a sample of the files of the relevant staff to verify the assessment of their competencies.
+</li>
+<li>The surveyor may review the dialysis service's records of monitoring patients' viral markers at regular intervals to detect seroconversion.
+</li>
+</ul>
+<h4 id="CSS06-18">Evidence of compliance</h4>
+<ol>
+<li>The hospital has a clinical care programme for the dialysis service covering all the elements set out in the intent, from (a) to (f).
+</li>
+<li>The staff involved in the dialysis service are competent in handling the programme.
+</li>
+<li>The dialysis service is managed and used in line with clinical guidelines.
+</li>
+<li>The assessment, the care plan and progress monitoring are documented in the patient's medical record.
+</li>
+<li>Viral markers are monitored at regular intervals to detect and manage seroconversion in line with laws, regulations and clinical guidelines.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> ICD.06 Medical patient assessments; ICD.16 Adaptation and adoption of clinical practice guidelines; ICD.15 Care plan.</p>
+</div>
+<h3 id="CSS07">CSS.07 — The chemotherapy service is provided in accordance with laws, regulations and clinical guidelines/protocols.</h3>
+<div class="app">
+<h4 id="CSS07-19">Intent</h4>
+<ul>
+<li>Chemotherapy is a medication treatment that uses powerful chemical substances to kill fast-growing cells in the body.
+</li>
+<li>Chemotherapy is mostly used to treat cancer, because cancer cells grow and multiply much faster than most cells of the body; it may be given by mouth, by injection, by infusion or on the skin, according to the type of cancer and its stage.
+</li>
+<li>Chemotherapy medications may destroy all types of healthy blood cells and harm the body's production of new cells.
+</li>
+<li>A clinical care programme refers to an organised and coordinated approach to delivering health care services and managing the care of patients or individuals with specific medical conditions.
+</li>
+<li>The hospital must set and implement a clinical care programme to ensure the safe and effective use of chemotherapy, covering at least the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> The treatment plan being based on a comprehensive assessment of the patient's medical history, imaging studies, pathology reports and staging information.
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> Administering chemotherapy in line with approved protocols and guidelines.
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> Procedures for the safe preparation and handling of chemotherapy medications.
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> A pre-treatment assessment before every chemotherapy session to estimate the patient's general health and their suitability for treatment.
+</li>
+<li class="sub" data-l="e"><span class="lab">(e)</span> Educating the patient about the chemotherapy regimen, including the precautions to be taken during and after treatment.
+</li>
+<li class="sub" data-l="f"><span class="lab">(f)</span> Proactive management of symptoms associated with chemotherapy to reduce their impact and improve the patient's comfort.
+</li>
+<li class="sub" data-l="g"><span class="lab">(g)</span> Monitoring and follow-up throughout the treatment pathway.
+</li>
+</ul>
+<h4 id="CSS07-20">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the hospital's clinical care programme for the chemotherapy service, and may meet the relevant health professionals to confirm their familiarity.
+</li>
+<li>The surveyor may observe the design of the chemotherapy preparation area and the equipment used, and assess the adequacy of ventilation and compliance with aseptic techniques.
+</li>
+<li>The surveyor may review a sample of patients' medical records to verify the documentation of the assessment, the care plan, progress monitoring and discharge instructions.
+</li>
+<li>The surveyor may review a sample of the files of the relevant staff to verify the assessment of their competencies and their authorisations.
+</li>
+<li>The surveyor may meet patients and/or their families to confirm that they have been educated about the treatment plan.
+</li>
+</ul>
+<h4 id="CSS07-21">Evidence of compliance</h4>
+<ol>
+<li>The hospital has a clinical care programme for the chemotherapy service covering all the elements set out in the intent, from (a) to (g).
+</li>
+<li>The health professionals involved in the chemotherapy service are competent in handling the programme.
+</li>
+<li>The chemotherapy preparation area is designed and equipped to meet professional guidelines for the safe preparation of high-risk medications, including appropriate ventilation and compliance with aseptic techniques.
+</li>
+<li>Patients and/or their families are educated about the treatment plan.
+</li>
+<li>The assessment, the care plan, progress monitoring and discharge instructions are documented in the patient's medical record.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> ICD.06 Medical patient assessments; ICD.16 Adaptation and adoption of clinical practice guidelines; ICD.15 Care plan; PCC.07 Patient and family education process.</p>
+</div>
+<h3 id="CSS08">CSS.08 — The radiotherapy service is provided in accordance with laws, regulations and clinical guidelines/protocols.</h3>
+<div class="app">
+<h4 id="CSS08-22">Intent</h4>
+<ul>
+<li>Radiotherapy is a vital treatment modality in oncology used to treat cancer and some non-cancerous conditions.
+</li>
+<li>It involves the controlled delivery of high-energy radiation to specific diseased areas of the body.
+</li>
+<li>By directing the radiation beams precisely at the affected areas, this method aims to destroy cancer cells, inhibit their growth, or relieve symptoms arising from non-cancerous conditions.
+</li>
+<li>This non-invasive treatment approach can be used as primary treatment, alongside surgery or chemotherapy, or as palliative care to relieve pain and improve quality of life.
+</li>
+<li>A clinical care programme refers to an organised and coordinated approach to delivering health care services and managing the care of patients or individuals with specific medical conditions.
+</li>
+<li>The hospital must set and implement a clinical programme to ensure the safe and effective use of radiotherapy, covering at least the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> Treatment planning based on a comprehensive assessment of the patient's medical history, imaging studies (such as CT or MRI) and pathology reports.
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> Simulation and imaging before treatment, where precise imaging techniques are used to define the treatment area.
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> Administering radiotherapy, including external and internal radiation.
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> Processes to verify the accuracy of treatment plans, radiation doses and treatment delivery, and compliance with strict safety protocols.
+</li>
+<li class="sub" data-l="e"><span class="lab">(e)</span> Precise positioning and immobilisation of the patient is critical for accurate radiation delivery. Immobilisation devices, such as custom-made moulds, masks or cradles, may be used to reduce patient movement.
+</li>
+<li class="sub" data-l="f"><span class="lab">(f)</span> The optimisation measures needed to achieve the required therapeutic effect using an effective radiation dose to the target organ with lower radiation risks.
+</li>
+<li class="sub" data-l="g"><span class="lab">(g)</span> Providing all possible safety measures for releasing patients after treatment with radioactive isotopes, especially those relating to family members and the general public.
+</li>
+<li class="sub" data-l="h"><span class="lab">(h)</span> Proactive management of side effects to reduce their impact and maximise the patient's comfort.
+</li>
+<li class="sub" data-l="i"><span class="lab">(i)</span> Educating and supporting the patient and/or the family.
+</li>
+<li class="sub" data-l="j"><span class="lab">(j)</span> Regular monitoring and evaluation to estimate the response to treatment and adjust the treatment plan when necessary.
+</li>
+</ul>
+<h4 id="CSS08-23">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the hospital's clinical care programme for the safe and effective use of radiotherapy.
+</li>
+<li>The surveyor may meet the relevant health professionals to confirm their familiarity.
+</li>
+<li>The surveyor may observe the design of the radiotherapy area and the equipment used, and verify the safety of the radiotherapy services.
+</li>
+<li>The surveyor may review a sample of patients' medical records to verify the documentation of the assessment, the care plan and progress monitoring.
+</li>
+<li>The surveyor may review a sample of the files of the relevant staff to verify the assessment of their competencies.
+</li>
+</ul>
+<h4 id="CSS08-24">Evidence of compliance</h4>
+<ol>
+<li>The hospital has a clinical care programme for the radiotherapy service covering all the elements set out in the intent, from (a) to (j).
+</li>
+<li>The health professionals involved in the radiotherapy service are competent in handling the programme.
+</li>
+<li>The radiotherapy service is managed and used in line with laws and regulations.
+</li>
+<li>The radiotherapy area is designed and equipped to meet the safety requirements for the use of radiotherapy.
+</li>
+<li>The assessment, the care plan and progress monitoring are documented in the patient's medical record.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> ICD.06 Medical patient assessments; ICD.16 Adaptation and adoption of clinical practice guidelines; ICD.15 Care plan; DAS.09 Radiation safety programme.</p>
+</div>
+<h3 id="CSS09">CSS.09 — Childbirth services are provided in accordance with clinical guidelines.</h3>
+<div class="app">
+<h4 id="CSS09-25">Intent</h4>
+<ul>
+<li>Adherence to essential evidence-based childbirth practices is vital to improving the health of the mother and the newborn together.
+</li>
+<li>The World Health Organization's Safe Childbirth Checklist (SCC) is a facility-level reminder tool focused on the care needed to improve the quality of care during childbirth.
+</li>
+<li>Each practice in the checklist has its own evidence base, including its effectiveness in improving maternal outcomes, newborn outcomes, or both.
+</li>
+<li>The checklist included 28 evidence-based practices distributed across 4 pause points: on admission, shortly before pushing or caesarean section, shortly after birth, and before discharge from the facility.
+</li>
+<li>Each item in the checklist is an essential action or practice targeting the main causes of maternal deaths, birth-related stillbirths and newborn deaths that occur in facilities around the world.
+</li>
+<li>A clinical care programme refers to an organised and coordinated approach to delivering health care services and managing the care of patients or individuals with specific medical conditions.
+</li>
+<li>The hospital must set and implement a clinical care programme to ensure a safe and effective childbirth service, covering the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> Assessing and reassessing women during labour,
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> The use of foetal heart monitoring and the partograph for women in labour.
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> Clinical guidelines/protocol covering the following items:
+<ul class="nest">
+<li class="sub sub2" data-l="-"><span class="lab">-</span>Managing premature rupture of membranes.</li>
+<li class="sub sub2" data-l="-"><span class="lab">-</span>Managing antepartum haemorrhage.</li>
+<li class="sub sub2" data-l="-"><span class="lab">-</span>Managing foetal distress.</li>
+<li class="sub sub2" data-l="-"><span class="lab">-</span>Induction of labour.</li>
+<li class="sub sub2" data-l="-"><span class="lab">-</span>Episiotomy.</li>
+<li class="sub sub2" data-l="-"><span class="lab">-</span>Instrument-assisted vaginal delivery.</li>
+<li class="sub sub2" data-l="-"><span class="lab">-</span>Caesarean section, repeat caesarean section and emergency hysterectomy.</li>
+<li class="sub sub2" data-l="-"><span class="lab">-</span>Managing multiple births.</li>
+<li class="sub sub2" data-l="-"><span class="lab">-</span>Managing postpartum haemorrhage.</li>
+</ul>
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> Pain management for women during labour.
+</li>
+<li class="sub" data-l="e"><span class="lab">(e)</span> Immediate postpartum care.
+</li>
+<li class="sub" data-l="f"><span class="lab">(f)</span> Providing support for breastfeeding and newborn care.
+</li>
+</ul>
+<h4 id="CSS09-26">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the hospital's clinical care programme for safe and effective childbirth services.
+</li>
+<li>The surveyor may meet the relevant health professionals to confirm their familiarity.
+</li>
+<li>The surveyor may review a sample of patients' medical records to assess compliance with the requirements of the standard.
+</li>
+<li>The surveyor may review a sample of the files of the relevant health professionals to verify the assessment of their competencies.
+</li>
+</ul>
+<h4 id="CSS09-27">Evidence of compliance</h4>
+<ol>
+<li>The hospital has a childbirth care programme covering all the elements set out in the intent, from (a) to (f).
+</li>
+<li>The health professionals involved in childbirth are competent in handling the programme.
+</li>
+<li>Women's pain during labour is managed in line with the pain management protocol.
+</li>
+<li>Checklists or other tools are used successfully in every birth.
+</li>
+<li>The assessment, the reassessment, the care plan, the cardiotocography (CTG), the partograph, pain management and the birth summary are documented in the patient's medical record.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> ICD.06 Medical patient assessments; ICD.07 Nursing patient assessments; ICD.16 Adaptation and adoption of clinical practice guidelines; WFM.09 Staff performance appraisal.</p>
+</div>
+<h3 id="CSS10">CSS.10 — Rehabilitation care services are provided in accordance with professional practice guidelines.</h3>
+<div class="app">
+<h4 id="CSS10-28">Intent</h4>
+<ul>
+<li>Rehabilitation care is a comprehensive multidisciplinary approach that aims to help individuals recover, restore function and improve their general wellbeing after an injury, illness or surgery.
+</li>
+<li>It includes a set of medical, therapeutic and supportive interventions designed to address the physical, cognitive, emotional and social aspects of the individual's health.
+</li>
+<li>Examples of rehabilitation care services provided in hospitals include, but are not limited to: physiotherapy, occupational therapy, speech therapy, cardiac rehabilitation, pulmonary rehabilitation, neurological rehabilitation and others.
+</li>
+<li>The primary goal of rehabilitation care is to restore or enhance the individual's ability to perform daily activities, maximise their independence and improve their quality of life.
+</li>
+<li>Rehabilitation care programmes are designed according to each individual's needs and goals, taking account of their circumstances, their medical condition and the limits of their functional capacity.
+</li>
+<li>The hospital must set and implement policy(ies) and procedures used by each of the rehabilitation care units it provides, including at least the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> The types of rehabilitation care programmes and services provided inside the hospital, including rehabilitation care for inpatients, outpatient clinics and long-term care.
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> Qualified staff being responsible for supervising the provision of each rehabilitation care service in line with patients' needs.
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> Using standards of professional practice to guide rehabilitation care interventions, including at least:
+<ul class="nest">
+<li class="sub sub2" data-l="i"><span class="lab">(i)</span> Assessing the individual's condition, abilities and goals. This includes medical assessments by the rehabilitation care physician, physical and functional assessments, and psychological assessments.</li>
+<li class="sub sub2" data-l="ii"><span class="lab">(ii)</span> A care plan built on the medical and functional assessment to address the individual's specific needs and goals.</li>
+<li class="sub sub2" data-l="iii"><span class="lab">(iii)</span> A multidisciplinary team of health professionals collaborating to provide comprehensive care.</li>
+<li class="sub sub2" data-l="iv"><span class="lab">(iv)</span> Designing a patient-directed treatment programme, with clear lists of medical problems and goals for the rehabilitation care programme.</li>
+<li class="sub sub2" data-l="v"><span class="lab">(v)</span> Education and guidance to help individuals and their families understand the condition, cope with challenges and make informed decisions about their care.</li>
+<li class="sub sub2" data-l="vi"><span class="lab">(vi)</span> Regular monitoring of the individual's progress.</li>
+</ul>
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> Rehabilitation care devices and resources to facilitate the rehabilitation care process, such as exercise equipment, assistive devices, mobility aids and adaptive technologies.
+</li>
+<li class="sub" data-l="e"><span class="lab">(e)</span> Discharge planning and follow-up care to ensure a smooth transition from the programme to a suitable environment. This may include arranging home modifications, recommending community resources and support services, and coordinating with other health care providers to ensure continuity of care.
+</li>
+<li class="sub" data-l="f"><span class="lab">(f)</span> The medical record documentation requirements for each unit.
+</li>
+</ul>
+<h4 id="CSS10-29">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the hospital's policy directing rehabilitation care services.
+</li>
+<li>The surveyor may meet the staff who provide rehabilitation care services to confirm their familiarity.
+</li>
+<li>The surveyor may review a sample of patients' medical records to verify the documentation of the assessment, the care plan, progress monitoring, discharge planning and follow-up care.
+</li>
+<li>The surveyor may observe the extent to which the rehabilitation treatments used match the type of rehabilitation care required.
+</li>
+<li>The surveyor may review a sample of the files of the relevant staff to verify their qualifications.
+</li>
+</ul>
+<h4 id="CSS10-30">Evidence of compliance</h4>
+<ol>
+<li>The hospital has policy(ies) for rehabilitation care covering all the elements set out in the intent, from (a) to (f).
+</li>
+<li>The staff who provide rehabilitation care services are familiar with the elements of the policies relating to the services provided.
+</li>
+<li>Rehabilitation treatments are used according to the type of rehabilitation care required.
+</li>
+<li>The assessment, the care plan and progress monitoring are documented in the patient's medical record.
+</li>
+<li>Discharge is planned and follow-up care is provided.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> ICD.06 Medical patient assessments; ICD.16 Adaptation and adoption of clinical practice guidelines; ICD.08 Screening for additional assessment needs; ICD.15 Care plan.</p>
+</div>
+<h3 id="CSS11">CSS.11 — Care is provided to patients with a mental illness in accordance with applicable laws and regulations.</h3>
+<div class="app">
+<h4 id="CSS11-31">Intent</h4>
+<ul>
+<li>People with mental health conditions deserve to be treated with dignity and respect, and they have rights and protections under multiple laws and regulations.
+</li>
+<li>Mental health services include a wide range of interventions and support systems designed to promote and maintain mental wellbeing, prevent mental health disorders, and provide treatment and care for individuals facing psychological challenges.
+</li>
+<li>These services are provided by a dedicated team of mental health professionals, including psychiatrists, psychologists, therapists, counsellors and social workers.
+</li>
+<li>A clinical care programme refers to an organised and coordinated approach to delivering health care services and managing the care of patients or individuals with specific medical conditions.
+</li>
+<li>A hospital that has a psychiatry department, unit or clinic must establish and implement a clinical care programme to ensure safe and effective mental health services, covering the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> Assessing and estimating the individual's mental state.
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> Screening for, assessing and managing the risk of the patient causing imminent harm to themselves and to others.
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> The safe and appropriate use of behavioural restraint and seclusion.
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> A personal treatment plan that may include multiple modalities and coordination of care in complex cases needing several treatment providers.
+</li>
+<li class="sub" data-l="e"><span class="lab">(e)</span> Psychological therapy and counselling, such as cognitive behavioural therapy (CBT), dialectical behaviour therapy (DBT), psychodynamic therapy and interpersonal therapy.
+</li>
+<li class="sub" data-l="f"><span class="lab">(f)</span> Medication management, including appropriate prescribing, regular monitoring of medication effectiveness and side effects, and coordination between mental health service providers and primary care doctors when necessary.
+</li>
+<li class="sub" data-l="g"><span class="lab">(g)</span> Group therapy and support as an adjunct to individual therapy.
+</li>
+<li class="sub" data-l="h"><span class="lab">(h)</span> Providing rapid tranquillisation and administering it in line with evidence-based practice and guidelines.
+</li>
+<li class="sub" data-l="i"><span class="lab">(i)</span> The use of electroconvulsive therapy (ECT).
+</li>
+<li class="sub" data-l="j"><span class="lab">(j)</span> A suicide prevention approach.
+</li>
+<li class="sub" data-l="k"><span class="lab">(k)</span> Crisis intervention arrangements and psychiatric emergency services to ensure appropriate and timely responses to urgent cases.
+</li>
+<li class="sub" data-l="l"><span class="lab">(l)</span> Involving family members or other support systems in the treatment process.
+</li>
+<li class="sub" data-l="m"><span class="lab">(m)</span> Discharge planning includes transferring individuals to lower levels of care, coordinating follow-up appointments, providing relapse prevention strategies, and ensuring the availability of appropriate community support services.
+</li>
+<li class="sub" data-l="n"><span class="lab">(n)</span> Performance measures to monitor, evaluate and improve the programme.
+</li>
+</ul>
+<h4 id="CSS11-32">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the hospital's clinical care programme for safe and effective mental health services.
+</li>
+<li>The surveyor may meet the responsible staff to confirm their familiarity.
+</li>
+<li>The surveyor may review a sample of patients' medical records to verify the documentation of the psychiatric assessment and the care plan for both outpatients and inpatients.
+</li>
+<li>The surveyor may review a sample of the files of the relevant staff to verify the assessment of their competencies.
+</li>
+</ul>
+<h4 id="CSS11-33">Evidence of compliance</h4>
+<ol>
+<li>The hospital has a clinical care programme for mental health covering all the elements set out in the intent, from (a) to (n).
+</li>
+<li>Competent individuals are responsible for assessing mental health patients and managing their care.
+</li>
+<li>Mental health patients are assessed and their care is managed in line with clinical guidelines/protocols.
+</li>
+<li>The psychiatric assessment and care plans for outpatients and inpatients are documented in the patient's medical record.
+</li>
+</ol>
+<p class="rel"><b>Related standards:</b> ICD.06 Medical patient assessments; ICD.16 Adaptation and adoption of clinical practice guidelines; ICD.08 Screening for additional assessment needs; ICD.15 Care plan; CSS.12 Restraint and seclusion; CSS.13 Substance misuse.</p>
+</div>
+<h3 id="CSS12">CSS.12 — Restraint and seclusion are used in accordance with defined standards, laws and regulations, and in a way that respects the patient's rights.</h3>
+<div class="app">
+<h4 id="CSS12-34">Intent</h4>
+<ul>
+<li>Coercion, defined as the use of an intervention against a person's will, is an important issue worldwide.
+</li>
+<li>In psychiatry, coercive measures often involve restricting freedom of movement to contain aggressive behaviour, but they are also used in other medical settings.
+</li>
+<li>Coercion raises ethical and legal issues by restricting basic human rights such as liberty, autonomy and physical integrity, and therefore requires strict regulation.
+</li>
+<li>Determining the clinical effects of coercion is difficult because of ethical, legal and methodological considerations.
+</li>
+<li>Despite limited evidence of its effectiveness, coercive measures are widely used, especially in psychiatry.
+</li>
+<li>These interventions should be a last resort, with attention to patients' preferences. Strengthening the therapeutic relationship may improve outcomes and the perception of coercion.
+</li>
+<li>The hospital must set and implement policies and procedures for the appropriate and safe use of restraint and seclusion. The policy covers at least the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> The use of restraint or seclusion being in accordance with defined standards, laws and regulations.
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> The requirements for a clear medical order for the use of restraint and seclusion.
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> Safe and effective application and removal by qualified staff.
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> Using the least restrictive methods as appropriate.
+</li>
+<li class="sub" data-l="e"><span class="lab">(e)</span> Protecting the patient's rights, dignity and wellbeing during use.
+</li>
+<li class="sub" data-l="f"><span class="lab">(f)</span> Monitoring and reassessment during use.
+</li>
+<li class="sub" data-l="g"><span class="lab">(g)</span> Renewal of the restraint order being based on continuing need and in accordance with laws and regulations.
+</li>
+<li class="sub" data-l="h"><span class="lab">(h)</span> Managing and caring for the patient's needs during restraint and seclusion.
+</li>
+<li class="sub" data-l="i"><span class="lab">(i)</span> Ending restraint and seclusion being in accordance with defined standards.
+</li>
+</ul>
+<h4 id="CSS12-35">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the hospital's policy for the appropriate and safe use of restraint and seclusion.
+</li>
+<li>The surveyor may meet the relevant staff to confirm their familiarity.
+</li>
+<li>The surveyor may review a sample of patients' medical records to verify the records of restraint and seclusion.
+</li>
+<li>The surveyor may review a sample of the files of the relevant staff to verify the assessment of their competencies.
+</li>
+<li>The surveyor may observe to confirm compliance with the hospital's policy.
+</li>
+</ul>
+<h4 id="CSS12-36">Evidence of compliance</h4>
+<ol>
+<li>The hospital has an approved policy covering all the elements set out in the intent, from (a) to (i).
+</li>
+<li>All staff involved in restraint and seclusion are familiar with the hospital's policy.
+</li>
+<li>Competent individuals are responsible for the use of restraint and seclusion.
+</li>
+<li>Restraint and seclusion are used in line with the policy.
+</li>
+<li>Restraint and seclusion cases are recorded in the patient's medical record.
+</li>
+</ol>
+<div class="srcnote" style="font-size:13px;color:var(--muted);max-width:820px"><span style="color:var(--primary)">Source note:</span> The manual prints "ICD15" without a dot; the printed form is kept as is.</div>
+<p class="rel"><b>Related standards:</b> ICD.06 Medical patient assessments; PCC.13 Patient dignity, privacy and confidentiality; ICD15 Care plan; CSS.11 Mental health disorders.</p>
+</div>
+<h3 id="CSS13">CSS.13 — Care is provided to patients with substance use disorders in accordance with applicable laws and regulations.</h3>
+<div class="app">
+<h4 id="CSS13-37">Intent</h4>
+<ul>
+<li>Victims of substance misuse and addiction face major physical, psychological and social consequences arising from their substance use.
+</li>
+<li>The services provided to these individuals aim to meet their particular needs, promote recovery and improve general wellbeing.
+</li>
+<li>These services are usually provided through a comprehensive multidisciplinary approach bringing together health professionals, counsellors, social workers and peer support networks.
+</li>
+<li>A clinical care programme refers to an organised and coordinated approach to delivering health care services and managing the care of patients or individuals with specific medical conditions.
+</li>
+<li>A hospital that has a department, unit or clinic for managing addiction must set and implement a clinical care programme for victims of substance misuse and addiction, covering the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> Assessment and diagnosis.
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> Medically supervised detoxification: this includes providing the necessary medications, monitoring vital signs, and ensuring a supportive and safe environment during the withdrawal period.
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> Counselling and psychological therapy: evidence-based treatments are often used, such as cognitive behavioural therapy (CBT), motivational interviewing and contingency management.
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> Medication-assisted treatment (MAT).
+</li>
+<li class="sub" data-l="e"><span class="lab">(e)</span> Support services: these may include case management, vocational support, educational assistance, housing support, peer support groups and family therapy.
+</li>
+<li class="sub" data-l="f"><span class="lab">(f)</span> Treatment of dual diagnosis, addressing addiction and underlying mental health problems at the same time through integrated care.
+</li>
+<li class="sub" data-l="g"><span class="lab">(g)</span> Relapse prevention.
+</li>
+<li class="sub" data-l="h"><span class="lab">(h)</span> Peer support and aftercare.
+</li>
+<li class="sub" data-l="i"><span class="lab">(i)</span> Continuity of care by providing aftercare resources, follow-up appointments and ongoing support services to maintain long-term recovery.
+</li>
+</ul>
+<h4 id="CSS13-38">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the hospital's clinical care programme for victims of substance misuse and addiction.
+</li>
+<li>The surveyor may meet the responsible staff to confirm their familiarity.
+</li>
+<li>The surveyor may review a sample of patients' medical records to verify the documentation of the assessment, the care plan and progress monitoring.
+</li>
+<li>The surveyor may review a sample of the files of the responsible staff to verify the assessment of their competencies.
+</li>
+</ul>
+<h4 id="CSS13-39">Evidence of compliance</h4>
+<ol>
+<li>The hospital has a clinical care programme covering all the elements set out in the intent, from (a) to (i).
+</li>
+<li>Competent individuals are responsible for assessing patients who are victims of substance misuse and addiction and managing their care.
+</li>
+<li>Patients who are victims of substance misuse and addiction are assessed and their care is managed in line with clinical guidelines/protocols.
+</li>
+<li>The assessment, the care plan and progress monitoring are documented in the patient's medical record.
+</li>
+</ol>
+<div class="srcnote" style="font-size:13px;color:var(--muted);max-width:820px"><span style="color:var(--primary)">Source note:</span> The manual prints "ICD15" without a dot; the printed form is kept as is.</div>
+<p class="rel"><b>Related standards:</b> ICD.16 Adaptation and adoption of clinical practice guidelines; ICD.06 Medical patient assessments; PCC.13 Patient dignity, privacy and confidentiality; ICD15 Care plan; CSS.11 Mental health disorders.</p>
+</div>
+<h3 id="CSS14">CSS.14 — Human organ and tissue transplantation services are carried out in accordance with applicable laws, regulations and clinical guidelines.</h3>
+<div class="app">
+<h4 id="CSS14-40">Intent</h4>
+<ul>
+<li>Organ and tissue transplantation services are a lifeline for countless individuals suffering from severe organ failure, giving them hope of renewed life and the chance of a better future.
+</li>
+<li>The World Health Assembly has adopted a set of guiding principles addressing the ethical aspects of organ transplantation, such as voluntary unpaid donation, as well as the issues of universal access to transplantation services and the availability, safety and quality of procedures.
+</li>
+<li>Efforts are required to ensure that organ trafficking and transplant tourism are prohibited.
+</li>
+<li>The hospital should promote donations driven by the recipient's needs and by societal benefit.
+</li>
+<li>However, all practices that encourage the obtaining of cells, tissues and organs for transplantation should be explicitly defined.
+</li>
+<li>Any measures to encourage donation should respect the donor's dignity and strengthen societal recognition of the nature of donating cells, tissues and organs.
+</li>
+<li>The hospital must set and implement a clinical care programme to provide the highest level of care, ensuring that transplantation is practised successfully and ethically. The programme covers all aspects of the transplant journey, from patient assessment and donor management to post-transplant care and long-term follow-up. The programme should include at least the following:
+</li>
+</ul>
+<ul>
+<li class="sub" data-l="a"><span class="lab">(a)</span> Criteria for selecting suitable candidates for organ and tissue transplantation, including medical, psychological and social considerations.
+</li>
+<li class="sub" data-l="b"><span class="lab">(b)</span> A comprehensive assessment of recipients before transplantation, including medical history, clinical examinations, laboratory tests and imaging studies.
+</li>
+<li class="sub" data-l="c"><span class="lab">(c)</span> Clinical guidelines/protocol covering the following items:
+<ul class="nest">
+<li class="sub sub2" data-l="i"><span class="lab">(i)</span> Protocols for identifying suitable donors, assessing donor health and compatibility, and ensuring ethical practices for obtaining organs and tissues.</li>
+<li class="sub sub2" data-l="ii"><span class="lab">(ii)</span> Transplant surgery procedures.</li>
+<li class="sub sub2" data-l="iii"><span class="lab">(iii)</span> Immunosuppression and rejection resistance strategies.</li>
+<li class="sub sub2" data-l="iv"><span class="lab">(iv)</span> Managing complications that may arise during and after transplantation.</li>
+<li class="sub sub2" data-l="v"><span class="lab">(v)</span> Post-operative care guidelines, including monitoring of complications, infection and rejection.</li>
+<li class="sub sub2" data-l="vi"><span class="lab">(vi)</span> Infection control measures to reduce the risk of infection after transplantation.</li>
+</ul>
+</li>
+<li class="sub" data-l="d"><span class="lab">(d)</span> Ethical and legal considerations, including informed consent and the relationship between the donor and the recipient. Living donors should be informed fully and understandably of the risks, benefits and potential consequences of donation.
+</li>
+<li class="sub" data-l="e"><span class="lab">(e)</span> Establishing an ethics committee to review difficult cases and ethical dilemmas that may arise in the transplantation process.
+</li>
+<li class="sub" data-l="f"><span class="lab">(f)</span> Psychosocial and social support for patients and their families throughout the transplantation process.
+</li>
+<li class="sub" data-l="g"><span class="lab">(g)</span> Education and training for the health professionals involved in the transplant programme.
+</li>
+<li class="sub" data-l="h"><span class="lab">(h)</span> Addressing special considerations for transplantation in children, older people and individuals with special medical conditions.
+</li>
+<li class="sub" data-l="i"><span class="lab">(i)</span> Evaluating the success of transplant procedures and their outcomes, including graft survival rates and patient outcomes.
+</li>
+</ul>
+<h4 id="CSS14-41">Survey process guide</h4>
+<ul>
+<li>The surveyor may review the hospital's clinical care programme for human organ and tissue transplantation services.
+</li>
+<li>The surveyor may meet the relevant health professionals to confirm their familiarity with the hospital's programme.
+</li>
+<li>The surveyor may review a sample of patients' medical records to verify the documentation of the pre-transplant assessment and post-transplant care.
+</li>
+<li>The surveyor may review a sample of the files of the relevant health professionals to verify the assessment of their competencies.
+</li>
+<li>The surveyor may meet a donor to ask about the information given to them about the risks, benefits and consequences of donation.
+</li>
+</ul>
+<h4 id="CSS14-42">Evidence of compliance</h4>
+<ol>
+<li>The hospital has a clinical care programme covering all the elements set out in the intent, from (a) to (i).
+</li>
+<li>The health professionals involved in organ and tissue transplantation are competent in handling the programme.
+</li>
+<li>The hospital has a committee that oversees organ and tissue donation activities through regular meetings.
+</li>
+<li>The pre-transplant assessment and the post-transplant care plan are recorded in the patient's medical record.
+</li>
+<li>The hospital evaluates the success of transplant procedures and their outcomes, including graft survival rates and patient outcomes.
+</li>
+</ol>
+<div class="srcnote" style="font-size:13px;color:var(--muted);max-width:820px"><span style="color:var(--primary)">Source note:</span> The manual prints "ICD15" without a dot; the printed form is kept as is.</div>
+<p class="rel"><b>Related standards:</b> ICD.06 Medical patient assessments; PCC.08 Informed consent; ICD15 Care plan; ICD.16 Adaptation and adoption of clinical practice guidelines; OGM.15 Ethical management.</p>
+</div>
+<section class="authored">
+<p class="authbadge chrome">From Tasleemly — a practical reading, not the text of the guide and not a requirement of the authority</p>
+<h3>On the ground</h3>
+<p style="max-width:820px">A patient moves from the operating room to critical care, and the programme has no written admission and discharge criteria, so the patient is admitted without a documented initial assessment of circulation, respiration and oxygenation. A monitoring device gives a repeated alarm, so its volume is turned down or it is switched off, and no policy defines who owns the change or the priorities of competing alarms within the unit. A patient with an arterial line receives medication through another line, because no one traced the line from its origin to the connection port before administration. A patient in the last days of life stays on interventions that do not benefit them, with no palliative policy and no documented shared decision with the patient and their family.</p>
+<p style="max-width:820px"><span class="ref">↳ CSS.01 · Intent (item quoted verbatim) · p106 · CSS.02 · Intent (item quoted verbatim) · p107 · CSS.03 · Intent (item quoted verbatim) · p108 · CSS.04 · Intent (item quoted verbatim) · p109</span></p>
+<p class="authbadge chrome">From Tasleemly — a practical reading, not the text of the guide and not a requirement of the authority</p>
+<h3>Implementation steps</h3>
+<ul>
+<li>Write the critical care programme with admission and discharge criteria, a multidisciplinary team, defined initial assessment requirements, and a clinical guideline for resuscitation and respiratory support.<span class="ref">↳ CSS.01 · Intent (item quoted verbatim) · p106</span></li>
+<li>Inventory every device with a critical alarm, and define its testing and settings, who owns changing them, and how its faults are reported and the corrective action documented.<span class="ref">↳ CSS.02 · Intent (item quoted verbatim) · p107</span></li>
+<li>Make tracing the line from its origin to the connection port a mandatory step before any connection, reconnection or medication administration, with labels on high-risk catheters.<span class="ref">↳ CSS.03 · Intent (item quoted verbatim) · p108</span></li>
+<li>Adopt a policy for palliative and end-of-life care: its principles, shared decision-making, pain management, and psychological, social and spiritual support for the patient and family.<span class="ref">↳ CSS.04 · Intent (item quoted verbatim) · p109</span></li>
+<li>Set up the response to cardiopulmonary arrest: recognition criteria, team training, the call code, a response timeframe, and daily equipment checks with replacement after use.<span class="ref">↳ CSS.05 · Intent (item quoted verbatim) · p110</span></li>
+<li>Write a clinical programme for dialysis that starts with pre-dialysis assessment, defines the choice of mode, the timing of starting and vascular access management, and monitors viral markers at regular intervals.<span class="ref">↳ CSS.06 · Intent (item quoted verbatim) · p111</span></li>
+<li>Equip the chemotherapy preparation area with appropriate ventilation and compliance with aseptic techniques, and document the pre-session assessment and the patient's education about the regimen and precautions.<span class="ref">↳ CSS.07 · Survey process guide 1 · p113</span></li>
+<li>Set up restraint and seclusion: a clear medical order, the least restrictive methods, monitoring and reassessment during use, criteria for ending, and recording in the medical record.<span class="ref">↳ CSS.12 · Survey process guide 3 · p119</span></li>
+</ul>
+<p class="authbadge chrome">From Tasleemly — a practical reading, not the text of the guide and not a requirement of the authority</p>
+<h3>Mistakes that cost compliance evidence</h3>
+<ul>
+<li>A critical care programme exists, but with no written admission and discharge criteria, so patients are admitted according to bed availability rather than their condition.<span class="ref">↳ CSS.01 · Intent (item quoted verbatim) · p106</span></li>
+<li>A critical alarm is disabled with no written authorisation and no record, or there is no periodic testing record showing the alarms are active with appropriate settings.<span class="ref">↳ CSS.02 · Intent (item quoted verbatim) · p107</span></li>
+<li>Tubes are connected or disconnected by non-specialists or visitors, or connected with no line tracing and no labels on high-risk catheters.<span class="ref">↳ CSS.03 · Intent (item quoted verbatim) · p108</span></li>
+<li>A patient in the final stages is assessed and medically managed, but there is no documentation of a shared decision, a palliative care plan or support for the family.<span class="ref">↳ CSS.04 · Intent (item quoted verbatim) · p109</span></li>
+<li>A response to cardiopulmonary arrest with no approved timeframe, or emergency equipment not checked daily so it is found unfit when it is needed.<span class="ref">↳ CSS.05 · Survey process guide 1 · p110</span></li>
+<li>A dialysis programme with no pre-dialysis assessment and no regular monitoring of viral markers, so seroconversion cases are detected late.<span class="ref">↳ CSS.06 · Evidence of compliance 5 · p112</span></li>
+<li>Restraint continued with no renewed medical order and no reassessment during use, and not recorded in the patient's medical record.<span class="ref">↳ CSS.12 · Evidence of compliance 2 · p119</span></li>
+<li>A birth managed with no checklist actually in use, or an incomplete protocol for postpartum haemorrhage, so no difference shows between a case that is managed and one that is left.<span class="ref">↳ CSS.10 · Intent 4 · p116</span></li>
+</ul>
+</section>
+<p class="chrome" style="color:var(--muted);font-size:14.5px;border-top:1px solid var(--line);padding-top:14px;margin-top:26px">This chapter is a faithful translation of the text of the hospital accreditation guide, 2025 edition, in English, and the English text is the reference where they differ, except for the sections marked from Tasleemly.</p>
+</main>
+<footer style="border-top:1px solid var(--line);background:transparent"><div class="wrap" style="color:var(--muted)">Tasleemly © 2026 — GAHAR accreditation readiness. Standards content is educational, from official published sources.</div><div class="wrap" style="margin-top:8px">Follow us: <a href="https://www.youtube.com/@Tasleemly">YouTube</a> · <a href="https://www.linkedin.com/company/147066011/">LinkedIn</a> · <a href="https://www.facebook.com/tasleemly">Facebook</a> · <a href="https://tasleemly.github.io/">Website</a></div></footer><script src="../assets/chat.js"></script>
+</body></html>
