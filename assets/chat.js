@@ -1,6 +1,10 @@
 /* تسلملي — مساعد الموقع (الطبقة الأولى)
-   ردود جاهزة من محتوى الموقع، وتحويل للنموذج أو لحسام.
-   لا يعتمد على أي خدمة خارجية. */
+   ردود جاهزة من محتوى الموقع، بحث في فصول المكتبة، وإرشاد للفيديوهات والبوستات،
+   وتحويل للنموذج أو للفريق. لا يعتمد على أي خدمة خارجية ولا سيرفر.
+
+   الأرقام: مش مكتوبة في الملف ده. بتتقرأ وقت التشغيل من assets/chat-counts.json
+   (مولّد 2026-12-11 من الصفحات الحيّة على tasleemly.github.io).
+   الفهرس: assets/chat-index-<lang>.json، نفس تاريخ التوليد. */
 var TL = (function () {
   'use strict';
 
@@ -11,6 +15,10 @@ var TL = (function () {
   var FREE_UNTIL = { ar: '٣١ ديسمبر ٢٠٢٦', en: '31 December 2026' };
   var FORM_URL_AR = 'order.html';
   var FORM_URL_EN = 'order.html';
+
+  /* الأرقام كلها بتتولّد من فهرس المكتبة (assets/chat-counts.json).
+     مفيش رقم مكتوب بالإيد في أي إجابة — عشان ما يقدمش مع الوقت. */
+  var CNT = null, CNT_P = null;
 
   /* ---------- تطبيع النص ---------- */
   function norm(s) {
@@ -123,6 +131,17 @@ var TL = (function () {
       ['منشاتي', 2], ['منشأتي', 2], ['منشاتنا', 2], ['حالتي', 2], ['هتعدي', 3], ['هيعدي', 3], ['هنعدي', 3],
       ['منشاه بعينها', 3], ['منشأة بعينها', 3], ['will we pass', 3], ['my facility', 3], ['our facility', 3]
     ] },
+    { id: 'videos', w: [
+      ['فيديو', 2], ['فيديوهات', 2], ['يوتيوب', 3], ['يوتيوب', 2], ['مقاطع', 2], ['شرح مرئي', 3],
+      ['video', 2], ['videos', 2], ['youtube', 3]
+    ] },
+    { id: 'phc_en', w: [
+      ['primary care', 3], ['primary-care', 3], ['phc', 2], ['in english', 2], ['english', 2]
+    ] },
+    { id: 'posts', w: [
+      ['بوست', 3], ['بوستات', 3], ['منشور', 3], ['منشورات', 3], ['صفحتكم', 3], ['لينكدإن', 3], ['لينكدان', 3],
+      ['فيسبوك', 3], ['فيسبوك', 2], ['facebook', 3], ['linkedin', 3], ['متابعة', 2]
+    ] },
     { id: 'analytics', w: [
       ['مؤشرات', 2], ['kpi', 3], ['dashboard', 2], ['لوحه', 2], ['لوحة', 2], ['تقارير شهريه', 3], ['monthly report', 3]
     ] }
@@ -148,6 +167,16 @@ var TL = (function () {
       close: 'إغلاق',
       teamEmail: 'tasleemly.team@gmail.com',
       askTeam: 'هذا السؤال يحتاج ردًا من فريق تسلملي. يمكنك مراسلتنا على tasleemly.team@gmail.com، أو كتابة بريدك هنا وسأرسله إليهم.',
+      searching: 'بدور في فصول المكتبة…',
+      noHits: 'مالقيتش ده في الفصول المنشورة. الفريق يجاوبك عليه:',
+      searchOff: 'البحث في الفصول مش شغال عندي دلوقتي. الفريق يجاوبك:',
+      hitsHead: 'لقيت ده في المكتبة:',
+      readMore: 'افتح المعيار',
+      openChapter: 'افتح الفصل',
+      videoOf: 'فيديو الفصل على يوتيوب',
+      videos: 'عندنا سلسلة فيديوهات لكل فصل على يوتيوب، والقناة كلها هنا: https://www.youtube.com/@Tasleemly\n\nالفصول اللي ليها فيديو منشور لحد الآن: {{VIDEO_CODES}}',
+      posts: 'بننشر على لينكدإن وفيسبوك بنفس ترتيب الفصول:\nhttps://www.linkedin.com/company/147066011/\nhttps://www.facebook.com/tasleemly',
+      phc_en: 'فصول المستشفيات منشورة بالإنجليزي كمان. فصول الرعاية الأولية منشورة بالعربي بس، وكل صفحة إنجليزية فيها لينك للنسخة العربية.',
       emailAsk: 'بريدك أنت (للرد عليك)',
       emailBtn: 'ابعت السؤال',
       emailSent: 'وصل سؤالك لفريق تسلملي، والرد يصلك على بريدك.',
@@ -180,7 +209,7 @@ var TL = (function () {
         contact: 'الطلبات والأسئلة تصل عبر النموذج في صفحة الطلب، ويصلك الرد على البريد الذي تكتبه. لا ننشر رقم هاتف على الموقع.',
         hours: 'مواعيد الرد من ٩ صباحًا إلى ٩ مساءً بتوقيت القاهرة، من السبت إلى الخميس.',
         training: 'الزيارة التقييمية تشمل تدريب ساعة لفريق المنشأة.',
-        founder: 'د. حسام غلاب، مؤسس تسلملي. خبرته في الجودة والاعتماد (جهار) في وحدات الرعاية الأولية والمستشفيات، ودارس دبلومة اعتماد جهار.',
+        founder: 'تسلملي بيشتغل عليها فريق من خبراء الاعتماد والجودة، بخبرة عملية من داخل القطاع الصحي الحكومي: إدارة الجودة، وتهيئة وحدات الرعاية الأولية والمستشفيات، وبناء ملفات أدلة كاملة. الموقع مش بينشر أسماء الفريق؛ لو محتاج تفاصيل عن اللي هيعمل الشغل على منشأتك، اكتب سؤالك والفريق يرد عليك.',
         identity: 'تسلملي خدمة متخصصة في تهيئة المنشآت الصحية للاعتماد وفق معايير GAHAR، وفي تحليل بيانات التشغيل والمؤشرات. تعمل من مصر وتخدم مصر والخليج، والعمل يقوم به فريق من خبراء الاعتماد والجودة، بخبرة عملية من داخل القطاع الصحي الحكومي.',
         facility_needs: 'في الفحص الأولي: تقييمكم الذاتي أو إجابات عشرة أسئلة عن الوضع الحالي. وبعد كده، سياستكم وسجلاتكم الحالية هي أساس ملف الأدلة، ولا نطلب أي بيانات مرضى.',
         who: 'تسلملي خدمة متخصصة في تهيئة المنشآت الصحية للاعتماد وفق معايير GAHAR، وفي تحليل بيانات التشغيل والمؤشرات. تعمل من مصر وتخدم مصر والخليج، بفريق من خبراء الاعتماد والجودة من داخل القطاع الصحي الحكومي.',
@@ -201,6 +230,16 @@ var TL = (function () {
       close: 'Close',
       teamEmail: 'tasleemly.team@gmail.com',
       askTeam: 'This question needs a reply from the Tasleemly team. You can email us at tasleemly.team@gmail.com, or enter your email here and I will send it to them.',
+      searching: 'Searching the library…',
+      noHits: 'I could not find this in the published chapters. The team can answer it:',
+      searchOff: 'Chapter search is not available to me right now. The team can answer:',
+      hitsHead: 'Found in the library:',
+      readMore: 'Open the standard',
+      openChapter: 'Open the chapter',
+      videoOf: 'Chapter video on YouTube',
+      videos: 'Every chapter has a video in the YouTube series. The channel: https://www.youtube.com/@Tasleemly\n\nChapters with a published video so far: {{VIDEO_CODES}}',
+      posts: 'We post on LinkedIn and Facebook in the same chapter order:\nhttps://www.linkedin.com/company/147066011/\nhttps://www.facebook.com/tasleemly',
+      phc_en: 'Hospital chapters are published in English as well. Primary care chapters are published in Arabic only, and every English page links to the Arabic version.',
       emailAsk: 'Your email (we reply to you)',
       emailBtn: 'Send the question',
       emailSent: 'Your question reached the Tasleemly team, and the reply will come to your email.',
@@ -233,7 +272,7 @@ var TL = (function () {
         contact: 'Requests and questions reach us through the form on the request page, and the reply comes to the email you enter. We do not publish a phone number on the site.',
         hours: 'Reply hours are 9:00 AM to 9:00 PM Cairo time, Saturday to Thursday.',
         training: 'The assessment visit includes a one-hour training session for your team.',
-        founder: 'Tasleemly is founded by Dr. Hossam Ghallab. His experience is in quality and GAHAR accreditation in primary care units and hospitals, and he is a GAHAR accreditation diploma student.',
+        founder: 'Tasleemly is run by a team of accreditation and quality experts with hands-on experience from inside the public health sector: quality management, preparing primary care units and hospitals, and building complete evidence files. The site does not publish the team names; if you need to know who will do the work, send your question and the team will answer.',
         identity: 'Tasleemly prepares healthcare facilities for GAHAR accreditation and analyses operational data and indicators. It works from Egypt and serves Egypt and the Gulf, and the work is done by a team of accreditation and quality experts with hands-on experience from inside the public health sector.',
         facility_needs: 'For the first check: your self-assessment or answers to ten questions about your current state. After that, your existing policies and records are the base of the evidence file, and we ask for no patient data.',
         who: 'Tasleemly prepares healthcare facilities for GAHAR accreditation and analyses operational data and indicators. It works from Egypt and serves Egypt and the Gulf, with a team of accreditation and quality experts from inside the public health sector.',
@@ -279,7 +318,7 @@ var TL = (function () {
    "منشاه صغيره",
    "عدد الاسره"
   ],
-  "a": "ينفع. دليل المستشفيات ١٦ فصل، ١٢ منشور و٤ قيد الإعداد، والسعر بيتحدد بحجم المنشأة وتخصصها مش بعدد الأسرّة.",
+  "a": "ينفع. {{HOSP_STATE}} — والسعر بيتحدد بحجم المنشأة وتخصصها مش بعدد الأسرّة.",
   "s": "hosp.html + pages/pricing.html"
  },
  {
@@ -363,7 +402,7 @@ var TL = (function () {
    "مين انتوا",
    "مين ورا"
   ],
-  "a": "د. حسام غلاب، مؤسس تسلملي. خبرته في الجودة والاعتماد (جهار) في وحدات الرعاية الأولية والمستشفيات، ودارس دبلومة اعتماد جهار. بروفايله على لينكدإن: https://www.linkedin.com/in/hossamghallab/",
+  "a": "تسلملي بيشتغل عليها فريق من خبراء الاعتماد والجودة، بخبرة عملية من داخل القطاع الصحي الحكومي. الموقع مش بينشر أسماء الفريق — لو محتاج تعرف مين هيعمل الشغل على منشأتك، اكتب سؤالك والفريق يرد عليك.",
   "s": "pages/about.html + رد المؤسس"
  },
  {
@@ -530,7 +569,7 @@ var TL = (function () {
    "كام فصل",
    "فصول ناقصه"
   ],
-  "a": "المستشفيات: ١٢ فصل كامل و٤ قيد الإعداد (APC · MMS · WFM · QPI). الرعاية الأولية: الفصول الأربعة عشر كلها.",
+  "a": "المستشفيات: {{HOSP_STATE}}. الرعاية الأولية: {{PHC_STATE}}.",
   "s": "hosp.html + phc.html"
  },
  {
@@ -539,7 +578,7 @@ var TL = (function () {
    "بالانجليزي",
    "english"
   ],
-  "a": "أيوه، في فهرس فصول إنجليزي وصفحات إنجليزية للفصول المتاحة، وفي كل صفحة إنجليزية لينك للنسخة العربية.",
+  "a": "أيوه، فصول المستشفيات متاحة بالإنجليزي بصفحات كاملة، وفصول الرعاية الأولية منشورة بالعربي بس. وفي كل صفحة إنجليزية لينك للنسخة العربية.",
   "s": "en/chapters.html"
  },
  {
@@ -549,7 +588,7 @@ var TL = (function () {
    "قوالب",
    "نماذج جاهزه"
   ],
-  "a": "في صفحة الأدوات: ٦ صفحات أدوات عمل، واحدة لكل فصل من فصول المكتبة، جاهزة للطباعة والاستخدام في المراجعة الداخلية.",
+  "a": "في صفحة الأدوات: ست أدوات عمل جاهزة للطباعة (APC · GSR · IPC · MMS · QPI · WFM)، تستخدمها في المراجعة الداخلية. مش لكل فصول المكتبة — اللي ليه أداة مذكور في صفحة الأدوات.",
   "s": "instruments/index.html"
  },
  {
@@ -577,7 +616,7 @@ var TL = (function () {
    "المنشاه ترسب",
    "بترسب"
   ],
-  "a": "السلامة أول حاجة بتتختبر في الممر مش في الورق. صفحة متطلبات السلامة بتجمع ٢٩ متطلبًا، وكل متطلب بيوجّه لمعياره الحاضن اللي فيه النص الكامل.",
+  "a": "السلامة أول حاجة بتتختبر في الممر مش في الورق. متطلبات السلامة (GSR) مش فصل كالفصول: بتتقيّم داخل الفصول اللي بتنتمي ليها، ومتطلب واحد «غير مستوفٍ» بيوقف قرار الاعتماد كله. صفحة GSR بتشرح القاعدة دي ومعاها قائمة فحص ذاتي.",
   "s": "hosp-gsr.html"
  },
  {
@@ -751,6 +790,117 @@ var TL = (function () {
 
   function lang() { return (document.documentElement.lang || 'ar').toLowerCase().indexOf('en') === 0 ? 'en' : 'ar'; }
   function T() { return A[lang()]; }
+
+  /* ---------- أرقام المكتبة: من الملف المولّد، مش مكتوبة بالإيد ---------- */
+  function arDigits(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function num(n) { return lang() === 'en' ? String(n) : arDigits(n); }
+  function famC(f) { return (CNT && CNT[lang()] && CNT[lang()][f]) || null; }
+  function assetUrl(name) {
+    var ss = document.querySelectorAll('script[src*="chat.js"]');
+    var u = ss.length ? ss[ss.length - 1].src : '';
+    var i = u.indexOf('assets/chat.js');
+    return (i > -1 ? u.slice(0, i) : '') + 'assets/' + name;
+  }
+  function loadCounts() {
+    if (CNT_P) return CNT_P;
+    try {
+      CNT_P = fetch(assetUrl('chat-counts.json'), { cache: 'no-cache' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (j) { CNT = j; return j; })
+        .catch(function () { return null; });
+    } catch (e) { CNT_P = Promise.resolve(null); }
+    return CNT_P;
+  }
+  function stateText(f) {
+    var c = famC(f), en = lang() === 'en';
+    if (f === 'hosp') {
+      if (!c) return en ? 'the library page shows exactly what is published' : 'صفحة المكتبة بتوضّح المنشور بالتفصيل';
+      if (en) return c.pages + ' pages published: ' + c.full + ' in full standard-by-standard text, ' + c.article + ' as analysis pages, and ' + c.safety + ' safety-requirements page (' + (c.safetyCodes || []).join('') + ')';
+      return num(c.pages) + ' صفحة منشورة: ' + num(c.full) + ' بالنص الكامل معيارًا بمعيار، و' + num(c.article) + ' فصول بصفحات تحليل عملية، وصفحة متطلبات السلامة \u2066' + (c.safetyCodes || []).join('') + '\u2069';
+    }
+    var ca = (CNT && CNT.ar && CNT.ar.phc) || c;
+    var n = ca ? (ca.pages - (ca.safety || 0)) : 0;
+    if (en) return n ? ('primary care chapters are available in Arabic only (' + n + ' chapters)') : 'primary care chapters are available in Arabic only';
+    if (!ca) return 'فصول الرعاية الأولية منشورة على صفحة المكتبة';
+    return num(n) + ' فصل عربي منشور' + (ca.safety ? '، وصفحة متطلبات السلامة \u2066' + (ca.safetyCodes || []).join('') + '\u2069' : '');
+  }
+
+  /* ---------- بحث الفصول: فهرس محلي مولّد من صفحات المكتبة ---------- */
+  var IDX = null, IDX_P = null;
+  var STOP = { 'في': 1, 'من': 1, 'عن': 1, 'علي': 1, 'الي': 1, 'ايه': 1, 'هو': 1, 'هي': 1, 'ازاي': 1, 'كام': 1, 'هل': 1, 'ولا': 1, 'او': 1, 'ان': 1, 'ده': 1, 'دي': 1, 'علي': 1, 'the': 1, 'and': 1, 'of': 1, 'to': 1, 'is': 1, 'are': 1, 'what': 1, 'how': 1, 'for': 1, 'in': 1, 'on': 1, 'do': 1, 'does': 1 };
+  function loadIndex() {
+    if (IDX_P) return IDX_P;
+    try {
+      IDX_P = fetch(assetUrl('chat-index-' + lang() + '.json'), { cache: 'force-cache' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (j) { IDX = j; return j; })
+        .catch(function () { return null; });
+    } catch (e) { IDX_P = Promise.resolve(null); }
+    return IDX_P;
+  }
+  function qTokens(q) {
+    return norm(q).split(' ').filter(function (t) { return t.length > 2 && !STOP[t]; });
+  }
+  function searchIdx(q) {
+    if (!IDX || !IDX.chapters) return [];
+    var ts = qTokens(q);
+    if (!ts.length) return [];
+    var hits = [], need = ts.length > 1 ? 2 : 1;
+    var qn = norm(q), upper = String(q).toUpperCase();
+    for (var i = 0; i < IDX.chapters.length; i++) {
+      var ch = IDX.chapters[i], ct = norm(ch.t), es = ch.s || [];
+      /* نتيجة على مستوى الفصل نفسه */
+      var cHit = 0;
+      for (var c = 0; c < ts.length; c++) { if (ct.indexOf(ts[c]) !== -1) cHit++; }
+      var codeHit = ch.c && new RegExp('(^|[^A-Z])' + ch.c + '([^A-Z]|$)').test(upper) ? 1 : 0;
+      if (codeHit || (cHit >= Math.min(2, ts.length) && cHit > 0)) {
+        hits.push({ s: 15 + cHit * 2 + (codeHit ? 6 : 0), ch: ch, chapter: true });
+      }
+      for (var j = 0; j < es.length; j++) {
+        var e = es[j], et = norm(e.t), ex = norm(e.x), sc = 0, m = 0;
+        for (var k = 0; k < ts.length; k++) {
+          var tok = ts[k];
+          if (et.indexOf(tok) !== -1) { sc += 6; m++; }
+          else if (ex.indexOf(tok) !== -1) { sc += 2; m++; }
+          else if (ct.indexOf(tok) !== -1) { sc += 1; }
+        }
+        var ph = norm(q);
+        if (ph.length > 3) {
+          if (et.indexOf(ph) === 0) sc += 10;
+          else if (et.indexOf(ph) !== -1) sc += 5;
+        }
+        sc -= Math.min(6, Math.floor(et.length / 40));
+        if (m >= need && sc > 0) hits.push({ s: sc, e: e, ch: ch });
+      }
+    }
+    hits.sort(function (a, b) { return b.s - a.s; });
+    var out = [], seenCh = {};
+    for (var h = 0; h < hits.length && out.length < 3; h++) {
+      var it = hits[h];
+      if (it.chapter) { if (!seenCh[it.ch.c]) { seenCh[it.ch.c] = 1; out.push(it); } }
+      else out.push(it);
+    }
+    return out;
+  }
+  function videoCodes() {
+    var c = famC('hosp');
+    var arr = (c && c.withVideo) || [];
+    return '\u2066' + arr.join(' · ') + '\u2069';
+  }
+  function subst(txt) {
+    return String(txt)
+      .replace(/\{\{HOSP_STATE\}\}/g, stateText('hosp'))
+      .replace(/\{\{PHC_STATE\}\}/g, stateText('phc'))
+      .replace(/\{\{VIDEO_CODES\}\}/g, videoCodes());
+  }
+  function fillTokens(txt, cb) {
+    txt = String(txt).replace(/\{\{FREE\}\}/g, FREE_UNTIL[lang()]);
+    if (txt.indexOf('{{') === -1) { cb(txt); return; }
+    var done = false;
+    function go() { if (done) return; done = true; cb(subst(txt)); }
+    loadCounts().then(go);
+    setTimeout(go, 1500);
+  }
   function formUrl() {
     var en = lang() === 'en';
     var path = location.pathname;
@@ -836,6 +986,54 @@ var TL = (function () {
       logEl.appendChild(a);
       logEl.scrollTop = logEl.scrollHeight;
     }
+    function showFaq(it) {
+      fillTokens(String(it.a), function (txt) {
+        txt.split('\n\n').forEach(function (part) { if (part) bubble(part, 'bot'); });
+        srcLink(it.s);
+      });
+    }
+    function pageLink(href, label) {
+      var a = document.createElement('a');
+      a.className = 'tl-link';
+      a.href = rootUrl() + href;
+      a.textContent = label;
+      logEl.appendChild(a);
+      logEl.scrollTop = logEl.scrollHeight;
+    }
+    function showHits(hits) {
+      bubble(T().hitsHead, 'bot');
+      hits.forEach(function (h) {
+        if (h.chapter) {
+          var dc = bubble(h.ch.t, 'bot');
+          dc.className += ' tl-hit';
+          pageLink(h.ch.u, T().openChapter + ' ' + h.ch.c);
+          if (h.ch.yt) {
+            var ac = document.createElement('a');
+            ac.className = 'tl-link';
+            ac.href = h.ch.yt;
+            ac.target = '_blank';
+            ac.rel = 'noopener';
+            ac.textContent = T().videoOf + ' (' + h.ch.c + ')';
+            logEl.appendChild(ac);
+          }
+          return;
+        }
+        var e = h.e, ttl = (e.c ? e.c + ' — ' : '') + e.t;
+        var d = bubble(ttl, 'bot');
+        d.className += ' tl-hit';
+        if (e.x) bubble(String(e.x).slice(0, 190) + (e.x.length > 190 ? '…' : ''), 'bot');
+        pageLink(h.ch.u + (e.a || ''), T().readMore + (e.c ? ' ' + e.c : ''));
+        if (h.ch.yt) {
+          var a = document.createElement('a');
+          a.className = 'tl-link';
+          a.href = h.ch.yt;
+          a.target = '_blank';
+          a.rel = 'noopener';
+          a.textContent = T().videoOf + ' (' + h.ch.c + ')';
+          logEl.appendChild(a);
+        }
+      });
+    }
     function mailLink(addr) {
       var a = document.createElement('a');
       a.className = 'tl-link';
@@ -852,6 +1050,7 @@ var TL = (function () {
       box.innerHTML = '<input type="email" required maxlength="120" placeholder="' + T().emailAsk + '" aria-label="' + T().emailAsk + '"><button type="submit">' + T().emailBtn + '</button>';
       logEl.appendChild(box);
       logEl.scrollTop = logEl.scrollHeight;
+      setTimeout(function () { logEl.scrollTop = logEl.scrollHeight; }, 60);
       var em = box.querySelector('input');
       em.focus();
       box.addEventListener('submit', function (e) {
@@ -870,6 +1069,7 @@ var TL = (function () {
     }
 
     bubble(t.greeting, 'bot');
+    loadCounts();
 
     wrap.querySelector('#tl-open').addEventListener('click', function () {
       panel.hidden = !panel.hidden;
@@ -886,30 +1086,31 @@ var TL = (function () {
       input.value = '';
       var r = classify(q);
       if (r.type === 'answer') {
-        String(T().answers[r.id]).split('\n\n').forEach(function (part) { if (part) bubble(part, 'bot'); });
-        if (r.id === 'founder') {
-          var fa = document.createElement('a');
-          fa.className = 'tl-link';
-          fa.href = 'https://www.linkedin.com/in/hossamghallab/';
-          fa.target = '_blank';
-          fa.rel = 'noopener';
-          fa.textContent = 'https://www.linkedin.com/in/hossamghallab/';
-          logEl.appendChild(fa);
-          logEl.scrollTop = logEl.scrollHeight;
-        }
+        fillTokens(String(T().answers[r.id] || T()[r.id] || ''), function (txt) {
+          txt.split('\n\n').forEach(function (part) { if (part) bubble(part, 'bot'); });
+        });
         bubble(T().invite, 'bot');
         if (BYID[r.id] && BYID[r.id].link) formLink(T().formBtn);
       } else if (r.type === 'faq') {
-        var it = FAQ[r.faq];
-        String(it.a).replace(/\{\{FREE\}\}/g, FREE_UNTIL.ar).split('\n\n').forEach(function (part) { if (part) bubble(part, 'bot'); });
-        srcLink(it.s);
+        showFaq(FAQ[r.faq]);
       } else if (r.type === 'hossam') {
         bubble(T().toTeam[r.id], 'bot');
         askEmail('hossam', r.id, q);
       } else {
-        bubble(T().askTeam, 'bot');
-        mailLink(T().teamEmail);
-        askEmail('team', '', q);
+        var probe = bubble(T().searching, 'bot');
+        loadIndex().then(function () {
+          if (probe.parentNode) probe.parentNode.removeChild(probe);
+          var hits = searchIdx(q);
+          if (hits.length) {
+            showHits(hits);
+            bubble(T().invite, 'bot');
+          } else {
+            bubble(IDX ? T().noHits : T().searchOff, 'bot');
+            bubble(T().askTeam, 'bot');
+            mailLink(T().teamEmail);
+            askEmail('team', '', q);
+          }
+        });
       }
     });
   }
