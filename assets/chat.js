@@ -6,6 +6,9 @@ var TL = (function () {
 
   var ENDPOINT = 'https://script.google.com/macros/s/AKfycbwWFRf37HuV6BM8vjqBzjRyc0hoenHpAbX9SGPdyB1uOUM6y98e7QHlTJof-D_q7JGg/exec';
   var TOKEN = 'N8w-a6SgUGEmaiqDuqZHNp-E';
+
+  /* التاريخ الوحيد لنهاية عرض الفحص المجاني — كل نص بيقراه من هنا */
+  var FREE_UNTIL = { ar: '٣١ ديسمبر ٢٠٢٦', en: '31 December 2026' };
   var FORM_URL_AR = 'order.html';
   var FORM_URL_EN = 'order.html';
 
@@ -129,7 +132,7 @@ var TL = (function () {
      مصدر الأرقام والمدد في الردود (لو اتغيرت على الموقع، تتغير هنا):
        أربع خدمات + ٨–١٢ صفحة + تدريب ساعة  → index.html (قسم الخدمات)
        المدد ٥–٧ أيام / ٣–٥ أسابيع / ٣–٥ أيام → pages/pricing.html
-       الفحص المجاني حتى ٣١ ديسمبر ٢٠٢٦ + عشرة أسئلة → index.html و pages/order.html
+       الفحص المجاني (تاريخه في FREE_UNTIL) + عشرة أسئلة → index.html و pages/order.html
        فريق من خبراء الاعتماد والجودة        → pages/about.html
      ممنوع في أي رد: «معتمدون» أو «نضمن الاعتماد» أو «شركاء GAHAR»، أو اسم أي منشأة عميل.
      قاعدة: أي رقم أو مدة في أي رد لازم يطابق الموقع بالحرف. المرجع هو الموقع مش المساعد؛
@@ -165,7 +168,7 @@ var TL = (function () {
         prices: 'الأسعار نطاقات تظهر داخل نموذج الطلب بعد اختيار الدولة، وتُثبَّت كتابة في عرض قبل البدء. لا ألتزم برقم هنا.',
         guarantee: 'لا نضمن قرار الاعتماد، فهو قرار GAHAR وحدها. الذي نضمنه أن ملف الأدلة مطابق للمعايير المنشورة، وأن الفجوات معروفة ومرتبة قبل المراجعة.',
         gahar_status: 'لا، ولا ندّعي ذلك. نقدّم تهيئة واستعدادًا للزيارة التقييمية، ولا نصدر قرار اعتماد؛ القرار يبقى لـGAHAR وحدها.',
-        free_assessment: 'فحص الجاهزية الأولية مجاني وعن بُعد حتى ٣١ ديسمبر ٢٠٢٦: ترسل تقييمك الذاتي أو إجابات عشرة أسئلة عن الوضع الحالي، ونعود إليك بأكبر ثلاث فجوات متوقعة وخطة إغلاقها. لا يشمل زيارة ميدانية.',
+        free_assessment: 'فحص الجاهزية الأولية مجاني وعن بُعد حتى ' + FREE_UNTIL.ar + ': ترسل تقييمك الذاتي أو إجابات عشرة أسئلة عن الوضع الحالي، ونعود إليك بأكبر ثلاث فجوات متوقعة وخطة إغلاقها. لا يشمل زيارة ميدانية.',
         durations: 'المدد المعلنة: تقييم الفجوات ٥–٧ أيام، بناء ملف الأدلة ٣–٥ أسابيع، الزيارة التقييمية ٣–٥ أيام، والتحليل الشهري اشتراك شهري. كل مدة تُثبَّت في العرض المكتوب قبل البدء.',
         patient_data: 'لا نطلب أي بيانات مرضى. العمل كله على السياسات والسجلات والمؤشرات المجمعة، والملفات تبقى في حوزتك وتُسلَّم لك كاملة في النهاية.',
         payment: 'الدفع بعد عرض مكتوب يوضح النطاق والسعر: المشاريع تُقسم دفعاتها على مراحل التسليم، والاشتراك الشهري في أول كل شهر. لا دفع على الموقع.',
@@ -183,7 +186,7 @@ var TL = (function () {
         who: 'تسلملي خدمة متخصصة في تهيئة المنشآت الصحية للاعتماد وفق معايير GAHAR، وفي تحليل بيانات التشغيل والمؤشرات. تعمل من مصر وتخدم مصر والخليج، بفريق من خبراء الاعتماد والجودة من داخل القطاع الصحي الحكومي.',
         limits: 'لا ندّعي صفة رسمية لدى GAHAR ولا نضمن قرار الاعتماد، ولا نطلب بيانات مرضى، ولا نذكر أسماء منشآت عملنا معها، ولا نكتب معلومة لم يذكرها العميل.',
         files: 'الملفات تبقى في حوزتك وتُسلَّم لك كاملة في النهاية، بصيغ قابلة للتعديل والطباعة.',
-        start: 'أرسل طلبك من النموذج: تختار الخدمة والدولة وتكتب تفاصيلك، ونعود إليك بعرض مكتوب يوضح النطاق والسعر. الفحص الأولي مجاني وعن بُعد حتى ٣١ ديسمبر ٢٠٢٦.',
+        start: 'أرسل طلبك من النموذج: تختار الخدمة والدولة وتكتب تفاصيلك، ونعود إليك بعرض مكتوب يوضح النطاق والسعر. الفحص الأولي مجاني وعن بُعد حتى ' + FREE_UNTIL.ar + '.',
         facility_status: 'لا أستطيع الحكم على حالة منشأة بعينها من غير فحص. أستطيع أن أشرح ما يشمله تقييم الفجوات، وفريق تسلملي يرد على حالتك بعد أن ترسل تفاصيلها.',
         analytics: 'تحليل البيانات والمؤشرات خدمة شهرية: لوحة مؤشرات تشغيلية وقراءة شهرية مكتوبة تحوّل سجلات المنشأة إلى قرارات (إشغال، عدوى، شكاوى، التزام بالسجلات)، مع مؤشرات جودة مرتبطة بالمعايير وتنبيه مبكر عند انحراف مؤشر.'
       }
@@ -218,7 +221,7 @@ var TL = (function () {
         prices: 'Prices are ranges shown inside the request form once you pick your country, and they are fixed in writing in an offer before work starts. I cannot commit to a number here.',
         guarantee: 'We do not guarantee the accreditation decision; that decision is GAHAR\'s alone. What we guarantee is that the evidence file matches the published standards and that your gaps are known and ordered before the survey.',
         gahar_status: 'No, and we do not claim otherwise. We prepare facilities for the assessment visit; we do not issue an accreditation decision. That stays with GAHAR alone.',
-        free_assessment: 'The preliminary readiness assessment is free and remote until 31 December 2026: you send your self-assessment or answers to ten questions, and we come back with the three largest expected gaps and a plan to close them. It does not include an on-site visit.',
+        free_assessment: 'The preliminary readiness assessment is free and remote until ' + FREE_UNTIL.en + ': you send your self-assessment or answers to ten questions, and we come back with the three largest expected gaps and a plan to close them. It does not include an on-site visit.',
         durations: 'Published durations: gap assessment 5–7 days, evidence file 3–5 weeks, assessment visit 3–5 days, monthly analysis a monthly subscription. Every duration is fixed in the written offer before work starts.',
         patient_data: 'We ask for no patient data. All work is on policies, records and aggregated indicators, and the files stay with you and are handed over complete.',
         payment: 'Payment comes after a written offer stating scope and price: projects are split into payments by delivery stage, and the monthly subscription is paid at the start of each month. No payment is taken on the site.',
@@ -236,7 +239,7 @@ var TL = (function () {
         who: 'Tasleemly prepares healthcare facilities for GAHAR accreditation and analyses operational data and indicators. It works from Egypt and serves Egypt and the Gulf, with a team of accreditation and quality experts from inside the public health sector.',
         limits: 'We do not claim official standing with GAHAR and do not guarantee the accreditation decision. We ask for no patient data, we do not name the facilities we have worked with, and we do not write anything the client did not state.',
         files: 'The files stay with you and are handed over complete, in editable and printable formats.',
-        start: 'Send your request through the form: pick the service and country, write your details, and we come back with a written offer stating scope and price. The preliminary assessment is free and remote until 31 December 2026.',
+        start: 'Send your request through the form: pick the service and country, write your details, and we come back with a written offer stating scope and price. The preliminary assessment is free and remote until ' + FREE_UNTIL.en + '.',
         facility_status: 'I cannot judge the status of a specific facility without an assessment. I can explain what the gap assessment covers, and the Tasleemly team will answer for your case once you send its details.',
         analytics: 'The data and KPI service is monthly: an operational dashboard and a written monthly read that turn your records into decisions (occupancy, infection, complaints, record compliance), with quality indicators tied to the standards and an early warning when an indicator drifts.'
       }
@@ -260,13 +263,481 @@ var TL = (function () {
     return best;
   }
 
+  var FAQ = [
+ {
+  "k": [
+   "جهار",
+   "ايه جهار",
+   "الهييه العامه للاعتماد"
+  ],
+  "a": "جهار هي الهيئة العامة للاعتماد والرقابة الصحية، الجهة اللي بتعتمد المنشآت الصحية في مصر وبتنشر المعايير على موقعها الرسمي.",
+  "s": "library.html"
+ },
+ {
+  "k": [
+   "مستشفي صغير",
+   "منشاه صغيره",
+   "عدد الاسره"
+  ],
+  "a": "ينفع. دليل المستشفيات ١٦ فصل، ١٢ منشور و٤ قيد الإعداد، والسعر بيتحدد بحجم المنشأة وتخصصها مش بعدد الأسرّة.",
+  "s": "hosp.html + pages/pricing.html"
+ },
+ {
+  "k": [
+   "بتشتغلوا فين",
+   "فرع",
+   "فين بتشتغلوا"
+  ],
+  "a": "عن بُعد في مصر والخليج: السعودية والإمارات وقطر والكويت. مفيش فرع ميداني، والزيارة التقييمية بتترتب حسب الحالة.",
+  "s": "pages/faq.html + pages/order.html"
+ },
+ {
+  "k": [
+   "كام علي تقييم",
+   "بكام",
+   "كام التقييم",
+   "التكلفه",
+   "بتاخدوا",
+   "كام السعر",
+   "بتاخدوا كام"
+  ],
+  "a": "السعر نطاق بيتحدد بحجم المنشأة وتخصصها، وبيظهر في نموذج الطلب بعد اختيار الدولة، وبيتثبّت مكتوب في العرض قبل البدء. مفيش دفع على الموقع.",
+  "s": "pages/pricing.html + pages/order.html"
+ },
+ {
+  "k": [
+   "الفحص المجاني",
+   "بجد مجاني",
+   "مجاني"
+  ],
+  "a": "مجاني وعن بُعد حتى ٣١ ديسمبر ٢٠٢٦: تبعت تقييمك الذاتي أو إجابات ١٠ أسئلة، ونرجعلك بأكبر ٣ فجوات وخطة إغلاقها. بلا زيارة ميدانية وبلا التزام.",
+  "s": "pages/pricing.html + pages/faq.html"
+ },
+ {
+  "k": [
+   "بتضمنوا الاعتماد",
+   "بتضمنوا",
+   "ضمان الاعتماد"
+  ],
+  "a": "لا، وقرار الاعتماد لجهار وحدها. اللي بنضمنه إن ملف الأدلة مطابق للمعايير المنشورة وإن الفجوات معروفة ومرتبة قبل المراجعة.",
+  "s": "pages/faq.html"
+ },
+ {
+  "k": [
+   "الفرق بينكم",
+   "مكتب اعتماد",
+   "منصات الخدمه الذاتيه"
+  ],
+  "a": "المنصات بتديك أدوات وتسيبك تنفّذ. إحنا بنكتب السياسات ونبني ملف الأدلة ونراجع بمنطق مراجع الهيئة، بخبرة من داخل القطاع الصحي الحكومي.",
+  "s": "pages/faq.html"
+ },
+ {
+  "k": [
+   "وقت قد ايه",
+   "المده",
+   "بياخد وقت"
+  ],
+  "a": "تقييم الفجوات ٥–٧ أيام، بناء ملف الأدلة ٣–٥ أسابيع، الزيارة التقييمية ٣–٥ أيام. التحليل الشهري اشتراك.",
+  "s": "pages/pricing.html"
+ },
+ {
+  "k": [
+   "بيانات المرضي",
+   "بيانات مرضي"
+  ],
+  "a": "لا. مفيش أي بيانات مرضى: الشغل على السياسات والسجلات والمؤشرات المجمّعة، والملفات تفضل في حوزتك وتتسلّمك كاملة.",
+  "s": "pages/faq.html"
+ },
+ {
+  "k": [
+   "بتدربوا",
+   "تدريب الفريق",
+   "تدريب"
+  ],
+  "a": "الزيارة التقييمية فيها مراجعة بمنطق مراجع الهيئة، وتدريب ساعة لفريق المنشأة، وخطة تصحيح قبل الزيارة الحقيقية.",
+  "s": "pages/products.html"
+ },
+ {
+  "k": [
+   "مين ورا تسلملي",
+   "مين انتوا",
+   "مين ورا"
+  ],
+  "a": "د. حسام غلاب، مؤسس تسلملي. خبرته في الجودة والاعتماد (جهار) في وحدات الرعاية الأولية والمستشفيات، ودارس دبلومة اعتماد جهار. بروفايله على لينكدإن: https://www.linkedin.com/in/hossamghallab/",
+  "s": "pages/about.html + رد المؤسس"
+ },
+ {
+  "k": [
+   "مش من شغلكم",
+   "حدود شغلكم",
+   "مش بتعملوا"
+  ],
+  "a": "مفيش عندنا صفة رسمية ولا إصدار شهادات ولا ضمان قرار. ولو الطلب محتاج ترخيصًا مهنيًا أو مسؤولية قانونية، بنرفضه ونقول السبب.",
+  "s": "pages/about.html + pages/products.html"
+ },
+ {
+  "k": [
+   "الفرق بين التهييه",
+   "التهييه والاعتماد"
+  ],
+  "a": "التهيئة شغلنا: تجهيز المنشأة وملف أدلتها وفق المعايير المنشورة. الاعتماد قرار جهار وحدها، وإحنا مش بنصدره.",
+  "s": "pages/faq.html"
+ },
+ {
+  "k": [
+   "عيادات",
+   "مراكز رعايه اوليه",
+   "مستشفيات بس"
+  ],
+  "a": "مع الاتنين: دليل المستشفيات إصدار ٢٠٢٥ (١٦ فصل)، ودليل مراكز وحدات الرعاية الأولية الإصدار الثاني ٢٠٢٥ (١٤ فصل).",
+  "s": "hosp.html + phc.html"
+ },
+ {
+  "k": [
+   "معمل تحاليل",
+   "مركز اشعه",
+   "معامل"
+  ],
+  "a": "الشغل المنشور عندنا على الدليلين: المستشفيات ومراكز وحدات الرعاية الأولية. لو نوع منشأتك مختلف، ابعتها في النموذج ونجاوبك على حالتك.",
+  "s": "library.html"
+ },
+ {
+  "k": [
+   "سباهي",
+   "cbahi"
+  ],
+  "a": "دعم تهيئة على معايير CBAHI من المصادر الرسمية المنشورة، بنفس المنهج، ومش تقييم رسمي. قرار الاعتماد للجهة المانحة.",
+  "s": "pages/faq.html"
+ },
+ {
+  "k": [
+   "ازاي ابدا",
+   "ابدا ازاي",
+   "ابدا"
+  ],
+  "a": "من نموذج الطلب: تختار الخدمة والدولة وتكتب تفاصيلك، ويصلك الرد على بريدك. مفيش دفع على الموقع.",
+  "s": "pages/order.html"
+ },
+ {
+  "k": [
+   "عقد",
+   "اتفاق مكتوب",
+   "فيه عقد",
+   "اتابع الشغل"
+  ],
+  "a": "كل مهمة ليها عرض مكتوب يحدد النطاق والسعر قبل البدء، وتسليمات أسبوعية مكتوبة واجتماع متابعة دوري.",
+  "s": "pages/pricing.html + pages/faq.html"
+ },
+ {
+  "k": [
+   "بتسلموا ايه",
+   "التسليم",
+   "بتسلموا"
+  ],
+  "a": "تقرير ٨–١٢ صفحة بأكبر الفجوات مرتبة بالخطورة وخطة إغلاق، أو ملف سياسات وإجراءات بأكواد المعايير مع مرفقاته وقائمة تحقق مكتملة.",
+  "s": "pages/products.html"
+ },
+ {
+  "k": [
+   "ورق ولا الكتروني",
+   "الكتروني",
+   "ملفات قابله للتعديل"
+  ],
+  "a": "تسليم بصيغ قابلة للتعديل والطباعة، والملفات تفضل في حوزتك وتتسلّمك كاملة في النهاية.",
+  "s": "pages/products.html + pages/faq.html"
+ },
+ {
+  "k": [
+   "ليه مش مكتوبه",
+   "الاسعار ليه مش"
+  ],
+  "a": "لأنها نطاقات بتتحدد بحجم المنشأة وتخصصها. بتظهر كاملة في النموذج بعد اختيار الدولة، وبتتثبّت كتابة في العرض.",
+  "s": "pages/pricing.html"
+ },
+ {
+  "k": [
+   "من دوله لدوله",
+   "دوله لدوله",
+   "عمله"
+  ],
+  "a": "أيوه. تختار الدولة في النموذج فتظهر أسعار الخدمات الأربع بعملتها.",
+  "s": "pages/pricing.html + pages/order.html"
+ },
+ {
+  "k": [
+   "بتقسطوا",
+   "تقسيط",
+   "دفعات"
+  ],
+  "a": "المشاريع بتتقسم دفعاتها على مراحل التسليم، والاشتراك الشهري في أول كل شهر.",
+  "s": "pages/faq.html"
+ },
+ {
+  "k": [
+   "بتدفعوا ازاي",
+   "طريقه الدفع",
+   "فيزا",
+   "تحويل"
+  ],
+  "a": "الدفع بيتم بعد عرض مكتوب يوضح النطاق والسعر. مفيش دفع على الموقع خالص.",
+  "s": "pages/faq.html + pages/order.html"
+ },
+ {
+  "k": [
+   "فاتوره",
+   "بند يظهر"
+  ],
+  "a": "سعر مكتوب قبل البدء. لا فاتورة غامضة ولا بند بيظهر بعد التسليم.",
+  "s": "pages/pricing.html"
+ },
+ {
+  "k": [
+   "خصم",
+   "كود خصم"
+  ],
+  "a": "في خانة كود خصم اختيارية في نموذج الطلب، لو معاك كود.",
+  "s": "pages/order.html"
+ },
+ {
+  "k": [
+   "معايير ايه",
+   "انهي معايير",
+   "اصدار الدليل"
+  ],
+  "a": "دليل GAHAR لاعتماد المستشفيات إصدار ٢٠٢٥ (فترة الاعتماد: ديسمبر ٢٠٢٤ حتى ديسمبر ٢٠٢٨)، وإصدار الرعاية الأولية الثاني ٢٠٢٥.",
+  "s": "hosp.html + phc.html"
+ },
+ {
+  "k": [
+   "الدليل معتمد",
+   "دليلكم معتمد"
+  ],
+  "a": "الدليل الرسمي هو المرجع. المعايير المنشورة على الموقع ترجع لنص الدليل الرسمي بإصداره وتاريخه، والمرجع عند أي خلاف هو الدليل.",
+  "s": "pages/about.html + library.html"
+ },
+ {
+  "k": [
+   "علاقه الفصول بالدليل",
+   "نص الدليل",
+   "الدليل الرسمي"
+  ],
+  "a": "الفصول على الموقع قراءة عملية في المعايير المنشورة، ومعاها النص المرجعي اللي بيستند عليه كل بند. المحتوى مش بديل عن الدليل الرسمي، والدليل هو المرجع عند أي خلاف.",
+  "s": "pages/about.html + library.html"
+ },
+ {
+  "k": [
+   "الفصول كامله",
+   "كام فصل",
+   "فصول ناقصه"
+  ],
+  "a": "المستشفيات: ١٢ فصل كامل و٤ قيد الإعداد (APC · MMS · WFM · QPI). الرعاية الأولية: الفصول الأربعة عشر كلها.",
+  "s": "hosp.html + phc.html"
+ },
+ {
+  "k": [
+   "نسخه انجليزي",
+   "بالانجليزي",
+   "english"
+  ],
+  "a": "أيوه، في فهرس فصول إنجليزي وصفحات إنجليزية للفصول المتاحة، وفي كل صفحة إنجليزية لينك للنسخة العربية.",
+  "s": "en/chapters.html"
+ },
+ {
+  "k": [
+   "نماذج",
+   "ادوات جاهزه",
+   "قوالب",
+   "نماذج جاهزه"
+  ],
+  "a": "في صفحة الأدوات: ٦ صفحات أدوات عمل، واحدة لكل فصل من فصول المكتبة، جاهزة للطباعة والاستخدام في المراجعة الداخلية.",
+  "s": "instruments/index.html"
+ },
+ {
+  "k": [
+   "الزياره التقييميه",
+   "زياره الهييه"
+  ],
+  "a": "لا، مراجعة بمنطق مراجع الهيئة قبل الزيارة الحقيقية: أين سيقف، وماذا سيسأل، وما الذي سيخصم نقاطًا. ومعاها تقرير مطابقة بنتيجة متوقعة.",
+  "s": "pages/products.html"
+ },
+ {
+  "k": [
+   "لوحه موشرات",
+   "موشرات",
+   "dashboard"
+  ],
+  "a": "أيوه في التحليل الشهري: لوحة مؤشرات تشغيلية، وقراءة شهرية مكتوبة، ومؤشرات جودة مرتبطة بالمعايير، وتنبيه مبكر عند انحراف مؤشر.",
+  "s": "pages/products.html"
+ },
+ {
+  "k": [
+   "اكتر حاجه بتسقط",
+   "بتسقط",
+   "السلامه",
+   "المنشاه ترسب",
+   "بترسب"
+  ],
+  "a": "السلامة أول حاجة بتتختبر في الممر مش في الورق. صفحة متطلبات السلامة بتجمع ٢٩ متطلبًا، وكل متطلب بيوجّه لمعياره الحاضن اللي فيه النص الكامل.",
+  "s": "hosp-gsr.html"
+ },
+ {
+  "k": [
+   "بتكتبوا السياسات",
+   "السياسات"
+  ],
+  "a": "بنكتبها: سياسات وإجراءات بأكواد المعايير، مع مرفقات وسجلات لكل سياسة، وقائمة تحقق مكتملة.",
+  "s": "pages/products.html"
+ },
+ {
+  "k": [
+   "بياناتنا",
+   "تحفظ فين",
+   "الخصوصيه"
+  ],
+  "a": "الملفات تفضل في حوزتك وتتسلّمك كاملة، ومفيش أي بيانات مرضى في الشغل من الأصل.",
+  "s": "pages/faq.html"
+ },
+ {
+  "k": [
+   "تليفون",
+   "رقم تليفون",
+   "واتساب"
+  ],
+  "a": "مفيش رقم هاتف منشور. التواصل عبر النموذج أو البريد tasleemly.team@gmail.com.",
+  "s": "pages/contact.html"
+ },
+ {
+  "k": [
+   "برد امتي",
+   "مواعيد الرد",
+   "وقت الرد"
+  ],
+  "a": "مواعيد الرد من ٩ صباحًا لـ٩ مساءً بتوقيت القاهرة، من السبت للخميس.",
+  "s": "pages/contact.html"
+ },
+ {
+  "k": [
+   "لسه ما بداناش",
+   "منشاه جديده",
+   "لسه باديين"
+  ],
+  "a": "ينفع. فحص الجاهزية الأولية مجاني وعن بُعد: تبعت تقييمك الذاتي أو إجابات ١٠ أسئلة، ونرجعلك بأكبر ٣ فجوات وخطة إغلاقها.",
+  "s": "pages/pricing.html"
+ },
+ {
+  "k": [
+   "الاعتماد بياخد وقت",
+   "مده الاعتماد"
+  ],
+  "a": "مدة الاعتماد قرار جهار مش قرارنا. اللي بنقوله مدد شغلنا: تقييم ٥–٧ أيام، ملف الأدلة ٣–٥ أسابيع، الزيارة ٣–٥ أيام.",
+  "s": "pages/pricing.html"
+ },
+ {
+  "k": [
+   "هنعدي المراجعه",
+   "نعدي المراجعه",
+   "هنعدي"
+  ],
+  "a": "لا، مفيش حد يقدر يضمن قرار الجهة. اللي بنضمنه إن الفجوات معروفة ومرتبة، وإن ملف الأدلة مطابق للمعايير المنشورة.",
+  "s": "pages/faq.html"
+ },
+ {
+  "k": [
+   "يجي المنشاه",
+   "ميداني",
+   "عن بعد"
+  ],
+  "a": "الأساس عن بُعد: تقييم الفجوات وبناء الملف والتحليل. الزيارة التقييمية بس ميدانية وبتترتب حسب الحالة.",
+  "s": "pages/faq.html"
+ },
+ {
+  "k": [
+   "شغل قديم",
+   "امثله شغل",
+   "اسماء منشات"
+  ],
+  "a": "ما بنذكرش أسماء منشآت عملنا معها. اللي نقدر نوريه هو المنهج: الفصول المنشورة، والأدوات، وطريقة العرض والتسليم.",
+  "s": "pages/about.html"
+ },
+ {
+  "k": [
+   "الامارات",
+   "قطر",
+   "الكويت",
+   "الخليج"
+  ],
+  "a": "أيوه، عن بُعد في الخليج كلها: السعودية والإمارات وقطر والكويت، والأسعار بتظهر في النموذج بعد اختيار الدولة.",
+  "s": "pages/order.html + pages/faq.html"
+ },
+ {
+  "k": [
+   "متابعه بعد",
+   "بعد ما نخلص",
+   "متابعه شهريه"
+  ],
+  "a": "في متابعة شهرية بعد التهيئة: تحليل مؤشرات وتقرير مكتوب كل شهر.",
+  "s": "pages/pricing.html"
+ },
+ {
+  "k": [
+   "الخبره",
+   "خبرتكم",
+   "الفريق",
+   "الخبره بتاعتكم",
+   "خبره الفريق"
+  ],
+  "a": "فريق من خبراء الاعتماد والجودة، بخبرة عملية من داخل القطاع الصحي الحكومي: إدارة الجودة، وتهيئة وحدات الرعاية الأولية والمستشفيات، وبناء ملفات اعتماد كاملة.",
+  "s": "pages/about.html"
+ },
+ {
+  "k": [
+   "نحافظ علي الاعتماد",
+   "تجديد الاعتماد"
+  ],
+  "a": "في متطلبات APC استمرار الامتثال بعد الاعتماد، والتحليل الشهري بيحافظ على المؤشرات بعد الاعتماد.",
+  "s": "hosp.html + pages/products.html"
+ },
+ {
+  "k": [
+   "ترفضوا شغل",
+   "رفض الشغل"
+  ],
+  "a": "لو الطلب محتاج ترخيصًا مهنيًا أو مسؤولية قانونية، بنرفضه ونقول السبب. وما بندّعيش صفة رسمية لدى جهار ولا نضمن قرار الاعتماد.",
+  "s": "pages/products.html + pages/about.html"
+ },
+ {
+  "k": [
+   "اتكلم مع حد",
+   "تواصل مع الفريق"
+  ],
+  "a": "أيوه: اكتب سؤالك في النموذج أو ابعت على tasleemly.team@gmail.com، والرد بيوصلك على بريدك.",
+  "s": "pages/contact.html"
+ }
+];
+
+  function scoreFaq(text) {
+    var best = { i: -1, s: 0 };
+    for (var i = 0; i < FAQ.length; i++) {
+      var sc = 0, ks = FAQ[i].k;
+      for (var j = 0; j < ks.length; j++) {
+        if (ks[j] && text.indexOf(ks[j]) !== -1) sc += (ks[j].indexOf(' ') !== -1 ? 3 : 1);
+      }
+      if (sc > best.s) { best = { i: i, s: sc }; }
+    }
+    return best;
+  }
+
   function classify(raw) {
     var text = norm(raw);
     if (!text) return { type: 'empty' };
     var h = score(text, HOSSAM);
     if (h.s >= 3) return { type: 'hossam', id: h.id, score: h.s };
+    var arPage = typeof document !== 'undefined' && lang() === 'ar';
+    var f = arPage ? scoreFaq(text) : { i: -1, s: 0 };
+    if (f.s >= 3) return { type: 'faq', id: 'faq' + f.i, score: f.s, faq: f.i };
     var a = score(text, INTENTS);
     if (a.s >= 2 && a.s - a.second >= 1) return { type: 'answer', id: a.id, score: a.s, second: a.second };
+    if (f.s >= 2) return { type: 'faq', id: 'faq' + f.i, score: f.s, faq: f.i };
     return { type: 'team', score: a.s, second: a.second, near: a.id };
   }
 
@@ -350,6 +821,21 @@ var TL = (function () {
       logEl.scrollTop = logEl.scrollHeight;
     }
 
+    function rootUrl() {
+      var ss = document.querySelectorAll('script[src*="chat.js"]');
+      var u = ss.length ? ss[ss.length - 1].src : '';
+      var i = u.indexOf('assets/chat.js');
+      return i > -1 ? u.slice(0, i) : '';
+    }
+    function srcLink(path) {
+      var a = document.createElement('a');
+      a.className = 'tl-link';
+      var first = String(path).split('+')[0].trim();
+      a.href = rootUrl() + first;
+      a.textContent = 'المصدر: ' + first;
+      logEl.appendChild(a);
+      logEl.scrollTop = logEl.scrollHeight;
+    }
     function mailLink(addr) {
       var a = document.createElement('a');
       a.className = 'tl-link';
@@ -413,6 +899,10 @@ var TL = (function () {
         }
         bubble(T().invite, 'bot');
         if (BYID[r.id] && BYID[r.id].link) formLink(T().formBtn);
+      } else if (r.type === 'faq') {
+        var it = FAQ[r.faq];
+        String(it.a).replace(/\{\{FREE\}\}/g, FREE_UNTIL.ar).split('\n\n').forEach(function (part) { if (part) bubble(part, 'bot'); });
+        srcLink(it.s);
       } else if (r.type === 'hossam') {
         bubble(T().toTeam[r.id], 'bot');
         askEmail('hossam', r.id, q);
