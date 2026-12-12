@@ -1246,6 +1246,13 @@ var TL = (function () {
         ? ('Embedded on the site (not published on YouTube): chapter ' + eo[j].code + ' of ' + guideLabel(eo[j].guide) + ', the video is inside its page: ' + u2)
         : ('متضمّن في الموقع (مش منشور على يوتيوب): فصل ' + eo[j].code + ' في ' + guideLabel(eo[j].guide) + '، الفيديو جوّه صفحته: ' + u2));
     }
+    var hf = f.homeFilm;
+    if (hf && hf.seconds) {
+      var u3 = rootBase() + (hf.page || 'index.html');
+      out.push(en
+        ? ('There is also an intro film on the home page, ' + num(hf.seconds) + ' seconds: ' + u3)
+        : ('وفي فيلم تعريفي على الصفحة الرئيسية، ' + num(hf.seconds) + ' ثانية: ' + u3));
+    }
     return out.join('\n\n');
   }
   /* ---------- حقائق الموقع: من نفس ملف الأعداد ---------- */
