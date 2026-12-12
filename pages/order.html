@@ -156,7 +156,7 @@
   }
   function text(){
     var d=payload();
-    var prc=d.price_value?('يبدأ من '+fmt(d.price_value)+' '+d.price_currency):'يُحدَّد بعد فحص الجاهزية الأولية';
+    var prc=(d.service_id==='free')?'بلا رسوم (فحص الجاهزية الأولية المجاني، عن بُعد)':(d.price_value?('يبدأ من '+fmt(d.price_value)+' '+d.price_currency):'يُحدَّد بعد فحص الجاهزية الأولية');
     var lines=['طلب خدمة — تسلملي','الاسم: '+d.name,'الدولة: '+d.country,'البريد: '+d.email,'الخدمة: '+d.service,
       'السعر المعروض: '+prc+(d.promo?' — كود '+d.promo:''),
       'التفاصيل: '+d.details];
