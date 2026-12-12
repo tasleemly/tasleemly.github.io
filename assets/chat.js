@@ -3,7 +3,7 @@
    وتحويل للنموذج أو للفريق. لا يعتمد على أي خدمة خارجية ولا سيرفر.
 
    الأرقام: مش مكتوبة في الملف ده. بتتقرأ وقت التشغيل من assets/chat-counts.json
-   (مولّد 2026-12-11 من الصفحات الحيّة على tasleemly.github.io).
+   (مولّد من الصفحات الحيّة على tasleemly.github.io).
    الفهرس: assets/chat-index-<lang>.json، نفس تاريخ التوليد. */
 var TL = (function () {
   'use strict';
@@ -11,8 +11,7 @@ var TL = (function () {
   var ENDPOINT = 'https://script.google.com/macros/s/AKfycbwWFRf37HuV6BM8vjqBzjRyc0hoenHpAbX9SGPdyB1uOUM6y98e7QHlTJof-D_q7JGg/exec';
   var TOKEN = 'N8w-a6SgUGEmaiqDuqZHNp-E';
 
-  /* التاريخ الوحيد لنهاية عرض الفحص المجاني — كل نص بيقراه من هنا */
-  var FREE_UNTIL = { ar: '٣١ ديسمبر ٢٠٢٦', en: '31 December 2026' };
+  /* عرض الفحص المجاني مفتوح بلا تاريخ نهاية — مفيش تاريخ نهاية في الملف ده */
   var FORM_URL_AR = 'order.html';
   var FORM_URL_EN = 'order.html';
 
@@ -151,7 +150,7 @@ var TL = (function () {
      مصدر الأرقام والمدد في الردود (لو اتغيرت على الموقع، تتغير هنا):
        أربع خدمات + ٨–١٢ صفحة + تدريب ساعة  → index.html (قسم الخدمات)
        المدد ٥–٧ أيام / ٣–٥ أسابيع / ٣–٥ أيام → pages/pricing.html
-       الفحص المجاني (تاريخه في FREE_UNTIL) + عشرة أسئلة → index.html و pages/order.html
+       الفحص المجاني (مفتوح بلا تاريخ نهاية) + عشرة أسئلة → index.html و pages/order.html
        فريق من خبراء الاعتماد والجودة        → pages/about.html
      ممنوع في أي رد: «معتمدون» أو «نضمن الاعتماد» أو «شركاء GAHAR»، أو اسم أي منشأة عميل.
      قاعدة: أي رقم أو مدة في أي رد لازم يطابق الموقع بالحرف. المرجع هو الموقع مش المساعد؛
@@ -358,7 +357,7 @@ var TL = (function () {
   "k": [
    "لحد امتي","لحد امتى","امتى ينتهي","امتى بيخلص","العرض لحد","الفحص المجاني لحد","آخر ميعاد"
   ],
-  "a": "{{FREE_UNTIL}}",
+  "a": "الفحص المبدئي المجاني متاح لعدد محدود كل شهر.",
   "s": "pages/pricing.html"
  },
  {
@@ -793,7 +792,7 @@ var TL = (function () {
  },
  {
   "k": ["until when", "when does it end", "deadline", "offer ends", "last date"],
-  "a": "{{FREE_UNTIL}}",
+  "a": "The free initial check is available for a limited number of slots each month.",
   "s": "pages/pricing.html"
  },
  {
@@ -1258,36 +1257,18 @@ var TL = (function () {
   /* ---------- حقائق الموقع: من نفس ملف الأعداد ---------- */
   function fact(k) { var f = CNT && CNT.facts; return (f && f[k]) || ''; }
   function fv(arKey, enKey) { return fact(lang() === 'en' ? enKey : arKey); }
-  function freeDateText() { return fv('freeUntilAr', 'freeUntilEn') || FREE_UNTIL[lang()]; }
-  function freeActive() {
-    var iso = fact('freeUntilISO');
-    if (!iso) return null;
-    var p = iso.split('-');
-    if (p.length !== 3) return null;
-    var end = new Date(+p[0], +p[1] - 1, +p[2], 23, 59, 59);
-    return end.getTime() >= Date.now();
-  }
+  function freeDateText() { return ''; }
+  function freeActive() { return null; }
   function freeOfferText() {
-    var en = lang() === 'en', on = freeActive();
-    if (on === false) return en ? 'free and remote until ' + freeDateText() + ', and that offer has ended'
-                               : 'كان مجانيًا وعن بُعد لحد ' + freeDateText() + '، والعرض ده انتهى';
-    return en ? 'free and remote' : 'مجاني وعن بُعد';
+    return lang() === 'en' ? 'free and remote' : 'مجاني وعن بُعد';
   }
   function freeUntilText() {
-    var en = lang() === 'en', on = freeActive();
-    if (on === null) return en ? 'The free assessment is available now.' : 'العرض المجاني متاح حاليًا.';
-    if (on === false) return en ? 'The free assessment offer ended on ' + freeDateText() + '.'
-                               : 'العرض المجاني انتهى في ' + freeDateText() + '.';
-    return en ? 'The free assessment is available now, until ' + freeDateText() + '.'
-              : 'العرض المجاني متاح حاليًا لحد ' + freeDateText() + '.';
+    return lang() === 'en'
+      ? 'The free initial check is available for a limited number of slots each month.'
+      : 'الفحص المبدئي المجاني متاح لعدد محدود كل شهر.';
   }
   function freeAnswerText() {
-    var en = lang() === 'en', on = freeActive();
-    if (on === false) {
-      return en
-        ? 'The free preliminary assessment was part of an offer that ended on ' + freeDateText() + '. Send your question here and the team will tell you what is available now.'
-        : 'الفحص الأولي المجاني كان ضمن عرض انتهى في ' + freeDateText() + '. اكتب سؤالك هنا والفريق يقولك المتاح دلوقتي.';
-    }
+    var en = lang() === 'en';
     return en
       ? 'free and remote: you send your self-assessment or answers to ten questions, and we come back with the three largest gaps and a plan to close them. No on-site visit and no commitment.'
       : 'مجاني وعن بُعد: تبعت تقييمك الذاتي أو إجابات ١٠ أسئلة، ونرجعلك بأكبر ٣ فجوات وخطة إغلاقها. بلا زيارة ميدانية وبلا التزام.';
@@ -1311,7 +1292,7 @@ var TL = (function () {
       .replace(/\{\{FREE_ANSWER\}\}/g, freeAnswerText());
   }
   function fillTokens(txt, cb) {
-    txt = String(txt).replace(/\{\{FREE\}\}/g, freeDateText());
+    txt = String(txt).replace(/\{\{FREE\}\}/g, lang() === 'en' ? 'available now' : 'متاح حاليًا');
     if (txt.indexOf('{{') === -1) { cb(txt); return; }
     var done = false;
     function go() { if (done) return; done = true; cb(CNT ? subst(txt) : T().dataOff); }
