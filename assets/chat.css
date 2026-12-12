@@ -25,3 +25,10 @@
 .tl-ask input{flex:1;min-width:0;padding:9px 11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;font-size:13.5px;color:#263B37}
 .tl-ask button{border:0;border-radius:10px;background:#0F7A5A;color:#fff;font:inherit;font-weight:700;font-size:13.5px;padding:9px 12px;cursor:pointer}
 .tl-ask button:hover{background:#0B6349}
+
+/* ---- إصلاح عرض صفحات en/hosp-* (ديسمبر 2026) ----
+   نص .ref (الاقتباس الحرفي من المادة) مكتوب white-space:nowrap، فكان بيمدّ
+   الصفحة لعرض 1043–1307px على أي شاشة أقل من كده، والموبايل كان بيصغّر
+   الصفحة كلها عشان تدخل. السطر تحت بيخلّي النص يلتف بدل ما يمدّ الصفحة،
+   على الصفحات الإنجليزية بس (html[lang=en]). العربي زي ما هو. */
+html[lang=en] .ref{white-space:normal;overflow-wrap:anywhere;word-break:break-word}
