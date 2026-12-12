@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+
+
+
+
+<link href="../../assets/favicon-heart.png" rel="icon"/>
+
+
+
+
+
+
+
+
+
+
+<style>
+:root{--primary:#0D6B94;--dark:#09486B;--accent:#E9A13B;--ink:#12242E;--sand:#F6F1E8;--line:#E4DCCF;--muted:#5C6B68;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",system-ui,sans-serif;font-size:17px;line-height:1.8}
+.wrap{max-width:none;margin:0;padding:0 clamp(16px,4vw,72px)}
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;flex-wrap:wrap}
+.brand{font-weight:800;font-size:21px;color:var(--dark);text-decoration:none}
+nav.links{display:flex;gap:16px;flex-wrap:wrap}
+nav.links a{text-decoration:none;color:var(--ink);font-size:15.5px;font-weight:600}
+nav.links a:hover{color:var(--primary)}
+.lang{border:1px solid var(--line);border-radius:10px;padding:5px 12px;text-decoration:none;color:var(--primary);font-weight:700;font-size:14px}
+.hero{padding:56px 0 30px}
+.hero h1{font-size:38px;line-height:1.4;margin:0 0 14px;color:var(--dark);font-weight:800;max-width:820px}
+.hero p{font-size:19px;color:#33413F;max-width:760px;margin:0 0 26px}
+.btn{display:inline-block;text-decoration:none;padding:13px 24px;border-radius:12px;font-weight:700;font-size:16.5px;background:var(--primary);color:#fff}
+.btn.ghost{background:#fff;color:var(--dark);border:1.5px solid var(--dark)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.stat b{font-size:34px;color:var(--primary);display:block;line-height:1.1}
+.stat span{font-weight:700;display:block;margin:6px 0 2px}
+.stat small{color:var(--muted);font-size:13px}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:20px 0 8px}
+.step{background:#fff;border:1px solid var(--line);border-top:4px solid var(--primary);border-radius:12px;padding:14px;font-size:14.5px}
+.step b{display:block;color:var(--dark);margin-bottom:4px}
+.step .n{display:inline-block;background:var(--dark);color:#fff;border-radius:50%;width:24px;height:24px;text-align:center;line-height:24px;font-size:13px;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}
+.chapter{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.chapter .code{display:inline-block;background:var(--primary);color:#fff;border-radius:8px;padding:2px 10px;font-weight:800;font-size:14px;letter-spacing:1px}
+.chapter b{display:block;margin:8px 0 4px;color:var(--dark)}
+.chapter p{margin:0;font-size:14.5px;color:#33413F}
+h2.sec{font-size:27px;color:var(--dark);margin:44px 0 6px}
+p.sub{color:var(--muted);margin:0 0 8px;max-width:780px}
+.aud{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}
+.aud span{background:#EAF3F8;border:1px solid #CFE3EE;border-radius:10px;padding:8px 14px;font-size:14.5px;font-weight:600;color:var(--dark)}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;margin:14px 0}
+th{background:var(--dark);color:#fff;padding:11px 12px;font-size:14.5px;text-align:start}
+td{padding:11px 12px;border-top:1px solid var(--line);font-size:15px;vertical-align:top}
+.free{background:linear-gradient(135deg,#0D6B94,#09486B);color:#fff;border-radius:16px;padding:22px;margin:16px 0}
+.free b{font-size:20px}
+.free .tagf{background:var(--accent);color:#12242E;border-radius:8px;padding:2px 12px;font-weight:800;font-size:14px;margin-inline-start:10px}
+.small{font-size:13.5px;color:var(--muted)}
+.gauge{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;margin:18px 0}
+.q{margin:14px 0;padding:12px;border:1px solid var(--line);border-radius:12px}
+.q b{display:block;margin-bottom:6px;font-size:15.5px}
+.q label{margin-inline-end:16px;font-size:15px;cursor:pointer}
+#result{border-radius:14px;padding:18px;margin-top:14px;display:none}
+.vidnote{border:1.5px dashed var(--line);border-radius:14px;padding:18px;text-align:center;color:var(--muted);margin:26px 0}
+.dash{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px 10px;margin:22px auto;max-width:980px}
+.tabs{margin:22px 0;max-width:900px}
+.tabs>input{position:absolute;opacity:0;pointer-events:none}
+.tabs .tnav{display:flex;flex-wrap:wrap;gap:6px;border-bottom:2px solid var(--line);margin-bottom:20px}
+.tabs .tnav label{padding:10px 16px;font-weight:700;color:var(--muted);cursor:pointer;font-size:15px;border-radius:10px 10px 0 0;border:1px solid transparent;border-bottom:none}
+.tpanel{display:none;padding:4px 2px}
+#t1:checked~.p1,#t2:checked~.p2,#t3:checked~.p3,#t4:checked~.p4,#t5:checked~.p5{display:block}
+#t1:checked~.tnav label[for=t1],#t2:checked~.tnav label[for=t2],#t3:checked~.tnav label[for=t3],#t4:checked~.tnav label[for=t4],#t5:checked~.tnav label[for=t5]{background:#fff;color:var(--dark);border-color:var(--line)}
+.viz{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
+.viz figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:8px}
+.mistake{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-inline-start:4px solid #C0504D;border-radius:12px;padding:12px 16px;margin:10px 0}
+.mistake svg{flex:0 0 auto;margin-top:2px}
+
+.tl{margin:26px 0;max-width:760px}
+.tl .trow{display:flex;gap:18px;align-items:flex-start;margin:0 0 26px}
+.tl .tn{flex:0 0 52px;height:52px;border-radius:50%;background:var(--dark);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px}
+.tl .tb{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;flex:1}
+.tl .tb b{display:block;color:var(--dark);font-size:17px}
+.tl .tb span{font-size:15px;color:#33413F}
+.feature{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;max-width:760px}
+.feature .code{display:inline-block;background:var(--primary);color:#fff;border-radius:8px;padding:3px 14px;font-weight:800;letter-spacing:1px}
+
+
+footer{border-top:1px solid var(--line);margin-top:50px;padding:22px 0;color:var(--muted);font-size:14px}
+@media(max-width:860px){.stats,.grid{grid-template-columns:repeat(2,1fr)}.flow{grid-template-columns:1fr 1fr}}
+
+.app h4{font-size:17.5px;color:var(--dark);margin:22px 0 6px;font-weight:800}
+.app ul{margin:0 0 6px;padding-inline-start:22px}
+.app li{margin:0 0 7px;line-height:1.75}
+.app li.sub{margin-inline-start:18px;color:#33413F;font-size:16px}
+.navtog{display:none}
+.toggle{display:none;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:20px;line-height:1;cursor:pointer;color:var(--dark);flex:0 0 auto}
+@media(max-width:640px){.toggle{display:inline-flex}nav.links{display:none;width:100%;flex-direction:column;gap:0;padding:4px 0 0}nav.links a{padding:10px 2px;border-top:1px solid var(--line)}.navtog:checked~nav.links{display:flex}}
+</style><style>h4[id]{scroll-margin-top:98px}@media(max-width:740px){h4[id]{scroll-margin-top:142px}}@media(max-width:600px){h4[id]{scroll-margin-top:186px}}.toc{border:1px solid var(--line);border-radius:14px;padding:12px 18px 14px;margin:18px 0 10px;background:#fff}.toc>b{display:block;margin-bottom:6px;font-size:16px}.toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:0 30px}@media(min-width:760px){.toc ol{grid-template-columns:repeat(2,1fr)}}.toc li{display:flex;gap:8px;align-items:baseline;font-size:15px;line-height:1.95}.toc .n{color:var(--muted);font-weight:800;font-size:14px;min-width:28px;letter-spacing:.02em}.toc a{color:var(--primary);text-decoration:none;font-weight:600}.toc a:hover{text-decoration:underline}</style><style>h4[id]{scroll-margin-top:98px}@media(max-width:740px){h4[id]{scroll-margin-top:142px}}@media(max-width:600px){h4[id]{scroll-margin-top:186px}}.toc{border:1px solid var(--line);border-radius:14px;padding:12px 18px 14px;margin:18px 0 10px;background:#fff}.toc>b{display:block;margin-bottom:6px;font-size:16px}.toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:0 30px}@media(min-width:760px){.toc ol{grid-template-columns:repeat(2,1fr)}}.toc li{display:flex;gap:8px;align-items:baseline;font-size:15px;line-height:1.95}.toc .n{color:var(--muted);font-weight:800;font-size:14px;min-width:28px;letter-spacing:.02em}.toc a{color:var(--primary);text-decoration:none;font-weight:600}.toc a:hover{text-decoration:underline}</style><link href="../../assets/chat.css" rel="stylesheet"/>
+<title>Chapter APC — Accreditation Requirements and Conditions | Tasleemly</title><meta content="index,follow" name="robots"/><meta content="Tasleemly" property="og:site_name"/><meta content="Chapter APC — Accreditation Requirements and Conditions" property="og:title"/><meta content="https://tasleemly.github.io/en/phc/phc-apc.html" property="og:url"/><link href="https://tasleemly.github.io/en/phc/phc-apc.html" rel="canonical"/><link href="https://tasleemly.github.io/phc-apc.html" hreflang="ar" rel="alternate"/><link href="https://tasleemly.github.io/en/phc/phc-apc.html" hreflang="en" rel="alternate"/><link href="https://tasleemly.github.io/phc-apc.html" hreflang="x-default" rel="alternate"/></head><body><header class="site"><div class="wrap nav">
+<a class="brand" href="../index.html"><img alt="Tasleemly" height="50" src="../../assets/logo-lockup.png" width="153"/></a>
+<input aria-label="Menu" class="navtog" id="navtog" type="checkbox"/><label class="toggle" for="navtog">☰</label><nav class="links"><a href="../index.html">Home</a><a href="../library.html">Chapters</a><a href="../hosp.html">Hospitals</a><a href="../pages/products.html">Services</a><a href="../pages/pricing.html">Prices</a><a href="../pages/order.html">Request</a><a href="../pages/faq.html">FAQ</a><a href="../pages/about.html">About</a><a href="../pages/contact.html">Contact</a><a href="../../phc-apc.html" style="font-weight:700">العربية</a></nav>
+</div></header><main class="wrap"><p class="chrome" style="color:var(--muted);font-size:14px;max-width:820px;margin:0 0 10px">This page is the English version of the Arabic page. The Arabic text is the reference; the codes and the requirement sentences follow the primary care guide.</p><p style="margin:0 0 4px">→ Primary care library</p><h2 class="sec">Chapter APC — Accreditation Requirements and Conditions</h2><p style="color:var(--muted);font-weight:700">Primary healthcare centers and units accreditation standards — second edition 2025</p><section aria-label="فيديو الفصل" class="vidblock" style="margin:20px 0 8px"><div style="width:100%;max-width:400px;margin:0 auto"><div style="position:relative;width:100%;padding-top:177.78%;border-radius:16px;overflow:hidden;background:#0b1a1f;border:1px solid var(--line)"><iframe allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/7lBBfPC4yf4" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0" title="الزيارة التقييمية تقيس ما هو موجود، لا ما كُتب قبلها | اعتماد مراكز الرعاية الأولية | تسلملي"></iframe></div><p style="margin:8px 0 0;font-size:14px;text-align:center"><a href="https://youtu.be/7lBBfPC4yf4" style="color:var(--primary);font-weight:700">The video on YouTube</a></p></div></section><div class="gauge"><b>Introduction</b><p>Accreditation is not a certificate hung on the wall and then forgotten. This chapter gathers three commitments that govern the center's relationship with the General Authority for Healthcare Accreditation and Regulation: that the information the center provides is accurate, complete and on time, that it deals with surveyors by professional standards and declares any conflict of interest, and that it maintains the level of quality after accreditation instead of going back to what it was before it. The guide uses two names for the two stages: initial (provisional) accreditation and final (full) accreditation, as they are two stages the center passes through, not four types of accreditation.</p></div><div class="gauge"><b>The aim, simply</b><p>Accreditation requirements are the minimum of quality, safety and compliance for any primary healthcare center seeking to join the comprehensive health insurance system. The authority builds its decision on what it sees and reads, so if incomplete or late information reaches it, the decision is built on an untrue picture. So: report honestly and in good time, deal with the surveyor as a surveyor and not as a guest, and declare a conflict of interest before it is discovered. And after accreditation the center is expected to maintain the same level of quality it achieved or improve it in every later visit, and this commitment does not apply to the first visit for provisional accreditation.</p></div><h3>On the ground</h3><p>A primary healthcare center added a dental clinic and expanded the immunisation room, and did not notify the authority within thirty days, so the expansion did not appear in the file, and it appeared in the next visit, so it became evidence of compliance that was not met and was referred to the accreditation committee. And before the visit the center's director discovered that one of the surveyors worked at a body partnering with a member of the board of directors, so he notified the authority and attached what proved the relationship. And after accreditation the center set a calendar for assessing compliance at least every three months, and each time recorded the observations, the gaps and the plan to correct them, and it published no news about the accreditation or the new service before the authority's approval, and it displayed the gold accreditation seal at the center's entrance and on its website.</p><h3>Steps for implementation</h3><div class="app"><h4>First: accurate and complete information for the authority</h4><ul><li>The center must provide the General Authority for Healthcare Accreditation and Regulation with accurate and complete information during all stages of the accreditation process.</li><li>The center must provide the authority with accurate and complete information between accreditation visits.</li><li>The center must notify the authority within thirty days of any structural changes in the center, or a change in the scope of work, or the addition or removal of medical services by more than one fifth of its scope, or expansions in the building, or demolition works.</li><li>The center must give the authority access to the assessment results and reports of any assessment organisation.</li><li>The information the center provides about its structure, scope of work, building, governance, licences and the reports of external assessors must be accurate, complete and on time.</li><li>The center must take part in the accreditation process honestly, with integrity and transparency.</li><li>The center should notify the authority of any changes that occur to it, and of any reports it receives from external authorities.</li></ul><h4>Second: professional standards before and during the survey</h4><ul><li>The center must notify the authority of any conflict of interest between the surveyors and the center, with evidence provided, before or during the survey processes, if it could affect any of the following:</li><li class="sub">a) Integrity;</li><li class="sub">b) Objectivity;</li><li class="sub">c) Professional competence;</li><li class="sub">d) Confidentiality;</li><li class="sub">e) Respect.</li><li>The center must maintain professional standards in dealing with surveyors during the survey processes.</li><li>The center must ensure, during the survey processes, that the environment poses no risks to the safety or security of the surveyors.</li><li>The center must respect the confidentiality and sensitivity of the survey process.</li><li>The center may not publish any media statement or social media content without the authority's approval.</li><li>The center must display the gold accreditation seal issued by the authority in a prominent place such as the facility's entrance, the website, official external documents and advertisements.</li></ul><h4>Third: maintaining compliance with the accreditation standards</h4><ul><li>The center must establish a process for assessing the extent of compliance with the initial accreditation/final accreditation standards at least every three months.</li><li>The center must take action based on all the observations and reports it receives from the authority during the provisional accreditation/full accreditation period.</li><li>The center must respond to all the authority's requirements and reports in good time.</li><li>The center must show, using monitoring tools, compliance with the authority's safety requirements, and deal with the gaps identified.</li><li>After accreditation the center must maintain the same level of quality it achieved or improve it during all later accreditation visits.</li></ul></div><h3>Evidence of compliance</h3><ul><li>Notifications of structural changes, changes in the scope of work, expansions and demolition within thirty days.</li><li>The center gives the authority access to the assessment results and reports of any assessment organisation.</li><li>The center notifies the authority of any conflict of interest with evidence provided, before or during the survey processes.</li><li>Procedures for receiving surveyors and for their safety and security inside the center.</li><li>The record of media publication approvals and approvals of the published material.</li><li>The gold accreditation seal displayed at the entrance, on the website, in official documents and in advertisements.</li><li>The periodic assessment plan and its minutes.</li><li>The corrective action plans and the responses to the authority's reports.</li></ul><h3>Mistakes referred to the accreditation committee</h3><ul><li>A center adding a service or an expansion and not notifying the authority, so information not in the file appears in the visit.</li><li>The file is prettified on the day of the visit only, then goes back as it was afterwards.</li><li>A known conflict of interest that is not declared, so the matter turns from an observation into a doubt about integrity.</li><li>News on the center's page saying it has been accredited, without the authority's approval.</li><li>The accreditation seal in a drawer or in an old photograph, not at the entrance and on the website.</li><li>A periodic assessment on paper every three months with no observations and no corrective actions.</li><li>The authority's reports received and filed with no corrective action plan or response in good time.</li><li>A visit environment unsafe for the surveyor in terms of corridors, stairs or wiring, with no remedy.</li></ul><div class="gauge"><b>For the facility and for staff</b><p style="margin:6px 0">For the facility: one record of the information and reports sent to the authority, notification of changes within thirty days, a record of conflicts of interest, publication approvals, the accreditation seal displayed at the entrance and on the website, and a periodic assessment every three months with minutes and corrective actions.</p><p style="margin:6px 0">For staff: never prettify the file on the day of the visit, answer the surveyor's question with what is in the record and not with what you expect, notify management immediately of any relationship or conflict of interest, and stay within the limits of what is published about the center.</p></div><p class="authbadge chrome">From Tasleemly — a practical reading, not the text of the guide</p><p style="font-size:13.5px;color:var(--muted);margin:10px 0 0">The codes on this page are from the second edition 2025 of the primary care guide; where no code is cited, the text is a practical reading, not a verbatim quotation.</p></main><footer style="border-top:1px solid var(--line);background:transparent"><div class="wrap" style="color:var(--muted)">Tasleemly © 2026 — GAHAR accreditation readiness. Standards content is educational, from official published sources.</div><div class="wrap" style="margin-top:8px">Follow us: <a href="https://www.youtube.com/@Tasleemly">YouTube</a> · <a href="https://www.linkedin.com/company/147066011/">LinkedIn</a> · <a href="https://www.facebook.com/tasleemly">Facebook</a> · <a href="https://tasleemly.github.io/">Website</a></div></footer><script src="../../assets/chat.js?v=3"></script>
+</body></html>
