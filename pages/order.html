@@ -37,7 +37,7 @@
   <div id="pane_order">
   <label for="svc" style="font-size:14px;color:#5C6B68">الخدمة</label>
   <select id="svc" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px">
-    <option value="">— اختر —</option><option value="free" data-name="فحص الجاهزية الأولية المجاني" data-free="1" data-eg="بلا رسوم" data-sa="بلا رسوم" data-ae="بلا رسوم" data-qa="بلا رسوم" data-kw="بلا رسوم">فحص الجاهزية الأولية المجاني (عن بُعد) — بلا رسوم</option><option value="gap" data-name="تقييم فجوات وقراءة أولية" data-eg="6,000–9,000" data-sa="3,000–5,000" data-ae="7,000–9,000" data-qa="7,000–9,000" data-kw="600–750">تقييم فجوات وقراءة أولية</option><option value="evidence" data-name="بناء ملف الأدلة" data-eg="25,000–40,000" data-sa="12,000–20,000" data-ae="11,000–18,000" data-qa="11,000–18,000" data-kw="900–1,500">بناء ملف الأدلة</option><option value="mock" data-name="الزيارة التقييمية" data-eg="12,000–18,000" data-sa="6,000–9,000" data-ae="9,000–15,000" data-qa="9,000–15,000" data-kw="750–1,250">الزيارة التقييمية</option><option value="analytics" data-name="تحليل بيانات ومؤشرات شهري" data-eg="4,000–7,000 / شهر" data-sa="2,000–3,500 / شهر" data-ae="2,000–4,000 / شهر" data-qa="2,000–4,000 / شهر" data-kw="170–330 / شهر">تحليل بيانات ومؤشرات شهري</option>
+    <option value="">— اختر —</option><option value="free" data-name="فحص الجاهزية الأولية المجاني" data-free="1" data-eg="بلا رسوم" data-sa="بلا رسوم" data-ae="بلا رسوم" data-qa="بلا رسوم" data-kw="بلا رسوم">فحص الجاهزية الأولية المجاني (عن بُعد) — بلا رسوم</option><option value="gap" data-name="تقييم فجوات وقراءة أولية" data-fixed="1" data-eg="6,000" data-sa="التسعير حسب الدولة وحجم المنشأة — تواصل معنا" data-ae="التسعير حسب الدولة وحجم المنشأة — تواصل معنا" data-qa="التسعير حسب الدولة وحجم المنشأة — تواصل معنا" data-kw="التسعير حسب الدولة وحجم المنشأة — تواصل معنا">تقييم فجوات وقراءة أولية</option><option value="evidence" data-name="بناء ملف الأدلة" data-eg="25,000–40,000" data-sa="12,000–20,000" data-ae="11,000–18,000" data-qa="11,000–18,000" data-kw="900–1,500">بناء ملف الأدلة</option><option value="mock" data-name="الزيارة التقييمية" data-eg="12,000–18,000" data-sa="6,000–9,000" data-ae="9,000–15,000" data-qa="9,000–15,000" data-kw="750–1,250">الزيارة التقييمية</option><option value="analytics" data-name="تحليل بيانات ومؤشرات شهري" data-fixed="1" data-eg="4,000 / شهر" data-sa="التسعير حسب الدولة وحجم المنشأة — تواصل معنا" data-ae="التسعير حسب الدولة وحجم المنشأة — تواصل معنا" data-qa="التسعير حسب الدولة وحجم المنشأة — تواصل معنا" data-kw="التسعير حسب الدولة وحجم المنشأة — تواصل معنا">تحليل بيانات ومؤشرات شهري</option>
   </select>
   <p style="font-size:13px;color:#5C6B68;margin:-8px 0 14px">قبل الشراء: فحص الجاهزية الأولية مجاني وعن بُعد، وعدد المقاعد محدودة كل شهر — اختاره من القائمة الأولى فوق.</p>
   <label for="cty" style="font-size:14px;color:#5C6B68">الدولة</label>
@@ -113,7 +113,7 @@
     var c=cty.value;
     if(!CUR[c]){ plist.innerHTML='<b>دولة أخرى:</b> يُحدَّد السعر في عرض مكتوب بعد فحص الجاهزية الأولية.'; return; }
     var h='<b style="color:#09486B">أسعار الخدمات في '+cty.selectedOptions[0].textContent+' (نطاقات تُثبَّت كتابة في العرض):</b><ul style="margin:8px 0 0;padding-inline-start:20px">';
-    for(var i=0;i<svc.options.length;i++){ var o=svc.options[i]; if(!o.value) continue; if(o.dataset.free){ h+='<li>'+o.dataset.name+': <b>بلا رسوم</b></li>'; continue; } h+='<li>'+o.dataset.name+': <b dir="ltr">'+o.dataset[c]+'</b> '+CUR[c]+'</li>'; }
+    for(var i=0;i<svc.options.length;i++){ var o=svc.options[i]; if(!o.value) continue; if(o.dataset.free){ h+='<li>'+o.dataset.name+': <b>بلا رسوم</b></li>'; continue; } var v=o.dataset[c]||''; h+='<li>'+o.dataset.name+': <b'+(/\d/.test(v)?' dir="ltr"':'')+'>'+v+'</b>'+(/\d/.test(v)?(' '+CUR[c]):'')+'</li>'; }
     plist.innerHTML=h+'</ul>';
   }
   function pr(){
@@ -131,7 +131,10 @@
     if(!p){ sum.textContent='لم تختر خدمة بعد'; return; }
     var c=cty.value, t=o.dataset.name+' — ';
     if(o.dataset.free){ sum.textContent=t+'بلا رسوم، عن بُعد، وعدد المقاعد محدودة كل شهر'; return; }
-    if(CUR[c]&&p.n){ t+='يبدأ من '+fmt(p.n)+' '+CUR[c]; }
+    var rv=o.dataset[c]||'', unit='', parts=rv.split('/');
+    if(parts.length>1) unit=' /'+parts[1];
+    if(CUR[c]&&p.n){ t+=(o.dataset.fixed?'':'يبدأ من ')+fmt(p.n)+' '+CUR[c]+unit; }
+    else if(rv&&!/\d/.test(rv)){ t+=rv; }
     else { t+='يُحدَّد السعر في عرض مكتوب بعد فحص الجاهزية الأولية'; }
     if(active&&p.label&&CUR[c]){ t+=' (بعد خصم '+p.label+')'; }
     sum.textContent=t;
