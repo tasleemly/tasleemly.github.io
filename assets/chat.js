@@ -135,7 +135,8 @@ var TL = (function () {
       ['video', 2], ['videos', 2], ['youtube', 3]
     ] },
     { id: 'phc_en', w: [
-      ['primary care', 3], ['primary-care', 3], ['phc', 2], ['in english', 2], ['english', 2]
+      ['primary care', 3], ['primary-care', 3], ['phc', 2], ['in english', 3], ['english', 2],
+      ['بالانجليزي', 3], ['بالإنجليزي', 3], ['انجليزي', 2], ['إنجليزي', 2], ['النسخه الانجليزيه', 3], ['النسخة الإنجليزية', 3]
     ] },
     { id: 'posts', w: [
       ['بوست', 3], ['بوستات', 3], ['منشور', 3], ['منشورات', 3], ['صفحتكم', 3], ['لينكدإن', 3], ['لينكدان', 3],
@@ -436,7 +437,7 @@ var TL = (function () {
    "مراكز رعايه اوليه",
    "مستشفيات بس"
   ],
-  "a": "مع الاتنين: دليل المستشفيات إصدار ٢٠٢٥ ({{HOSP_CH}} فصل)، ودليل مراكز وحدات الرعاية الأولية الإصدار الثاني ٢٠٢٥ ({{PHC_CH}} فصل).",
+  "a": "مع الاتنين: دليل المستشفيات إصدار ٢٠٢٥ ({{HOSP_CH}} فصل)، ودليل مراكز وحدات الرعاية الأولية الإصدار الثاني ٢٠٢٥ ({{PHC_CH}} فصل). والاتنين منشورين بالإنجليزي كمان بصفحات كاملة: ١٧ صفحة للمستشفيات (منها صفحة متطلبات السلامة) و١٥ صفحة للرعاية الأولية.",
   "s": "hosp.html + phc.html"
  },
  {
@@ -837,7 +838,7 @@ var TL = (function () {
  },
  {
   "k": ["clinics", "primary care centres", "hospitals only", "primary care"],
-  "a": "Both: the hospital guide, 2025 edition ({{HOSP_CH}} chapters), and the primary care centres and units guide, second edition 2025 ({{PHC_CH}} chapters).",
+  "a": "Both: the hospital guide, 2025 edition ({{HOSP_CH}} chapters), and the primary care centres and units guide, second edition 2025 ({{PHC_CH}} chapters). Both are published in English as full pages too: 17 hospital pages (including the safety-requirements page) and 15 primary care pages.",
   "s": "hosp.html + phc.html"
  },
  {
