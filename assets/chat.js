@@ -176,7 +176,7 @@ var TL = (function () {
       videoOf: 'فيديو الفصل على يوتيوب',
       videos: '{{VIDEO_BODY}}\n\nالقناة: https://www.youtube.com/@Tasleemly',
       posts: 'بننشر على لينكدإن وفيسبوك بنفس ترتيب الفصول:\nhttps://www.linkedin.com/company/147066011/\nhttps://www.facebook.com/tasleemly',
-      phc_en: 'فصول المستشفيات منشورة بالإنجليزي كمان. فصول الرعاية الأولية منشورة بالعربي بس، وكل صفحة إنجليزية فيها لينك للنسخة العربية.',
+      phc_en: 'فصول المستشفيات منشورة بالإنجليزي كمان، والرعاية الأولية كمان: ١٤ فصل وقسم APC بصفحات إنجليزية كاملة (١٥ صفحة) في مكتبة الرعاية الأولية.',
       emailAsk: 'بريدك أنت (للرد عليك)',
       emailBtn: 'ابعت السؤال',
       emailSent: 'وصل سؤالك لفريق تسلملي، والرد يصلك على بريدك.',
@@ -240,7 +240,7 @@ var TL = (function () {
       videoOf: 'Chapter video on YouTube',
       videos: '{{VIDEO_BODY}}\n\nChannel: https://www.youtube.com/@Tasleemly',
       posts: 'We post on LinkedIn and Facebook in the same chapter order:\nhttps://www.linkedin.com/company/147066011/\nhttps://www.facebook.com/tasleemly',
-      phc_en: 'Hospital chapters are published in English as well. Primary care chapters are published in Arabic only, and every English page links to the Arabic version.',
+      phc_en: 'Hospital chapters are published in English, and the primary care chapters are too: 14 chapters plus the APC section as full English pages (15 pages) in the primary care library.',
       emailAsk: 'Your email (we reply to you)',
       emailBtn: 'Send the question',
       emailSent: 'Your question reached the Tasleemly team, and the reply will come to your email.',
@@ -586,7 +586,7 @@ var TL = (function () {
    "بالانجليزي",
    "english"
   ],
-  "a": "أيوه، فصول المستشفيات متاحة بالإنجليزي بصفحات كاملة، وفصول الرعاية الأولية منشورة بالعربي بس. وفي كل صفحة إنجليزية لينك للنسخة العربية.",
+  "a": "أيوه: فصول المستشفيات متاحة بالإنجليزي بصفحات كاملة، والرعاية الأولية كمان — ١٤ فصل وقسم APC بصفحات إنجليزية كاملة (١٥ صفحة) في مكتبة الرعاية الأولية. وفي كل صفحة إنجليزية لينك للنسخة العربية.",
   "s": "en/chapters.html"
  },
  {
@@ -922,7 +922,7 @@ var TL = (function () {
  },
  {
   "k": ["english version", "in english", "arabic only"],
-  "a": "Yes, the hospital chapters are available in English as full pages, and the primary care chapters are published in Arabic only. Every English page has a link to the Arabic version.",
+  "a": "Yes: the hospital chapters are available in English as full pages, and so is primary care — 14 chapters plus the APC section as full English pages (15 pages) in the primary care library. Every English page also links to the Arabic version.",
   "s": "en/chapters.html"
  },
  {
@@ -1126,9 +1126,11 @@ var TL = (function () {
       if (en) return c.pages - (c.safety || 0) + ' chapters: ' + c.full + ' in full standard-by-standard text, ' + c.article + ' as analysis pages, and a separate safety-requirements page (' + (c.safetyCodes || []).join('') + ')';
       return num(c.pages - (c.safety || 0)) + ' فصلًا: ' + num(c.full) + ' بالنص الكامل معيارًا بمعيار و' + num(c.article) + ' بصفحات تحليل عملية، وصفحة مستقلة لمتطلبات السلامة \u2066' + (c.safetyCodes || []).join('') + '\u2069';
     }
-    var ca = (CNT && CNT.ar && CNT.ar.phc) || c;
+    var ca = c || (CNT && CNT.ar && CNT.ar.phc) || null;
     var n = ca ? (ca.pages - (ca.safety || 0)) : 0;
-    if (en) return n ? (n + ' chapters, published in Arabic only') : 'published in Arabic only';
+    if (en) return n
+      ? (n + ' chapters in English — the primary care chapters plus the APC section, on ' + ca.pages + ' pages — with a separate safety-requirements page (' + (ca.safetyCodes || []).join('') + ')')
+      : 'published in Arabic only';
     if (!ca) return 'فصول الرعاية الأولية منشورة على صفحة المكتبة';
     return num(n) + ' فصل عربي منشور' + (ca.safety ? '، وصفحة متطلبات السلامة \u2066' + (ca.safetyCodes || []).join('') + '\u2069' : '');
   }
