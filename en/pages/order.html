@@ -117,61 +117,7 @@
   function tryApply(c){var p=find(c);if(!c||!c.trim()){active=null;pmsg.textContent='';upd();return;}
     if(p&&p.gulf&&!(cty.value==='sa'||cty.value==='ae'||cty.value==='qa'||cty.value==='kw')){active=null;pmsg.style.color='#A3462B';pmsg.textContent='This code is for Gulf facilities only — choose your country first.';}
     else if(p){active=p;pmsg.style.color='#09486B';pmsg.textContent='Applied '+p.code+' — '+p.note;}else{active=null;pmsg.style.color='#5C6B68';pmsg.textContent='We will review this code with your request and confirm the discount in the written offer if valid.';}upd();}
-    function orgBlock(){var L=[],n=document.getElementById('org_name').value.trim(),c=document.getElementById('org_city').value.trim(),s=document.getElementById('org_size').value,a=document.getElementById('acc_stage').value;
-    if(n)L.push('Facility: '+n); if(c)L.push('City/governorate: '+c); if(s)L.push('Staff or beds: '+s); if(a)L.push('Accreditation stage: '+a);
-    return L.length?('\n\n— Facility —\n'+L.join('\n')):'';}
-function payload(){var o=svc.selectedOptions[0],p=pr();
-    return {name:nm.value.trim(),email:em.value.trim(),details:dt.value.trim()+orgBlock(),
-      org_name:document.getElementById('org_name').value.trim(),org_city:document.getElementById('org_city').value.trim(),org_size:document.getElementById('org_size').value,acc_stage:document.getElementById('acc_stage').value,service:o?o.dataset.name:'',service_id:svc.value,
-      country:cty.selectedOptions[0].textContent,promo:(active?active.code:pin.value.trim().toUpperCase()),price_value:(p&&CUR[p.c])?p.n:0,price_currency:CUR[p?p.c:'']||'',
-      token:TOKEN,t0:T0,website:document.getElementById('hp_xq28').value,page:location.href};}
-  function text(){var d=payload();return ['Service request — Tasleemly','Name: '+d.name,'Email: '+d.email,'Service: '+d.service,
-    'Country: '+d.country,'Quoted: '+(d.price_value?('from '+fmt(d.price_value)+' '+d.price_currency):'after the free initial readiness check')+(d.promo?' — code '+d.promo:''),'Details: '+d.details].join(String.fromCharCode(10));}
-  function validate(){var d=payload();
-    if(!d.service_id){err.textContent='Choose a service first.';return false;}
-    if(!d.name){err.textContent='Enter your name.';return false;}
-    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)){err.textContent='Enter a valid email so we can reply.';return false;}
-    if(dt.value.trim().length<10){err.textContent='Tell us at least a line about the request.';return false;}
-    err.textContent='';return true;}
-  function offerCopy(){var t=text();if(navigator.clipboard){navigator.clipboard.writeText(t);}ok.style.display='block';
-    ok.innerHTML='Request ready and copied. Email it to '+mailtoLink()+' and we will confirm to '+esc(em.value.trim())+'.';}
-  send.addEventListener('click',function(){if(!validate())return;
-    if(!ENDPOINT){err.textContent='Form delivery is not available right now. Copy the request and email it to '+CONTACT+'.';offerCopy();return;}
-    send.disabled=true;send.textContent='Sending…';
-    fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload())})
-      .then(function(r){return r.json();}).then(function(j){send.disabled=false;send.textContent='Send request';
-        if(j&&j.ok){ok.style.display='block';ok.textContent='Request received. We reply to '+payload().email+' within one business day.';}
-        else{err.textContent=((j&&j.message_en)?j.message_en+' ':'Could not send. ')+'You can also copy the request and email it to '+CONTACT+'.';offerCopy();}})
-      .catch(function(){send.disabled=false;send.textContent='Send request';err.textContent='Connection failed. Copy the request and email it to '+CONTACT+'.';offerCopy();});});
-  copy.addEventListener('click',function(){if(validate())offerCopy();});
-  apply.addEventListener('click',function(){tryApply(pin.value);});
-  svc.addEventListener('change',upd);
-  cty.addEventListener('change',function(){ tryApply(pin.value); renderPrices(); });
-  var q=new URLSearchParams(location.search),qc=q.get('promo'),qs=q.get('svc'),qy=q.get('cty');
-  if(qs){for(var i=0;i<svc.options.length;i++){if(svc.options[i].value===qs)svc.selectedIndex=i;}}
-  if(qy){for(var j=0;j<cty.options.length;j++){if(cty.options[j].value===qy)cty.selectedIndex=j;}}
-  if(qc){pin.value=qc;tryApply(qc);}else{upd();}
-  renderPrices();
-})();
-</script>
-<footer class="site"><div class="wrap">
-<strong>Tasleemly</strong> — Accreditation readiness with evidence, not promises.<br>
-<a href="order.html">Send a request</a>
-<div class="note">The gap assessment and the monthly data and KPI analysis are set prices in Egypt; the evidence file build and the assessment visit are ranges set by facility size and specialty, fixed in writing in each engagement&#x27;s offer. Outside Egypt, prices are set in writing by country.</div></div><div class='wrap' style="margin-top:8px">Follow us: <a href="https://www.youtube.com/@Tasleemly">YouTube</a> · <a href="https://www.linkedin.com/company/147066011/">LinkedIn</a> · <a href="https://www.facebook.com/tasleemly">Facebook</a> · <a href="https://tasleemly.github.io/">Website</a></div><div style="margin-top:8px"><a href="privacy.html">Privacy Policy</a></div></footer>
-<script src="../../assets/site.js"></script>
-<script src="../../assets/endpoint.js"></script>
-<script>
-(function(){
-  var EP=(window.TL_EP||"https://script.google.com/macros/s/AKfycbz4Ufdvlv4lGkhSeVajayEjhlaBU0ZD_LH-36zd2g_7AdMZ1-P_zevN5WazrYaQTVAd/exec"), TOKEN=(window.TL_TOKEN||"N8w-a6SgUGEmaiqDuqZHNp-E"), CONTACT="tasleemly.team@gmail.com", T0=Date.now(), can=false;
-  var bO=document.getElementById('tb_order'), bI=document.getElementById('tb_inq'),
-      pO=document.getElementById('pane_order'), pI=document.getElementById('pane_inq');
-  if(!bO||!bI||!pO||!pI) return;
-  function paint(o){
-    bO.className='btn '+(o?'primary':'ghost'); bI.className='btn '+(o?'ghost':'primary');
-    bO.setAttribute('aria-pressed',o?'true':'false'); bI.setAttribute('aria-pressed',o?'false':'true');
-    pO.style.display=o?'':'none'; pI.style.display=o?'none':'';
-  }
-  bO.addEventListener('click',function(){ paint(true); });
+    bO.addEventListener('click',function(){ paint(true); });
   bI.addEventListener('click',function(){ paint(false); });
   var nm=document.getElementById('qn'), em=document.getElementById('qe'),
       qq=document.getElementById('qq'), err=document.getElementById('qerr'), ok=document.getElementById('qok'),
