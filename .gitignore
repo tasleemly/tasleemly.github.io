@@ -1,0 +1,38 @@
+# وسائط ثقيلة: ممنوع رفع فيديو أو بريفيو على أي ريبو (قاعدة حسام)
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.m4a
+
+# ملفات تصميم كبيرة
+*.psd
+*.ai
+*.aep
+*.prproj
+*.sketch
+*.fig
+
+# أرشيف ونسخ مؤقتة
+*.zip
+*.7z
+*.rar
+*.bak
+*.tmp
+~$*
+
+# ملفات النظام والمحرّرات
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# مخرجات أدوات
+node_modules/
+__pycache__/
+*.pyc
