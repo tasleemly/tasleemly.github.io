@@ -91,7 +91,7 @@
     var c=cty.value;
     if(!CUR[c]){ plist.innerHTML='<b>Other country:</b> the price is set in a written offer after the free initial readiness check.'; return; }
     var h='<b style="color:#09486B">Service prices in '+cty.selectedOptions[0].textContent+(c==='eg'?' — the gap assessment and the monthly analysis are set prices; the evidence build and the assessment visit are ranges fixed in writing in the offer:':' — set in writing in the offer:')+'</b><ul style="margin:8px 0 0;padding-inline-start:20px">';
-    for(var i=0;i<svc.options.length;i++){ var o=svc.options[i]; if(!o.value) continue; if(o.dataset.free){ h+='<li>'+o.dataset.name+': <b>No fee</b></li>'; continue; } var v=o.dataset[c]||''; h+='<li>'+o.dataset.name+': <b'+(/\d/.test(v)?' dir="ltr"':'')+'>'+v+'</b>'+(/\d/.test(v)?(' '+CUR[c]):'')+'</li>'; }
+    for(var i=0;i<svc.options.length;i++){ var o=svc.options[i]; if(!o.value) continue; if(o.dataset.free){ h+='<li>'+o.dataset.name+': <b>No fee</b></li>'; continue; } var v=o.dataset[c]||'', vp=v.split('/'), vt=vp[0].trim(), vu=vp.length>1?(' / '+vp[1].trim()):''; h+='<li>'+o.dataset.name+': <b'+(/\d/.test(v)?' dir="ltr"':'')+'>'+vt+'</b>'+(/\d/.test(v)?(' '+CUR[c]):'')+vu+'</li>'; }
     plist.innerHTML=h+'</ul>';
   }
   function pr(){var o=svc.selectedOptions[0];if(!o||!o.value)return null;var c=cty.value,raw=CUR[c]?o.dataset[c]:'',n=num(raw),r={n:n,c:c,label:''};
