@@ -50,6 +50,28 @@
     <option value="other">دولة أخرى</option>
   </select>
   <div id="plist" style="background:#F8F6F1;border:1px solid #E4DCCF;border-radius:12px;padding:12px 14px;margin:0 0 14px;font-size:14px;color:#263B37"></div>
+  <label for="org_name" style="font-size:14px;color:#5C6B68">اسم المنشأة <span style="font-weight:400;color:#8A9694">(مستحسن)</span></label>
+  <input id="org_name" type="text" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="اسم المنشأة كما هو في الترخيص">
+  <div class="row2">
+    <div><label for="org_city" style="font-size:14px;color:#5C6B68">المدينة / المحافظة (اختياري)</label>
+      <input id="org_city" type="text" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="المدينة أو المحافظة"></div>
+    <div><label for="org_size" style="font-size:14px;color:#5C6B68">عدد العاملين أو الأسرّة (اختياري)</label>
+      <select id="org_size" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px">
+        <option value="">—</option>
+        <option value="أقل من ٥٠">أقل من ٥٠</option>
+        <option value="٥٠–٢٠٠">٥٠–٢٠٠</option>
+        <option value="أكثر من ٢٠٠">أكثر من ٢٠٠</option>
+        <option value="مش متأكد">مش متأكد</option>
+      </select></div>
+  </div>
+  <label for="acc_stage" style="font-size:14px;color:#5C6B68">مرحلة الاعتماد الحالية (اختياري)</label>
+  <select id="acc_stage" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px">
+    <option value="">—</option>
+    <option value="لسه ما بدأناش">لسه ما بدأناش</option>
+    <option value="بدأنا التسجيل">بدأنا التسجيل</option>
+    <option value="في التقييم المبدئي">في التقييم المبدئي</option>
+    <option value="معتمدين ونحتاج تجديد">معتمدين ونحتاج تجديد</option>
+  </select>
   <div class="row2">
     <div><label for="nm" style="font-size:14px;color:#5C6B68">اسمك</label>
       <input id="nm" type="text" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="الاسم كما تحب أن نناديك"></div>
@@ -147,10 +169,20 @@
     else { active=null; pmsg.style.color='#5C6B68'; pmsg.textContent='سيُراجَع الكود مع طلبك، ويُثبَّت الخصم في العرض المكتوب إن كان صالحًا.'; }
     upd();
   }
-  function payload(){
+    function orgBlock(){
+    var L=[], n=document.getElementById('org_name').value.trim(), c=document.getElementById('org_city').value.trim(),
+        s=document.getElementById('org_size').value, a=document.getElementById('acc_stage').value;
+    if(n) L.push('المنشأة: '+n);
+    if(c) L.push('المدينة/المحافظة: '+c);
+    if(s) L.push('عدد العاملين أو الأسرّة: '+s);
+    if(a) L.push('مرحلة الاعتماد الحالية: '+a);
+    return L.length?('\n\n— بيانات المنشأة —\n'+L.join('\n')):'';
+  }
+function payload(){
     var o=svc.selectedOptions[0], p=pr();
     return {
-      name:nm.value.trim(), email:em.value.trim(), details:dt.value.trim(),
+      name:nm.value.trim(), email:em.value.trim(), details:dt.value.trim()+orgBlock(),
+      org_name:document.getElementById('org_name').value.trim(), org_city:document.getElementById('org_city').value.trim(), org_size:document.getElementById('org_size').value, acc_stage:document.getElementById('acc_stage').value,
       service:o?o.dataset.name:'', service_id:svc.value, promo:(active?active.code:pin.value.trim().toUpperCase()),
       country:cty.selectedOptions[0].textContent, price_value:(p&&CUR[p.c])?p.n:0, price_currency:CUR[p?p.c:'']||'',
       token:TOKEN, t0:T0, website:document.getElementById('hp_xq28').value,
@@ -170,7 +202,7 @@
     if(!d.service_id){ err.textContent='اختر الخدمة أولًا.'; return false; }
     if(!d.name){ err.textContent='اكتب اسمك.'; return false; }
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)){ err.textContent='اكتب بريدًا صحيحًا ليصلك الرد.'; return false; }
-    if(d.details.length<10){ err.textContent='اكتب سطرين عن طلبك على الأقل.'; return false; }
+    if(dt.value.trim().length<10){ err.textContent='اكتب سطرين عن طلبك على الأقل.'; return false; }
     err.textContent=''; return true;
   }
   function offerCopy(){
