@@ -113,7 +113,7 @@
     var c=cty.value;
     if(!CUR[c]){ plist.innerHTML='<b>دولة أخرى:</b> يُحدَّد السعر في عرض مكتوب بعد فحص الجاهزية الأولية.'; return; }
     var h='<b style="color:#09486B">أسعار الخدمات في '+cty.selectedOptions[0].textContent+(c==='eg'?' — التقييم والتحليل الشهري سعران ثابتان، والباقي نطاقات تُثبَّت كتابةً في العرض:':' — تُحدَّد كتابةً في العرض:')+'</b><ul style="margin:8px 0 0;padding-inline-start:20px">';
-    for(var i=0;i<svc.options.length;i++){ var o=svc.options[i]; if(!o.value) continue; if(o.dataset.free){ h+='<li>'+o.dataset.name+': <b>بلا رسوم</b></li>'; continue; } var v=o.dataset[c]||''; h+='<li>'+o.dataset.name+': <b'+(/\d/.test(v)?' dir="ltr"':'')+'>'+v+'</b>'+(/\d/.test(v)?(' '+CUR[c]):'')+'</li>'; }
+    for(var i=0;i<svc.options.length;i++){ var o=svc.options[i]; if(!o.value) continue; if(o.dataset.free){ h+='<li>'+o.dataset.name+': <b>بلا رسوم</b></li>'; continue; } var v=o.dataset[c]||'', vp=v.split('/'), vt=vp[0].trim(), vu=vp.length>1?(' / '+vp[1].trim()):''; h+='<li>'+o.dataset.name+': <b'+(/\d/.test(v)?' dir="ltr"':'')+'>'+vt+'</b>'+(/\d/.test(v)?(' '+CUR[c]):'')+vu+'</li>'; }
     plist.innerHTML=h+'</ul>';
   }
   function pr(){
