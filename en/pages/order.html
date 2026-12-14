@@ -73,7 +73,7 @@
 </div></div></section>
 <script>
 (function(){
-  var PROMOS=[{"code": "WELCOME10", "type": "percent", "value": 10, "note": "10% launch discount — single use only"}, {"code": "REF10", "type": "percent", "value": 10, "note": "10% referral discount — activated after the referrer confirms"}, {"code": "GULF10", "type": "percent", "value": 10, "gulf": true, "note": "10% for Gulf facilities — single use only"}, {"code": "EARLY10", "type": "percent", "value": 10, "note": "10% early-booking discount — single use only"}], ENDPOINT="https://script.google.com/macros/s/AKfycbwWFRf37HuV6BM8vjqBzjRyc0hoenHpAbX9SGPdyB1uOUM6y98e7QHlTJof-D_q7JGg/exec", TOKEN="N8w-a6SgUGEmaiqDuqZHNp-E";
+  var PROMOS=[{"code": "WELCOME10", "type": "percent", "value": 10, "note": "10% launch discount — single use only"}, {"code": "REF10", "type": "percent", "value": 10, "note": "10% referral discount — activated after the referrer confirms"}, {"code": "GULF10", "type": "percent", "value": 10, "gulf": true, "note": "10% for Gulf facilities — single use only"}, {"code": "EARLY10", "type": "percent", "value": 10, "note": "10% early-booking discount — single use only"}], ENDPOINT="https://script.google.com/macros/s/AKfycbz4Ufdvlv4lGkhSeVajayEjhlaBU0ZD_LH-36zd2g_7AdMZ1-P_zevN5WazrYaQTVAd/exec", TOKEN="N8w-a6SgUGEmaiqDuqZHNp-E";
   var T0=Date.now(),CONTACT='tasleemly.team@gmail.com';
   var svc=document.getElementById('svc'),nm=document.getElementById('nm'),em=document.getElementById('em'),dt=document.getElementById('dt'),
       pin=document.getElementById('promo'),pmsg=document.getElementById('pmsg'),apply=document.getElementById('apply'),sum=document.getElementById('sum'),
@@ -147,9 +147,10 @@
 <a href="order.html">Send a request</a>
 <div class="note">The gap assessment and the monthly data and KPI analysis are set prices in Egypt; the evidence file build and the assessment visit are ranges set by facility size and specialty, fixed in writing in each engagement&#x27;s offer. Outside Egypt, prices are set in writing by country.</div></div><div class='wrap' style="margin-top:8px">Follow us: <a href="https://www.youtube.com/@Tasleemly">YouTube</a> · <a href="https://www.linkedin.com/company/147066011/">LinkedIn</a> · <a href="https://www.facebook.com/tasleemly">Facebook</a> · <a href="https://tasleemly.github.io/">Website</a></div><div style="margin-top:8px"><a href="privacy.html">Privacy Policy</a></div></footer>
 <script src="../../assets/site.js"></script>
+<script src="../../assets/endpoint.js"></script>
 <script>
 (function(){
-  var EP="https://script.google.com/macros/s/AKfycbwWFRf37HuV6BM8vjqBzjRyc0hoenHpAbX9SGPdyB1uOUM6y98e7QHlTJof-D_q7JGg/exec", TOKEN="N8w-a6SgUGEmaiqDuqZHNp-E", CONTACT="tasleemly.team@gmail.com", T0=Date.now(), can=false;
+  var EP=(window.TL_EP||"https://script.google.com/macros/s/AKfycbz4Ufdvlv4lGkhSeVajayEjhlaBU0ZD_LH-36zd2g_7AdMZ1-P_zevN5WazrYaQTVAd/exec"), TOKEN=(window.TL_TOKEN||"N8w-a6SgUGEmaiqDuqZHNp-E"), CONTACT="tasleemly.team@gmail.com", T0=Date.now(), can=false;
   var bO=document.getElementById('tb_order'), bI=document.getElementById('tb_inq'),
       pO=document.getElementById('pane_order'), pI=document.getElementById('pane_inq');
   if(!bO||!bI||!pO||!pI) return;
