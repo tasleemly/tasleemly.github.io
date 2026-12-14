@@ -199,7 +199,7 @@
     if(!d.service_id){ err.textContent='اختر الخدمة أولًا.'; return false; }
     if(!d.name){ err.textContent='اكتب اسمك.'; return false; }
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)){ err.textContent='اكتب بريدًا صحيحًا ليصلك الرد.'; return false; }
-    if(dt.value.trim().length<10){ err.textContent='اكتب سطرين عن طلبك على الأقل.'; return false; }
+    if(dt.value.trim().length<10){ err.textContent='اكتب ١٠ حروف على الأقل'; return false; }
     err.textContent=''; return true;
   }
   function offerCopy(){
