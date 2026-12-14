@@ -8,7 +8,7 @@
 var TL = (function () {
   'use strict';
 
-  var ENDPOINT = 'https://script.google.com/macros/s/AKfycbwWFRf37HuV6BM8vjqBzjRyc0hoenHpAbX9SGPdyB1uOUM6y98e7QHlTJof-D_q7JGg/exec';
+  var ENDPOINT = (typeof window !== 'undefined' && window.TL_CHAT_EP) || 'https://script.google.com/macros/s/AKfycbz4Ufdvlv4lGkhSeVajayEjhlaBU0ZD_LH-36zd2g_7AdMZ1-P_zevN5WazrYaQTVAd/exec';
   var TOKEN = 'N8w-a6SgUGEmaiqDuqZHNp-E';
 
   /* عرض الفحص المجاني مفتوح بلا تاريخ نهاية — مفيش تاريخ نهاية في الملف ده */
