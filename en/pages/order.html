@@ -36,6 +36,14 @@
 <label for="cty" style="font-size:14px;color:#5C6B68">Country</label>
 <select id="cty" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px"><option value="eg">Egypt</option><option value="sa">Saudi Arabia</option><option value="ae">United Arab Emirates</option><option value="qa">Qatar</option><option value="kw">Kuwait</option><option value="other">Other</option></select>
 <div id="plist" style="background:#F8F6F1;border:1px solid #E4DCCF;border-radius:12px;padding:12px 14px;margin:0 0 14px;font-size:14px;color:#263B37"></div>
+<label for="org_name" style="font-size:14px;color:#5C6B68">Facility name <span style="font-weight:400;color:#8A9694">(recommended)</span></label>
+<input id="org_name" type="text" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="Facility name as it appears on the licence">
+<div class="row2">
+<div><label for="org_city" style="font-size:14px;color:#5C6B68">City / governorate (optional)</label><input id="org_city" type="text" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="City or governorate"></div>
+<div><label for="org_size" style="font-size:14px;color:#5C6B68">Staff or beds (optional)</label><select id="org_size" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px"><option value="">—</option><option value="Fewer than 50">Fewer than 50</option><option value="50–200">50–200</option><option value="More than 200">More than 200</option><option value="Not sure">Not sure</option></select></div>
+</div>
+<label for="acc_stage" style="font-size:14px;color:#5C6B68">Current accreditation stage (optional)</label>
+<select id="acc_stage" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px"><option value="">—</option><option value="Not started yet">Not started yet</option><option value="Registration started">Registration started</option><option value="In the initial assessment">In the initial assessment</option><option value="Accredited, renewal needed">Accredited, renewal needed</option></select>
 <div class="row2">
 <div><label for="nm" style="font-size:14px;color:#5C6B68">Your name</label><input id="nm" type="text" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px"></div>
 <div><label for="em" style="font-size:14px;color:#5C6B68">Your email (for our reply)</label><input id="em" type="email" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px"></div></div>
@@ -109,8 +117,12 @@
   function tryApply(c){var p=find(c);if(!c||!c.trim()){active=null;pmsg.textContent='';upd();return;}
     if(p&&p.gulf&&!(cty.value==='sa'||cty.value==='ae'||cty.value==='qa'||cty.value==='kw')){active=null;pmsg.style.color='#A3462B';pmsg.textContent='This code is for Gulf facilities only — choose your country first.';}
     else if(p){active=p;pmsg.style.color='#09486B';pmsg.textContent='Applied '+p.code+' — '+p.note;}else{active=null;pmsg.style.color='#5C6B68';pmsg.textContent='We will review this code with your request and confirm the discount in the written offer if valid.';}upd();}
-  function payload(){var o=svc.selectedOptions[0],p=pr();
-    return {name:nm.value.trim(),email:em.value.trim(),details:dt.value.trim(),service:o?o.dataset.name:'',service_id:svc.value,
+    function orgBlock(){var L=[],n=document.getElementById('org_name').value.trim(),c=document.getElementById('org_city').value.trim(),s=document.getElementById('org_size').value,a=document.getElementById('acc_stage').value;
+    if(n)L.push('Facility: '+n); if(c)L.push('City/governorate: '+c); if(s)L.push('Staff or beds: '+s); if(a)L.push('Accreditation stage: '+a);
+    return L.length?('\n\n— Facility —\n'+L.join('\n')):'';}
+function payload(){var o=svc.selectedOptions[0],p=pr();
+    return {name:nm.value.trim(),email:em.value.trim(),details:dt.value.trim()+orgBlock(),
+      org_name:document.getElementById('org_name').value.trim(),org_city:document.getElementById('org_city').value.trim(),org_size:document.getElementById('org_size').value,acc_stage:document.getElementById('acc_stage').value,service:o?o.dataset.name:'',service_id:svc.value,
       country:cty.selectedOptions[0].textContent,promo:(active?active.code:pin.value.trim().toUpperCase()),price_value:(p&&CUR[p.c])?p.n:0,price_currency:CUR[p?p.c:'']||'',
       token:TOKEN,t0:T0,website:document.getElementById('hp_xq28').value,page:location.href};}
   function text(){var d=payload();return ['Service request — Tasleemly','Name: '+d.name,'Email: '+d.email,'Service: '+d.service,
@@ -119,7 +131,7 @@
     if(!d.service_id){err.textContent='Choose a service first.';return false;}
     if(!d.name){err.textContent='Enter your name.';return false;}
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)){err.textContent='Enter a valid email so we can reply.';return false;}
-    if(d.details.length<10){err.textContent='Tell us at least a line about the request.';return false;}
+    if(dt.value.trim().length<10){err.textContent='Tell us at least a line about the request.';return false;}
     err.textContent='';return true;}
   function offerCopy(){var t=text();if(navigator.clipboard){navigator.clipboard.writeText(t);}ok.style.display='block';
     ok.innerHTML='Request ready and copied. Email it to '+mailtoLink()+' and we will confirm to '+esc(em.value.trim())+'.';}
