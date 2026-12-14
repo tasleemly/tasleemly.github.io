@@ -128,7 +128,7 @@
     if(!d.service_id){err.textContent='Choose a service first.';return false;}
     if(!d.name){err.textContent='Enter your name.';return false;}
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)){err.textContent='Enter a valid email so we can reply.';return false;}
-    if(d.details.length<10){err.textContent='Tell us at least a line about the request.';return false;}
+    if(d.details.length<10){err.textContent='Please write at least 10 characters';return false;}
     err.textContent='';return true;}
   function offerCopy(){var t=text();if(navigator.clipboard){navigator.clipboard.writeText(t);}ok.style.display='block';
     ok.innerHTML='Request ready and copied. Email it to '+mailtoLink()+' and we will confirm to '+esc(em.value.trim())+'.';}
