@@ -169,19 +169,10 @@
     else { active=null; pmsg.style.color='#5C6B68'; pmsg.textContent='سيُراجَع الكود مع طلبك، ويُثبَّت الخصم في العرض المكتوب إن كان صالحًا.'; }
     upd();
   }
-    function orgBlock(){
-    var L=[], n=document.getElementById('org_name').value.trim(), c=document.getElementById('org_city').value.trim(),
-        s=document.getElementById('org_size').value, a=document.getElementById('acc_stage').value;
-    if(n) L.push('المنشأة: '+n);
-    if(c) L.push('المدينة/المحافظة: '+c);
-    if(s) L.push('عدد العاملين أو الأسرّة: '+s);
-    if(a) L.push('مرحلة الاعتماد الحالية: '+a);
-    return L.length?('\n\n— بيانات المنشأة —\n'+L.join('\n')):'';
-  }
-function payload(){
+  function payload(){
     var o=svc.selectedOptions[0], p=pr();
     return {
-      name:nm.value.trim(), email:em.value.trim(), details:dt.value.trim()+orgBlock(),
+      name:nm.value.trim(), email:em.value.trim(), details:dt.value.trim(),
       org_name:document.getElementById('org_name').value.trim(), org_city:document.getElementById('org_city').value.trim(), org_size:document.getElementById('org_size').value, acc_stage:document.getElementById('acc_stage').value,
       service:o?o.dataset.name:'', service_id:svc.value, promo:(active?active.code:pin.value.trim().toUpperCase()),
       country:cty.selectedOptions[0].textContent, price_value:(p&&CUR[p.c])?p.n:0, price_currency:CUR[p?p.c:'']||'',
@@ -192,9 +183,15 @@ function payload(){
   function text(){
     var d=payload();
     var prc=(d.service_id==='free')?'بلا رسوم (فحص الجاهزية الأولية المجاني، عن بُعد)':(d.price_value?('يبدأ من '+fmt(d.price_value)+' '+d.price_currency):'يُحدَّد بعد فحص الجاهزية الأولية');
+    var org=[];
+    if(d.org_name) org.push('المنشأة: '+d.org_name);
+    if(d.org_city) org.push('المدينة/المحافظة: '+d.org_city);
+    if(d.org_size) org.push('عدد العاملين أو الأسرّة: '+d.org_size);
+    if(d.acc_stage) org.push('مرحلة الاعتماد الحالية: '+d.acc_stage);
     var lines=['طلب خدمة — تسلملي','الاسم: '+d.name,'الدولة: '+d.country,'البريد: '+d.email,'الخدمة: '+d.service,
       'السعر المعروض: '+prc+(d.promo?' — كود '+d.promo:''),
       'التفاصيل: '+d.details];
+    if(org.length) lines.splice(5,0,org.join(String.fromCharCode(10)));
     return lines.join(String.fromCharCode(10));
   }
   function validate(){
