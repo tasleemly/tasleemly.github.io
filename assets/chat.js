@@ -196,7 +196,7 @@ var TL = (function () {
       answers: {
         services: 'لدينا أربع خدمات محددة النطاق: تقييم فجوات وقراءة أولية (تقرير {{REPORT_PAGES}} صفحة بأكبر الفجوات مرتبة بالخطورة وخطة إغلاق)، بناء ملف الأدلة (سياسات وإجراءات بأكواد المعايير مع مرفقاتها وقائمة تحقق)، الزيارة التقييمية (مراجعة بمنطق مراجع الهيئة وتدريب ساعة لفريق المنشأة)، وتحليل بيانات ومؤشرات شهري.',
         prices: 'الأسعار نطاقات تظهر داخل نموذج الطلب بعد اختيار الدولة، وتُثبَّت كتابة في عرض قبل البدء. لا ألتزم برقم هنا.',
-        guarantee: 'لا نضمن قرار الاعتماد، فهو قرار GAHAR وحدها. الذي نضمنه أن ملف الأدلة مطابق للمعايير المنشورة، وأن الفجوات معروفة ومرتبة قبل المراجعة.',
+        guarantee: 'لا نضمن قرار الاعتماد، فهو قرار GAHAR وحدها. الذي نلتزم به أن ملف الأدلة مطابق للمعايير المنشورة، وأن الفجوات معروفة ومرتبة قبل المراجعة.',
         gahar_status: 'لا، ولا ندّعي ذلك. نقدّم تهيئة واستعدادًا للزيارة التقييمية، ولا نصدر قرار اعتماد؛ القرار يبقى لـGAHAR وحدها.',
         free_assessment: '{{FREE_ANSWER}}',
         durations: 'المدد المعلنة: تقييم الفجوات {{DUR_GAP}}، بناء ملف الأدلة {{DUR_EVID}}، الزيارة التقييمية {{DUR_MOCK}}، والتحليل الشهري اشتراك شهري. كل مدة تُثبَّت في العرض المكتوب قبل البدء.',
@@ -259,7 +259,7 @@ var TL = (function () {
       formBtn: 'Open the form',
       answers: {
         services: 'We have four scoped services: a gap assessment and first read (a {{REPORT_PAGES}}-page report with the largest gaps ranked by severity and a closure plan), building the evidence file (policies and procedures coded to the standards with attachments and a checklist), the assessment visit (a review in the surveyor\'s logic plus a one-hour team training), and a monthly data and KPI review.',
-        prices: 'Prices are ranges shown inside the request form once you pick your country, and they are fixed in writing in an offer before work starts. I cannot commit to a number here.',
+        prices: 'Prices are ranges set out in the written offer once you pick your country, and they are fixed in writing in an offer before work starts. I cannot commit to a number here.',
         guarantee: 'We do not guarantee the accreditation decision; that decision is GAHAR\'s alone. What we guarantee is that the evidence file matches the published standards and that your gaps are known and ordered before the survey.',
         gahar_status: 'No, and we do not claim otherwise. We prepare facilities for the assessment visit; we do not issue an accreditation decision. That stays with GAHAR alone.',
         free_assessment: '{{FREE_ANSWER}}',
@@ -367,7 +367,7 @@ var TL = (function () {
    "بتضمنوا",
    "ضمان الاعتماد"
   ],
-  "a": "لا، وقرار الاعتماد لجهار وحدها. اللي بنضمنه إن ملف الأدلة مطابق للمعايير المنشورة وإن الفجوات معروفة ومرتبة قبل المراجعة.",
+  "a": "لا، وقرار الاعتماد لجهار وحدها. اللي بنلتزم بيه إن ملف الأدلة مطابق للمعايير المنشورة وإن الفجوات معروفة ومرتبة قبل المراجعة.",
   "s": "pages/faq.html"
  },
  {
@@ -437,7 +437,7 @@ var TL = (function () {
    "مراكز رعايه اوليه",
    "مستشفيات بس"
   ],
-  "a": "مع الاتنين: دليل المستشفيات إصدار ٢٠٢٥ ({{HOSP_CH}} فصل)، ودليل مراكز وحدات الرعاية الأولية الإصدار الثاني ٢٠٢٥ ({{PHC_CH}} فصل). والاتنين منشورين بالإنجليزي كمان بصفحات كاملة: ١٧ صفحة للمستشفيات (منها صفحة متطلبات السلامة) و١٥ صفحة للرعاية الأولية.",
+  "a": "مع الاتنين: دليل المستشفيات إصدار ٢٠٢٥ ({{HOSP_CH}} فصل)، ودليل مراكز الرعاية الأولية الإصدار الثاني ٢٠٢٥ ({{PHC_CH}} فصل). والاتنين منشورين بالإنجليزي كمان بصفحات كاملة: ١٧ صفحة للمستشفيات (منها صفحة متطلبات السلامة) و١٥ صفحة للرعاية الأولية.",
   "s": "hosp.html + phc.html"
  },
  {
@@ -446,7 +446,7 @@ var TL = (function () {
    "مركز اشعه",
    "معامل"
   ],
-  "a": "الشغل المنشور عندنا على الدليلين: المستشفيات ومراكز وحدات الرعاية الأولية. لو نوع منشأتك مختلف، ابعتها في النموذج ونجاوبك على حالتك.",
+  "a": "الشغل المنشور عندنا على الدليلين: المستشفيات ومراكز الرعاية الأولية. لو نوع منشأتك مختلف، ابعتها في النموذج ونجاوبك على حالتك.",
   "s": "library.html"
  },
  {
@@ -686,7 +686,7 @@ var TL = (function () {
    "نعدي المراجعه",
    "هنعدي"
   ],
-  "a": "لا، مفيش حد يقدر يضمن قرار الجهة. اللي بنضمنه إن الفجوات معروفة ومرتبة، وإن ملف الأدلة مطابق للمعايير المنشورة.",
+  "a": "لا، مفيش حد يقدر يضمن قرار الجهة. اللي بنلتزم بيه إن الفجوات معروفة ومرتبة، وإن ملف الأدلة مطابق للمعايير المنشورة.",
   "s": "pages/faq.html"
  },
  {
@@ -783,7 +783,7 @@ var TL = (function () {
  },
  {
   "k": ["how much", "how much does it cost", "price", "cost", "pricing", "your fees"],
-  "a": "Price is a range set by the size and specialty of the facility. It shows in the request form once you pick the country, and it is fixed in writing in the offer before work starts. There is no payment on the site.",
+  "a": "Price is a range set by the size and specialty of the facility. It is set out in the written offer once you pick the country, and it is fixed in writing in the offer before work starts. There is no payment on the site.",
   "s": "pages/pricing.html + pages/order.html"
  },
  {
@@ -838,12 +838,12 @@ var TL = (function () {
  },
  {
   "k": ["clinics", "primary care centres", "hospitals only", "primary care"],
-  "a": "Both: the hospital guide, 2025 edition ({{HOSP_CH}} chapters), and the primary care centres and units guide, second edition 2025 ({{PHC_CH}} chapters). Both are published in English as full pages too: 17 hospital pages (including the safety-requirements page) and 15 primary care pages.",
+  "a": "Both: the hospital guide, 2025 edition ({{HOSP_CH}} chapters), and the primary care centers guide, second edition 2025 ({{PHC_CH}} chapters). Both are published in English as full pages too: 17 hospital pages (including the safety-requirements page) and 15 primary care pages.",
   "s": "hosp.html + phc.html"
  },
  {
   "k": ["laboratory", "lab", "radiology centre", "imaging centre"],
-  "a": "Our published work covers the two guides: hospitals, and primary care centres and units. If your facility type is different, send it in the form and we will answer for your case.",
+  "a": "Our published work covers the two guides: hospitals, and primary care centers. If your facility type is different, send it in the form and we will answer for your case.",
   "s": "library.html"
  },
  {

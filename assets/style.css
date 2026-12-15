@@ -37,7 +37,7 @@ h2.sec{font-size:28px;color:var(--dark);margin:0 0 8px;font-weight:800}
 p.lead{color:var(--muted);margin:0 0 26px;max-width:680px}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
 .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
-.card h3{margin:0 0 6px;font-size:20px;color:var(--dark)}
+.card h3,.card h2{margin:0 0 6px;font-size:20px;color:var(--dark)}
 .card .price{color:var(--primary);font-weight:800;font-size:17px;margin:0 0 10px}
 .card p{color:#33413F;font-size:16px;margin:0 0 12px}
 .card ul{margin:0;padding-inline-start:18px;color:#33413F;font-size:15.5px}
@@ -45,7 +45,7 @@ p.lead{color:var(--muted);margin:0 0 26px;max-width:680px}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
 .step b{display:block;color:var(--primary);font-size:13px;margin-bottom:4px}
-.step h3{margin:0 0 4px;font-size:17px;color:var(--dark)}
+.step h3,.step h2{margin:0 0 4px;font-size:17px;color:var(--dark)}
 .step p{margin:0;font-size:15px;color:#33413F}
 table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
 th,td{padding:13px 14px;text-align:right;border-bottom:1px solid var(--line);font-size:16px}
