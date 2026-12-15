@@ -32,3 +32,13 @@
    الصفحة كلها عشان تدخل. السطر تحت بيخلّي النص يلتف بدل ما يمدّ الصفحة،
    على الصفحات الإنجليزية بس (html[lang=en]). العربي زي ما هو. */
 html[lang=en] .ref{white-space:normal;overflow-wrap:anywhere;word-break:break-word}
+
+/* ---- mobile layout fixes (360px) — loaded on every page ---- */
+@media(max-width:600px){
+  table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  td,th{word-break:normal!important;overflow-wrap:break-word!important}
+  .ref{white-space:normal!important;overflow-wrap:break-word}
+  .cc{flex:0 0 auto}
+  .wrap,.container,section,main{max-width:100%}
+  pre,code{overflow-wrap:anywhere}
+}
