@@ -1,0 +1,56 @@
+name: instrument-goatcounter
+
+on:
+  push:
+    paths:
+      - '.github/workflows/goatcounter.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  instrument:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add counter and privacy note
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          SNIP = '<script data-goatcounter="https://tasleemly.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
+          n = 0
+          for p in sorted(pathlib.Path('.').rglob('*.html')):
+              s = p.read_text(encoding='utf-8')
+              if 'goatcounter' in s:
+                  continue
+              i = s.rfind('</body>')
+              if i < 0:
+                  continue
+              p.write_text(s[:i] + SNIP + '\n' + s[i:], encoding='utf-8')
+              n += 1
+          print('instrumented', n)
+
+          ar = pathlib.Path('pages/privacy.html')
+          s = ar.read_text(encoding='utf-8')
+          a = '<h2>التغييرات على هذه السياسة</h2>'
+          b = '<h2>عدّ الزيارات</h2>\n<p>نستخدم عدّاد زيارات خفيفًا (GoatCounter، خدمة مفتوحة المصدر تُدار من أيرلندا) لمعرفة عدد الزيارات والصفحات التي تُفتح. لا يضع العدّاد ملفات تعريف ارتباط، ولا يخزّن شيئًا على جهازك، ولا ينشئ ملفًا تعريفيًا عنك، ولا يتتبعك في مواقع أخرى. يسجّل: مسار الصفحة، ومصدر الزيارة إن وُجد، ونوع المتصفح والنظام، والدولة. لا نحفظ عنوان IP ولا أي بيانات تعرّفك، والزيارة تُحتسب دون ربطها بك. البيانات مجمّعة، ومكانها عند مزوّد العدّاد خارج مصر، وتُستخدم لمعرفة عدد الزيارات والصفحات الأكثر فتحًا فقط.</p>\n'
+          if a in s and 'عدّ الزيارات' not in s:
+              ar.write_text(s.replace(a, b + a, 1), encoding='utf-8')
+              print('privacy ar updated')
+
+          en = pathlib.Path('en/pages/privacy.html')
+          s = en.read_text(encoding='utf-8')
+          a = '<h2>Changes to this policy</h2>'
+          b = '<h2>Visit counting</h2>\n<p>We use a light visit counter (GoatCounter, an open-source service operated from Ireland) to know how many visits the site receives and which pages are opened. The counter sets no cookies, stores nothing on your device, builds no profile of you, and does not follow you to other sites. It records the page path, the referring site if any, the browser and system type, and the country. We store no IP address and no data that identifies you, and a visit is counted without being linked to you. The data is aggregate, held by the counter provider outside Egypt, and used only to know visit numbers and which pages are opened most.</p>\n'
+          if a in s and 'Visit counting' not in s:
+              en.write_text(s.replace(a, b + a, 1), encoding='utf-8')
+              print('privacy en updated')
+          PY
+      - name: Commit
+        run: |
+          git config user.name "tasleemly"
+          git config user.email "tasleemly.team@gmail.com"
+          git add -A
+          git commit -m "Add cookie-free visit counter (GoatCounter) and privacy note"
+          git push
