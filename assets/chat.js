@@ -204,16 +204,16 @@ var TL = (function () {
         payment: 'الدفع بعد عرض مكتوب يوضح النطاق والسعر: المشاريع تُقسم دفعاتها على مراحل التسليم، والاشتراك الشهري في أول كل شهر. لا دفع على الموقع.',
         gulf: 'نعم، في الخليج عن بُعد: تقييم الفجوات وبناء ملف الأدلة وتحليل البيانات تُنجز عن بُعد، والزيارة التقييمية تُرتَّب حسب الحالة.',
         remote: 'العمل كله عن بُعد: تقييم الفجوات وبناء ملف الأدلة وتحليل البيانات تُنجز عن بُعد، والزيارة التقييمية تُرتَّب حسب الحالة.',
-        hossam_bio: 'تسلملي خدمة متخصصة في تهيئة المنشآت الصحية للاعتماد وفق معايير GAHAR، وفي تحليل بيانات التشغيل والمؤشرات، تعمل من مصر وتخدم مصر والخليج.\n\nالعمل يقوم به فريق من خبراء الاعتماد والجودة، بخبرة عملية من داخل القطاع الصحي الحكومي: إدارة الجودة، وتهيئة وحدات الرعاية الأولية والمستشفيات، وبناء ملفات سياسات وأدلة اعتماد كاملة.',
+        hossam_bio: 'تسلملي خدمة متخصصة في تهيئة المنشآت الصحية للاعتماد وفق معايير GAHAR، وفي تحليل بيانات التشغيل والمؤشرات، تعمل من مصر وتخدم مصر والخليج.\n\nالعمل يقوم به فريق من خبراء الاعتماد والجودة، بخبرة عملية: إدارة الجودة، وتهيئة وحدات الرعاية الأولية والمستشفيات، وبناء ملفات سياسات وأدلة اعتماد كاملة.',
         cbahi: 'نعم كدعم تهيئة لا كتقييم رسمي: نعمل من المصادر الرسمية المنشورة لمعايير CBAHI بنفس المنهج — تقييم فجوات وبناء ملف السياسات والأدلة وزيارة تقييمية — وقرار الاعتماد يبقى للجهة المانحة وحدها.',
         platform_diff: 'المنصة تعطيك أدوات وتترك التنفيذ لك. نحن ننفذ معك: نكتب السياسات ونبني ملف الأدلة ونراجع بمنطق مراجع الهيئة.',
         contact: 'الطلبات والأسئلة تصل عبر النموذج في صفحة الطلب، ويصلك الرد على البريد الذي تكتبه. لا ننشر رقم هاتف على الموقع.',
         hours: 'مواعيد الرد {{HOURS}}.',
         training: 'الزيارة التقييمية تشمل تدريب ساعة لفريق المنشأة.',
-        founder: 'تسلملي بيشتغل عليها فريق من خبراء الاعتماد والجودة، بخبرة عملية من داخل القطاع الصحي الحكومي: إدارة الجودة، وتهيئة وحدات الرعاية الأولية والمستشفيات، وبناء ملفات أدلة كاملة. الموقع مش بينشر أسماء الفريق؛ لو محتاج تفاصيل عن اللي هيعمل الشغل على منشأتك، اكتب سؤالك والفريق يرد عليك.',
-        identity: 'تسلملي خدمة متخصصة في تهيئة المنشآت الصحية للاعتماد وفق معايير GAHAR، وفي تحليل بيانات التشغيل والمؤشرات. تعمل من مصر وتخدم مصر والخليج، والعمل يقوم به فريق من خبراء الاعتماد والجودة، بخبرة عملية من داخل القطاع الصحي الحكومي.',
+        founder: 'تسلملي بيشتغل عليها فريق من خبراء الاعتماد والجودة، بخبرة عملية: إدارة الجودة، وتهيئة وحدات الرعاية الأولية والمستشفيات، وبناء ملفات أدلة كاملة. الموقع مش بينشر أسماء الفريق؛ لو محتاج تفاصيل عن اللي هيعمل الشغل على منشأتك، اكتب سؤالك والفريق يرد عليك.',
+        identity: 'تسلملي خدمة متخصصة في تهيئة المنشآت الصحية للاعتماد وفق معايير GAHAR، وفي تحليل بيانات التشغيل والمؤشرات. تعمل من مصر وتخدم مصر والخليج، والعمل يقوم به فريق من خبراء الاعتماد والجودة.',
         facility_needs: 'في الفحص الأولي: تقييمكم الذاتي أو إجابات عشرة أسئلة عن الوضع الحالي. وبعد كده، سياستكم وسجلاتكم الحالية هي أساس ملف الأدلة، ولا نطلب أي بيانات مرضى.',
-        who: 'تسلملي خدمة متخصصة في تهيئة المنشآت الصحية للاعتماد وفق معايير GAHAR، وفي تحليل بيانات التشغيل والمؤشرات. تعمل من مصر وتخدم مصر والخليج، بفريق من خبراء الاعتماد والجودة من داخل القطاع الصحي الحكومي.',
+        who: 'تسلملي خدمة متخصصة في تهيئة المنشآت الصحية للاعتماد وفق معايير GAHAR، وفي تحليل بيانات التشغيل والمؤشرات. تعمل من مصر وتخدم مصر والخليج، بفريق من خبراء الاعتماد والجودة.',
         limits: 'لا ندّعي صفة رسمية لدى GAHAR ولا نضمن قرار الاعتماد، ولا نطلب بيانات مرضى، ولا نذكر أسماء منشآت عملنا معها، ولا نكتب معلومة لم يذكرها العميل.',
         files: 'الملفات تبقى في حوزتك وتُسلَّم لك كاملة في النهاية، بصيغ قابلة للتعديل والطباعة.',
         start: 'أرسل طلبك من النموذج: تختار الخدمة والدولة وتكتب تفاصيلك، ونعود إليك بعرض مكتوب يوضح النطاق والسعر. الفحص الأولي ' + freeOfferText() + '.',
@@ -268,16 +268,16 @@ var TL = (function () {
         payment: 'Payment comes after a written offer stating scope and price: projects are split into payments by delivery stage, and the monthly subscription is paid at the start of each month. No payment is taken on the site.',
         gulf: 'Yes, in the Gulf remotely: the gap assessment, the evidence file and the data analysis are all delivered remotely, and the assessment visit is arranged case by case.',
         remote: 'All work is delivered remotely: the gap assessment, the evidence file and the data analysis are done remotely, and the assessment visit is arranged case by case.',
-        hossam_bio: 'Tasleemly is a specialist service preparing healthcare facilities for accreditation under GAHAR standards and analysing their operational data and KPIs, working from Egypt for Egypt and the Gulf.\n\nIt is run by a team of accreditation and quality experts with hands-on experience from inside the public health sector: quality management, preparing primary care units and hospitals, and building complete accreditation policy and evidence files.',
+        hossam_bio: 'Tasleemly is a specialist service preparing healthcare facilities for accreditation under GAHAR standards and analysing their operational data and KPIs, working from Egypt for Egypt and the Gulf.\n\nIt is run by a team of accreditation and quality experts with hands-on experience: quality management, preparing primary care units and hospitals, and building complete accreditation policy and evidence files.',
         cbahi: 'Yes, as readiness support rather than an official assessment: we work from the published official CBAHI sources with the same method, and the accreditation decision stays with the awarding body alone.',
         platform_diff: 'A platform gives you tools and leaves the execution to you. We execute with you: we write the policies, build the evidence file and review in the surveyor\'s logic.',
         contact: 'Requests and questions reach us through the form on the request page, and the reply comes to the email you enter. We do not publish a phone number on the site.',
         hours: 'Reply hours are {{HOURS}}.',
         training: 'The assessment visit includes a one-hour training session for your team.',
-        founder: 'Tasleemly is run by a team of accreditation and quality experts with hands-on experience from inside the public health sector: quality management, preparing primary care units and hospitals, and building complete evidence files. The site does not publish the team names; if you need to know who will do the work, send your question and the team will answer.',
-        identity: 'Tasleemly prepares healthcare facilities for GAHAR accreditation and analyses operational data and indicators. It works from Egypt and serves Egypt and the Gulf, and the work is done by a team of accreditation and quality experts with hands-on experience from inside the public health sector.',
+        founder: 'Tasleemly is run by a team of accreditation and quality experts with hands-on experience: quality management, preparing primary care units and hospitals, and building complete evidence files. The site does not publish the team names; if you need to know who will do the work, send your question and the team will answer.',
+        identity: 'Tasleemly prepares healthcare facilities for GAHAR accreditation and analyses operational data and indicators. It works from Egypt and serves Egypt and the Gulf, and the work is done by a team of accreditation and quality experts with hands-on experience.',
         facility_needs: 'For the first check: your self-assessment or answers to ten questions about your current state. After that, your existing policies and records are the base of the evidence file, and we ask for no patient data.',
-        who: 'Tasleemly prepares healthcare facilities for GAHAR accreditation and analyses operational data and indicators. It works from Egypt and serves Egypt and the Gulf, with a team of accreditation and quality experts from inside the public health sector.',
+        who: 'Tasleemly prepares healthcare facilities for GAHAR accreditation and analyses operational data and indicators. It works from Egypt and serves Egypt and the Gulf, with a team of accreditation and quality experts.',
         limits: 'We do not claim official standing with GAHAR and do not guarantee the accreditation decision. We ask for no patient data, we do not name the facilities we have worked with, and we do not write anything the client did not state.',
         files: 'The files stay with you and are handed over complete, in editable and printable formats.',
         start: 'Send your request through the form: pick the service and country, write your details, and we come back with a written offer stating scope and price. The preliminary assessment is ' + freeOfferText() + '.',
@@ -376,7 +376,7 @@ var TL = (function () {
    "مكتب اعتماد",
    "منصات الخدمه الذاتيه"
   ],
-  "a": "المنصات بتديك أدوات وتسيبك تنفّذ. إحنا بنكتب السياسات ونبني ملف الأدلة ونراجع بمنطق مراجع الهيئة، بخبرة من داخل القطاع الصحي الحكومي.",
+  "a": "المنصات بتديك أدوات وتسيبك تنفّذ. إحنا بنكتب السياسات ونبني ملف الأدلة ونراجع بمنطق مراجع الهيئة.",
   "s": "pages/faq.html"
  },
  {
@@ -411,7 +411,7 @@ var TL = (function () {
    "مين انتوا",
    "مين ورا"
   ],
-  "a": "تسلملي بيشتغل عليها فريق من خبراء الاعتماد والجودة، بخبرة عملية من داخل القطاع الصحي الحكومي. الموقع مش بينشر أسماء الفريق — لو محتاج تعرف مين هيعمل الشغل على منشأتك، اكتب سؤالك والفريق يرد عليك.",
+  "a": "تسلملي بيشتغل عليها فريق من خبراء الاعتماد والجودة، بخبرة عملية. الموقع مش بينشر أسماء الفريق — لو محتاج تعرف مين هيعمل الشغل على منشأتك، اكتب سؤالك والفريق يرد عليك.",
   "s": "pages/about.html + رد المؤسس"
  },
  {
@@ -605,7 +605,7 @@ var TL = (function () {
    "الزياره التقييميه",
    "زياره الهييه"
   ],
-  "a": "لا، مراجعة بمنطق مراجع الهيئة قبل الزيارة الحقيقية: أين سيقف، وماذا سيسأل، وما الذي سيخصم نقاطًا. ومعاها تقرير مطابقة بنتيجة متوقعة.",
+  "a": "لا، مراجعة بمنطق مراجع الهيئة قبل الزيارة الحقيقية: أين سيقف، وماذا سيسأل، وأي الفجوات نقيسها ونسمّيها ونرتّبها بالأولوية. ومعاها قراءة فجوات مقابل معايير GAHAR.",
   "s": "pages/products.html"
  },
  {
@@ -734,7 +734,7 @@ var TL = (function () {
    "الخبره بتاعتكم",
    "خبره الفريق"
   ],
-  "a": "فريق من خبراء الاعتماد والجودة، بخبرة عملية من داخل القطاع الصحي الحكومي: إدارة الجودة، وتهيئة وحدات الرعاية الأولية والمستشفيات، وبناء ملفات اعتماد كاملة.",
+  "a": "فريق من خبراء الاعتماد والجودة، بخبرة عملية: إدارة الجودة، وتهيئة وحدات الرعاية الأولية والمستشفيات، وبناء ملفات اعتماد كاملة.",
   "s": "pages/about.html"
  },
  {
@@ -803,7 +803,7 @@ var TL = (function () {
  },
  {
   "k": ["difference between you", "accreditation office", "self-service platforms", "why you and not"],
-  "a": "Platforms give you tools and leave you to execute. We write the policies, build the evidence file, and review in the surveyor's logic, with experience from inside the public healthcare sector.",
+  "a": "Platforms give you tools and leave you to execute. We write the policies, build the evidence file, and review in the surveyor's logic, with hands-on experience.",
   "s": "pages/faq.html"
  },
  {
@@ -823,7 +823,7 @@ var TL = (function () {
  },
  {
   "k": ["who is behind tasleemly", "who are you", "who is behind"],
-  "a": "Tasleemly is run by a team of accreditation and quality experts, with practical experience from inside the public healthcare sector. The site does not publish the team's names — if you need to know who will do the work on your facility, write your question and the team will reply.",
+  "a": "Tasleemly is run by a team of accreditation and quality experts, with practical experience. The site does not publish the team's names — if you need to know who will do the work on your facility, write your question and the team will reply.",
   "s": "pages/about.html"
  },
  {
@@ -933,7 +933,7 @@ var TL = (function () {
  },
  {
   "k": ["mock survey", "mock inspection", "assessment visit", "practice visit"],
-  "a": "No — it is a review in the surveyor's logic before the real visit: where the surveyor will stand, what they will ask, and what loses points. It comes with a conformity report and an expected result.",
+  "a": "No — it is a review in the surveyor's logic before the real visit: where the surveyor will stand, what they will ask, and which gaps we measure, name and rank. It comes with a gap read against the GAHAR standards.",
   "s": "pages/products.html"
  },
  {
@@ -1003,7 +1003,7 @@ var TL = (function () {
  },
  {
   "k": ["experience", "your team", "team experience", "background"],
-  "a": "A team of accreditation and quality experts, with practical experience from inside the public healthcare sector: quality management, preparing primary care units and hospitals, and building complete accreditation files.",
+  "a": "A team of accreditation and quality experts, with practical experience: quality management, preparing primary care units and hospitals, and building complete accreditation files.",
   "s": "pages/about.html"
  },
  {
