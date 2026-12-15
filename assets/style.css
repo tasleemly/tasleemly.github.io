@@ -73,3 +73,5 @@ footer.site .note{color:#B9D4CE;font-size:13.5px;margin-top:10px}
  .toggle{display:block}
  .steps{grid-template-columns:1fr}
  th,td{padding:10px;font-size:14.5px}}
+
+h3.lvl4{font-size:17.5px;color:var(--dark);margin:22px 0 6px;font-weight:800}
