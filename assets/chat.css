@@ -41,4 +41,6 @@ html[lang=en] .ref{white-space:normal;overflow-wrap:anywhere;word-break:break-wo
   .cc{flex:0 0 auto}
   .wrap,.container,section,main{max-width:100%}
   pre,code{overflow-wrap:anywhere}
+  body{overflow-wrap:break-word}
+  img,video,iframe,svg{max-width:100%;height:auto}
 }
