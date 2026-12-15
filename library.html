@@ -116,6 +116,9 @@ footer{border-top:1px solid var(--line);margin-top:50px;padding:22px 0;color:var
   h1,h2,h3,h4,p,li,td,th,blockquote{overflow-wrap:anywhere;word-break:break-word}
   a{overflow-wrap:anywhere}
   table{display:block;width:100%;overflow-x:auto}
+  table[data-lib-table] th,table[data-lib-table] td{word-break:normal;overflow-wrap:normal;white-space:nowrap}
+  table[data-lib-table] th:nth-child(2),table[data-lib-table] td:nth-child(2){min-width:56px}
+  table[data-lib-table] th:last-child,table[data-lib-table] td:last-child{white-space:normal;overflow-wrap:anywhere;min-width:160px}
   img,video,iframe,svg{max-width:100%;height:auto}
   .stats,.grid,.flow{grid-template-columns:1fr 1fr!important}
   .toc ol{grid-template-columns:1fr!important}
