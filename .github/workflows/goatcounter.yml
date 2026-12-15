@@ -46,6 +46,14 @@ jobs:
           if a in s and 'Visit counting' not in s:
               en.write_text(s.replace(a, b + a, 1), encoding='utf-8')
               print('privacy en updated')
+
+          fix = pathlib.Path('pages/privacy.html')
+          t = fix.read_text(encoding='utf-8')
+          old = 'لا نحفظ عنوان IP'
+          new = 'لا نحفظ عنوان الإنترنت'
+          if old in t:
+              fix.write_text(t.replace(old, new), encoding='utf-8')
+              print('privacy wording fixed')
           PY
       - name: Commit
         run: |
