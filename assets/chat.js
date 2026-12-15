@@ -196,7 +196,7 @@ var TL = (function () {
       answers: {
         services: 'لدينا أربع خدمات محددة النطاق: تقييم فجوات وقراءة أولية (تقرير {{REPORT_PAGES}} صفحة بأكبر الفجوات مرتبة بالخطورة وخطة إغلاق)، بناء ملف الأدلة (سياسات وإجراءات بأكواد المعايير مع مرفقاتها وقائمة تحقق)، الزيارة التقييمية (مراجعة بمنطق مراجع الهيئة وتدريب ساعة لفريق المنشأة)، وتحليل بيانات ومؤشرات شهري.',
         prices: 'الأسعار نطاقات تظهر داخل نموذج الطلب بعد اختيار الدولة، وتُثبَّت كتابة في عرض قبل البدء. لا ألتزم برقم هنا.',
-        guarantee: 'لا نضمن قرار الاعتماد، فهو قرار GAHAR وحدها. الذي نلتزم به أن ملف الأدلة مطابق للمعايير المنشورة، وأن الفجوات معروفة ومرتبة قبل المراجعة.',
+        guarantee: 'لا نضمن قرار الاعتماد، فهو قرار GAHAR وحدها. الذي نلتزم به أن نراجع ملف الأدلة مقابل المعايير المنشورة، وأن نسمّي الفجوات ونرتّبها بالأولوية قبل المراجعة.',
         gahar_status: 'لا، ولا ندّعي ذلك. نقدّم تهيئة واستعدادًا للزيارة التقييمية، ولا نصدر قرار اعتماد؛ القرار يبقى لـGAHAR وحدها.',
         free_assessment: '{{FREE_ANSWER}}',
         durations: 'المدد المعلنة: تقييم الفجوات {{DUR_GAP}}، بناء ملف الأدلة {{DUR_EVID}}، الزيارة التقييمية {{DUR_MOCK}}، والتحليل الشهري اشتراك شهري. كل مدة تُثبَّت في العرض المكتوب قبل البدء.',
@@ -260,7 +260,7 @@ var TL = (function () {
       answers: {
         services: 'We have four scoped services: a gap assessment and first read (a {{REPORT_PAGES}}-page report with the largest gaps ranked by severity and a closure plan), building the evidence file (policies and procedures coded to the standards with attachments and a checklist), the assessment visit (a review in the surveyor\'s logic plus a one-hour team training), and a monthly data and KPI review.',
         prices: 'Prices are ranges set out in the written offer once you pick your country, and they are fixed in writing in an offer before work starts. I cannot commit to a number here.',
-        guarantee: 'We do not guarantee the accreditation decision; that decision is GAHAR\'s alone. What we guarantee is that the evidence file matches the published standards and that your gaps are known and ordered before the survey.',
+        guarantee: 'We do not guarantee the accreditation decision; that decision is GAHAR\'s alone. What we commit to is reviewing the evidence file against the published standards, naming your gaps and ranking them by priority before the review.',
         gahar_status: 'No, and we do not claim otherwise. We prepare facilities for the assessment visit; we do not issue an accreditation decision. That stays with GAHAR alone.',
         free_assessment: '{{FREE_ANSWER}}',
         durations: 'Published durations: gap assessment {{DUR_GAP}}, evidence file {{DUR_EVID}}, assessment visit {{DUR_MOCK}}, monthly analysis a monthly subscription. Every duration is fixed in the written offer before work starts.',
@@ -367,7 +367,7 @@ var TL = (function () {
    "بتضمنوا",
    "ضمان الاعتماد"
   ],
-  "a": "لا، وقرار الاعتماد لجهار وحدها. اللي بنلتزم بيه إن ملف الأدلة مطابق للمعايير المنشورة وإن الفجوات معروفة ومرتبة قبل المراجعة.",
+  "a": "لا، وقرار الاعتماد لجهار وحدها. اللي بنلتزم بيه إننا نراجع ملف الأدلة مقابل المعايير المنشورة، ونسمّي الفجوات ونرتّبها بالأولوية قبل المراجعة.",
   "s": "pages/faq.html"
  },
  {
@@ -686,7 +686,7 @@ var TL = (function () {
    "نعدي المراجعه",
    "هنعدي"
   ],
-  "a": "لا، مفيش حد يقدر يضمن قرار الجهة. اللي بنلتزم بيه إن الفجوات معروفة ومرتبة، وإن ملف الأدلة مطابق للمعايير المنشورة.",
+  "a": "لا، مفيش حد يقدر يضمن قرار الجهة. اللي بنلتزم بيه إننا نراجع ملف الأدلة مقابل المعايير المنشورة، ونسمّي الفجوات ونرتّبها بالأولوية قبل المراجعة.",
   "s": "pages/faq.html"
  },
  {
@@ -798,7 +798,7 @@ var TL = (function () {
  },
  {
   "k": ["do you guarantee accreditation", "guarantee accreditation", "guarantee", "is it guaranteed"],
-  "a": "No. The accreditation decision is GAHAR's alone. What we guarantee is that the evidence file matches the published standards, and that the gaps are known and ranked before the review.",
+  "a": "No. The accreditation decision is GAHAR's alone. What we commit to is reviewing the evidence file against the published standards, naming the gaps and ranking them by priority before the review.",
   "s": "pages/faq.html"
  },
  {
@@ -978,7 +978,7 @@ var TL = (function () {
  },
  {
   "k": ["will we pass", "pass the review", "pass the survey"],
-  "a": "No one can guarantee the authority's decision. What we guarantee is that the gaps are known and ranked, and that the evidence file matches the published standards.",
+  "a": "No one can guarantee the authority's decision. What we commit to is reviewing the evidence file against the published standards, naming the gaps and ranking them by priority before the review.",
   "s": "pages/faq.html"
  },
  {
