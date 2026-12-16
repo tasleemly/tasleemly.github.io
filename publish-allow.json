@@ -1,15 +1,19 @@
 {
- "changes": [],
+ "changes": [
+  [
+   "<link rel=\"stylesheet\" href=\"assets/style.css\">\n<link rel=\"stylesheet\" href=\"assets/chat.css\">",
+   "<link rel=\"preload\" href=\"assets/fonts/cairo-ar.woff2\" as=\"font\" type=\"font/woff2\" crossorigin>\n<link rel=\"stylesheet\" href=\"assets/style.css\">\n<link rel=\"stylesheet\" href=\"assets/chat.css\">\n<style>\n@font-face{font-family:'Cairo';src:url('assets/fonts/cairo-ar.woff2') format('woff2');font-weight:400 900;font-style:normal;font-display:swap}\nhtml,body,button,input,select,textarea,a{font-family:'Cairo',\"Segoe UI\",Tahoma,sans-serif}\n.toggle .hamb{display:inline-block;width:20px;height:2px;background:currentColor;position:relative;vertical-align:middle}\n.toggle .hamb::before,.toggle .hamb::after{content:\"\";position:absolute;left:0;width:20px;height:2px;background:currentColor}\n.toggle .hamb::before{top:-6px}.toggle .hamb::after{top:6px}\n</style>"
+  ],
+  [
+   "<label for=\"navtog\" class=\"toggle\">☰</label>",
+   "<label for=\"navtog\" class=\"toggle\"><span class=\"hamb\" aria-hidden=\"true\"></span></label>"
+  ]
+ ],
  "files": [
   {
-   "path": "publish/verify-package.py",
-   "sha256": "ec2db3951933ebc542fa403abdf5515a22ac8d7bc02bbe996df40dc2b04ad207",
-   "reason": "طبقة البايتات + عدّاد الملفات غير المفحوصة"
-  },
-  {
-   "path": "publish/README.md",
-   "sha256": "2ff1947501aea7e849f438123ea65fe67272fab0a837e5441b6c9ff7deeb57c2",
-   "reason": "توثيق القاعدة والاختبارات ١٣–١٦"
+   "path": "assets/fonts/cairo-ar.woff2",
+   "sha256": "8e6fc3923896e824c2557e34f5c27824ecba285a3ff055a2bf4411a7cb3a00c6",
+   "reason": "Cairo subset woff2 400-900 (43KB) — brand font on the home page"
   }
  ]
 }
