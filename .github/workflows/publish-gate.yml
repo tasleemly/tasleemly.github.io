@@ -1,8 +1,9 @@
 name: publish-gate
 
 # بوابة النشر: كل تغيير على main لازم يعدي من هنا.
-# القاعدة (16 ديسمبر 2026): الحزمة بتتقصّ من main الحيّ، والفرق بيتقاس على الموقع اللايف،
-# وأي تغيير برّه قايمة التغييرات المسماة (publish-allow.json) = فشل.
+# القاعدة (16 ديسمبر 2026): الحزمة بتتقصّ من main الحيّ، والفرق بيتقاس على **شجرة main**
+# وقت الفحص (مش على الموقع اللايف، لأن اللايف بيتأخر دقيقة–دقيقتين بعد الدمج وده بيفتح سباق).
+# أي تغيير برّه قايمة التغييرات المسماة (publish-allow.json) = فشل.
 
 on:
   pull_request:
@@ -16,18 +17,27 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
-      - name: Run the package gate against the live site
+      - name: Build the base tree from main
+        run: |
+          set -e
+          mkdir -p "$RUNNER_TEMP/base"
+          git archive origin/main | tar -x -C "$RUNNER_TEMP/base"
+          echo "base files: $(find "$RUNNER_TEMP/base" -type f | wc -l)"
+
+      - name: Run the package gate against main
         run: |
           set -e
           if [ -f publish-allow.json ]; then
             echo "allowlist: publish-allow.json ($(python3 -c 'import json;print(len(json.load(open("publish-allow.json"))))') change(s))"
-            python3 publish/verify-package.py --package . --allow changes:publish-allow.json
+            python3 publish/verify-package.py --package . --base-dir "$RUNNER_TEMP/base" --allow changes:publish-allow.json
           else
-            echo "no publish-allow.json: only files identical to the live site are allowed"
-            python3 publish/verify-package.py --package . --allow none
+            echo "no publish-allow.json: only files identical to main are allowed"
+            python3 publish/verify-package.py --package . --base-dir "$RUNNER_TEMP/base" --allow none
           fi
