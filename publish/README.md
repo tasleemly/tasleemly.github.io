@@ -208,3 +208,37 @@ python3 publish/verify-package.py --package /tmp/gate-pr --base-dir /tmp/gate-ba
 ## قاعدة ١٦ ديسمبر ١:١٥ — كل صف سجل جنبه نسخة من الملف
 
 **كل صف في سجل النشر لازم يكون جنبه نسخة من الملف المنزّل في `evidence/`.** صف على بصمة ملف مش محفوظ = ادعاء، مش سجل. آخر عمود في شيت سجل النشر بياخد لينك الملف في `evidence/`، ومفيش صف من غير لينك أو سبب مكتوب ليه مش موجود.
+
+## طبقة البايتات — قاعدة ١٦ ديسمبر ١٦:٣٠
+
+**البوابة كانت بتقرا النص بس** (`.html` `.css` `.js` `.json` `.xml` `.txt`)، فأي ملف تاني — صورة، خط، workflow، أو سكربت البوابة نفسه — كان بيعدّي من غير فحص خالص: **١٤ ملف في الشجرة كانوا بره الفحص، منهم `publish/verify-package.py` و`.github/workflows/publish-gate.yml`.**
+
+**القاعدة دلوقتي:**
+1. **كل ملف في الشجرة بيتقارن بالبايتات** (sha256)، بغض النظر عن امتداده.
+2. **الملف النصي** بيتفحص بالزوج المسمّح زي قبل.
+3. **الملف اللي مش نصي (أو أي ملف مش داخل في قايمة النص)** لازم يتسمّى **بالمسار والهاش** في `publish-allow.json`:
+```json
+{"changes": [["نص قديم","نص جديد"]],
+ "files": [{"path": "assets/fonts/x.woff2", "sha256": "<64 hex>"}]}
+```
+القايمة القديمة (مصفوفة أزواج لوحدها) لسه مقبولة.
+4. **البوابة بتطبع في كل تشغيل: `ملفات في الشجرة: N · اتنفحصت: M · مش اتنفحصت: K`. ولو `K > 0` ⇒ فشل (`exit 2`).** الملف الواحد اللي مش متفحوص بيفشّل التشغيل — مش تحذير.
+5. **السماح بالإسم لوحده مش كفاية:** الهاش لازم يطابق الملف اللي في الحزمة. لو الملف اتغيّر بعد ما اتسمّى، البوابة بترفض.
+
+**اختبار ١٣ — صورة جديدة مش مسمّاة ⇒ `exit 1`**
+```bash
+cp assets/logo-lockup.png /tmp/pk/assets/new-img.png
+python3 publish/verify-package.py --package /tmp/pk --base-dir /tmp/base-tree --allow none
+```
+**متوقع:** `file is absent from the base (new) and not named with path+sha256 in the allowlist`.
+
+**اختبار ١٤ — نفس الصورة مسمّاة بالهاش ⇒ PASS**
+```bash
+SHA=$(sha256sum /tmp/pk/assets/new-img.png | cut -d' ' -f1)
+printf '[{"path":"assets/new-img.png","sha256":"%s"}]' "$SHA" > /tmp/f.json
+python3 publish/verify-package.py --package /tmp/pk --base-dir /tmp/base-tree --allow files:/tmp/f.json
+```
+
+**اختبار ١٥ — صورة موجودة اتغيّر بايت واحد ⇒ `exit 1`** (`file bytes differ from the base and are not named with path+sha256`).
+
+**اختبار ١٦ — تشغيل من غير `--base-dir` ⇒ `exit 2`** لأن مقارنة البايتات مش ممكنة، و`مش اتنفحصت` بيبقى أكبر من صفر.

@@ -41,6 +41,39 @@ def load_package(pkg: Path):
     return out
 
 
+TEXT_SUFFIXES = ('.html', '.css', '.js', '.json', '.xml', '.txt')
+
+
+def scan_tree(root: Path):
+    """كل ملف في الشجرة: مسار نسبي -> sha256 (بايتات، مش نص). publish-allow.json مدخل مش محتوى."""
+    out = {}
+    for p in sorted(Path(root).rglob('*')):
+        if not p.is_file():
+            continue
+        rel = str(p.relative_to(Path(root)))
+        if rel == 'publish-allow.json':
+            continue
+        out[rel] = hashlib.sha256(p.read_bytes()).hexdigest()
+    return out
+
+
+def fetch_bytes(rel: str):
+    """بايتات الملف من الأساس (شجرة محلية أو الموقع اللايف)."""
+    if BASE_DIR:
+        p = Path(BASE_DIR) / rel
+        if not p.exists():
+            raise BaseMissing(rel)
+        return p.read_bytes()
+    url = BASE + rel + '?cb=%d' % int(time.time() * 1000)
+    req = urllib.request.Request(url, headers={'Cache-Control': 'no-cache', 'Pragma': 'no-cache'})
+    try:
+        return urllib.request.urlopen(req, timeout=40).read()
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            raise BaseMissing(rel)
+        raise
+
+
 BASE_DIR = None
 MAX_NAMED_CHANGES = 50   # سقف صريح: قايمة بالآلاف بتخفي تغييرات مش مراجعة
 
@@ -130,6 +163,7 @@ def main():
     ops = []
     mode_footer = False
     named = []          # قايمة تغييرات مسماة: [(old, new), ...]
+    files_allowed = {}  # ملفات مسموح تغيّرها بالهاش: path -> sha256
     for spec in args.allow or ['none']:
         if spec == 'none':
             continue
@@ -155,9 +189,20 @@ def main():
             continue
         if spec.startswith('changes:'):
             import json as _json
-            pairs = _json.loads(Path(spec[len('changes:'):]).read_text(encoding='utf-8'))
-            for old, new in pairs:
-                named.append((old, new))
+            data = _json.loads(Path(spec[len('changes:'):]).read_text(encoding='utf-8'))
+            if isinstance(data, dict):
+                for old, new in data.get('changes', []):
+                    named.append((old, new))
+                for item in data.get('files', []):
+                    files_allowed[str(item['path'])] = str(item['sha256']).lower()
+            else:
+                for old, new in data:
+                    named.append((old, new))
+            continue
+        if spec.startswith('files:'):
+            import json as _json
+            for item in _json.loads(Path(spec[len('files:'):]).read_text(encoding='utf-8')):
+                files_allowed[str(item['path'])] = str(item['sha256']).lower()
             continue
         if spec.startswith('change:'):
             body = spec[len('change:'):]
@@ -252,29 +297,65 @@ def main():
         if not ok:
             rejects.append(rel)
 
-    # لفة على ملفات الأساس: أي ملف موجود في الأساس ومش في الحزمة = حذف.
-    # البوابة كانت بتفحص ملفات الحزمة بس، فحزمة فيها ملف واحد من أصل ١٠٧ كانت بتعدّي
-    # والـ١٠٦ الناقصين محدش بيسأل عنهم (فراغ لقه IT في مراجعة PR #12).
+    # ===== طبقة البايتات (١٦ ديسمبر ١٦:٣٠) =====
+    pkg_tree = scan_tree(Path(args.package))
     deleted_allowed = 0
+    checked_by_bytes = 0
+    unchecked = []
+    files_ok = 0
     if BASE_DIR:
-        pkg_suffixes = ('.html', '.css', '.js', '.json', '.xml', '.txt')
-        for bp in sorted(Path(BASE_DIR).rglob('*')):
-            if not bp.is_file() or bp.suffix not in pkg_suffixes:
+        base_tree = scan_tree(Path(BASE_DIR))
+        for rel, sha in sorted(pkg_tree.items()):
+            base_sha = base_tree.get(rel)
+            if base_sha == sha:
+                checked_by_bytes += 1
                 continue
-            rel = str(bp.relative_to(Path(BASE_DIR)))
-            if rel == 'publish-allow.json':
-                continue          # مدخل البوابة، مش محتوى — زي ما اتستثنى من الحزمة فوق
-            if rel in pkg:
+            allowed_sha = files_allowed.get(rel)
+            if allowed_sha and allowed_sha == sha:
+                rows.append({'file': rel, 'verdict': 'file-allowed',
+                             'detail': 'bytes differ from base; allowed by path+sha256 in the allowlist'})
+                checked_by_bytes += 1
+                files_ok += 1
+                continue
+            if rel in new_allowed and base_sha is None:
+                rows.append({'file': rel, 'verdict': 'new-file',
+                             'detail': 'absent from base, explicitly allowed via --allow new:'})
+                checked_by_bytes += 1
+                continue
+            if any(r['file'] == rel and r['verdict'] in ('OK', 'identical', 'REJECT') for r in rows):
+                checked_by_bytes += 1
+                continue
+            if base_sha is None:
+                detail = 'file is absent from the base (new) and not named with path+sha256 in the allowlist'
+            else:
+                detail = 'file bytes differ from the base and are not named with path+sha256 in the allowlist'
+            rows.append({'file': rel, 'verdict': 'REJECT', 'detail': detail})
+            rejects.append(rel)
+        for rel in sorted(base_tree):
+            if rel in pkg_tree:
                 continue
             if rel in del_allowed:
                 rows.append({'file': rel, 'verdict': 'deleted',
                              'detail': 'present in the base, absent from the package, explicitly allowed via --allow del:'})
                 deleted_allowed += 1
+                checked_by_bytes += 1
                 continue
             rows.append({'file': rel, 'verdict': 'REJECT',
                          'detail': 'file is in the base but missing from the package (deletion). '
                                    'A deletion must be listed explicitly with --allow del:<path>'})
             rejects.append(rel)
+    else:
+        for rel in sorted(pkg_tree):
+            if Path(rel).suffix in TEXT_SUFFIXES:
+                checked_by_bytes += 1
+            else:
+                unchecked.append(rel)
+
+    rejects = list(dict.fromkeys(rejects))
+    tree_total = len(pkg_tree)
+    checked = tree_total - len(unchecked)
+    if unchecked:
+        rejects.extend(unchecked)
 
     summary = {
         'package': str(args.package),
@@ -288,19 +369,30 @@ def main():
         'base': ('dir:' + args.base_dir) if args.base_dir else BASE,
         'named_changes': len(named),
         'deletions_checked': bool(BASE_DIR),
+        'tree_files': tree_total,
+        'checked': checked,
+        'unchecked': len(unchecked),
+        'files_allowed_by_hash': files_ok,
         'verdict': 'PASS' if not rejects else 'FAIL',
     }
     if args.json:
         print(json.dumps({'summary': summary, 'files': rows}, ensure_ascii=False, indent=1))
     else:
         print('حزمة: %s' % args.package)
-        print('ملفات: %d · مطابقة للأساس: %d · تغيير مقبول: %d · ملفات جديدة مصرّح بها: %d · حذف مصرّح به: %d · مرفوضة: %d' % (
+        print('ملفات في الشجرة: %d · اتنفحصت: %d · مش اتنفحصت: %d' % (tree_total, checked, len(unchecked)))
+        if unchecked:
+            print('  ✗ ملفات مش اتنفحصت (فشل): %s' % ', '.join(unchecked[:8]))
+        print('ملفات: %d · مطابقة للأساس: %d · تغيير مقبول: %d · ملفات جديدة مصرّح بها: %d · حذف مصرّح به: %d · بالهاش: %d · مرفوضة: %d' % (
             summary['files'], summary['identical'], summary['accepted_changes'], summary['new_files_allowed'],
-            summary['deleted_allowed'], summary['rejected']))
+            summary['deleted_allowed'], files_ok, summary['rejected']))
         if not BASE_DIR:
             print('ملاحظة: الحذف مش بيتفحص على أساس URL (مفيش طريقة تعدّ ملفات الموقع اللايف) — '
                   'استخدم --base-dir عشان الحذف يبقى مفحوص.')
         print('قاعدة السماح: %s' % (', '.join(args.allow) or 'none'))
+        if files_allowed:
+            print('ملفات مسموحة بالهاش (%d):' % len(files_allowed))
+            for k, (path, sha) in enumerate(sorted(files_allowed.items()), 1):
+                print('  %d) %s  sha256=%s…' % (k, path, sha[:16]))
         if named:
             print('التغييرات المسمّاة (%d):' % len(named))
             for k, (c_old, c_new) in enumerate(named, 1):
@@ -314,6 +406,8 @@ def main():
                 shown += 1
         if shown > args.max_report:
             print('  … و%d ملف مرفوض كمان' % (shown - args.max_report))
+    if unchecked:
+        return 2   # ملفات مش اتنفحصت = البوابة مش قادرة تضمن، مش محتوى مرفوض
     return 0 if not rejects else 1
 
 
