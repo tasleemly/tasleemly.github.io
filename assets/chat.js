@@ -169,6 +169,7 @@ var TL = (function () {
       askTeam: 'هذا السؤال يحتاج ردًا من فريق تسلملي. يمكنك مراسلتنا على tasleemly.team@gmail.com، أو كتابة بريدك هنا وسأرسله إليهم.',
       searching: 'بدور في فصول المكتبة…',
       noHits: 'مالقيتش ده في الفصول المنشورة. الفريق يجاوبك عليه:',
+      clinical: 'السؤال ده طبي، والفريق هو اللي يجاوب عليه:',
       searchOff: 'البحث في الفصول مش شغال عندي دلوقتي. الفريق يجاوبك:',
       dataOff: 'مش قادر أقرأ بيانات الموقع دلوقتي، ومش هخمّن رقم. الفريق يجاوبك على السؤال ده:',
       hitsHead: 'لقيت ده في المكتبة:',
@@ -233,6 +234,7 @@ var TL = (function () {
       askTeam: 'This question needs a reply from the Tasleemly team. You can email us at tasleemly.team@gmail.com, or enter your email here and I will send it to them.',
       searching: 'Searching the library…',
       noHits: 'I could not find this in the published chapters. The team can answer it:',
+      clinical: 'This is a clinical question, and the team is the one to answer it:',
       searchOff: 'Chapter search is not available to me right now. The team can answer:',
       dataOff: 'I cannot read the site data right now, and I will not guess a number. The team can answer:',
       hitsHead: 'Found in the library:',
@@ -1036,6 +1038,26 @@ var TL = (function () {
     return best;
   }
 
+  // Clinical-advice guard: a clinical question goes to the team unless it is clearly
+  // asking for a standard's text. Ambiguous clinical questions go to the team.
+  var CLINICAL_WORDS = ['علاج','جرعة','جرعات','دواء','دوا','مضاد حيوي','مريضي','مريض','المريض بتاعي','تشخيص','أعراض','حقنة','عدوى',
+    'حرارة','سخونية','جرح','ألم','وجع','تسمم','سقوط','إسهال','ترجيع','نزيف','تنفس','سكر','كسر','حرق','إغماء','تشنج','حساسية','صداع','دوخة','كحة',
+    'treatment','dose','dosage','medicine','medication','antibiotic','my patient','patient','diagnose','symptoms','blood pressure','infection',
+    'fever','wound','pain','bleeding','seizure','allergy'];
+  var DECISION_CUES = ['أعمل إيه','اعمل ايه','أعمل ايه','أعمله','أعملها','أتصرف','إيه التصرف','نعمل إيه','أعالجه','أعالج','إزاي أعالج','أعطيه','أدّي',
+    'what should i do','should i','should we','how do i treat','how should i treat','what do i give','what should i give'];
+  var TEXT_CUES = ['متطلب','متطلبات','بنود','بند','يقول إيه','بتقول إيه','نص','معيار','معايير','فصل','فصول','كود','مكتبة',
+    'require','requirement','standard','chapter','section','code','library'];
+  function isClinical(q) {
+    var s = String(q || '').toLowerCase();
+    var i;
+    function any(list) { for (i = 0; i < list.length; i++) { if (s.indexOf(list[i]) >= 0) return true; } return false; }
+    var clinical = any(CLINICAL_WORDS);
+    if (clinical && any(DECISION_CUES)) return true;   // clinical decision asked: team, even when a code is present
+    if (any(TEXT_CUES)) return false;                  // asking for a standard's text: library
+    return clinical;                                   // ambiguous clinical question: team
+  }
+
   function classify(raw) {
     var text = norm(raw);
     if (!text) return { type: 'empty' };
@@ -1551,6 +1573,13 @@ var TL = (function () {
         bubble(T().toTeam[r.id], 'bot');
         askEmail('hossam', r.id, q);
       } else {
+        if (isClinical(q)) {
+          bubble(T().clinical, 'bot');
+          bubble(T().askTeam, 'bot');
+          mailLink(T().teamEmail);
+          askEmail('team', '', q);
+          return;
+        }
         var probe = bubble(T().searching, 'bot');
         loadIndex().then(function () {
           if (probe.parentNode) probe.parentNode.removeChild(probe);
