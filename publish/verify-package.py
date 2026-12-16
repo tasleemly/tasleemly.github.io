@@ -28,6 +28,8 @@ def load_package(pkg: Path):
             # والقايمة مش بتقدر تسمّي نفسها. ده كان بيقفل البوابة على أي نشر حقيقي.
             if str(p.relative_to(pkg)) == 'publish-allow.json':
                 continue
+            if '.git' in p.parts:
+                continue
             if p.is_file() and p.suffix in ('.html', '.css', '.js', '.json', '.xml', '.txt'):
                 out[str(p.relative_to(pkg))] = p.read_text(encoding='utf-8', errors='replace')
         return out
@@ -52,6 +54,10 @@ def scan_tree(root: Path):
             continue
         rel = str(p.relative_to(Path(root)))
         if rel == 'publish-allow.json':
+            continue
+        # .git مش محتوى موقع: في CI الحزمة هي الـcheckout كله، ولو اتفحص الـ.git
+        # كل ملف فيه بيبقى «جديد مش مسمّح» والباب يفشل على نفسه.
+        if any(part == '.git' for part in Path(rel).parts):
             continue
         out[rel] = hashlib.sha256(p.read_bytes()).hexdigest()
     return out
