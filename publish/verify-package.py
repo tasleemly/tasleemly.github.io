@@ -36,7 +36,15 @@ def load_package(pkg: Path):
     return out
 
 
+BASE_DIR = None
+
+
 def fetch_live(rel: str, retries=2):
+    if BASE_DIR:
+        p = Path(BASE_DIR) / rel
+        if not p.exists():
+            raise RuntimeError('404 not in base dir: %s' % rel)
+        return p.read_text(encoding='utf-8', errors='replace')
     url = BASE + rel + '?cb=%d' % int(time.time() * 1000)
     last = None
     for _ in range(retries + 1):
@@ -83,10 +91,14 @@ def main():
     ap.add_argument('--package', required=True)
     ap.add_argument('--allow', action='append', default=[])
     ap.add_argument('--base', default=BASE)
+    ap.add_argument('--base-dir', default=None,
+                    help='قارن بمجلد محلي (شجرة main) بدل الموقع اللايف — بيشيل سباق وقت بناء Pages')
     ap.add_argument('--json', action='store_true')
     ap.add_argument('--max-report', type=int, default=15)
     args = ap.parse_args()
-    BASE = args.base if args.base.endswith('/') else args.base + '/'
+    BASE = args.base
+    global BASE_DIR
+    BASE_DIR = args.base_dir if args.base.endswith('/') else args.base + '/'
 
     ops = []
     mode_footer = False
@@ -179,6 +191,7 @@ def main():
         'accepted_changes': sum(1 for r in rows if r['verdict'] == 'OK'),
         'rejected': len(rejects),
         'allow': args.allow,
+        'base': ('dir:' + args.base_dir) if args.base_dir else BASE,
         'named_changes': len(named),
         'verdict': 'PASS' if not rejects else 'FAIL',
     }
