@@ -99,8 +99,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--package', required=True)
     ap.add_argument('--allow', action='append', default=[], metavar='SPEC',
-                    help='none | changes:<pairs.json> | new:<path[,path]> | new-files:<list.json> | footer. '
-                         'A file absent from the base is rejected unless named in new:/new-files:.')
+                    help='none | changes:<pairs.json> | new:<path[,path]> | new-files:<list.json> | '
+                         'del:<path[,path]> | del-files:<list.json> | footer. '
+                         'A file absent from the base is rejected unless named in new:/new-files:; '
+                         'a file present in the base but missing from the package is rejected unless named in del:/del-files:.')
     ap.add_argument('--base', default=BASE, metavar='URL',
                     help='live base URL (default %(default)s); trailing slash optional. Mutually exclusive with --base-dir.')
     ap.add_argument('--base-dir', default=None, metavar='DIR',
@@ -118,6 +120,7 @@ def main():
     BASE_DIR = args.base_dir
 
     new_allowed = set()
+    del_allowed = set()
     ops = []
     mode_footer = False
     named = []          # قايمة تغييرات مسماة: [(old, new), ...]
@@ -133,6 +136,16 @@ def main():
             import json as _json
             for item in _json.loads(Path(spec[len('new-files:'):]).read_text(encoding='utf-8')):
                 new_allowed.add(str(item).strip())
+            continue
+        if spec.startswith('del:'):
+            for item in spec[len('del:'):].split(','):
+                if item.strip():
+                    del_allowed.add(item.strip())
+            continue
+        if spec.startswith('del-files:'):
+            import json as _json
+            for item in _json.loads(Path(spec[len('del-files:'):]).read_text(encoding='utf-8')):
+                del_allowed.add(str(item).strip())
             continue
         if spec.startswith('changes:'):
             import json as _json
@@ -217,24 +230,52 @@ def main():
         if not ok:
             rejects.append(rel)
 
+    # لفة على ملفات الأساس: أي ملف موجود في الأساس ومش في الحزمة = حذف.
+    # البوابة كانت بتفحص ملفات الحزمة بس، فحزمة فيها ملف واحد من أصل ١٠٧ كانت بتعدّي
+    # والـ١٠٦ الناقصين محدش بيسأل عنهم (فراغ لقه IT في مراجعة PR #12).
+    deleted_allowed = 0
+    if BASE_DIR:
+        pkg_suffixes = ('.html', '.css', '.js', '.json', '.xml', '.txt')
+        for bp in sorted(Path(BASE_DIR).rglob('*')):
+            if not bp.is_file() or bp.suffix not in pkg_suffixes:
+                continue
+            rel = str(bp.relative_to(Path(BASE_DIR)))
+            if rel in pkg:
+                continue
+            if rel in del_allowed:
+                rows.append({'file': rel, 'verdict': 'deleted',
+                             'detail': 'present in the base, absent from the package, explicitly allowed via --allow del:'})
+                deleted_allowed += 1
+                continue
+            rows.append({'file': rel, 'verdict': 'REJECT',
+                         'detail': 'file is in the base but missing from the package (deletion). '
+                                   'A deletion must be listed explicitly with --allow del:<path>'})
+            rejects.append(rel)
+
     summary = {
         'package': str(args.package),
         'files': len(pkg),
         'identical': sum(1 for r in rows if r['verdict'] == 'identical'),
         'new_files_allowed': sum(1 for r in rows if r['verdict'] == 'new-file'),
+        'deleted_allowed': deleted_allowed,
         'accepted_changes': sum(1 for r in rows if r['verdict'] == 'OK'),
         'rejected': len(rejects),
         'allow': args.allow,
         'base': ('dir:' + args.base_dir) if args.base_dir else BASE,
         'named_changes': len(named),
+        'deletions_checked': bool(BASE_DIR),
         'verdict': 'PASS' if not rejects else 'FAIL',
     }
     if args.json:
         print(json.dumps({'summary': summary, 'files': rows}, ensure_ascii=False, indent=1))
     else:
         print('حزمة: %s' % args.package)
-        print('ملفات: %d · مطابقة للأساس: %d · تغيير مقبول: %d · ملفات جديدة مصرّح بها: %d · مرفوضة: %d' % (
-            summary['files'], summary['identical'], summary['accepted_changes'], summary['new_files_allowed'], summary['rejected']))
+        print('ملفات: %d · مطابقة للأساس: %d · تغيير مقبول: %d · ملفات جديدة مصرّح بها: %d · حذف مصرّح به: %d · مرفوضة: %d' % (
+            summary['files'], summary['identical'], summary['accepted_changes'], summary['new_files_allowed'],
+            summary['deleted_allowed'], summary['rejected']))
+        if not BASE_DIR:
+            print('ملاحظة: الحذف مش بيتفحص على أساس URL (مفيش طريقة تعدّ ملفات الموقع اللايف) — '
+                  'استخدم --base-dir عشان الحذف يبقى مفحوص.')
         print('قاعدة السماح: %s' % (', '.join(args.allow) or 'none'))
         print('الحكم: %s' % summary['verdict'])
         shown = 0
