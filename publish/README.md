@@ -19,5 +19,3 @@ python3 publish/verify-package.py --package PKG.zip --allow none                
 
 `.github/workflows/publish-gate.yml` بيشتغل على كل PR لـ`main` وبينادي نفس السكربت على شجرة الـPR.
 لو `publish-allow.json` مش موجود، الوضع الافتراضي إن **أي فرق عن اللايف = رفض**.
-
-<!-- emergency-path test 2026-12-16 12:15 — will be reverted -->
