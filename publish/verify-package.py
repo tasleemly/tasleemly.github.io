@@ -1,0 +1,205 @@
+#!/usr/bin/env python3
+"""بوابة بناء الحزمة — ترفض أي حزمة اتعقصّت من شجرة قديمة أو فيها تغيير برّه المطلوب.
+
+القاعدة (Main، ١٦ ديسمبر ١١٨): أي حزمة بتتقصّ من main الحيّ وقت البناء، والفرق بيتقاس
+على الموقع اللايف مش على الشجرة. أي سطر مش من التعديل المطلوب = رفض تلقائي.
+
+الاستخدام:
+  python3 verify-package.py --package PKG.zip --allow footer
+  python3 verify-package.py --package PKG.zip --allow remove:'<a href="...">نص</a>'
+  python3 verify-package.py --package PKG.zip --allow regex-remove:'<p[^>]*>سلوجان</p>'
+  python3 verify-package.py --package PKG.zip --allow none        # مفيش تغيير مسموح
+
+المخرجات: جدول ملف لكل ملف + exit 0 (مقبول) أو 1 (مرفوض). --json للمخرجات الآلية.
+"""
+import argparse, difflib, hashlib, io, json, re, sys, time, urllib.request, zipfile
+from pathlib import Path
+
+BASE = 'https://tasleemly.github.io/'
+
+
+def load_package(pkg: Path):
+    """يرجّع dict: مسار نسبي -> نص UTF-8. يقبل zip أو مجلد."""
+    out = {}
+    if pkg.is_dir():
+        for p in sorted(pkg.rglob('*')):
+            if p.is_file() and p.suffix in ('.html', '.css', '.js', '.json', '.xml', '.txt'):
+                out[str(p.relative_to(pkg))] = p.read_text(encoding='utf-8', errors='replace')
+        return out
+    with zipfile.ZipFile(pkg) as z:
+        for n in z.namelist():
+            if n.endswith('/'):
+                continue
+            if Path(n).suffix not in ('.html', '.css', '.js', '.json', '.xml', '.txt'):
+                continue
+            out[n] = z.read(n).decode('utf-8', errors='replace')
+    return out
+
+
+def fetch_live(rel: str, retries=2):
+    url = BASE + rel + '?cb=%d' % int(time.time() * 1000)
+    last = None
+    for _ in range(retries + 1):
+        try:
+            req = urllib.request.Request(url, headers={'Cache-Control': 'no-cache', 'Pragma': 'no-cache'})
+            return urllib.request.urlopen(req, timeout=40).read().decode('utf-8', errors='replace')
+        except Exception as e:  # noqa: BLE001
+            last = e
+            time.sleep(1)
+    raise RuntimeError('live fetch failed for %s: %s' % (rel, last))
+
+
+def footer_span(s: str):
+    i, j = s.find('<footer'), s.find('</footer>')
+    if i < 0 or j < 0:
+        return None
+    return i, j + len('</footer>')
+
+
+def expected_by_transform(live: str, ops):
+    exp = live
+    for kind, val in ops:
+        exp = exp.replace(val, '') if kind == 'remove' else re.sub(val, '', exp)
+    return exp
+
+
+def first_diff_context(a: str, b: str, width=90):
+    """يرجّع (موضع أول اختلاف، المقطع المختلف في a، المقطع المختلف في b)."""
+    m = min(len(a), len(b))
+    i = 0
+    while i < m and a[i] == b[i]:
+        i += 1
+    j = 0
+    while j < (m - i) and a[len(a) - 1 - j] == b[len(b) - 1 - j]:
+        j += 1
+    a_mid = a[max(0, i - 40):len(a) - j + 40]
+    b_mid = b[max(0, i - 40):len(b) - j + 40]
+    return i, a_mid, b_mid
+
+
+def main():
+    global BASE
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--package', required=True)
+    ap.add_argument('--allow', action='append', default=[])
+    ap.add_argument('--base', default=BASE)
+    ap.add_argument('--json', action='store_true')
+    ap.add_argument('--max-report', type=int, default=15)
+    args = ap.parse_args()
+    BASE = args.base if args.base.endswith('/') else args.base + '/'
+
+    ops = []
+    mode_footer = False
+    named = []          # قايمة تغييرات مسماة: [(old, new), ...]
+    for spec in args.allow or ['none']:
+        if spec == 'none':
+            continue
+        if spec.startswith('changes:'):
+            import json as _json
+            pairs = _json.loads(Path(spec[len('changes:'):]).read_text(encoding='utf-8'))
+            for old, new in pairs:
+                named.append((old, new))
+            continue
+        if spec.startswith('change:'):
+            body = spec[len('change:'):]
+            if '=>' not in body:
+                print('bad --allow change spec (need OLD=>NEW): %r' % spec, file=sys.stderr)
+                return 2
+            old, new = body.split('=>', 1)
+            named.append((old, new))
+            continue
+        if spec == 'footer':
+            mode_footer = True
+        elif spec.startswith('remove:'):
+            ops.append(('remove', spec[len('remove:'):]))
+        elif spec.startswith('regex-remove:'):
+            ops.append(('regex', spec[len('regex-remove:'):]))
+        else:
+            print('unknown --allow spec: %r' % spec, file=sys.stderr)
+            return 2
+
+    pkg = load_package(Path(args.package))
+    if not pkg:
+        print('package is empty or unreadable: %s' % args.package, file=sys.stderr)
+        return 2
+
+    rows, rejects = [], []
+    for rel, new in sorted(pkg.items()):
+        try:
+            live = fetch_live(rel)
+        except Exception as e:  # noqa: BLE001
+            if '404' in str(e):
+                rows.append({'file': rel, 'verdict': 'not-on-site', 'detail': 'skipped (404)'})
+                continue
+            rows.append({'file': rel, 'verdict': 'LIVE-FETCH-FAIL', 'detail': str(e)[:120]})
+            rejects.append(rel)
+            continue
+        if new == live:
+            rows.append({'file': rel, 'verdict': 'identical', 'detail': ''})
+            continue
+        ok, detail = False, ''
+        if named:
+            exp = live
+            applied = 0
+            for c_old, c_new in named:
+                if c_old in exp:
+                    exp = exp.replace(c_old, c_new)
+                    applied += 1
+            ok = (new == exp)
+            if ok:
+                detail = 'matches live with %d named change(s)' % applied
+            else:
+                pos, la, lb = first_diff_context(exp, new)
+                detail = 'differs from live-with-named-changes at byte %d: expected %r got %r' % (pos, la[:70], lb[:70])
+        if ops and not ok:
+            exp = expected_by_transform(live, ops)
+            ok = (new == exp)
+            if not ok:
+                pos, la, lb = first_diff_context(exp, new)
+                detail = 'not equal to live-with-transform at byte %d: expected %r got %r' % (pos, la[:70], lb[:70])
+        if mode_footer and not ok:
+            fa, fn = footer_span(live), footer_span(new)
+            if fa and fn and live[:fa[0]] == new[:fn[0]] and live[fa[1]:] == new[fn[1]:]:
+                ok, detail = True, 'footer-only'
+            else:
+                pos, la, lb = first_diff_context(live, new)
+                detail = 'difference outside <footer> at byte %d: live %r / package %r' % (pos, la[:70], lb[:70])
+        if not ops and not mode_footer and not named:
+            pos, la, lb = first_diff_context(live, new)
+            detail = 'no change allowed, but file differs at byte %d: live %r / package %r' % (pos, la[:70], lb[:70])
+        rows.append({'file': rel, 'verdict': 'OK' if ok else 'REJECT', 'detail': detail if ok else detail})
+        if not ok:
+            rejects.append(rel)
+
+    summary = {
+        'package': str(args.package),
+        'files': len(pkg),
+        'identical': sum(1 for r in rows if r['verdict'] == 'identical'),
+        'not_on_site': sum(1 for r in rows if r['verdict'] == 'not-on-site'),
+        'accepted_changes': sum(1 for r in rows if r['verdict'] == 'OK'),
+        'rejected': len(rejects),
+        'allow': args.allow,
+        'named_changes': len(named),
+        'verdict': 'PASS' if not rejects else 'FAIL',
+    }
+    if args.json:
+        print(json.dumps({'summary': summary, 'files': rows}, ensure_ascii=False, indent=1))
+    else:
+        print('حزمة: %s' % args.package)
+        print('ملفات: %d · مطابقة للايف: %d · تغيير مقبول: %d · مرفوضة: %d · مش منشورة: %d' % (
+            summary['files'], summary['identical'], summary['accepted_changes'], summary['rejected'], summary['not_on_site']))
+        print('قاعدة السماح: %s' % (', '.join(args.allow) or 'none'))
+        print('الحكم: %s' % summary['verdict'])
+        shown = 0
+        for r in rows:
+            if r['verdict'] in ('REJECT', 'LIVE-FETCH-FAIL'):
+                if shown < args.max_report:
+                    print('  ✗ %-38s %s' % (r['file'], r['detail'][:220]))
+                shown += 1
+        if shown > args.max_report:
+            print('  … و%d ملف مرفوض كمان' % (shown - args.max_report))
+    return 0 if not rejects else 1
+
+
+if __name__ == '__main__':
+    sys.exit(main())

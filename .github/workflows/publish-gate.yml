@@ -1,0 +1,33 @@
+name: publish-gate
+
+# بوابة النشر: كل تغيير على main لازم يعدي من هنا.
+# القاعدة (16 ديسمبر 2026): الحزمة بتتقصّ من main الحيّ، والفرق بيتقاس على الموقع اللايف،
+# وأي تغيير برّه قايمة التغييرات المسماة (publish-allow.json) = فشل.
+
+on:
+  pull_request:
+    branches: [ main ]
+
+permissions:
+  contents: read
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run the package gate against the live site
+        run: |
+          set -e
+          if [ -f publish-allow.json ]; then
+            echo "allowlist: publish-allow.json ($(python3 -c 'import json;print(len(json.load(open("publish-allow.json"))))') change(s))"
+            python3 publish/verify-package.py --package . --allow changes:publish-allow.json
+          else
+            echo "no publish-allow.json: only files identical to the live site are allowed"
+            python3 publish/verify-package.py --package . --allow none
+          fi
