@@ -152,3 +152,51 @@ rm -rf /tmp/gate-base /tmp/gate-full /tmp/gate-mod /tmp/gate-del
 **مين يراجع:** IT (المراجع الأساسي) · **البديل:** مالك المحتوى والنشر.
 **قاعدة:** لو الاتنين مش موجودين، التغيير يستنى. **البوابة اللي بتمر بمراجعة شكلية أسوأ من بوابة متوقفة.**
 **وممنوع الكاتب والمراجع يكونوا نفس الشخص في نفس اليوم** — ومين راجع يتسجل في سجل النشر.
+
+### ٩–١٢) اختبارات القايمة الحقيقية (أضيفت ١٦ ديسمبر بعد ما البوابة رفضت PR #14)
+
+**السبب:** الثمانية اللي فوق كلهم بيستخدموا خيارات الأداة (`--allow none` · `new:` · `del:`) — **مفيش واحد فيهم فيه `publish-allow.json`**. فالبوابة عدّت على مسار مش مسلوك، ولما جه أول نشر حقيقي رفضته: كانت بتقرا القايمة كمدخل وبتفحصها كمان كمحتوى، فالقايمة كان لازم تسمّح نفسها.
+
+```bash
+git fetch origin main
+rm -rf /tmp/gate-base /tmp/gate-pr && mkdir -p /tmp/gate-base
+git archive origin/main | tar -x -C /tmp/gate-base
+cp -r /tmp/gate-base /tmp/gate-pr
+```
+
+**٩) حزمة حقيقية: ملف محتوى متغيّر + القايمة بتسمّيه → لازم PASS**
+
+```bash
+sed -i 's#</title># | X</title>#' /tmp/gate-pr/hosp-act.html
+python3 -c "import json;print(json.dumps([['</title>',' | X</title>']],ensure_ascii=False))" > /tmp/gate-pr/publish-allow.json
+python3 publish/verify-package.py --package /tmp/gate-pr --base-dir /tmp/gate-base --allow changes:/tmp/gate-pr/publish-allow.json
+```
+**متوقع:** `exit 0` · `PASS` · `تغيير مقبول: 1` · **و`publish-allow.json` نفسه مش محسوب في عدد الملفات.**
+
+**١٠) نفس الحزمة بقايمة فاضية → لازم FAIL**
+
+```bash
+echo '[]' > /tmp/gate-pr/publish-allow.json
+python3 publish/verify-package.py --package /tmp/gate-pr --base-dir /tmp/gate-base --allow none
+```
+**متوقع:** `exit 1` · `✗ hosp-act.html` · «no change allowed».
+
+**١١) زوج أصله مش موجود في الأساس → لازم FAIL، مش تخطّي**
+
+```bash
+python3 -c "import json;print(json.dumps([['NOT-IN-BASE-TEXT','x']],ensure_ascii=False))" > /tmp/gate-pr/pairs.json
+python3 publish/verify-package.py --package /tmp/gate-pr --base-dir /tmp/gate-base --allow changes:/tmp/gate-pr/pairs.json
+```
+**متوقع:** `exit 1` · «named change not found in the base (1 of 1 pairs)».
+
+**١٢) قايمة أكبر من ٥٠ زوج → لازم `exit 2`**
+
+```bash
+python3 -c "import json;print(json.dumps([['a','b']]*51))" > /tmp/gate-pr/many.json
+python3 publish/verify-package.py --package /tmp/gate-pr --base-dir /tmp/gate-base --allow changes:/tmp/gate-pr/many.json
+```
+**متوقع:** `exit 2` · «above the hard limit of 50».
+
+**وشرط على المخرج في الحالة ٩:** البوابة **بتطبع كل زوج** («التغييرات المسمّاة (N)» + سطر لكل زوج) — عدد مش بيتقرا، وزوج بيتقرا.
+
+**ومراجعة `publish-allow.json` جزء من مراجعة الـPR، مش استثناء منها:** البوابة تقدر تتأكد إن المحتوى = الأساس + القايمة، **بس مش تقدر تعرف إن القايمة معقولة** — دي عين المراجع.
