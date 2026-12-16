@@ -23,6 +23,11 @@ def load_package(pkg: Path):
     out = {}
     if pkg.is_dir():
         for p in sorted(pkg.rglob('*')):
+            # publish-allow.json هو *مدخل* للبوابة (قايمة التغييرات المسمّاة)، مش محتوى موقع.
+            # لو اتحسب ضمن الحزمة، كل PR بيسمّح تغيير لازم كمان يسمّح تغيير القايمة نفسها —
+            # والقايمة مش بتقدر تسمّي نفسها. ده كان بيقفل البوابة على أي نشر حقيقي.
+            if str(p.relative_to(pkg)) == 'publish-allow.json':
+                continue
             if p.is_file() and p.suffix in ('.html', '.css', '.js', '.json', '.xml', '.txt'):
                 out[str(p.relative_to(pkg))] = p.read_text(encoding='utf-8', errors='replace')
         return out
@@ -37,6 +42,7 @@ def load_package(pkg: Path):
 
 
 BASE_DIR = None
+MAX_NAMED_CHANGES = 50   # سقف صريح: قايمة بالآلاف بتخفي تغييرات مش مراجعة
 
 
 class BaseMissing(Exception):
@@ -171,6 +177,12 @@ def main():
             print('unknown --allow spec: %r' % spec, file=sys.stderr)
             return 2
 
+    if len(named) > MAX_NAMED_CHANGES:
+        print('ERROR: %d named changes — above the hard limit of %d. '
+              'A package this large needs an explicit, human-approved allowlist, not a bulk list.'
+              % (len(named), MAX_NAMED_CHANGES), file=sys.stderr)
+        return 2
+
     pkg = load_package(Path(args.package))
     if not pkg:
         print('package is empty or unreadable: %s' % args.package, file=sys.stderr)
@@ -200,10 +212,20 @@ def main():
         if named:
             exp = live
             applied = 0
+            missing = []
             for c_old, c_new in named:
                 if c_old in exp:
                     exp = exp.replace(c_old, c_new)
                     applied += 1
+                else:
+                    missing.append(c_old)
+            if missing:
+                rows.append({'file': rel, 'verdict': 'REJECT',
+                             'detail': 'named change not found in the base (%d of %d pairs): %r — '
+                                       'a pair whose original text is absent is rejected, never skipped'
+                                       % (len(missing), len(named), missing[0][:90])})
+                rejects.append(rel)
+                continue
             ok = (new == exp)
             if ok:
                 detail = 'matches live with %d named change(s)' % applied
@@ -240,6 +262,8 @@ def main():
             if not bp.is_file() or bp.suffix not in pkg_suffixes:
                 continue
             rel = str(bp.relative_to(Path(BASE_DIR)))
+            if rel == 'publish-allow.json':
+                continue          # مدخل البوابة، مش محتوى — زي ما اتستثنى من الحزمة فوق
             if rel in pkg:
                 continue
             if rel in del_allowed:
@@ -277,6 +301,10 @@ def main():
             print('ملاحظة: الحذف مش بيتفحص على أساس URL (مفيش طريقة تعدّ ملفات الموقع اللايف) — '
                   'استخدم --base-dir عشان الحذف يبقى مفحوص.')
         print('قاعدة السماح: %s' % (', '.join(args.allow) or 'none'))
+        if named:
+            print('التغييرات المسمّاة (%d):' % len(named))
+            for k, (c_old, c_new) in enumerate(named, 1):
+                print('  %d) %r → %r' % (k, c_old.strip()[:70], c_new.strip()[:70]))
         print('الحكم: %s' % summary['verdict'])
         shown = 0
         for r in rows:
