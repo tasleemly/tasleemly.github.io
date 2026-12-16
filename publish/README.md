@@ -54,3 +54,101 @@ python3 publish/verify-package.py --package . --allow none
 **حدود البوابة (بصراحة):** السكربت بيفحص بس `.html` و`.css` و`.js` و`.json` و`.xml` و`.txt`. ملفات `publish/*.py` و`.github/*.yml` **برّه نطاق الفحص** — عشان كده البوابة بتعدّي على تغيير في البوابة نفسها، وده بالظبط اللي خلّى #11 يعدّي بلا فحص. الضابط الحقيقي على الملفات دي هو مراجعة IT، مش الـworkflow.
 
 **الحزمة = الشجرة كاملة. زيب فيه الملفات المتغيّرة بس هيترفض كأنه حذف لكل الباقي، وده مقصود.**
+
+## اختبارات المراجعة المستقلة — ٨ حالات، أوامر حرفية (من IT، مجرّبة على `main`)
+
+**مين ينفذها:** المراجع (IT) أو بديله (مالك المحتوى والنشر) قبل أي دمج يلمس `publish/` أو `.github/`.
+**قاعدة:** رقم `N` في المخرجات = عدد ملفات الشجرة (بيتغيّر مع الوقت) — **متقارنوش بالأرقام المحفوظة هنا، اقارنه بعدد ملفات `--base-dir` اللي بنيته**.
+**المجموع المطلوب:** ٤ حالات FAIL · ٣ حالات PASS · ١ حالة exit 2. **أي انحراف = ممنوع الدمج.**
+
+### التحضير (مرة واحدة)
+
+```bash
+git fetch origin main
+rm -rf /tmp/gate-base /tmp/gate-full /tmp/gate-mod /tmp/gate-del
+mkdir -p /tmp/gate-base
+git archive origin/main | tar -x -C /tmp/gate-base
+cp -r /tmp/gate-base /tmp/gate-full
+cp -r /tmp/gate-base /tmp/gate-mod
+cp -r /tmp/gate-base /tmp/gate-del
+```
+
+### ١) شجرة كاملة مطابقة → لازم PASS
+
+```bash
+python3 publish/verify-package.py --package /tmp/gate-full --base-dir /tmp/gate-base --allow none
+```
+**متوقع:** `exit 0` · `الحكم: PASS` · `مطابقة للأساس` = نفس عدد `ملفات`.
+
+### ٢) ملف واحد معدّل → لازم FAIL
+
+```bash
+sed -i 's#</title># | X</title>#' /tmp/gate-mod/hosp-act.html
+python3 publish/verify-package.py --package /tmp/gate-mod --base-dir /tmp/gate-base --allow none
+```
+**متوقع:** `exit 1` · `الحكم: FAIL` · سطر `✗ hosp-act.html` و«file differs at byte».
+
+### ٣) ملف محذوف → لازم FAIL وبيسمّي الملف
+
+```bash
+rm /tmp/gate-del/hosp-ath.html
+python3 publish/verify-package.py --package /tmp/gate-del --base-dir /tmp/gate-base --allow none
+```
+**متوقع:** `exit 1` · `✗ hosp-ath.html` · «missing from the package (deletion)».
+
+### ٤) نفس الحذف مصرّح به → لازم PASS
+
+```bash
+python3 publish/verify-package.py --package /tmp/gate-del --base-dir /tmp/gate-base --allow del:hosp-ath.html
+```
+**متوقع:** `exit 0` · `الحكم: PASS` · «حذف مصرّح به: 1».
+
+### ٥) ملف جديد من غير تسمية → لازم FAIL
+
+```bash
+echo '<html>n</html>' > /tmp/gate-full/brand-new.html
+python3 publish/verify-package.py --package /tmp/gate-full --base-dir /tmp/gate-base --allow none
+```
+**متوقع:** `exit 1` · `✗ brand-new.html` · «new/renamed/broken».
+
+### ٦) نفس الملف مسمّى → لازم PASS
+
+```bash
+python3 publish/verify-package.py --package /tmp/gate-full --base-dir /tmp/gate-base --allow new:brand-new.html
+```
+**متوقع:** `exit 0` · `الحكم: PASS` · «جديدة مصرّح بها: 1».
+
+### ٧) أساسين مع بعض → لازم exit 2 ومفيش فحص
+
+```bash
+python3 publish/verify-package.py --package /tmp/gate-full --base https://example.invalid --base-dir /tmp/gate-base --allow none
+```
+**متوقع:** `exit 2` · `ERROR: --base and --base-dir are mutually exclusive` · **مفيش أي حكم**.
+
+### ٨) مجلد أساس مش موجود → لازم FAIL (مش تخطّي)
+
+```bash
+python3 publish/verify-package.py --package /tmp/gate-full --base-dir /tmp/does-not-exist --allow none
+```
+**متوقع:** `exit 1` · `الحكم: FAIL` · كل الملفات مرفوضة (مفيش «مطابق»).
+
+### تنظيف
+
+```bash
+rm -rf /tmp/gate-base /tmp/gate-full /tmp/gate-mod /tmp/gate-del
+```
+
+### اللي بيثبتوه (لو أي واحدة اتغيرت، البوابة اتغيرت)
+
+| الحالة | اللي بتمنعه |
+|---|---|
+| ١ | بوابة بترفض كل حاجة (بتفشل دايمًا = مش بوابة) |
+| ٢ | تعديل محتوى من غير تسمية |
+| ٣ + ٤ | حذف صفحة من غير تسمية |
+| ٥ + ٦ | إضافة صفحة من غير تسمية |
+| ٧ | أساس ملتبس بيعدّي في صمت |
+| ٨ | فحص بيموت مفتوح لما الأساس يضيع |
+
+**مين يراجع:** IT (المراجع الأساسي) · **البديل:** مالك المحتوى والنشر.
+**قاعدة:** لو الاتنين مش موجودين، التغيير يستنى. **البوابة اللي بتمر بمراجعة شكلية أسوأ من بوابة متوقفة.**
+**وممنوع الكاتب والمراجع يكونوا نفس الشخص في نفس اليوم** — ومين راجع يتسجل في سجل النشر.
