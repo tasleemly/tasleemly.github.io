@@ -2,18 +2,13 @@
  "changes": [
   {
    "file": "hosp-mms.html",
-   "old": "سبعة عشر معيارًا",
-   "new": "ستة عشر معيارًا"
+   "old": "<tr><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-weight:800;color:var(--primary);white-space:nowrap\">MMS.13</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">لدى المستشفى عملية لضمان التحضير الآمن للأدوية.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td></tr>",
+   "new": ""
   },
   {
    "file": "hosp-mms.html",
-   "old": "المعايير السبعة عشر",
-   "new": "المعايير الستة عشر"
-  },
-  {
-   "file": "hosp-mms.html",
-   "old": "</table>",
-   "new": "</table><p class=\"chrome\" style=\"color:var(--muted);font-size:14.5px;margin-top:10px\"><b>MMS.13</b> مالوش صفحة معيار مستقلة في إصدار ٢٠٢٥ — الكود بيظهر بس في قايمة المعايير ذات الصلة على ص٢٠٣، ومفيش جملة متطلب ليه في الفصل.</p>"
+   "old": "<p class=\"chrome\" style=\"color:var(--muted);font-size:14.5px;margin-top:10px\"><b>MMS.13</b> مالوش صفحة معيار مستقلة في إصدار ٢٠٢٥ — الكود بيظهر بس في قايمة المعايير ذات الصلة على ص٢٠٣، ومفيش جملة متطلب ليه في الفصل.</p>",
+   "new": "<p class=\"chrome\" style=\"color:var(--muted);font-size:14.5px;margin-top:10px\"><b>MMS.13</b> مش معيار في إصدار ٢٠٢٥: مالوش صفحة معيار ولا جملة متطلب في الفصل — الكود بيظهر بس في قايمة المعايير ذات الصلة على ص٢٠٣، وفي جدول «Details of changes» ص١٩٤ إن كود MMS.13 في إصدار ٢٠٢١ بقى MMS.12 في إصدار ٢٠٢٥. عشان كده الجدول فوق فيه ١٦ صف = ١٦ معيارًا، والكود ده مش منهم.</p>"
   }
  ]
 }
