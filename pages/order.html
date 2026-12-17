@@ -37,9 +37,9 @@
   <div id="pane_order">
   <label for="svc" style="font-size:14px;color:#5C6B68">الخدمة</label>
   <select id="svc" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px">
-    <option value="">— اختر —</option><option value="free" data-name="فحص الجاهزية الأولية المجاني" data-free="1" data-eg="بلا رسوم" data-sa="السعر في العرض المكتوب" data-ae="السعر في العرض المكتوب" data-qa="السعر في العرض المكتوب" data-kw="السعر في العرض المكتوب">فحص الجاهزية الأولية المجاني (عن بُعد) — بلا رسوم</option><option value="gap" data-name="تقييم فجوات وقراءة أولية" data-fixed="1" data-eg="6,000" data-sa="السعر في العرض المكتوب" data-ae="السعر في العرض المكتوب" data-qa="السعر في العرض المكتوب" data-kw="السعر في العرض المكتوب">تقييم فجوات وقراءة أولية</option><option value="evidence" data-name="بناء ملف الأدلة" data-eg="السعر في العرض المكتوب" data-sa="السعر في العرض المكتوب" data-ae="السعر في العرض المكتوب" data-qa="السعر في العرض المكتوب" data-kw="السعر في العرض المكتوب">بناء ملف الأدلة</option><option value="mock" data-name="الزيارة التقييمية" data-eg="السعر في العرض المكتوب" data-sa="السعر في العرض المكتوب" data-ae="السعر في العرض المكتوب" data-qa="السعر في العرض المكتوب" data-kw="السعر في العرض المكتوب">الزيارة التقييمية</option><option value="analytics" data-name="تحليل بيانات ومؤشرات شهري" data-fixed="1" data-eg="4,000 / شهر" data-sa="السعر في العرض المكتوب" data-ae="السعر في العرض المكتوب" data-qa="السعر في العرض المكتوب" data-kw="السعر في العرض المكتوب">تحليل بيانات ومؤشرات شهري</option>
+    <option value="">— اختر —</option><option value="free" data-name="فحص الجاهزية الأولية المجاني" data-free="1" data-eg="بلا رسوم" data-sa="السعر في العرض المكتوب" data-ae="السعر في العرض المكتوب" data-qa="السعر في العرض المكتوب" data-kw="السعر في العرض المكتوب">فحص الجاهزية الأولية المجاني (عن بُعد) — بلا رسوم</option><option value="gap" data-name="تقييم فجوات وقراءة أولية" data-fixed="1" data-eg="6,000" data-sa="السعر في العرض المكتوب" data-ae="السعر في العرض المكتوب" data-qa="السعر في العرض المكتوب" data-kw="السعر في العرض المكتوب">تقييم فجوات وقراءة أولية</option><option value="evidence" data-name="بناء ملف الأدلة" data-eg="25,000–40,000" data-sa="السعر في العرض المكتوب" data-ae="السعر في العرض المكتوب" data-qa="السعر في العرض المكتوب" data-kw="السعر في العرض المكتوب">بناء ملف الأدلة</option><option value="mock" data-name="الزيارة التقييمية" data-eg="12,000–18,000" data-sa="السعر في العرض المكتوب" data-ae="السعر في العرض المكتوب" data-qa="السعر في العرض المكتوب" data-kw="السعر في العرض المكتوب">الزيارة التقييمية</option><option value="analytics" data-name="تحليل بيانات ومؤشرات شهري" data-fixed="1" data-eg="4,000 / شهر" data-sa="السعر في العرض المكتوب" data-ae="السعر في العرض المكتوب" data-qa="السعر في العرض المكتوب" data-kw="السعر في العرض المكتوب">تحليل بيانات ومؤشرات شهري</option>
   </select>
-  <p id="svchint" style="font-size:13px;color:#5C6B68;margin:-8px 0 14px">قبل الشراء: فحص الجاهزية الأولية مجاني وعن بُعد، وعدد المقاعد محدود كل شهر — اختاره من القائمة الأولى فوق.</p>
+  <p id="svchint" style="font-size:13px;color:#5C6B68;margin:-8px 0 14px">قبل الشراء: فحص الجاهزية الأولية المجاني متاح لعدد محدود كل شهر، والفحص عن بُعد — اختاره من القائمة الأولى فوق.</p>
   <label for="cty" style="font-size:14px;color:#5C6B68">الدولة</label>
   <select id="cty" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px">
     <option value="eg">مصر</option>
@@ -153,13 +153,13 @@
     if(hint){
       hint.textContent = svc.value
         ? (o.dataset.free
-            ? 'الخدمة اللي انت اخترتها: فحص الجاهزية الأولية مجاني وعن بُعد، وعدد المقاعد محدود كل شهر — تقدر تغيّرها من القائمة.'
+            ? 'الخدمة اللي انت اخترتها: فحص الجاهزية الأولية المجاني متاح لعدد محدود كل شهر، والفحص عن بُعد — تقدر تغيّرها من القائمة.'
             : 'الخدمة اللي انت اخترتها — تقدر تغيّرها من القائمة.')
-        : 'قبل الشراء: فحص الجاهزية الأولية مجاني وعن بُعد، وعدد المقاعد محدود كل شهر — اختاره من القائمة الأولى فوق.';
+        : 'قبل الشراء: فحص الجاهزية الأولية المجاني متاح لعدد محدود كل شهر، والفحص عن بُعد — اختاره من القائمة الأولى فوق.';
     }
     if(!p){ sum.textContent='لم تختر خدمة بعد'; return; }
     var c=cty.value, t=o.dataset.name+' — ';
-    if(o.dataset.free){ sum.textContent=t+'بلا رسوم، عن بُعد، وعدد المقاعد محدود كل شهر'; return; }
+    if(o.dataset.free){ sum.textContent=t+'بلا رسوم، وعدد محدود كل شهر، والفحص عن بُعد'; return; }
     var rv=o.dataset[c]||'', unit='', parts=rv.split('/');
     if(parts.length>1) unit=' /'+parts[1];
     if(CUR[c]&&p.n){ t+=(o.dataset.fixed?'':'يبدأ من ')+fmt(p.n)+' '+CUR[c]+unit; }
