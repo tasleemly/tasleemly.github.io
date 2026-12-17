@@ -1,54 +1,19 @@
 {
  "changes": [
   {
-   "file": "hosp-mms.html",
-   "old": "white-space:nowrap\">MMS.03</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تُختار أدوية المستشفى وتُدرج وتُشترى استنادًا إلى معايير معتمدة.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص١٩٩</td>",
-   "new": "white-space:nowrap\">MMS.03</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تُختار أدوية المستشفى وتُدرج وتُشترى استنادًا إلى معايير معتمدة.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص١٩٨</td>"
+   "file": "hosp-wfm.html",
+   "old": "white-space:nowrap\">WFM.06</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يُفتح ملف لكل عضو في القوى العاملة.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣١٥</td>",
+   "new": "white-space:nowrap\">WFM.06</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يُفتح ملف لكل عضو في القوى العاملة.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣١٤</td>"
   },
   {
-   "file": "hosp-mms.html",
-   "old": "white-space:nowrap\">MMS.04</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">GSR.19 تُخزَّن الأدوية بطريقة تحافظ على أمنها وجودتها وتتفق مع القوانين واللوائح المعمول بها.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٢٠٠</td>",
-   "new": "white-space:nowrap\">MMS.04</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">GSR.19 تُخزَّن الأدوية بطريقة تحافظ على أمنها وجودتها وتتفق مع القوانين واللوائح المعمول بها.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص١٩٩</td>"
+   "file": "hosp-wfm.html",
+   "old": "white-space:nowrap\">WFM.07</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يخضع العاملون المعيّنون الجدد والمتعاقدون والمتعاقدون خارجيًا لبرنامج تهيئة رسمي.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣١٦</td>",
+   "new": "white-space:nowrap\">WFM.07</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يخضع العاملون المعيّنون الجدد والمتعاقدون والمتعاقدون خارجيًا لبرنامج تهيئة رسمي.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣١٥</td>"
   },
   {
-   "file": "hosp-mms.html",
-   "old": "white-space:nowrap\">MMS.05</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">أدوية الطوارئ متوافرة ومتاحة ومؤمَّنة في جميع الأوقات.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٢٠١</td>",
-   "new": "white-space:nowrap\">MMS.05</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">أدوية الطوارئ متوافرة ومتاحة ومؤمَّنة في جميع الأوقات.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٢٠٠</td>"
-  },
-  {
-   "file": "hosp-mms.html",
-   "old": "white-space:nowrap\">MMS.06</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">GSR.20 تُحدَّد الأدوية عالية الخطورة والإلكتروليتات المركزة وتُخزَّن وتُصرف بطريقة تضمن تقليل الخطر.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٢٠٢</td>",
-   "new": "white-space:nowrap\">MMS.06</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">GSR.20 تُحدَّد الأدوية عالية الخطورة والإلكتروليتات المركزة وتُخزَّن وتُصرف بطريقة تضمن تقليل الخطر.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٢٠١</td>"
-  },
-  {
-   "file": "hosp-mms.html",
-   "old": "white-space:nowrap\">MMS.07</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">GSR.21 تُحدَّد الأدوية المتشابهة في الشكل والنطق وتُخزَّن بطريقة تقلل خطر أخطاء صرف الدواء وإعطائه.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٢٠٣</td>",
-   "new": "white-space:nowrap\">MMS.07</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">GSR.21 تُحدَّد الأدوية المتشابهة في الشكل والنطق وتُخزَّن بطريقة تقلل خطر أخطاء صرف الدواء وإعطائه.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٢٠٢</td>"
-  },
-  {
-   "file": "hosp-mms.html",
-   "old": "white-space:nowrap\">MMS.08</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">لدى المستشفى نظام لسحب الأدوية.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٢٠٤</td>",
-   "new": "white-space:nowrap\">MMS.08</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">لدى المستشفى نظام لسحب الأدوية.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٢٠٣</td>"
-  },
-  {
-   "file": "hosp-mms.html",
-   "old": "white-space:nowrap\">MMS.11</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تتبع عمليات طلب الأدوية ووصفها ونسخها القوانين واللوائح.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٢٠٧</td>",
-   "new": "white-space:nowrap\">MMS.11</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تتبع عمليات طلب الأدوية ووصفها ونسخها القوانين واللوائح.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٢٠٦</td>"
-  },
-  {
-   "file": "hosp-mms.html",
-   "old": "white-space:nowrap\">MMS.12</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تُراجع الوصفات الدوائية للتحقق من دقتها وملاءمتها.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٢٠٨</td>",
-   "new": "white-space:nowrap\">MMS.12</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تُراجع الوصفات الدوائية للتحقق من دقتها وملاءمتها.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٢٠٧</td>"
-  },
-  {
-   "file": "hosp-mms.html",
-   "old": "white-space:nowrap\">MMS.15</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تُعطى الأدوية وفقًا للقوانين واللوائح.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٢١٢</td>",
-   "new": "white-space:nowrap\">MMS.15</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تُعطى الأدوية وفقًا للقوانين واللوائح.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٢١١</td>"
-  },
-  {
-   "file": "hosp-mms.html",
-   "old": "white-space:nowrap\">MMS.16</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تُتابَع تأثيرات الأدوية في المرضى.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٢١٣</td>",
-   "new": "white-space:nowrap\">MMS.16</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تُتابَع تأثيرات الأدوية في المرضى.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٢١٢</td>"
+   "file": "hosp-wfm.html",
+   "old": "white-space:nowrap\">WFM.08</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يُطوَّر برنامج للتعليم والتدريب المستمر ويُنفَّذ.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣١٨</td>",
+   "new": "white-space:nowrap\">WFM.08</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يُطوَّر برنامج للتعليم والتدريب المستمر ويُنفَّذ.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣١٧</td>"
   }
  ]
 }
