@@ -2,18 +2,18 @@
  "changes": [
   {
    "file": "hosp-qpi.html",
-   "old": "white-space:nowrap\">QPI.03</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يُعيَّن فريق جودة مؤهل ويُدعم بالموارد.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td>",
-   "new": "white-space:nowrap\">QPI.03</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يُعيَّن فريق جودة مؤهل ويُدعم بالموارد.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص351</td>"
+   "old": "ص351",
+   "new": "ص٣٥١"
   },
   {
    "file": "hosp-qpi.html",
-   "old": "white-space:nowrap\">QPI.07</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يستخدم المستشفى مقاييس الأداء الإداري لتحديد فرص التحسين وتتبّع التقدم نحو أهدافه.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td>",
-   "new": "white-space:nowrap\">QPI.07</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يستخدم المستشفى مقاييس الأداء الإداري لتحديد فرص التحسين وتتبّع التقدم نحو أهدافه.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص355</td>"
+   "old": "ص355",
+   "new": "ص٣٥٥"
   },
   {
    "file": "hosp-mms.html",
-   "old": "white-space:nowrap\">MMS.02</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يُوضع برنامج إدارة استخدام مضادات الميكروبات ويُنفَّذ لتعزيز الاستخدام الرشيد لمضادات الميكروبات.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td>",
-   "new": "white-space:nowrap\">MMS.02</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يُوضع برنامج إدارة استخدام مضادات الميكروبات ويُنفَّذ لتعزيز الاستخدام الرشيد لمضادات الميكروبات.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص197</td>"
+   "old": "ص197",
+   "new": "ص١٩٧"
   }
  ]
 }
