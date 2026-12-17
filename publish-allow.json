@@ -1,14 +1,19 @@
 {
  "changes": [
   {
-   "file": "hosp-wfm.html",
-   "old": "white-space:nowrap\">WFM.05</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تُجمع مؤهلات العاملين وتُقيَّم ويُتحقق منها.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td>",
-   "new": "white-space:nowrap\">WFM.05</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تُجمع مؤهلات العاملين وتُقيَّم ويُتحقق منها.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣١٣</td>"
+   "file": "hosp-mms.html",
+   "old": "سبعة عشر معيارًا",
+   "new": "ستة عشر معيارًا"
   },
   {
-   "file": "hosp-wfm.html",
-   "old": "white-space:nowrap\">WFM.13</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يُراجَع أداء كل عضو من هيئة الأطباء ويُسجَّل سنويًا على الأقل.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td>",
-   "new": "white-space:nowrap\">WFM.13</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يُراجَع أداء كل عضو من هيئة الأطباء ويُسجَّل سنويًا على الأقل.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣٢٢</td>"
+   "file": "hosp-mms.html",
+   "old": "المعايير السبعة عشر",
+   "new": "المعايير الستة عشر"
+  },
+  {
+   "file": "hosp-mms.html",
+   "old": "</table>",
+   "new": "</table><p class=\"chrome\" style=\"color:var(--muted);font-size:14.5px;margin-top:10px\"><b>MMS.13</b> مالوش صفحة معيار مستقلة في إصدار ٢٠٢٥ — الكود بيظهر بس في قايمة المعايير ذات الصلة على ص٢٠٣، ومفيش جملة متطلب ليه في الفصل.</p>"
   }
  ]
 }
