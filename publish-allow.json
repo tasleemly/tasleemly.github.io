@@ -1,44 +1,9 @@
 {
  "changes": [
   {
-   "file": "hosp-wfm.html",
-   "old": "white-space:nowrap\">WFM.01</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تتوافق عمليات توظيف القوى العاملة وتعليمها وتدريبها وتقييم أدائها مع القوانين واللوائح.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td>",
-   "new": "white-space:nowrap\">WFM.01</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تتوافق عمليات توظيف القوى العاملة وتعليمها وتدريبها وتقييم أدائها مع القوانين واللوائح.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣١٠</td>"
-  },
-  {
-   "file": "hosp-wfm.html",
-   "old": "white-space:nowrap\">WFM.02</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يضع المستشفى خطة للقوى العاملة لضمان توافق الخدمات المقدمة مع احتياجات المرضى ورسالة المستشفى وتوصيات الممارسات المهنية.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td>",
-   "new": "white-space:nowrap\">WFM.02</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يضع المستشفى خطة للقوى العاملة لضمان توافق الخدمات المقدمة مع احتياجات المرضى ورسالة المستشفى وتوصيات الممارسات المهنية.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣١٠</td>"
-  },
-  {
-   "file": "hosp-wfm.html",
-   "old": "white-space:nowrap\">WFM.03</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">ينفّذ المستشفى عملية توظيف موحّدة.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td>",
-   "new": "white-space:nowrap\">WFM.03</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">ينفّذ المستشفى عملية توظيف موحّدة.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣١١</td>"
-  },
-  {
-   "file": "hosp-wfm.html",
-   "old": "white-space:nowrap\">WFM.04</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تتناول الأوصاف الوظيفية متطلبات كل وظيفة ومسؤولياتها.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td>",
-   "new": "white-space:nowrap\">WFM.04</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تتناول الأوصاف الوظيفية متطلبات كل وظيفة ومسؤولياتها.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣١٢</td>"
-  },
-  {
-   "file": "hosp-wfm.html",
-   "old": "white-space:nowrap\">WFM.09</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يُقيَّم أداء العاملين وكفاءتهم بانتظام.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td>",
-   "new": "white-space:nowrap\">WFM.09</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يُقيَّم أداء العاملين وكفاءتهم بانتظام.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣١٨</td>"
-  },
-  {
-   "file": "hosp-wfm.html",
-   "old": "white-space:nowrap\">WFM.10</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يُطوَّر هيكل منظّم لهيئة الأطباء للإشراف على جودة الرعاية والعلاج والخدمات.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td>",
-   "new": "white-space:nowrap\">WFM.10</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يُطوَّر هيكل منظّم لهيئة الأطباء للإشراف على جودة الرعاية والعلاج والخدمات.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣١٩</td>"
-  },
-  {
-   "file": "hosp-wfm.html",
-   "old": "white-space:nowrap\">WFM.11</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يتم تعيين هيئة الأطباء وفق القوانين واللوائح المنطبقة ولوائح هيئة الأطباء المعتمدة.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td>",
-   "new": "white-space:nowrap\">WFM.11</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يتم تعيين هيئة الأطباء وفق القوانين واللوائح المنطبقة ولوائح هيئة الأطباء المعتمدة.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣٢٠</td>"
-  },
-  {
-   "file": "hosp-wfm.html",
-   "old": "white-space:nowrap\">WFM.12</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">لدى أعضاء هيئة الأطباء امتيازات سريرية محددة وسارية معتمدة من لجنة هيئة الأطباء.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td>",
-   "new": "white-space:nowrap\">WFM.12</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">لدى أعضاء هيئة الأطباء امتيازات سريرية محددة وسارية معتمدة من لجنة هيئة الأطباء.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣٢١</td>"
+   "file": "hosp-qpi.html",
+   "old": "white-space:nowrap\">QPI.10</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">لدى المستشفى نظام للإبلاغ عن الحوادث.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td>",
+   "new": "white-space:nowrap\">QPI.10</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">لدى المستشفى نظام للإبلاغ عن الحوادث.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣٥٨</td>"
   }
  ]
 }
