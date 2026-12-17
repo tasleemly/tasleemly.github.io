@@ -168,7 +168,7 @@ def main():
     del_allowed = set()
     ops = []
     mode_footer = False
-    named = []          # قايمة تغييرات مسماة: [(old, new), ...]
+    named = []          # تغييرات مسمّاة: [(file|None, old, new), ...] — file=None يعني الصيغة القديمة (كل ملف)
     files_allowed = {}  # ملفات مسموح تغيّرها بالهاش: path -> sha256
     for spec in args.allow or ['none']:
         if spec == 'none':
@@ -196,14 +196,23 @@ def main():
         if spec.startswith('changes:'):
             import json as _json
             data = _json.loads(Path(spec[len('changes:'):]).read_text(encoding='utf-8'))
+            entries = data.get('changes', []) if isinstance(data, dict) else data
             if isinstance(data, dict):
-                for old, new in data.get('changes', []):
-                    named.append((old, new))
                 for item in data.get('files', []):
                     files_allowed[str(item['path'])] = str(item['sha256']).lower()
-            else:
-                for old, new in data:
-                    named.append((old, new))
+            for entry in entries:
+                if isinstance(entry, dict):
+                    # الصيغة الحالية (١٧ ديسمبر): كل تغيير بيخصّ ملفه.
+                    f = entry.get('file') or entry.get('path')
+                    o = entry.get('old')
+                    n = entry.get('new')
+                    if not f or o is None or n is None:
+                        print('bad named change (need file, old, new): %r' % (entry,), file=sys.stderr)
+                        return 2
+                    named.append((str(f), o, n))
+                else:
+                    old, new = entry
+                    named.append((None, old, new))
             continue
         if spec.startswith('files:'):
             import json as _json
@@ -216,7 +225,7 @@ def main():
                 print('bad --allow change spec (need OLD=>NEW): %r' % spec, file=sys.stderr)
                 return 2
             old, new = body.split('=>', 1)
-            named.append((old, new))
+            named.append((None, old, new))
             continue
         if spec == 'footer':
             mode_footer = True
@@ -237,6 +246,14 @@ def main():
     pkg = load_package(Path(args.package))
     if not pkg:
         print('package is empty or unreadable: %s' % args.package, file=sys.stderr)
+        return 2
+
+    # تغيير مكتوب على ملف مش موجود في الحزمة = خطأ في القايمة نفسها، مش تخطّي.
+    pkg_paths = set(pkg.keys())
+    ghost = sorted({t[0] for t in named if t[0] is not None and t[0] not in pkg_paths})
+    if ghost:
+        print('ERROR: named change targets a file that is not in the package: %s' % ', '.join(ghost),
+              file=sys.stderr)
         return 2
 
     rows, rejects = [], []
@@ -260,11 +277,20 @@ def main():
             rows.append({'file': rel, 'verdict': 'identical', 'detail': ''})
             continue
         ok, detail = False, ''
-        if named:
+        # التغيير ملك الملف اللي اتكتب عليه: الملفات التانية مالهاش دعوة بيه.
+        applicable = [t for t in named if t[0] is None or t[0] == rel]
+        if named and not applicable:
+            pos, la, lb = first_diff_context(live, new)
+            rows.append({'file': rel, 'verdict': 'REJECT',
+                         'detail': 'file differs at byte %d (%r → %r) but no named change targets this file '
+                                   '— a change belongs to the file it was written for' % (pos, la[:50], lb[:50])})
+            rejects.append(rel)
+            continue
+        if applicable:
             exp = live
             applied = 0
             missing = []
-            for c_old, c_new in named:
+            for _f, c_old, c_new in applicable:
                 if c_old in exp:
                     exp = exp.replace(c_old, c_new)
                     applied += 1
@@ -274,7 +300,7 @@ def main():
                 rows.append({'file': rel, 'verdict': 'REJECT',
                              'detail': 'named change not found in the base (%d of %d pairs): %r — '
                                        'a pair whose original text is absent is rejected, never skipped'
-                                       % (len(missing), len(named), missing[0][:90])})
+                                       % (len(missing), len(applicable), missing[0][:90])})
                 rejects.append(rel)
                 continue
             ok = (new == exp)
@@ -401,8 +427,8 @@ def main():
                 print('  %d) %s  sha256=%s…' % (k, path, sha[:16]))
         if named:
             print('التغييرات المسمّاة (%d):' % len(named))
-            for k, (c_old, c_new) in enumerate(named, 1):
-                print('  %d) %r → %r' % (k, c_old.strip()[:70], c_new.strip()[:70]))
+            for k, (c_file, c_old, c_new) in enumerate(named, 1):
+                print('  %d) [%s] %r → %r' % (k, c_file or '*', c_old.strip()[:60], c_new.strip()[:60]))
         print('الحكم: %s' % summary['verdict'])
         shown = 0
         for r in rows:
