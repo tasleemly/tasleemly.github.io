@@ -1,8 +1,16 @@
 {
-  "changes": [
-    [
-      "<li class=\"sub\">أ) تعريف المريض؛</li><li class=\"sub\">ب) سبب الإحالة؛</li><li class=\"sub\">ج) المعلومات التي جُمعت من خلال التقييمات والرعاية؛</li><li class=\"sub\">د) الأدوية والعلاجات المقدمة؛</li><li class=\"sub\">هـ) وسائل النقل والمتابعة المطلوبة عند الاقتضاء؛</li><li class=\"sub\">و) الحالة عند الإحالة؛</li><li class=\"sub\">ز) الوجهة عند الإحالة؛</li><li class=\"sub\">ح) اسم عضو الطاقم الطبي الذي قرر إحالة المريض.</li>",
-      "<li class=\"sub\">١) تعريف المريض؛</li><li class=\"sub\">٢) سبب الإحالة؛</li><li class=\"sub\">٣) المعلومات التي جُمعت من خلال التقييمات والرعاية؛</li><li class=\"sub\">٤) الأدوية والعلاجات المقدمة؛</li><li class=\"sub\">٥) وسائل النقل والمتابعة المطلوبة عند الاقتضاء؛</li><li class=\"sub\">٦) الحالة عند الإحالة؛</li><li class=\"sub\">٧) الوجهة عند الإحالة؛</li><li class=\"sub\">٨) اسم عضو الطاقم الطبي الذي قرر إحالة المريض.</li>"
-    ]
+ "changes": [
+  [
+   "A clear gap to close",
+   "A facility with a specific gap"
+  ],
+  [
+   "After readiness",
+   "A facility that has finished readiness"
+  ],
+  [
+   "Shown in the form by country",
+   "Shown in the form by country outside Egypt"
   ]
+ ]
 }
