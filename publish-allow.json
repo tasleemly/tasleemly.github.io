@@ -1,37 +1,8 @@
 {
   "changes": [
     [
-      "href=\"en/phc/phc-das.html\"",
-      "href=\"phc/phc-das.html\""
-    ],
-    [
-      "href=\"en/phc/phc-efs.html\"",
-      "href=\"phc/phc-efs.html\""
-    ],
-    [
-      "href=\"en/phc/phc-ipc.html\"",
-      "href=\"phc/phc-ipc.html\""
-    ],
-    [
-      "href=\"en/phc/phc-mms.html\"",
-      "href=\"phc/phc-mms.html\""
-    ],
-    [
-      "href=\"en/phc/phc-ogm.html\"",
-      "href=\"phc/phc-ogm.html\""
-    ],
-    [
-      "href=\"en/phc/phc-pcc.html\"",
-      "href=\"phc/phc-pcc.html\""
-    ],
-    [
-      "href=\"en/phc/phc-qpi.html\"",
-      "href=\"phc/phc-qpi.html\""
-    ],
-    [
-      "href=\"en/phc/phc-wfm.html\"",
-      "href=\"phc/phc-wfm.html\""
+      "<title>Chapter ACT — Access to Care, its Continuity and its Transition — Primary care centers</title>",
+      "<title>Chapter ACT — Access to Care, its Continuity and its Transition — Primary care centers</title><meta name=\"description\" content=\"Chapter ACT for primary care centers: the purpose, a worked example, implementation steps, evidence of compliance, and common mistakes. Second edition 2025.\"/>"
     ]
-  ],
-  "files": []
+  ]
 }
