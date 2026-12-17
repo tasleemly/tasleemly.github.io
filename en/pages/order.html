@@ -121,7 +121,7 @@
   function payload(){var o=svc.selectedOptions[0],p=pr();
     return {name:nm.value.trim(),email:em.value.trim(),details:dt.value.trim(),org_name:document.getElementById('org_name').value.trim(),org_city:document.getElementById('org_city').value.trim(),org_size:document.getElementById('org_size').value,acc_stage:document.getElementById('acc_stage').value,service:o?o.dataset.name:'',service_id:svc.value,
       country:cty.selectedOptions[0].textContent,promo:(active?active.code:pin.value.trim().toUpperCase()),price_value:(p&&CUR[p.c])?p.n:0,price_currency:CUR[p?p.c:'']||'',
-      token:TOKEN,t0:T0,website:document.getElementById('hp_xq28').value,page:location.href};}
+      token:TOKEN,t0:T0,website:document.getElementById('hp_xq28').value,page:location.href,lang:'en'};}
   function text(){var d=payload();var org=[];if(d.org_name)org.push('Facility: '+d.org_name);if(d.org_city)org.push('City/governorate: '+d.org_city);if(d.org_size)org.push('Staff or beds: '+d.org_size);if(d.acc_stage)org.push('Accreditation stage: '+d.acc_stage);
     return ['Service request — Tasleemly','Name: '+d.name,'Email: '+d.email,'Service: '+d.service,
     'Country: '+d.country,'Quoted: '+(d.price_value?('from '+fmt(d.price_value)+' '+d.price_currency):'after the free initial readiness check')+(d.promo?' — code '+d.promo:''),'Details: '+d.details].concat(org.length?[org.join(String.fromCharCode(10))]:[]).join(String.fromCharCode(10));}
