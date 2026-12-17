@@ -1,14 +1,14 @@
 {
  "changes": [
   {
-   "file": "hosp-mms.html",
-   "old": "<tr><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-weight:800;color:var(--primary);white-space:nowrap\">MMS.13</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">لدى المستشفى عملية لضمان التحضير الآمن للأدوية.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td></tr>",
-   "new": ""
+   "file": "en/hosp-mms.html",
+   "old": "<p>The medication safety and management chapter in the hospital accreditation guide, 2025 edition, holds seventeen standards under three purposes: that the medicine is used appropriately and effectively at every step of its life cycle; that systems are built for monitoring, evaluation and improvement at every stage; and that risks are identified at every stage and reduced so that errors and harmful effects decrease.</p>",
+   "new": "<p>The medication safety and management chapter in the hospital accreditation guide, 2025 edition, holds sixteen standards under three purposes: that the medicine is used appropriately and effectively at every step of its life cycle; that systems are built for monitoring, evaluation and improvement at every stage; and that risks are identified at every stage and reduced so that errors and harmful effects decrease.</p> <span class=\"chrome\" style=\"color:var(--muted);font-size:14.5px\"><b>MMS.13</b> is not a standard in the 2025 edition: it has no standard page and no requirement statement in this chapter. The code appears only in the related-standards lists (p.203), and the Details of changes table (p.194) shows that the 2021 code MMS.13 became MMS.12 in 2025. The table on the Arabic page therefore lists 16 rows = 16 standards, and this code is not one of them.</span>"
   },
   {
-   "file": "hosp-mms.html",
-   "old": "<p class=\"chrome\" style=\"color:var(--muted);font-size:14.5px;margin-top:10px\"><b>MMS.13</b> مالوش صفحة معيار مستقلة في إصدار ٢٠٢٥ — الكود بيظهر بس في قايمة المعايير ذات الصلة على ص٢٠٣، ومفيش جملة متطلب ليه في الفصل.</p>",
-   "new": "<p class=\"chrome\" style=\"color:var(--muted);font-size:14.5px;margin-top:10px\"><b>MMS.13</b> مش معيار في إصدار ٢٠٢٥: مالوش صفحة معيار ولا جملة متطلب في الفصل — الكود بيظهر بس في قايمة المعايير ذات الصلة على ص٢٠٣، وفي جدول «Details of changes» ص١٩٤ إن كود MMS.13 في إصدار ٢٠٢١ بقى MMS.12 في إصدار ٢٠٢٥. عشان كده الجدول فوق فيه ١٦ صف = ١٦ معيارًا، والكود ده مش منهم.</p>"
+   "file": "en/hosp-mms.html",
+   "old": "It does not list the seventeen standards one by one",
+   "new": "It does not list the sixteen standards one by one"
   }
  ]
 }
