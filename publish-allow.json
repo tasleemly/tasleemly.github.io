@@ -1,9 +1,14 @@
 {
  "changes": [
   {
-   "file": "hosp-qpi.html",
-   "old": "white-space:nowrap\">QPI.10</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">لدى المستشفى نظام للإبلاغ عن الحوادث.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td>",
-   "new": "white-space:nowrap\">QPI.10</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">لدى المستشفى نظام للإبلاغ عن الحوادث.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣٥٨</td>"
+   "file": "hosp-wfm.html",
+   "old": "white-space:nowrap\">WFM.05</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تُجمع مؤهلات العاملين وتُقيَّم ويُتحقق منها.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td>",
+   "new": "white-space:nowrap\">WFM.05</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تُجمع مؤهلات العاملين وتُقيَّم ويُتحقق منها.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣١٣</td>"
+  },
+  {
+   "file": "hosp-wfm.html",
+   "old": "white-space:nowrap\">WFM.13</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يُراجَع أداء كل عضو من هيئة الأطباء ويُسجَّل سنويًا على الأقل.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td>",
+   "new": "white-space:nowrap\">WFM.13</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يُراجَع أداء كل عضو من هيئة الأطباء ويُسجَّل سنويًا على الأقل.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣٢٢</td>"
   }
  ]
 }
