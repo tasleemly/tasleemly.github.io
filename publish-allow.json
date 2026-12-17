@@ -1,20 +1,8 @@
 {
   "changes": [
     [
-      "والفحص عن بُعد، بلا زيارة ميدانية.\"",
-      "والفحص عن بُعد، ولا يشمل زيارة ميدانية.\""
-    ],
-    [
-      "The check is remote, with no on-site visit.\"",
-      "The check is remote and does not include an on-site visit.\""
-    ],
-    [
-      "والفحص عن بُعد، بلا زيارة ميدانية وبلا التزام.';",
-      "والفحص عن بُعد، ولا يشمل زيارة ميدانية، وبلا التزام.';"
-    ],
-    [
-      "The check is remote, with no on-site visit and no commitment.'",
-      "The check is remote and does not include an on-site visit, and carries no commitment.'"
+      "الفحص مجاني وعن بُعد، وعدد المقاعد محدود كل شهر.",
+      "فحص الجاهزية الأولية المجاني متاح لعدد محدود كل شهر، والفحص عن بُعد."
     ]
   ]
 }
