@@ -1,8 +1,16 @@
 {
   "changes": [
     [
-      "@media (max-width:480px){.authref,.ref,[style*=\"white-space:nowrap\"]{font-size:10px!important}}",
-      "@media (max-width:480px){.authref,.ref,[style*=\"white-space:nowrap\"]{font-size:10px!important}}\n\n/* زرار الشات ثابت في الركن السفلي: مسافة سفلية تخلّي آخر محتوى يعدّي من تحته، والزرار يفضل مكانه */\nbody{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}"
+      "فجوة واضحة",
+      "منشأة عندها فجوة محددة"
+    ],
+    [
+      "بعد التهيئة",
+      "منشأة أنهت التهيئة"
+    ],
+    [
+      "حسب الدولة في النموذج",
+      "حسب الدولة في النموذج خارج مصر"
     ]
   ]
 }
