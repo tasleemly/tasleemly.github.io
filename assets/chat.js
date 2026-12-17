@@ -671,7 +671,7 @@ var TL = (function () {
    "منشاه جديده",
    "لسه باديين"
   ],
-  "a": "ينفع. فحص الجاهزية الأولية مجاني وعن بُعد: تبعت تقييمك الذاتي أو إجابات ١٠ أسئلة، ونرجعلك بأكبر ٣ فجوات وخطة إغلاقها.",
+  "a": "ينفع. فحص الجاهزية الأولية المجاني متاح لعدد محدود كل شهر: تبعت تقييمك الذاتي أو إجابات ١٠ أسئلة، ونرجعلك بأكبر ٣ فجوات وخطة إغلاقها. والفحص عن بُعد، بلا زيارة ميدانية.",
   "s": "pages/pricing.html"
  },
  {
@@ -970,7 +970,7 @@ var TL = (function () {
  },
  {
   "k": ["new facility", "haven't started", "just starting"],
-  "a": "Yes. The initial readiness check is free and remote: you send your self-assessment or answers to ten questions, and we come back with the three largest gaps and a plan to close them.",
+  "a": "Yes. Your free initial readiness check is available to a limited number each month: you send your self-assessment or answers to ten questions, and we come back with the three largest gaps and a plan to close them. The check is remote, with no on-site visit.",
   "s": "pages/pricing.html"
  },
  {
@@ -1285,7 +1285,7 @@ var TL = (function () {
   function freeDateText() { return ''; }
   function freeActive() { return null; }
   function freeOfferText() {
-    return lang() === 'en' ? 'free and remote' : 'مجاني وعن بُعد';
+    return lang() === 'en' ? 'free and available to a limited number each month' : 'مجاني، ومتاح لعدد محدود كل شهر';
   }
   function freeUntilText() {
     return lang() === 'en'
@@ -1295,8 +1295,8 @@ var TL = (function () {
   function freeAnswerText() {
     var en = lang() === 'en';
     return en
-      ? 'free and remote: you send your self-assessment or answers to ten questions, and we come back with the three largest gaps and a plan to close them. No on-site visit and no commitment.'
-      : 'مجاني وعن بُعد: تبعت تقييمك الذاتي أو إجابات ١٠ أسئلة، ونرجعلك بأكبر ٣ فجوات وخطة إغلاقها. بلا زيارة ميدانية وبلا التزام.';
+      ? 'Your free initial readiness check is available to a limited number each month: you send your self-assessment or answers to ten questions, and we come back with the three largest gaps and a plan to close them. The check is remote, with no on-site visit and no commitment.'
+      : 'فحص الجاهزية الأولية المجاني متاح لعدد محدود كل شهر: تبعت تقييمك الذاتي أو إجابات ١٠ أسئلة، ونرجعلك بأكبر ٣ فجوات وخطة إغلاقها. والفحص عن بُعد، بلا زيارة ميدانية وبلا التزام.';
   }
   function subst(txt) {
     return String(txt)
