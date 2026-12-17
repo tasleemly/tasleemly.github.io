@@ -1,19 +1,9 @@
 {
  "changes": [
   {
-   "file": "hosp-wfm.html",
-   "old": "white-space:nowrap\">WFM.06</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يُفتح ملف لكل عضو في القوى العاملة.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣١٥</td>",
-   "new": "white-space:nowrap\">WFM.06</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يُفتح ملف لكل عضو في القوى العاملة.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣١٤</td>"
-  },
-  {
-   "file": "hosp-wfm.html",
-   "old": "white-space:nowrap\">WFM.07</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يخضع العاملون المعيّنون الجدد والمتعاقدون والمتعاقدون خارجيًا لبرنامج تهيئة رسمي.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣١٦</td>",
-   "new": "white-space:nowrap\">WFM.07</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يخضع العاملون المعيّنون الجدد والمتعاقدون والمتعاقدون خارجيًا لبرنامج تهيئة رسمي.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣١٥</td>"
-  },
-  {
-   "file": "hosp-wfm.html",
-   "old": "white-space:nowrap\">WFM.08</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يُطوَّر برنامج للتعليم والتدريب المستمر ويُنفَّذ.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣١٨</td>",
-   "new": "white-space:nowrap\">WFM.08</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">يُطوَّر برنامج للتعليم والتدريب المستمر ويُنفَّذ.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٣١٧</td>"
+   "file": "hosp-gsr.html",
+   "old": "<span dir=\"ltr\">GSR.20</span></td><td style=\"padding:9px 12px;border-top:1px solid var(--line)\"><span dir=\"ltr\">High-alert medications and concentrated electrolytes</span></td><td style=\"padding:9px 12px;border-top:1px solid var(--line)\"><b style=\"color:var(--primary)\"><span dir=\"ltr\">MMS.06</span></b></td><td style=\"padding:9px 12px;border-top:1px solid var(--line);white-space:nowrap\"><span dir=\"ltr\">187</span></td><td style=\"padding:9px 12px;border-top:1px solid var(--line);white-space:nowrap\"><span dir=\"ltr\">189</span>",
+   "new": "<span dir=\"ltr\">GSR.20</span></td><td style=\"padding:9px 12px;border-top:1px solid var(--line)\"><span dir=\"ltr\">High-alert medications and concentrated electrolytes</span></td><td style=\"padding:9px 12px;border-top:1px solid var(--line)\"><b style=\"color:var(--primary)\"><span dir=\"ltr\">MMS.06</span></b></td><td style=\"padding:9px 12px;border-top:1px solid var(--line);white-space:nowrap\"><span dir=\"ltr\">201</span></td><td style=\"padding:9px 12px;border-top:1px solid var(--line);white-space:nowrap\"><span dir=\"ltr\">203</span>"
   }
  ]
 }
