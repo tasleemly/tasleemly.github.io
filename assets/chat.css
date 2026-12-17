@@ -46,3 +46,6 @@ html[lang=en] .ref{white-space:normal;overflow-wrap:anywhere;word-break:break-wo
 }
 
 @media (max-width:480px){.authref,.ref,[style*="white-space:nowrap"]{font-size:10px!important}}
+
+/* زرار الشات ثابت في الركن السفلي: مسافة سفلية تخلّي آخر محتوى يعدّي من تحته، والزرار يفضل مكانه */
+body{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
