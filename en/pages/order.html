@@ -139,7 +139,7 @@
     send.disabled=true;send.textContent='Sending…';
     fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload())})
       .then(function(r){return r.json();}).then(function(j){send.disabled=false;send.textContent='Send request';
-        if(j&&j.ok){ok.style.display='block';ok.textContent='Request received. We reply to '+payload().email+' within one business day.';}
+        if(j&&j.ok){ok.style.display='block';ok.textContent='Request received. We\'ll reply to '+payload().email+' as soon as we can.';}
         else{err.textContent=((j&&j.message_en)?j.message_en+' ':'Could not send. ')+'You can also copy the request and email it to '+CONTACT+'.';offerCopy();}})
       .catch(function(){send.disabled=false;send.textContent='Send request';err.textContent='Connection failed. Copy the request and email it to '+CONTACT+'.';offerCopy();});});
   copy.addEventListener('click',function(){if(validate())offerCopy();});
