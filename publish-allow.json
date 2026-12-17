@@ -1,12 +1,8 @@
 {
   "changes": [
     [
-      "ENDPOINT=(window.TL_EP||\"https://script.google.com/macros/s/AKfycbz4Ufdvlv4lGkhSeVajayEjhlaBU0ZD_LH-36zd2g_7AdMZ1-P_zevN5WazrYaQTVAd/exec\")",
-      "ENDPOINT=(window.TL_EP||\"https://script.google.com/macros/s/AKfycbwekNbntTIg0ibUoK30NmaNikCTD57zkxGchynYqB1LC-T3uACnK0Xr5gKd45CtaD3Tig/exec\")"
-    ],
-    [
-      "EP=(window.TL_EP||\"https://script.google.com/macros/s/AKfycbz4Ufdvlv4lGkhSeVajayEjhlaBU0ZD_LH-36zd2g_7AdMZ1-P_zevN5WazrYaQTVAd/exec\")",
-      "EP=(window.TL_EP||\"https://script.google.com/macros/s/AKfycbwekNbntTIg0ibUoK30NmaNikCTD57zkxGchynYqB1LC-T3uACnK0Xr5gKd45CtaD3Tig/exec\")"
+      "ok.textContent='Request received. We reply to '+payload().email+' within one business day.';",
+      "ok.textContent='Request received. We\\'ll reply to '+payload().email+' as soon as we can.';"
     ]
   ]
 }
