@@ -1,12 +1,24 @@
 {
   "changes": [
     [
-      "data-name=\"Evidence file build\" data-eg=\"25,000–40,000\"",
-      "data-name=\"Evidence file build\" data-eg=\"Pricing depends on country and facility size — contact us\""
+      "\"ينفع. فحص الجاهزية الأولية مجاني وعن بُعد: تبعت تقييمك الذاتي أو إجابات ١٠ أسئلة، ونرجعلك بأكبر ٣ فجوات وخطة إغلاقها.\"",
+      "\"ينفع. فحص الجاهزية الأولية المجاني متاح لعدد محدود كل شهر: تبعت تقييمك الذاتي أو إجابات ١٠ أسئلة، ونرجعلك بأكبر ٣ فجوات وخطة إغلاقها. والفحص عن بُعد، بلا زيارة ميدانية.\""
     ],
     [
-      "data-name=\"Assessment visit\" data-eg=\"12,000–18,000\"",
-      "data-name=\"Assessment visit\" data-eg=\"Pricing depends on country and facility size — contact us\""
+      "\"Yes. The initial readiness check is free and remote: you send your self-assessment or answers to ten questions, and we come back with the three largest gaps and a plan to close them.\"",
+      "\"Yes. Your free initial readiness check is available to a limited number each month: you send your self-assessment or answers to ten questions, and we come back with the three largest gaps and a plan to close them. The check is remote, with no on-site visit.\""
+    ],
+    [
+      "return lang() === 'en' ? 'free and remote' : 'مجاني وعن بُعد';",
+      "return lang() === 'en' ? 'free and available to a limited number each month' : 'مجاني، ومتاح لعدد محدود كل شهر';"
+    ],
+    [
+      "? 'free and remote: you send your self-assessment or answers to ten questions, and we come back with the three largest gaps and a plan to close them. No on-site visit and no commitment.'",
+      "? 'Your free initial readiness check is available to a limited number each month: you send your self-assessment or answers to ten questions, and we come back with the three largest gaps and a plan to close them. The check is remote, with no on-site visit and no commitment.'"
+    ],
+    [
+      ": 'مجاني وعن بُعد: تبعت تقييمك الذاتي أو إجابات ١٠ أسئلة، ونرجعلك بأكبر ٣ فجوات وخطة إغلاقها. بلا زيارة ميدانية وبلا التزام.';",
+      ": 'فحص الجاهزية الأولية المجاني متاح لعدد محدود كل شهر: تبعت تقييمك الذاتي أو إجابات ١٠ أسئلة، ونرجعلك بأكبر ٣ فجوات وخطة إغلاقها. والفحص عن بُعد، بلا زيارة ميدانية وبلا التزام.';"
     ]
   ]
 }
