@@ -107,7 +107,7 @@
     if(active&&n){if(active.type==='percent'){r.n=Math.round(n*(100-active.value)/100);}else if(c==='eg'){r.n=Math.max(0,n-active.value);}r.label=active.code;}return r;}
   function upd(){var o=svc.selectedOptions[0],p=pr();if(!p){sum.textContent='No service selected';return;}
     var c=cty.value,t=o.dataset.name+' — ';
-    if(o.dataset.free){sum.textContent=t+'no fee, remote, limited slots each month';return;}
+    if(o.dataset.free){sum.textContent=t+'no fee, limited number each month, and the check is remote';return;}
     var rv=o.dataset[c]||'',unit='',parts=rv.split('/');
     if(parts.length>1){unit=' /'+parts[1];}
     if(CUR[c]&&p.n){t+=(o.dataset.fixed?'':'from ')+fmt(p.n)+' '+CUR[c]+unit;}
