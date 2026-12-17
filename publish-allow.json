@@ -1,8 +1,8 @@
 {
   "changes": [
     [
-      "@media (max-width:480px){.authref,.ref,[style*=\"white-space:nowrap\"]{font-size:10px!important}}",
-      "@media (max-width:480px){.authref,.ref,[style*=\"white-space:nowrap\"]{font-size:10px!important}}\n\n/* زرار الشات ثابت في الركن السفلي: مسافة سفلية تخلّي آخر محتوى يعدّي من تحته، والزرار يفضل مكانه */\nbody{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}"
+      "قل لنا ما تحتاجه ومتى تحتاجه. لو لم نستطع تنفيذه بجودة ثابتة، نقولها قبل أن تدفع.",
+      "قل لنا ما تحتاجه ومتى تحتاجه. لو ما نقدرش ننفّذه بجودة ثابتة، نقولها قبل ما تدفع."
     ]
   ]
 }
