@@ -1,8 +1,8 @@
 {
   "changes": [
     [
-      "@media (max-width:480px){.authref,.ref,[style*=\"white-space:nowrap\"]{font-size:10px!important}}",
-      "@media (max-width:480px){.authref,.ref,[style*=\"white-space:nowrap\"]{font-size:10px!important}}\n\n/* زرار الشات ثابت في الركن السفلي: مسافة سفلية تخلّي آخر محتوى يعدّي من تحته، والزرار يفضل مكانه */\nbody{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}"
+      "<li class=\"sub\">أ) تعريف المريض؛</li><li class=\"sub\">ب) سبب الإحالة؛</li><li class=\"sub\">ج) المعلومات التي جُمعت من خلال التقييمات والرعاية؛</li><li class=\"sub\">د) الأدوية والعلاجات المقدمة؛</li><li class=\"sub\">هـ) وسائل النقل والمتابعة المطلوبة عند الاقتضاء؛</li><li class=\"sub\">و) الحالة عند الإحالة؛</li><li class=\"sub\">ز) الوجهة عند الإحالة؛</li><li class=\"sub\">ح) اسم عضو الطاقم الطبي الذي قرر إحالة المريض.</li>",
+      "<li class=\"sub\">١) تعريف المريض؛</li><li class=\"sub\">٢) سبب الإحالة؛</li><li class=\"sub\">٣) المعلومات التي جُمعت من خلال التقييمات والرعاية؛</li><li class=\"sub\">٤) الأدوية والعلاجات المقدمة؛</li><li class=\"sub\">٥) وسائل النقل والمتابعة المطلوبة عند الاقتضاء؛</li><li class=\"sub\">٦) الحالة عند الإحالة؛</li><li class=\"sub\">٧) الوجهة عند الإحالة؛</li><li class=\"sub\">٨) اسم عضو الطاقم الطبي الذي قرر إحالة المريض.</li>"
     ]
   ]
 }
