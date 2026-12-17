@@ -1,9 +1,19 @@
 {
  "changes": [
   {
-   "file": "hosp-gsr.html",
-   "old": "<span dir=\"ltr\">GSR.20</span></td><td style=\"padding:9px 12px;border-top:1px solid var(--line)\"><span dir=\"ltr\">High-alert medications and concentrated electrolytes</span></td><td style=\"padding:9px 12px;border-top:1px solid var(--line)\"><b style=\"color:var(--primary)\"><span dir=\"ltr\">MMS.06</span></b></td><td style=\"padding:9px 12px;border-top:1px solid var(--line);white-space:nowrap\"><span dir=\"ltr\">187</span></td><td style=\"padding:9px 12px;border-top:1px solid var(--line);white-space:nowrap\"><span dir=\"ltr\">189</span>",
-   "new": "<span dir=\"ltr\">GSR.20</span></td><td style=\"padding:9px 12px;border-top:1px solid var(--line)\"><span dir=\"ltr\">High-alert medications and concentrated electrolytes</span></td><td style=\"padding:9px 12px;border-top:1px solid var(--line)\"><b style=\"color:var(--primary)\"><span dir=\"ltr\">MMS.06</span></b></td><td style=\"padding:9px 12px;border-top:1px solid var(--line);white-space:nowrap\"><span dir=\"ltr\">201</span></td><td style=\"padding:9px 12px;border-top:1px solid var(--line);white-space:nowrap\"><span dir=\"ltr\">203</span>"
+   "file": "hosp-mms.html",
+   "old": "white-space:nowrap\">MMS.09</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تتطلب بعض الأدوية اعتبارات خاصة لضمان تقليل الخطر.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td>",
+   "new": "white-space:nowrap\">MMS.09</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تتطلب بعض الأدوية اعتبارات خاصة لضمان تقليل الخطر.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٢٠٤</td>"
+  },
+  {
+   "file": "hosp-mms.html",
+   "old": "white-space:nowrap\">MMS.14</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تُصرف الأدوية وفقًا للقوانين واللوائح.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td>",
+   "new": "white-space:nowrap\">MMS.14</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تُصرف الأدوية وفقًا للقوانين واللوائح.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٢١٠</td>"
+  },
+  {
+   "file": "hosp-mms.html",
+   "old": "white-space:nowrap\">MMS.17</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تُكتشف الأخطاء الدوائية والأخطاء الوشيكة ومشكلات العلاج الدوائي ويُبلَّغ عنها ويُتخذ إجراء بشأنها.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">—</td>",
+   "new": "white-space:nowrap\">MMS.17</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top\">تُكتشف الأخطاء الدوائية والأخطاء الوشيكة ومشكلات العلاج الدوائي ويُبلَّغ عنها ويُتخذ إجراء بشأنها.</td><td style=\"padding:9px 12px;border-top:1px solid var(--line);font-size:15.5px;vertical-align:top;white-space:nowrap\">ص٢١٣</td>"
   }
  ]
 }
