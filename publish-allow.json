@@ -1,12 +1,12 @@
 {
   "changes": [
     [
-      "data-name=\"بناء ملف الأدلة\" data-eg=\"25,000–40,000\"",
-      "data-name=\"بناء ملف الأدلة\" data-eg=\"السعر في العرض المكتوب\""
+      "data-name=\"Evidence file build\" data-eg=\"25,000–40,000\"",
+      "data-name=\"Evidence file build\" data-eg=\"Pricing depends on country and facility size — contact us\""
     ],
     [
-      "data-name=\"الزيارة التقييمية\" data-eg=\"12,000–18,000\"",
-      "data-name=\"الزيارة التقييمية\" data-eg=\"السعر في العرض المكتوب\""
+      "data-name=\"Assessment visit\" data-eg=\"12,000–18,000\"",
+      "data-name=\"Assessment visit\" data-eg=\"Pricing depends on country and facility size — contact us\""
     ]
   ]
 }
