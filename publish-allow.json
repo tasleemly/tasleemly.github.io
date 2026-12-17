@@ -1,8 +1,9 @@
 {
- "changes": [
-  [
-   "Readiness details, if you provide them, all optional:",
-   "Facility data, if you provide it, all optional:"
-  ]
+ "changes": [],
+ "files": [
+  {
+   "path": "publish/verify-package.py",
+   "sha256": "9ca5f53f4d9943144abcb6de877075f2a105be4f2f13f12363a200a0bf014b4a"
+  }
  ]
 }
