@@ -1,16 +1,8 @@
 {
  "changes": [
   [
-   "A clear gap to close",
-   "A facility with a specific gap"
-  ],
-  [
-   "After readiness",
-   "A facility that has finished readiness"
-  ],
-  [
-   "Shown in the form by country",
-   "Shown in the form by country outside Egypt"
+   "Readiness details, if you provide them, all optional:",
+   "Facility data, if you provide it, all optional:"
   ]
  ]
 }
