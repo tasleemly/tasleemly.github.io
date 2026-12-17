@@ -2,15 +2,19 @@
   "changes": [
     [
       "</div></div></section>\n<script>\n(function(){\n  var PROMOS=",
-      "</div></div></section>\n<script src=\"../assets/endpoint.js\"></script>\n<script>\n(function(){\n  var PROMOS="
+      "</div></div></section>\n<script src=\"../../assets/endpoint.js\"></script>\n<script>\n(function(){\n  var PROMOS="
     ],
     [
       "ENDPOINT=\"https://script.google.com/macros/s/AKfycbz4Ufdvlv4lGkhSeVajayEjhlaBU0ZD_LH-36zd2g_7AdMZ1-P_zevN5WazrYaQTVAd/exec\"",
       "ENDPOINT=(window.TL_EP||\"https://script.google.com/macros/s/AKfycbz4Ufdvlv4lGkhSeVajayEjhlaBU0ZD_LH-36zd2g_7AdMZ1-P_zevN5WazrYaQTVAd/exec\")"
     ],
     [
-      "<script src=\"../assets/site.js\"></script>\n<script src=\"../assets/endpoint.js\"></script>",
-      "<script src=\"../assets/site.js\"></script>"
+      "<script src=\"../../assets/site.js\"></script>\n<script src=\"../../assets/endpoint.js\"></script>",
+      "<script src=\"../../assets/site.js\"></script>"
+    ],
+    [
+      "token:TOKEN,t0:T0,website:document.getElementById('hp_xq28').value,page:location.href};}",
+      "token:TOKEN,t0:T0,website:document.getElementById('hp_xq28').value,page:location.href,lang:'en'};}"
     ]
   ]
 }
