@@ -35,8 +35,14 @@ jobs:
         run: |
           set -e
           if [ -f publish-allow.json ]; then
-            echo "allowlist: publish-allow.json ($(python3 -c 'import json;print(len(json.load(open("publish-allow.json"))))') change(s))"
-            python3 publish/verify-package.py --package . --base-dir "$RUNNER_TEMP/base" --allow changes:publish-allow.json
+            echo "allowlist: publish-allow.json ($(python3 -c 'import json;print(len(json.load(open("publish-allow.json")).get("changes",[])))') change(s))"
+            NEWLIST=$(python3 -c 'import json;print(",".join(json.load(open("publish-allow.json")).get("new",[])))')
+            if [ -n "$NEWLIST" ]; then
+              echo "new files declared in the allowlist: $NEWLIST"
+              python3 publish/verify-package.py --package . --base-dir "$RUNNER_TEMP/base" --allow changes:publish-allow.json --allow "new:$NEWLIST"
+            else
+              python3 publish/verify-package.py --package . --base-dir "$RUNNER_TEMP/base" --allow changes:publish-allow.json
+            fi
           else
             echo "no publish-allow.json: only files identical to main are allowed"
             python3 publish/verify-package.py --package . --base-dir "$RUNNER_TEMP/base" --allow none
