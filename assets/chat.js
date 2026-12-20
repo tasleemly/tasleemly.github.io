@@ -196,7 +196,7 @@ var TL = (function () {
       formBtn: 'افتح النموذج',
       answers: {
         services: 'لدينا أربع خدمات محددة النطاق: تقييم فجوات وقراءة أولية (تقرير {{REPORT_PAGES}} صفحة بأكبر الفجوات مرتبة بالخطورة وخطة إغلاق)، بناء ملف الأدلة (سياسات وإجراءات بأكواد المعايير مع مرفقاتها وقائمة تحقق)، الزيارة التقييمية (مراجعة بمنطق مراجع الهيئة وتدريب ساعة لفريق المنشأة)، وتحليل بيانات ومؤشرات شهري.',
-        prices: 'الأسعار نطاقات تظهر داخل نموذج الطلب بعد اختيار الدولة، وتُثبَّت كتابة في عرض قبل البدء. لا ألتزم برقم هنا.',
+        prices: 'الأسعار تُحدَّد في عرض سعر مكتوب لكل منشأة بحسب حجمها وتخصصها ونطاق العمل. اطلب عرض سعر من النموذج، ويصلك العرض مكتوبًا قبل البدء. لا ألتزم برقم هنا.',
         guarantee: 'لا نضمن قرار الاعتماد، فهو قرار GAHAR وحدها. الذي نلتزم به أن نراجع ملف الأدلة مقابل المعايير المنشورة، وأن نسمّي الفجوات ونرتّبها بالأولوية قبل المراجعة.',
         gahar_status: 'لا، ولا ندّعي ذلك. نقدّم تهيئة واستعدادًا للزيارة التقييمية، ولا نصدر قرار اعتماد؛ القرار يبقى لـGAHAR وحدها.',
         free_assessment: '{{FREE_ANSWER}}',
@@ -261,7 +261,7 @@ var TL = (function () {
       formBtn: 'Open the form',
       answers: {
         services: 'We have four scoped services: a gap assessment and first read (a {{REPORT_PAGES}}-page report with the largest gaps ranked by severity and a closure plan), building the evidence file (policies and procedures coded to the standards with attachments and a checklist), the assessment visit (a review in the surveyor\'s logic plus a one-hour team training), and a monthly data and KPI review.',
-        prices: 'Prices are ranges set out in the written offer once you pick your country, and they are fixed in writing in an offer before work starts. I cannot commit to a number here.',
+        prices: 'Prices are set in a written quote for each facility, by its size, specialty and scope. Request a quote from the form and it reaches you in writing before work starts. I cannot commit to a number here.',
         guarantee: 'We do not guarantee the accreditation decision; that decision is GAHAR\'s alone. What we commit to is reviewing the evidence file against the published standards, naming your gaps and ranking them by priority before the review.',
         gahar_status: 'No, and we do not claim otherwise. We prepare facilities for the assessment visit; we do not issue an accreditation decision. That stays with GAHAR alone.',
         free_assessment: '{{FREE_ANSWER}}',
@@ -344,7 +344,7 @@ var TL = (function () {
    "كام السعر",
    "بتاخدوا كام"
   ],
-  "a": "السعر نطاق بيتحدد بحجم المنشأة وتخصصها، وبيظهر في نموذج الطلب بعد اختيار الدولة، وبيتثبّت مكتوب في العرض قبل البدء. مفيش دفع على الموقع.",
+  "a": "السعر بيتحدد في عرض سعر مكتوب لكل منشأة بحسب حجمها وتخصصها ونطاق العمل. اطلبه من النموذج، وبيتثبّت مكتوب في العرض قبل البدء. مفيش دفع على الموقع.",
   "s": "pages/pricing.html + pages/order.html"
  },
  {
@@ -501,7 +501,7 @@ var TL = (function () {
    "ليه مش مكتوبه",
    "الاسعار ليه مش"
   ],
-  "a": "لأنها نطاقات بتتحدد بحجم المنشأة وتخصصها. بتظهر كاملة في النموذج بعد اختيار الدولة، وبتتثبّت كتابة في العرض.",
+  "a": "لأنها بتتحدد بحجم المنشأة وتخصصها ونطاق العمل. اطلب عرض سعر من النموذج، وبيتثبّت مكتوب في العرض.",
   "s": "pages/pricing.html"
  },
  {
@@ -716,7 +716,7 @@ var TL = (function () {
    "الكويت",
    "الخليج"
   ],
-  "a": "أيوه، عن بُعد في الخليج كلها: السعودية والإمارات وقطر والكويت، والأسعار بتظهر في النموذج بعد اختيار الدولة.",
+  "a": "أيوه، عن بُعد في الخليج كلها: السعودية والإمارات وقطر والكويت. اطلب عرض سعر من النموذج، ويصلك مكتوبًا.",
   "s": "pages/order.html + pages/faq.html"
  },
  {
@@ -785,7 +785,7 @@ var TL = (function () {
  },
  {
   "k": ["how much", "how much does it cost", "price", "cost", "pricing", "your fees"],
-  "a": "Price is a range set by the size and specialty of the facility. It is set out in the written offer once you pick the country, and it is fixed in writing in the offer before work starts. There is no payment on the site.",
+  "a": "Price is set in a written quote for each facility, by its size, specialty and scope. Request a quote from the form and it is fixed in writing before work starts. There is no payment on the site.",
   "s": "pages/pricing.html + pages/order.html"
  },
  {
@@ -875,12 +875,12 @@ var TL = (function () {
  },
  {
   "k": ["why are prices not", "why not listed", "no prices on the site"],
-  "a": "Because they are ranges set by the size and specialty of the facility. They show in full in the form once you pick the country, and they are fixed in writing in the offer.",
+  "a": "Because the price depends on the facility's size, specialty and scope. Request a quote from the form and you get it in writing, fixed in the offer.",
   "s": "pages/pricing.html"
  },
  {
   "k": ["another country", "different country", "currency", "which currency"],
-  "a": "Yes. Pick the country in the form and the four services show in that country's currency.",
+  "a": "Yes. Pick your country in the form and request a quote; the quote comes in that country's currency.",
   "s": "pages/pricing.html + pages/order.html"
  },
  {
@@ -995,7 +995,7 @@ var TL = (function () {
  },
  {
   "k": ["uae", "qatar", "kuwait", "gulf", "saudi arabia"],
-  "a": "Yes, remotely across the Gulf: Saudi Arabia, the UAE, Qatar and Kuwait, and prices show in the form once you pick the country.",
+  "a": "Yes, remotely across the Gulf: Saudi Arabia, the UAE, Qatar and Kuwait. Request a quote from the form and it reaches you in writing.",
   "s": "pages/order.html + pages/faq.html"
  },
  {
