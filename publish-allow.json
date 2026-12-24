@@ -1,177 +1,172 @@
 {
  "changes": [
   {
-   "file": "en/instruments/apc.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/instruments/gsr.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/instruments/index.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/instruments/ipc.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/instruments/mms.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/instruments/qpi.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/instruments/wfm.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/pages/articles/accreditation-deadlines.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/pages/articles/six-mistakes-accreditation.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/pages/articles/staff-file-seven-records.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/pages/products.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/phc/phc-act.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/phc/phc-apc.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/phc/phc-cai.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/phc/phc-das.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/phc/phc-efs.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/phc/phc-icd.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/phc/phc-imt.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/phc/phc-ipc.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/phc/phc-mms.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/phc/phc-nsr.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/phc/phc-ogm.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/phc/phc-pcc.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/phc/phc-qpi.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/phc/phc-sip.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "en/phc/phc-wfm.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../en/pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "hosp-act.html",
+   "file": "hosp-imt.html",
    "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
    "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
   },
   {
-   "file": "hosp-apc.html",
+   "file": "hosp-ipc.html",
    "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
    "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
   },
   {
-   "file": "hosp-ath.html",
+   "file": "hosp-mms.html",
    "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
    "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
   },
   {
-   "file": "hosp-cai.html",
+   "file": "hosp-ogm.html",
    "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
    "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
   },
   {
-   "file": "hosp-css.html",
+   "file": "hosp-pcc.html",
    "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
    "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
   },
   {
-   "file": "hosp-das.html",
+   "file": "hosp-qpi.html",
    "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
    "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
   },
   {
-   "file": "hosp-efs.html",
+   "file": "hosp-sas.html",
    "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
    "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
   },
   {
-   "file": "hosp-gsr.html",
+   "file": "hosp-wfm.html",
    "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
    "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
   },
   {
-   "file": "hosp-icd.html",
+   "file": "instruments/apc.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "instruments/gsr.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "instruments/index.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "instruments/ipc.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "instruments/mms.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "instruments/qpi.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "instruments/wfm.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "pages/articles/accreditation-deadlines.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "pages/articles/six-mistakes-accreditation.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "pages/articles/staff-file-seven-records.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "pages/products.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "phc-act.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "phc-apc.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "phc-cai.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "phc-das.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "phc-efs.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "phc-icd.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "phc-imt.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "phc-ipc.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "phc-mms.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "phc-nsr.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "phc-ogm.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "phc-pcc.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "phc-qpi.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "phc-sip.html",
+   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
+   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+  },
+  {
+   "file": "phc-wfm.html",
    "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
    "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
   }
