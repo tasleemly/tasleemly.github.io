@@ -1,205 +1,29 @@
 {
  "changes": [
   {
-   "file": "en/hosp.html",
-   "old": "<p class=\"sub\" style=\"margin-top:22px\">Working in a primary care center or unit? <a href=\"chapters.html\" style=\"color:var(--primary);font-weight:700\">See the primary care chapters</a>.</p>\n",
-   "new": "<p class=\"sub\" style=\"margin-top:22px\">Working in a primary care center or unit? <a href=\"chapters.html\" style=\"color:var(--primary);font-weight:700\">See the primary care chapters</a>.</p>\n<div class=\"note\">Each service is priced in a written quote for your facility, based on its size, specialty and scope of work, fixed before we start — inside and outside Egypt.</div>\n"
-  },
-  {
-   "file": "en/pages/order.html",
-   "old": "<div class=\"note\">Every service, the gap assessment, the monthly data and KPI analysis, the evidence file build and the assessment visit, is priced in a written quote for each facility by its size, specialty and scope, and fixed in the offer before work starts, in Egypt and outside it.</div></div><div class='wrap' style=\"margin-top:8px\">Follow us: <a href=\"https://www.youtube.com/@Tasleemly\">YouTube</a> · <a href=\"https://www.linkedin.com/in/hossamghallab/\">LinkedIn — Hossam Ghallab</a> · <a href=\"https://www.linkedin.com/company/147066011/\">Company page</a> · <a href=\"https://www.facebook.com/tasleemly\">Facebook</a> · <a href=\"https://tasleemly.github.io/\">Website</a></div><div style=\"margin-top:8px\"><a href=\"privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:var(--muted)\">Tasleemly is not an accreditation body and has no official relationship with the General Authority for Healthcare Accreditation and Regulation. Standard names and codes belong to the Authority.</div></footer>\n",
-   "new": "<div class=\"note\">Every service, the gap assessment, the monthly data and KPI analysis, the evidence file build and the assessment visit, is priced in a written quote for each facility by its size, specialty and scope, and fixed in the offer before work starts, in Egypt and outside it.</div></div><div class='wrap' style=\"margin-top:8px\">Follow us: <a href=\"https://www.youtube.com/@Tasleemly\">YouTube</a> · <a href=\"https://www.linkedin.com/in/hossamghallab/\">LinkedIn — Hossam Ghallab</a> · <a href=\"https://www.linkedin.com/company/147066011/\">Company page</a> · <a href=\"https://www.facebook.com/tasleemly\">Facebook</a> · <a href=\"https://tasleemly.github.io/\">Website</a></div><div style=\"margin-top:8px\"><a href=\"privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:#B9D4CE\">Tasleemly is not an accreditation body and has no official relationship with the General Authority for Healthcare Accreditation and Regulation. Standard names and codes belong to the Authority.</div></footer>\n"
-  },
-  {
-   "file": "en/pages/privacy.html",
-   "old": "<div class=\"note\">Every service, the gap assessment, the monthly data and KPI analysis, the evidence file build and the assessment visit, is priced in a written quote for each facility by its size, specialty and scope, and fixed in the offer before work starts, in Egypt and outside it.</div></div><div class='wrap' style=\"margin-top:8px\">Follow us: <a href=\"https://www.youtube.com/@Tasleemly\">YouTube</a> · <a href=\"https://www.linkedin.com/in/hossamghallab/\">LinkedIn — Hossam Ghallab</a> · <a href=\"https://www.linkedin.com/company/147066011/\">Company page</a> · <a href=\"https://www.facebook.com/tasleemly\">Facebook</a> · <a href=\"https://tasleemly.github.io/\">Website</a></div><div style=\"margin-top:8px\"><a href=\"../pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:var(--muted)\">Tasleemly is not an accreditation body and has no official relationship with the General Authority for Healthcare Accreditation and Regulation. Standard names and codes belong to the Authority.</div></footer>\n",
-   "new": "<div class=\"note\">Every service, the gap assessment, the monthly data and KPI analysis, the evidence file build and the assessment visit, is priced in a written quote for each facility by its size, specialty and scope, and fixed in the offer before work starts, in Egypt and outside it.</div></div><div class='wrap' style=\"margin-top:8px\">Follow us: <a href=\"https://www.youtube.com/@Tasleemly\">YouTube</a> · <a href=\"https://www.linkedin.com/in/hossamghallab/\">LinkedIn — Hossam Ghallab</a> · <a href=\"https://www.linkedin.com/company/147066011/\">Company page</a> · <a href=\"https://www.facebook.com/tasleemly\">Facebook</a> · <a href=\"https://tasleemly.github.io/\">Website</a></div><div style=\"margin-top:8px\"><a href=\"../pages/privacy.html\">Privacy Policy</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:#B9D4CE\">Tasleemly is not an accreditation body and has no official relationship with the General Authority for Healthcare Accreditation and Regulation. Standard names and codes belong to the Authority.</div></footer>\n"
-  },
-  {
-   "file": "pages/order.html",
-   "old": "</div><div class='wrap' style=\"margin-top:8px\"><a href=\"../instruments/index.html\">الأدوات</a></div><div class='wrap' style=\"margin-top:8px\">تابعنا: <a href=\"https://www.youtube.com/@Tasleemly\">يوتيوب</a> · <a href=\"https://www.linkedin.com/in/hossamghallab/\">لينكدإن — حسام غلاب</a> · <a href=\"https://www.linkedin.com/company/147066011/\">صفحة الشركة</a> · <a href=\"https://www.facebook.com/tasleemly\">فيسبوك</a> · <a href=\"https://tasleemly.github.io/\">الموقع</a></div><div style=\"margin-top:8px\"><a href=\"privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:var(--muted)\">تسلملي ليست جهة اعتماد، ولا توجد بينها وبين الهيئة العامة للاعتماد والرقابة الصحية أي علاقة رسمية. أسماء المعايير وأكوادها مملوكة للهيئة.</div></footer>\n",
-   "new": "</div><div class='wrap' style=\"margin-top:8px\"><a href=\"../instruments/index.html\">الأدوات</a></div><div class='wrap' style=\"margin-top:8px\">تابعنا: <a href=\"https://www.youtube.com/@Tasleemly\">يوتيوب</a> · <a href=\"https://www.linkedin.com/in/hossamghallab/\">لينكدإن — حسام غلاب</a> · <a href=\"https://www.linkedin.com/company/147066011/\">صفحة الشركة</a> · <a href=\"https://www.facebook.com/tasleemly\">فيسبوك</a> · <a href=\"https://tasleemly.github.io/\">الموقع</a></div><div style=\"margin-top:8px\"><a href=\"privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:#B9D4CE\">تسلملي ليست جهة اعتماد، ولا توجد بينها وبين الهيئة العامة للاعتماد والرقابة الصحية أي علاقة رسمية. أسماء المعايير وأكوادها مملوكة للهيئة.</div></footer>\n"
-  },
-  {
-   "file": "pages/privacy.html",
-   "old": "</div><div class='wrap' style=\"margin-top:8px\"><a href=\"../instruments/index.html\">الأدوات</a></div><div class='wrap' style=\"margin-top:8px\">تابعنا: <a href=\"https://www.youtube.com/@Tasleemly\">يوتيوب</a> · <a href=\"https://www.linkedin.com/in/hossamghallab/\">لينكدإن — حسام غلاب</a> · <a href=\"https://www.linkedin.com/company/147066011/\">صفحة الشركة</a> · <a href=\"https://www.facebook.com/tasleemly\">فيسبوك</a> · <a href=\"https://tasleemly.github.io/\">الموقع</a></div><div style=\"margin-top:8px\"><a href=\"../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:var(--muted)\">تسلملي ليست جهة اعتماد، ولا توجد بينها وبين الهيئة العامة للاعتماد والرقابة الصحية أي علاقة رسمية. أسماء المعايير وأكوادها مملوكة للهيئة.</div></footer>\n",
-   "new": "</div><div class='wrap' style=\"margin-top:8px\"><a href=\"../instruments/index.html\">الأدوات</a></div><div class='wrap' style=\"margin-top:8px\">تابعنا: <a href=\"https://www.youtube.com/@Tasleemly\">يوتيوب</a> · <a href=\"https://www.linkedin.com/in/hossamghallab/\">لينكدإن — حسام غلاب</a> · <a href=\"https://www.linkedin.com/company/147066011/\">صفحة الشركة</a> · <a href=\"https://www.facebook.com/tasleemly\">فيسبوك</a> · <a href=\"https://tasleemly.github.io/\">الموقع</a></div><div style=\"margin-top:8px\"><a href=\"../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:#B9D4CE\">تسلملي ليست جهة اعتماد، ولا توجد بينها وبين الهيئة العامة للاعتماد والرقابة الصحية أي علاقة رسمية. أسماء المعايير وأكوادها مملوكة للهيئة.</div></footer>\n"
-  },
-  {
-   "file": "pages/products.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "hosp-imt.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
    "file": "hosp-ipc.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+   "old": "</section><div class=\"gauge\"><b>مقدمة القسم الثالث والفصل</b>",
+   "new": "</section><section aria-label=\"فيديو الفصل\" class=\"vidblock\" style=\"margin:20px 0 8px\"><div style=\"width:100%;max-width:400px;margin:0 auto\"><div style=\"position:relative;width:100%;padding-top:177.78%;border-radius:16px;overflow:hidden;background:#0b1a1f;border:1px solid var(--line)\"><iframe src=\"https://www.youtube-nocookie.com/embed/ps8h5CJW8qA\" title=\"كل مريض قد يكون ناقلًا للعدوى | الاحتياطات القياسية | مكافحة العدوى | تسلملي\" loading=\"lazy\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen style=\"position:absolute;top:0;left:0;width:100%;height:100%;border:0\"></iframe></div><p style=\"margin:8px 0 0;font-size:14px;text-align:center\"><a href=\"https://youtu.be/ps8h5CJW8qA\" style=\"color:var(--primary);font-weight:700\">الفيديو على يوتيوب</a></p></div></section><div class=\"gauge\"><b>مقدمة القسم الثالث والفصل</b>"
   },
   {
-   "file": "hosp-mms.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "hosp-ogm.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "hosp-pcc.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "hosp-qpi.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "hosp-sas.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "hosp-wfm.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "instruments/apc.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "instruments/gsr.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "instruments/index.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "instruments/ipc.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "instruments/mms.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "instruments/qpi.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "instruments/wfm.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "pages/articles/accreditation-deadlines.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "pages/articles/six-mistakes-accreditation.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "pages/articles/staff-file-seven-records.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"../../pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "phc-act.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "phc-apc.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "phc-cai.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "phc-das.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "phc-efs.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+   "file": "en/hosp-ipc.html",
+   "old": "</section>\n<div class=\"gauge\"><b>Section three and chapter introduction</b>",
+   "new": "</section><section aria-label=\"Chapter video\" class=\"vidblock\" style=\"margin:20px 0 8px\"><div style=\"width:100%;max-width:400px;margin:0 auto\"><div style=\"position:relative;width:100%;padding-top:177.78%;border-radius:16px;overflow:hidden;background:#0b1a1f;border:1px solid var(--line)\"><iframe src=\"https://www.youtube-nocookie.com/embed/ps8h5CJW8qA\" title=\"Every patient may carry an infection | Standard precautions | Infection prevention | Tasleemly\" loading=\"lazy\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen style=\"position:absolute;top:0;left:0;width:100%;height:100%;border:0\"></iframe></div><p style=\"margin:8px 0 0;font-size:14px;text-align:center\"><a href=\"https://youtu.be/ps8h5CJW8qA\" style=\"color:var(--primary);font-weight:700\">The video on YouTube</a></p></div></section>\n<div class=\"gauge\"><b>Section three and chapter introduction</b>"
   },
   {
    "file": "phc-icd.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+   "old": "</section><nav class=\"toc\" aria-label=\"محتويات الفصل\">",
+   "new": "</section><section aria-label=\"فيديو الفصل\" class=\"vidblock\" style=\"margin:20px 0 8px\"><div style=\"width:100%;max-width:400px;margin:0 auto\"><div style=\"position:relative;width:100%;padding-top:177.78%;border-radius:16px;overflow:hidden;background:#0b1a1f;border:1px solid var(--line)\"><iframe src=\"https://www.youtube-nocookie.com/embed/23feAvelsBk\" title=\"مجمع عيادات تحت سقف واحد… وقواعد متفرقة | الرعاية المتكاملة | تسلملي\" loading=\"lazy\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen style=\"position:absolute;top:0;left:0;width:100%;height:100%;border:0\"></iframe></div><p style=\"margin:8px 0 0;font-size:14px;text-align:center\"><a href=\"https://youtu.be/23feAvelsBk\" style=\"color:var(--primary);font-weight:700\">الفيديو على يوتيوب</a></p></div></section><nav class=\"toc\" aria-label=\"محتويات الفصل\">"
   },
   {
-   "file": "phc-imt.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
+   "file": "en/phc/phc-icd.html",
+   "old": "<h1 class=\"sec\">Chapter ICD — Provision of Integrated Care — Primary care centers</h1>",
+   "new": "<h1 class=\"sec\">Chapter ICD — Provision of Integrated Care — Primary care centers</h1><section aria-label=\"Chapter video\" class=\"vidblock\" style=\"margin:20px 0 8px\"><div style=\"width:100%;max-width:400px;margin:0 auto\"><div style=\"position:relative;width:100%;padding-top:177.78%;border-radius:16px;overflow:hidden;background:#0b1a1f;border:1px solid var(--line)\"><iframe src=\"https://www.youtube-nocookie.com/embed/23feAvelsBk\" title=\"Clinics under one roof… and scattered rules | Integrated care | Tasleemly\" loading=\"lazy\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen style=\"position:absolute;top:0;left:0;width:100%;height:100%;border:0\"></iframe></div><p style=\"margin:8px 0 0;font-size:14px;text-align:center\"><a href=\"https://youtu.be/23feAvelsBk\" style=\"color:var(--primary);font-weight:700\">The video on YouTube</a></p></div></section>"
   },
   {
-   "file": "phc-ipc.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "phc-mms.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "phc-nsr.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "phc-ogm.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "phc-pcc.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "phc-qpi.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "phc-sip.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "phc-wfm.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  }
- ],
- "files": [
-  {
-   "path": ".github/workflows/publish-gate.yml",
-   "sha256": "914ea7f0fde0291f8e54178b63ccf994a7a50676e4ad081d84e0e671c3c313ea"
+   "file": "library.html",
+   "old": "<p style=\"background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:12px 0 0\">تبدأ من نوع منشأتك؟ <a href=\"hosp.html\" style=\"font-weight:700\">معايير المستشفيات</a> · <a href=\"phc.html\" style=\"font-weight:700\">معايير الرعاية الأولية</a></p>",
+   "new": "<p style=\"background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:12px 0 0\">تبدأ من نوع منشأتك؟ <a href=\"hosp.html\" style=\"font-weight:700\">معايير المستشفيات</a> · <a href=\"phc.html\" style=\"font-weight:700\">معايير الرعاية الأولية</a></p><section aria-label=\"فيديو الفصل\" class=\"vidblock\" style=\"margin:20px 0 8px\"><div style=\"width:100%;max-width:400px;margin:0 auto\"><div style=\"position:relative;width:100%;padding-top:177.78%;border-radius:16px;overflow:hidden;background:#0b1a1f;border:1px solid var(--line)\"><iframe src=\"https://www.youtube-nocookie.com/embed/6ESUS7sck2Y\" title=\"التقييم الذاتي قبل أي زيارة تقييمية | تسلملي\" loading=\"lazy\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen style=\"position:absolute;top:0;left:0;width:100%;height:100%;border:0\"></iframe></div><p style=\"margin:8px 0 0;font-size:14px;text-align:center\"><a href=\"https://youtu.be/6ESUS7sck2Y\" style=\"color:var(--primary);font-weight:700\">الفيديو على يوتيوب</a></p></div></section>"
   }
  ]
 }
