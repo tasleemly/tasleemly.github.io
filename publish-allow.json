@@ -36,11 +36,6 @@
    "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
   },
   {
-   "file": "hosp-ipc.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
    "file": "hosp-mms.html",
    "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
    "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
@@ -142,11 +137,6 @@
   },
   {
    "file": "phc-efs.html",
-   "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
-   "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
-  },
-  {
-   "file": "phc-icd.html",
    "old": "<div class='wrap' style=\"margin-top:8px;font-size:13px;color:",
    "new": "<div class='wrap' style=\"margin-top:8px\"><a href=\"pages/privacy.html\">سياسة الخصوصية</a></div><div class='wrap' style=\"margin-top:8px;font-size:13px;color:"
   },
