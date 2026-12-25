@@ -3,7 +3,12 @@ name: publish-gate
 # بوابة النشر: كل تغيير على main لازم يعدي من هنا.
 # القاعدة (16 ديسمبر 2026): الحزمة بتتقصّ من main الحيّ، والفرق بيتقاس على **شجرة main**
 # وقت الفحص (مش على الموقع اللايف، لأن اللايف بيتأخر دقيقة–دقيقتين بعد الدمج وده بيفتح سباق).
-# أي تغيير برّه قايمة التغييرات المسماة (publish-allow.json) = فشل.
+# أي تغيير برّه قايمة التغييرات المسماة = فشل.
+#
+# تعديل ٢٥ ديسمبر ٢٠٢٦ (INC-127): البوابة كانت بتقرا `publish-allow.json` **من شجرة الـPR**،
+# وكانت كمان بتشغّل `publish/verify-package.py` **من شجرة الـPR**. يعني الـPR كان بيكتب تصريح
+# نفسه، ويقدر كمان يستبدل الفاحص بنسخة بتقول PASS. الاتنين بقوا من **main** ($RUNNER_TEMP/base).
+# (الدليل: PR معدّل لصفحة + قايمة بتسمّي نفسها = PASS قبل، FAIL بعد.)
 
 on:
   pull_request:
@@ -34,16 +39,24 @@ jobs:
       - name: Run the package gate against main
         run: |
           set -e
-          if [ -f publish-allow.json ]; then
-            echo "allowlist: publish-allow.json ($(python3 -c 'import json;print(len(json.load(open("publish-allow.json")).get("changes",[])))') change(s))"
-            NEWLIST=$(python3 -c 'import json;print(",".join(json.load(open("publish-allow.json")).get("new",[])))')
+          BASE="$RUNNER_TEMP/base"
+          GATE="$BASE/publish/verify-package.py"
+          ALLOW="$BASE/publish-allow.json"
+          if [ ! -f "$GATE" ]; then
+            echo "no publish/verify-package.py on main — رفض: الفاحص مش موجود في الأساس" >&2
+            exit 1
+          fi
+          echo "gate: main's verify-package.py · allowlist: $([ -f "$ALLOW" ] && echo "main's publish-allow.json" || echo "none on main")"
+          if [ -f "$ALLOW" ]; then
+            echo "allowlist entries: $(python3 -c "import json;print(len(json.load(open('$ALLOW')).get('changes',[])))") change(s), $(python3 -c "import json;print(len(json.load(open('$ALLOW')).get('files',[])))") file(s)"
+            NEWLIST=$(python3 -c "import json;print(','.join(json.load(open('$ALLOW')).get('new',[])))")
             if [ -n "$NEWLIST" ]; then
               echo "new files declared in the allowlist: $NEWLIST"
-              python3 publish/verify-package.py --package . --base-dir "$RUNNER_TEMP/base" --allow changes:publish-allow.json --allow "new:$NEWLIST"
+              python3 "$GATE" --package . --base-dir "$BASE" --allow "changes:$ALLOW" --allow "new:$NEWLIST"
             else
-              python3 publish/verify-package.py --package . --base-dir "$RUNNER_TEMP/base" --allow changes:publish-allow.json
+              python3 "$GATE" --package . --base-dir "$BASE" --allow "changes:$ALLOW"
             fi
           else
-            echo "no publish-allow.json: only files identical to main are allowed"
-            python3 publish/verify-package.py --package . --base-dir "$RUNNER_TEMP/base" --allow none
+            echo "no publish-allow.json on main: only files identical to main are allowed"
+            python3 "$GATE" --package . --base-dir "$BASE" --allow none
           fi
