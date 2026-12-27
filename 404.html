@@ -18,7 +18,20 @@ p{font-size:17px;margin:0 0 14px}
 .en h2{font-size:20px;color:var(--dark);margin:0 0 10px}
 footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:14px}
 footer p{margin:0 0 6px;font-weight:700;color:var(--dark);font-size:15px}
-</style></head><body>
+</style><script>
+/* استرجاع 404: لينك منشور بكلمة عربية ملزوقة في آخره (من غير مسافة) بيوصل هنا.
+   لو المسار = "<صفحة موجودة>.html" + حروف زيادة، الزائر يتحوّل للصفحة الصح. */
+(function(){
+  try{
+    var p = decodeURIComponent(location.pathname);
+    var m = p.match(/^(.*?\.html)([\s\S]+)$/i);
+    if (m && m[1].length > 1 && m[1].indexOf('..') === -1){
+      location.replace(m[1] + location.search + location.hash);
+    }
+  }catch(e){}
+})();
+</script>
+</head><body>
 <header class="site"><div class="wrap nav"><a class="brand" href="/">تسلملي</a><a class="brand" href="/en/" style="font-size:15px">English</a></div></header>
 <main><div class="wrap">
 <h1>الصفحة غير موجودة</h1>
