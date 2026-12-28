@@ -281,6 +281,24 @@
    "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
    "at": "2026-12-28T09:24:00+02:00",
    "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
+  },
+  {
+   "file": "pages/order.html",
+   "old": "\"percent\", \"value\": 10, \"note\": \"خصم حجز مبكر 10% — استخدام واحد فقط\"}], ENDPOINT=(window.TL_EP||\"https://script.google.com/macros/s/AKfycbw",
+   "new": "\"percent\", \"value\": 10, \"note\": \"خصم حجز مبكر 10% — استخدام واحد فقط\"},{\"code\": \"TSL-YT-01\", \"type\": \"tag\", \"value\": 0, \"note\": \"تاج تتبّع — يوتيوب (بلا خصم)\"},{\"code\": \"TSL-LI-01\", \"type\": \"tag\", \"value\": 0, \"note\": \"تاج تتبّع — لينكدإن (بلا خصم)\"},{\"code\": \"TSL-FB-01\", \"type\": \"tag\", \"value\": 0, \"note\": \"تاج تتبّع — فيسبوك (بلا خصم)\"},{\"code\": \"TSL-EM-01\", \"type\": \"tag\", \"value\": 0, \"note\": \"تاج تتبّع — بريد (بلا خصم)\"}], ENDPOINT=(window.TL_EP||\"https://script.google.com/macros/s/AKfycbw",
+   "why": "اصلاح صفحة الطلب: اكواد التتبع كـtag بلا وعد خصم (PR #153)",
+   "by": "مسؤول تقني",
+   "at": "2026-12-28 09:47",
+   "tested": "طلب حي بكود TSL-YT-01 اتسجل بكوده في الشيت (REQ-20261228-094453-1E8923) وطلب بلا كود (REQ-20261228-094518-1F148D)"
+  },
+  {
+   "file": "pages/order.html",
+   "old": "|!code.trim()){ active=null; pmsg.textContent=''; upd(); return; }\n    if(p&&p.gulf&&!(cty.value==='sa'||cty.value==='ae'||cty.value==='qa'|",
+   "new": "|!code.trim()){ active=null; pmsg.textContent=''; upd(); return; }\n    if(p&&p.type==='tag'){ active=p; pmsg.textContent=''; }\n    else if(p&&p.gulf&&!(cty.value==='sa'||cty.value==='ae'||cty.value==='qa'|",
+   "why": "اصلاح صفحة الطلب: اكواد التتبع كـtag بلا وعد خصم (PR #153)",
+   "by": "مسؤول تقني",
+   "at": "2026-12-28 09:47",
+   "tested": "طلب حي بكود TSL-YT-01 اتسجل بكوده في الشيت (REQ-20261228-094453-1E8923) وطلب بلا كود (REQ-20261228-094518-1F148D)"
   }
  ],
  "files": [
