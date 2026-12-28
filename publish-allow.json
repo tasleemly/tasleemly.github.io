@@ -247,60 +247,6 @@
    "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
   },
   {
-   "file": "pages/order.html",
-   "old": "nk rel=\"stylesheet\" href=\"../assets/chat.css\">\n</head><body>\n<header class=\"site\"><div class=\"wrap nav\">\n  <a class=\"bra",
-   "new": "nk rel=\"stylesheet\" href=\"../assets/chat.css\">\n</head><body><noscript><div style=\"max-width:760px;margin:18px auto;padding:14px 16px;border:1px solid #d9c9a3;border-radius:10px;background:#fdf7e6;color:#1f3b3b;font-family:Tahoma,'Segoe UI',sans-serif;line-height:1.8\"><b>الجافاسكريبت مقفول في متصفحك، فالفورم مش هيشتغل.</b><br>ابعت طلبك على البريد <a href=\"mailto:tasleemly.team@gmail.com\" style=\"color:#0f6b6b;font-weight:700\">tasleemly.team@gmail.com</a> وفيه: الخدمة المطلوبة · اسمك · بريدك · تفاصيل منشأتك.</div></noscript>\n<header class=\"site\"><div class=\"wrap nav\">\n  <a class=\"bra",
-   "why": "⑧+⑩: ٤ حقول مطلوبة ورسالة تحت الحقل، و<noscript> بديل. (بند ٩ «وعد المدة» مستبعد — عند حسام.)",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:24:00+02:00",
-   "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
-  },
-  {
-   "file": "pages/order.html",
-   "old": "<label for=\"svc\" style=\"font-size:14px;color:#5C6B68\">الخدمة</label>\n  <select id=\"svc\" style=\"width:100%;padding:11px;border:1px solid #E4DCCF;bo",
-   "new": "<label for=\"svc\" style=\"font-size:14px;color:#5C6B68\">الخدمة <span style=\"color:#A3462B\" aria-hidden=\"true\">*</span></label>\n  <select id=\"svc\" required aria-required=\"true\" style=\"width:100%;padding:11px;border:1px solid #E4DCCF;bo",
-   "why": "⑧+⑩: ٤ حقول مطلوبة ورسالة تحت الحقل، و<noscript> بديل. (بند ٩ «وعد المدة» مستبعد — عند حسام.)",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:24:00+02:00",
-   "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
-  },
-  {
-   "file": "pages/order.html",
-   "old": "iv><label for=\"nm\" style=\"font-size:14px;color:#5C6B68\">اسمك</label>\n      <input id=\"nm\" type=\"text\" style=\"width:100%;padding:11px;border:1px solid #E4DCCF;bo",
-   "new": "iv><label for=\"nm\" style=\"font-size:14px;color:#5C6B68\">اسمك <span style=\"color:#A3462B\" aria-hidden=\"true\">*</span></label>\n      <input id=\"nm\" type=\"text\" required aria-required=\"true\" style=\"width:100%;padding:11px;border:1px solid #E4DCCF;bo",
-   "why": "⑧+⑩: ٤ حقول مطلوبة ورسالة تحت الحقل، و<noscript> بديل. (بند ٩ «وعد المدة» مستبعد — عند حسام.)",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:24:00+02:00",
-   "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
-  },
-  {
-   "file": "pages/order.html",
-   "old": "l for=\"em\" style=\"font-size:14px;color:#5C6B68\">بريدك (للرد)</label>\n      <input id=\"em\" type=\"email\" dir=\"ltr\" style=\"width:100%;padding:11px;border:1px solid ",
-   "new": "l for=\"em\" style=\"font-size:14px;color:#5C6B68\">بريدك (للرد) <span style=\"color:#A3462B\" aria-hidden=\"true\">*</span></label>\n      <input id=\"em\" type=\"email\" required aria-required=\"true\" dir=\"ltr\" style=\"width:100%;padding:11px;border:1px solid ",
-   "why": "⑧+⑩: ٤ حقول مطلوبة ورسالة تحت الحقل، و<noscript> بديل. (بند ٩ «وعد المدة» مستبعد — عند حسام.)",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:24:00+02:00",
-   "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
-  },
-  {
-   "file": "pages/order.html",
-   "old": "l for=\"dt\" style=\"font-size:14px;color:#5C6B68\">تفاصيل الطلب</label>\n  <textarea id=\"dt\" rows=\"4\" style=\"width:100%;padding:11px;border:1px solid #E4DCCF;bo",
-   "new": "l for=\"dt\" style=\"font-size:14px;color:#5C6B68\">تفاصيل الطلب <span style=\"color:#A3462B\" aria-hidden=\"true\">*</span></label>\n  <textarea id=\"dt\" rows=\"4\" required aria-required=\"true\" style=\"width:100%;padding:11px;border:1px solid #E4DCCF;bo",
-   "why": "⑧+⑩: ٤ حقول مطلوبة ورسالة تحت الحقل، و<noscript> بديل. (بند ٩ «وعد المدة» مستبعد — عند حسام.)",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:24:00+02:00",
-   "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
-  },
-  {
-   "file": "pages/order.html",
-   "old": " return lines.join(String.fromCharCode(10));\n  }\n  function validate(){\n    var d=payload();\n    if(!d.service_id){ err.textContent='اختر الخدمة أولًا.'; return false; }\n    if(!d.name){ err.textContent='اكتب اسمك.'; return false; }\n    if(!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(d.email)){ err.textContent='اكتب بريدًا صحيحًا ليصلك الرد.'; return false; }\n    if(dt.value.trim().length<10){ err.textContent='اكتب ١٠ حروف على الأقل'; return false; }\n    err.textContent=''; return true;\n  }\n  function offe",
-   "new": " return lines.join(String.fromCharCode(10));\n  }\n  function fieldErr(el,msg){\n    var old=document.getElementById('ferr'); if(old&&old.parentNode) old.parentNode.removeChild(old);\n    var d=document.createElement('div'); d.id='ferr';\n    d.style.cssText='font-size:13.5px;color:#A3462B;margin:-8px 0 12px';\n    d.textContent=msg;\n    el.insertAdjacentElement('afterend',d);\n    el.setAttribute('aria-invalid','true');\n    try{ el.scrollIntoView({block:'center',behavior:'smooth'}); }catch(e){ el.scrollIntoView(); }\n    try{ el.focus({preventScroll:true}); }catch(e){ el.focus(); }\n    err.textContent=''; return false;\n  }\n  function validate(){\n    var d=payload(), old=document.getElementById('ferr'); if(old&&old.parentNode) old.parentNode.removeChild(old);\n    [svc,nm,em,dt].forEach(function(e){ if(e) e.removeAttribute('aria-invalid'); });\n    if(!d.service_id){ return fieldErr(svc,'اختر الخدمة أولًا.'); }\n    if(!d.name){ return fieldErr(nm,'اكتب اسمك.'); }\n    if(!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(d.email)){ return fieldErr(em,'اكتب بريدًا صحيحًا ليصلك الرد.'); }\n    if(dt.value.trim().length<10){ return fieldErr(dt,'اكتب ١٠ حروف على الأقل'); }\n    err.textContent=''; return true;\n  }\n  function offe",
-   "why": "⑧+⑩: ٤ حقول مطلوبة ورسالة تحت الحقل، و<noscript> بديل. (بند ٩ «وعد المدة» مستبعد — عند حسام.)",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:24:00+02:00",
-   "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
-  },
-  {
    "file": "pages/privacy.html",
    "old": " طلبت خدمة، وإعداد فحص الجاهزية الأولية إذا قدّمت بيانات التأهيل.</p>\n<h2>الأساس القانوني للمعالجة</h2>\n<p>تنفيذ إجراءات ما ",
    "new": " طلبت خدمة، وإعداد فحص الجاهزية الأولية إذا قدّمت بيانات التهيئة.</p>\n<h2>الأساس القانوني للمعالجة</h2>\n<p>تنفيذ إجراءات ما ",
