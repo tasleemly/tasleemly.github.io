@@ -116,7 +116,7 @@
 <script src="../assets/endpoint.js"></script>
 <script>
 (function(){
-  var PROMOS=[{"code": "WELCOME10", "type": "percent", "value": 10, "note": "خصم إطلاق 10% — استخدام واحد فقط"}, {"code": "REF10", "type": "percent", "value": 10, "note": "خصم إحالة 10% — يُفعَّل بعد تأكيد المحيل"}, {"code": "GULF10", "type": "percent", "value": 10, "gulf": true, "note": "خصم 10% لمنشآت الخليج — استخدام واحد فقط"}, {"code": "EARLY10", "type": "percent", "value": 10, "note": "خصم حجز مبكر 10% — استخدام واحد فقط"}], ENDPOINT=(window.TL_EP||"https://script.google.com/macros/s/AKfycbwekNbntTIg0ibUoK30NmaNikCTD57zkxGchynYqB1LC-T3uACnK0Xr5gKd45CtaD3Tig/exec"), TOKEN="N8w-a6SgUGEmaiqDuqZHNp-E";
+  var PROMOS=[{"code": "WELCOME10", "type": "percent", "value": 10, "note": "خصم إطلاق 10% — استخدام واحد فقط"}, {"code": "REF10", "type": "percent", "value": 10, "note": "خصم إحالة 10% — يُفعَّل بعد تأكيد المحيل"}, {"code": "GULF10", "type": "percent", "value": 10, "gulf": true, "note": "خصم 10% لمنشآت الخليج — استخدام واحد فقط"}, {"code": "EARLY10", "type": "percent", "value": 10, "note": "خصم حجز مبكر 10% — استخدام واحد فقط"},{"code": "TSL-YT-01", "type": "tag", "value": 0, "note": "تاج تتبّع — يوتيوب (بلا خصم)"},{"code": "TSL-LI-01", "type": "tag", "value": 0, "note": "تاج تتبّع — لينكدإن (بلا خصم)"},{"code": "TSL-FB-01", "type": "tag", "value": 0, "note": "تاج تتبّع — فيسبوك (بلا خصم)"},{"code": "TSL-EM-01", "type": "tag", "value": 0, "note": "تاج تتبّع — بريد (بلا خصم)"}], ENDPOINT=(window.TL_EP||"https://script.google.com/macros/s/AKfycbwekNbntTIg0ibUoK30NmaNikCTD57zkxGchynYqB1LC-T3uACnK0Xr5gKd45CtaD3Tig/exec"), TOKEN="N8w-a6SgUGEmaiqDuqZHNp-E";
   var T0=Date.now(), CONTACT='tasleemly.team@gmail.com';
   var svc=document.getElementById('svc'), nm=document.getElementById('nm'), em=document.getElementById('em'),
       dt=document.getElementById('dt'), pin=document.getElementById('promo'), pmsg=document.getElementById('pmsg'),
@@ -159,7 +159,8 @@
   function tryApply(code){
     var p=find(code);
     if(!code||!code.trim()){ active=null; pmsg.textContent=''; upd(); return; }
-    if(p&&p.gulf&&!(cty.value==='sa'||cty.value==='ae'||cty.value==='qa'||cty.value==='kw')){ active=null; pmsg.style.color='#A3462B'; pmsg.textContent='هذا الكود لمنشآت الخليج فقط — اختر دولتك أولًا.'; }
+    if(p&&p.type==='tag'){ active=p; pmsg.textContent=''; }
+    else if(p&&p.gulf&&!(cty.value==='sa'||cty.value==='ae'||cty.value==='qa'||cty.value==='kw')){ active=null; pmsg.style.color='#A3462B'; pmsg.textContent='هذا الكود لمنشآت الخليج فقط — اختر دولتك أولًا.'; }
     else if(p){ active=p; pmsg.style.color='#09486B'; pmsg.textContent='سجّلنا كود '+p.code+'، ويُثبَّت الخصم في عرض السعر المكتوب إن كان صالحًا.'; }
     else { active=null; pmsg.style.color='#5C6B68'; pmsg.textContent='سيُراجَع الكود مع طلبك، ويُثبَّت الخصم في العرض المكتوب إن كان صالحًا.'; }
     upd();
