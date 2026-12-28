@@ -1,0 +1,7 @@
+/* Footer shape for pages that do not load assets/style.css.
+   Only the look changes: background, border, spacing, type size and contrast.
+   The footer's text and its order are not touched. */
+body footer:not(.site){background:#09486B!important;border-top:0!important;color:#DCEBE7;margin-top:20px;padding:30px 0;font-size:17px}
+body footer:not(.site) .wrap{color:#DCEBE7!important}
+body footer:not(.site) a{color:#fff;text-decoration:none}
+body footer:not(.site) .note{color:#B9D4CE;font-size:13.5px;margin-top:10px}
