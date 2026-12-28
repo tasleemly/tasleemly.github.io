@@ -1,3 +1,4 @@
+@import url('footer.css');
 /* تسلملي — مساعد الموقع (ستايل) */
 #tl-chat{position:fixed;inset-inline-end:20px;bottom:20px;z-index:9000;font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",sans-serif}
 #tl-open{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;background:#0D6B94;color:#fff;font:inherit;font-weight:700;font-size:15px;padding:12px 18px;cursor:pointer;box-shadow:0 6px 18px rgba(9,72,107,.25)}
