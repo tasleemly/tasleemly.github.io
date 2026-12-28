@@ -35,8 +35,8 @@
     <button id="tb_inq" type="button" class="btn ghost" style="flex:1" aria-pressed="false">استفسار</button>
   </div>
   <div id="pane_order">
-  <label for="svc" style="font-size:14px;color:#5C6B68">الخدمة</label>
-  <select id="svc" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px">
+  <label for="svc" style="font-size:14px;color:#5C6B68">الخدمة <span style="color:#A3462B" aria-hidden="true">*</span></label>
+  <select id="svc" required aria-required="true" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px">
     <option value="">— اختر —</option><option value="free" data-name="فحص الجاهزية الأولية المجاني" data-free="1" data-eg="بلا رسوم" data-sa="بلا رسوم" data-ae="بلا رسوم" data-qa="بلا رسوم" data-kw="بلا رسوم">فحص الجاهزية الأولية المجاني (عن بُعد) — بلا رسوم</option><option value="gap" data-name="تقييم فجوات وقراءة أولية" data-eg="عرض سعر مكتوب" data-sa="عرض سعر مكتوب" data-ae="عرض سعر مكتوب" data-qa="عرض سعر مكتوب" data-kw="عرض سعر مكتوب">تقييم فجوات وقراءة أولية</option><option value="evidence" data-name="بناء ملف الأدلة" data-eg="عرض سعر مكتوب" data-sa="عرض سعر مكتوب" data-ae="عرض سعر مكتوب" data-qa="عرض سعر مكتوب" data-kw="عرض سعر مكتوب">بناء ملف الأدلة</option><option value="mock" data-name="الزيارة التقييمية" data-eg="عرض سعر مكتوب" data-sa="عرض سعر مكتوب" data-ae="عرض سعر مكتوب" data-qa="عرض سعر مكتوب" data-kw="عرض سعر مكتوب">الزيارة التقييمية</option><option value="analytics" data-name="تحليل بيانات ومؤشرات شهري" data-eg="عرض سعر مكتوب" data-sa="عرض سعر مكتوب" data-ae="عرض سعر مكتوب" data-qa="عرض سعر مكتوب" data-kw="عرض سعر مكتوب">تحليل بيانات ومؤشرات شهري</option>
   </select>
   <p id="svchint" style="font-size:13px;color:#5C6B68;margin:-8px 0 14px">قبل الشراء: فحص الجاهزية الأولية المجاني متاح لعدد محدود كل شهر، والفحص عن بُعد — اختاره من القائمة الأولى فوق.</p>
@@ -71,13 +71,13 @@
     <option value="معتمدين ونحتاج تجديد">معتمدين ونحتاج تجديد</option>
   </select>
   <div class="row2">
-    <div><label for="nm" style="font-size:14px;color:#5C6B68">اسمك</label>
-      <input id="nm" type="text" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="الاسم كما تحب أن نناديك"></div>
-    <div><label for="em" style="font-size:14px;color:#5C6B68">بريدك (للرد)</label>
-      <input id="em" type="email" dir="ltr" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="name@example.com"></div>
+    <div><label for="nm" style="font-size:14px;color:#5C6B68">اسمك <span style="color:#A3462B" aria-hidden="true">*</span></label>
+      <input id="nm" type="text" required aria-required="true" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="الاسم كما تحب أن نناديك"></div>
+    <div><label for="em" style="font-size:14px;color:#5C6B68">بريدك (للرد) <span style="color:#A3462B" aria-hidden="true">*</span></label>
+      <input id="em" type="email" required aria-required="true" dir="ltr" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="name@example.com"></div>
   </div>
-  <label for="dt" style="font-size:14px;color:#5C6B68">تفاصيل الطلب</label>
-  <textarea id="dt" rows="4" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="ما تحتاجه، ومتى تحتاجه، وأي رابط أو ملف مفيد"></textarea>
+  <label for="dt" style="font-size:14px;color:#5C6B68">تفاصيل الطلب <span style="color:#A3462B" aria-hidden="true">*</span></label>
+  <textarea id="dt" rows="4" required aria-required="true" style="width:100%;padding:11px;border:1px solid #E4DCCF;border-radius:10px;font:inherit;margin:6px 0 14px" placeholder="ما تحتاجه، ومتى تحتاجه، وأي رابط أو ملف مفيد"></textarea>
   <label for="promo" style="font-size:14px;color:#5C6B68">كود خصم (اختياري)</label>
   <input id="hp_xq28" type="text" tabindex="-1" autocomplete="off" data-lpignore="true" data-1p-ignore data-form-type="other" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap" aria-hidden="true">
   <div style="display:flex;gap:8px;margin:6px 0 6px">
@@ -200,12 +200,24 @@
     if(org.length) lines.splice(5,0,org.join(String.fromCharCode(10)));
     return lines.join(String.fromCharCode(10));
   }
+  function fieldErr(el,msg){
+    var old=document.getElementById('ferr'); if(old&&old.parentNode) old.parentNode.removeChild(old);
+    var d=document.createElement('div'); d.id='ferr';
+    d.style.cssText='font-size:13.5px;color:#A3462B;margin:-8px 0 12px';
+    d.textContent=msg;
+    el.insertAdjacentElement('afterend',d);
+    el.setAttribute('aria-invalid','true');
+    try{ el.scrollIntoView({block:'center',behavior:'smooth'}); }catch(e){ el.scrollIntoView(); }
+    try{ el.focus({preventScroll:true}); }catch(e){ el.focus(); }
+    err.textContent=''; return false;
+  }
   function validate(){
-    var d=payload();
-    if(!d.service_id){ err.textContent='اختر الخدمة أولًا.'; return false; }
-    if(!d.name){ err.textContent='اكتب اسمك.'; return false; }
-    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)){ err.textContent='اكتب بريدًا صحيحًا ليصلك الرد.'; return false; }
-    if(dt.value.trim().length<10){ err.textContent='اكتب ١٠ حروف على الأقل'; return false; }
+    var d=payload(), old=document.getElementById('ferr'); if(old&&old.parentNode) old.parentNode.removeChild(old);
+    [svc,nm,em,dt].forEach(function(e){ if(e) e.removeAttribute('aria-invalid'); });
+    if(!d.service_id){ return fieldErr(svc,'اختر الخدمة أولًا.'); }
+    if(!d.name){ return fieldErr(nm,'اكتب اسمك.'); }
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)){ return fieldErr(em,'اكتب بريدًا صحيحًا ليصلك الرد.'); }
+    if(dt.value.trim().length<10){ return fieldErr(dt,'اكتب ١٠ حروف على الأقل'); }
     err.textContent=''; return true;
   }
   function offerCopy(){
