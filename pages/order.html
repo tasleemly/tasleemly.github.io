@@ -21,7 +21,7 @@
 <link rel="icon" href="../assets/favicon-heart.png">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="stylesheet" href="../assets/chat.css">
-</head><body>
+</head><body><noscript><div style="max-width:760px;margin:18px auto;padding:14px 16px;border:1px solid #d9c9a3;border-radius:10px;background:#fdf7e6;color:#1f3b3b;font-family:Tahoma,'Segoe UI',sans-serif;line-height:1.8"><b>الجافاسكريبت مقفول في متصفحك، فالفورم مش هيشتغل.</b><br>ابعت طلبك على البريد <a href="mailto:tasleemly.team@gmail.com" style="color:#0f6b6b;font-weight:700">tasleemly.team@gmail.com</a> وفيه: الخدمة المطلوبة · اسمك · بريدك · تفاصيل منشأتك.</div></noscript>
 <header class="site"><div class="wrap nav">
   <a class="brand" href="../index.html"><img src="../assets/logo-lockup.png" alt="تسلملي" width="153" height="50"></a>
   <input type="checkbox" id="navtog" class="navtog" aria-label="القائمة"><label for="navtog" class="toggle">☰</label>
@@ -222,7 +222,7 @@
       .then(function(r){ return r.json(); })
       .then(function(j){
         send.disabled=false; send.textContent='أرسل الطلب';
-        if(j && j.ok){ ok.style.display='block'; ok.textContent='تم استلام طلبك. هنرد عليك في أقرب وقت ممكن على '+payload().email+'.'; }
+        if(j && j.ok){ ok.style.display='block'; ok.textContent='تم استلام طلبك. هنرد خلال يوم عمل واحد على '+payload().email+'.'; }
         else { err.textContent=((j&&j.message)?j.message+' ':'تعذّر الإرسال. ')+'ويمكنك أيضًا نسخ الطلب وإرساله إلى '+CONTACT+'.'; offerCopy(); }
       })
       .catch(function(){ send.disabled=false; send.textContent='أرسل الطلب'; err.textContent='تعذّر الاتصال. انسخ الطلب وأرسله إلينا على '+CONTACT+'.'; offerCopy(); });
