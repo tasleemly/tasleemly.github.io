@@ -184,60 +184,6 @@
    "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
   },
   {
-   "file": "en/pages/order.html",
-   "old": "rel=\"stylesheet\" href=\"../../assets/chat.css\">\n</head><body>\n<header class=\"site\"><div class=\"wrap nav\">\n<a class=\"brand",
-   "new": "rel=\"stylesheet\" href=\"../../assets/chat.css\">\n</head><body><noscript><div style=\"max-width:760px;margin:18px auto;padding:14px 16px;border:1px solid #d9c9a3;border-radius:10px;background:#fdf7e6;color:#1f3b3b;font-family:system-ui,'Segoe UI',Tahoma,sans-serif;line-height:1.8\"><b>JavaScript is off in your browser, so the form will not work.</b><br>Email your request to <a href=\"mailto:tasleemly.team@gmail.com\" style=\"color:#0f6b6b;font-weight:700\">tasleemly.team@gmail.com</a> with: the service you need, your name, your email, and your facility details.</div></noscript>\n<header class=\"site\"><div class=\"wrap nav\">\n<a class=\"brand",
-   "why": "⑧+⑩: ٤ حقول مطلوبة ورسالة تحت الحقل، و<noscript> بديل لما الجافاسكريبت يكون مقفول.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:24:00+02:00",
-   "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
-  },
-  {
-   "file": "en/pages/order.html",
-   "old": "label for=\"svc\" style=\"font-size:14px;color:#5C6B68\">Service</label>\n<select id=\"svc\" style=\"width:100%;padding:11px;border:1px solid #E4DCCF;bo",
-   "new": "label for=\"svc\" style=\"font-size:14px;color:#5C6B68\">Service <span style=\"color:#A3462B\" aria-hidden=\"true\">*</span></label>\n<select id=\"svc\" required aria-required=\"true\" style=\"width:100%;padding:11px;border:1px solid #E4DCCF;bo",
-   "why": "⑧+⑩: ٤ حقول مطلوبة ورسالة تحت الحقل، و<noscript> بديل لما الجافاسكريبت يكون مقفول.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:24:00+02:00",
-   "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
-  },
-  {
-   "file": "en/pages/order.html",
-   "old": "abel for=\"nm\" style=\"font-size:14px;color:#5C6B68\">Your name</label><input id=\"nm\" type=\"text\" style=\"width:100%;padding:11px;border:1px solid #E4DCCF;bo",
-   "new": "abel for=\"nm\" style=\"font-size:14px;color:#5C6B68\">Your name <span style=\"color:#A3462B\" aria-hidden=\"true\">*</span></label><input id=\"nm\" type=\"text\" required aria-required=\"true\" style=\"width:100%;padding:11px;border:1px solid #E4DCCF;bo",
-   "why": "⑧+⑩: ٤ حقول مطلوبة ورسالة تحت الحقل، و<noscript> بديل لما الجافاسكريبت يكون مقفول.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:24:00+02:00",
-   "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
-  },
-  {
-   "file": "en/pages/order.html",
-   "old": "le=\"font-size:14px;color:#5C6B68\">Your email (for our reply)</label><input id=\"em\" type=\"email\" style=\"width:100%;padding:11px;border:1px solid #E4DCCF;bo",
-   "new": "le=\"font-size:14px;color:#5C6B68\">Your email (for our reply) <span style=\"color:#A3462B\" aria-hidden=\"true\">*</span></label><input id=\"em\" type=\"email\" required aria-required=\"true\" style=\"width:100%;padding:11px;border:1px solid #E4DCCF;bo",
-   "why": "⑧+⑩: ٤ حقول مطلوبة ورسالة تحت الحقل، و<noscript> بديل لما الجافاسكريبت يكون مقفول.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:24:00+02:00",
-   "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
-  },
-  {
-   "file": "en/pages/order.html",
-   "old": "or=\"dt\" style=\"font-size:14px;color:#5C6B68\">Request details</label>\n<textarea id=\"dt\" rows=\"4\" style=\"width:100%;padding:11px;border:1px solid #E4DCCF;bo",
-   "new": "or=\"dt\" style=\"font-size:14px;color:#5C6B68\">Request details <span style=\"color:#A3462B\" aria-hidden=\"true\">*</span></label>\n<textarea id=\"dt\" rows=\"4\" required aria-required=\"true\" style=\"width:100%;padding:11px;border:1px solid #E4DCCF;bo",
-   "why": "⑧+⑩: ٤ حقول مطلوبة ورسالة تحت الحقل، و<noscript> بديل لما الجافاسكريبت يكون مقفول.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:24:00+02:00",
-   "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
-  },
-  {
-   "file": "en/pages/order.html",
-   "old": "arCode(10))]:[]).join(String.fromCharCode(10));}\n  function validate(){var d=payload();\n    if(!d.service_id){err.textContent='Choose a service first.';return false;}\n    if(!d.name){err.textContent='Enter your name.';return false;}\n    if(!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(d.email)){err.textContent='Enter a valid email so we can reply.';return false;}\n    if(d.details.length<10){err.textContent='Please write at least 10 characters';return false;}\n    err.textContent='';return true;}\n  function offerCopy",
-   "new": "arCode(10))]:[]).join(String.fromCharCode(10));}\n  function fieldErr(el,msg){\n    var old=document.getElementById('ferr'); if(old&&old.parentNode) old.parentNode.removeChild(old);\n    var d=document.createElement('div'); d.id='ferr';\n    d.style.cssText='font-size:13.5px;color:#A3462B;margin:-8px 0 12px';\n    d.textContent=msg;\n    el.insertAdjacentElement('afterend',d);\n    el.setAttribute('aria-invalid','true');\n    try{ el.scrollIntoView({block:'center',behavior:'smooth'}); }catch(e){ el.scrollIntoView(); }\n    try{ el.focus({preventScroll:true}); }catch(e){ el.focus(); }\n    err.textContent='';return false;}\n  function validate(){var d=payload(), old=document.getElementById('ferr'); if(old&&old.parentNode) old.parentNode.removeChild(old);\n    [svc,nm,em,dt].forEach(function(e){ if(e) e.removeAttribute('aria-invalid'); });\n    if(!d.service_id){return fieldErr(svc,'Choose a service first.');}\n    if(!d.name){return fieldErr(nm,'Enter your name.');}\n    if(!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(d.email)){return fieldErr(em,'Enter a valid email so we can reply.');}\n    if(d.details.length<10){return fieldErr(dt,'Please write at least 10 characters');}\n    err.textContent='';return true;}\n  function offerCopy",
-   "why": "⑧+⑩: ٤ حقول مطلوبة ورسالة تحت الحقل، و<noscript> بديل لما الجافاسكريبت يكون مقفول.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:24:00+02:00",
-   "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
-  },
-  {
    "file": "instruments/ipc.html",
    "old": "وات إعدادنا، ولا تُقدَّم كبديل عن المعايير ولا كحكم مكان المقيّم.</p><h2 class=\"sec\">الأداة الأولى: خمسة سجلات تُفحص</h2><p>",
    "new": "وات إعدادنا، ولا تُقدَّم كبديل عن المعايير ولا كحكم مكان المراجع.</p><h2 class=\"sec\">الأداة الأولى: خمسة سجلات تُفحص</h2><p>",
@@ -283,22 +229,22 @@
    "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
   },
   {
-   "file": "pages/order.html",
-   "old": "\"percent\", \"value\": 10, \"note\": \"خصم حجز مبكر 10% — استخدام واحد فقط\"}], ENDPOINT=(window.TL_EP||\"https://script.google.com/macros/s/AKfycbw",
-   "new": "\"percent\", \"value\": 10, \"note\": \"خصم حجز مبكر 10% — استخدام واحد فقط\"},{\"code\": \"TSL-YT-01\", \"type\": \"tag\", \"value\": 0, \"note\": \"تاج تتبّع — يوتيوب (بلا خصم)\"},{\"code\": \"TSL-LI-01\", \"type\": \"tag\", \"value\": 0, \"note\": \"تاج تتبّع — لينكدإن (بلا خصم)\"},{\"code\": \"TSL-FB-01\", \"type\": \"tag\", \"value\": 0, \"note\": \"تاج تتبّع — فيسبوك (بلا خصم)\"},{\"code\": \"TSL-EM-01\", \"type\": \"tag\", \"value\": 0, \"note\": \"تاج تتبّع — بريد (بلا خصم)\"}], ENDPOINT=(window.TL_EP||\"https://script.google.com/macros/s/AKfycbw",
-   "why": "اصلاح صفحة الطلب: اكواد التتبع كـtag بلا وعد خصم (PR #153)",
-   "by": "مسؤول تقني",
-   "at": "2026-12-28 09:47",
-   "tested": "طلب حي بكود TSL-YT-01 اتسجل بكوده في الشيت (REQ-20261228-094453-1E8923) وطلب بلا كود (REQ-20261228-094518-1F148D)"
+   "file": "en/pages/order.html",
+   "old": ", \"value\": 10, \"note\": \"10% early-booking discount — single use only\"}], ENDPOINT=(window.TL_EP||\"https://script.google.com/macros/s/AKfycbw",
+   "new": ", \"value\": 10, \"note\": \"10% early-booking discount — single use only\"},{\"code\": \"TSL-YT-01\", \"type\": \"tag\", \"value\": 0, \"note\": \"Tracking tag — YouTube (no discount)\"},{\"code\": \"TSL-LI-01\", \"type\": \"tag\", \"value\": 0, \"note\": \"Tracking tag — LinkedIn (no discount)\"},{\"code\": \"TSL-FB-01\", \"type\": \"tag\", \"value\": 0, \"note\": \"Tracking tag — Facebook (no discount)\"},{\"code\": \"TSL-EM-01\", \"type\": \"tag\", \"value\": 0, \"note\": \"Tracking tag — email (no discount)\"}], ENDPOINT=(window.TL_EP||\"https://script.google.com/macros/s/AKfycbw",
+   "why": "Fix the English order page: tracking codes as zero-discount tags (no discount promise)",
+   "by": "IT",
+   "at": "2026-12-28 10:03",
+   "tested": "live before/after + control test"
   },
   {
-   "file": "pages/order.html",
-   "old": "|!code.trim()){ active=null; pmsg.textContent=''; upd(); return; }\n    if(p&&p.gulf&&!(cty.value==='sa'||cty.value==='ae'||cty.value==='qa'|",
-   "new": "|!code.trim()){ active=null; pmsg.textContent=''; upd(); return; }\n    if(p&&p.type==='tag'){ active=p; pmsg.textContent=''; }\n    else if(p&&p.gulf&&!(cty.value==='sa'||cty.value==='ae'||cty.value==='qa'|",
-   "why": "اصلاح صفحة الطلب: اكواد التتبع كـtag بلا وعد خصم (PR #153)",
-   "by": "مسؤول تقني",
-   "at": "2026-12-28 09:47",
-   "tested": "طلب حي بكود TSL-YT-01 اتسجل بكوده في الشيت (REQ-20261228-094453-1E8923) وطلب بلا كود (REQ-20261228-094518-1F148D)"
+   "file": "en/pages/order.html",
+   "old": ");if(!c||!c.trim()){active=null;pmsg.textContent='';upd();return;}\n    if(p&&p.gulf&&!(cty.value==='sa'||cty.value==='ae'||cty.value==='qa'|",
+   "new": ");if(!c||!c.trim()){active=null;pmsg.textContent='';upd();return;}\n    if(p&&p.type==='tag'){active=p;pmsg.textContent='';}\n    else if(p&&p.gulf&&!(cty.value==='sa'||cty.value==='ae'||cty.value==='qa'|",
+   "why": "Fix the English order page: tracking codes as zero-discount tags (no discount promise)",
+   "by": "IT",
+   "at": "2026-12-28 10:03",
+   "tested": "live before/after + control test"
   }
  ],
  "files": [
