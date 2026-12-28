@@ -20,347 +20,42 @@
    "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
   },
   {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/hosp-act.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/hosp-act.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/hosp-act.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/hosp-act.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/hosp-act.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
+   "file": "library.html",
+   "old": "<a href=\"phc.html\" style=\"font-weight:700\">معايير الرعاية الأولية</a></p>",
+   "new": "<a href=\"phc.html\" style=\"font-weight:700\">معايير الرعاية الأولية</a></p><p style=\"background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:12px 0 0\">مش عارف تبدأ منين؟ <a href=\"pages/three-gaps.html\" style=\"font-weight:700\">التلات فجوات اللي بتوقف أغلب المستشفيات في الاعتماد المبدئي</a> — كل واحدة بنص المعيار ورقمه ورقم صفحته.</p>",
+   "why": "لينك داخلي لصفحة التلات فجوات — الصفحة اللي محدش يوصلها = صفحة مش موجودة.",
    "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
+   "at": "2026-12-28T11:35:00+02:00",
+   "tested": "مقارن بملف main بايت ببايت بعد الإدراج."
   },
   {
    "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/hosp-apc.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/hosp-apc.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/hosp-apc.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/hosp-apc.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/hosp-apc.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
+   "old": "</urlset>",
+   "new": "<url><loc>https://tasleemly.github.io/pages/three-gaps.html</loc><lastmod>2026-12-28</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/pages/three-gaps.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/pages/three-gaps.html\"/></url>\n</urlset>",
+   "why": "بلوك الصفحة الجديدة في خريطة الموقع (ar + x-default، مفيش نسخة إنجليزية).",
    "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/hosp-css.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/hosp-css.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/hosp-css.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/hosp-css.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/hosp-css.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/hosp-efs.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/hosp-efs.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/hosp-efs.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/hosp-efs.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/hosp-efs.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/hosp-gsr.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/hosp-gsr.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/hosp-gsr.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/hosp-gsr.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/hosp-gsr.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/hosp-imt.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/hosp-imt.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/hosp-imt.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/hosp-imt.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/hosp-imt.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/hosp-ipc.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/hosp-ipc.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/hosp-ipc.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/hosp-ipc.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/hosp-ipc.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/hosp-mms.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/hosp-mms.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/hosp-mms.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/hosp-mms.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/hosp-mms.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/hosp-ogm.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/hosp-ogm.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/hosp-ogm.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/hosp-ogm.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/hosp-ogm.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/hosp-pcc.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/hosp-pcc.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/hosp-pcc.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/hosp-pcc.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/hosp-pcc.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/hosp-qpi.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/hosp-qpi.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/hosp-qpi.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/hosp-qpi.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/hosp-qpi.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/hosp-sas.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/hosp-sas.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/hosp-sas.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/hosp-sas.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/hosp-sas.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/hosp-wfm.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/hosp-wfm.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/hosp-wfm.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/hosp-wfm.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/hosp-wfm.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/phc.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/phc.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/phc.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/phc.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/phc.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/phc-act.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/phc-act.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/phc-act.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/phc/phc-act.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/phc-act.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/phc-apc.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/phc-apc.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/phc-apc.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/phc/phc-apc.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/phc-apc.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/phc-cai.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/phc-cai.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/phc-cai.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/phc/phc-cai.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/phc-cai.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/phc-icd.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/phc-icd.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/phc-icd.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/phc/phc-icd.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/phc-icd.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/phc-imt.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/phc-imt.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/phc-imt.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/phc/phc-imt.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/phc-imt.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/phc-nsr.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/phc-nsr.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/phc-nsr.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/phc/phc-nsr.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/phc-nsr.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/phc-sip.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/phc-sip.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/phc-sip.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/phc/phc-sip.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/phc-sip.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/instruments/</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/instruments/</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/instruments/\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/instruments/\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/instruments/\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/instruments/apc.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/instruments/apc.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/instruments/apc.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/instruments/apc.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/instruments/apc.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/instruments/gsr.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/instruments/gsr.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/instruments/gsr.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/instruments/gsr.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/instruments/gsr.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/instruments/ipc.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/instruments/ipc.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/instruments/ipc.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/instruments/ipc.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/instruments/ipc.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/instruments/mms.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/instruments/mms.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/instruments/mms.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/instruments/mms.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/instruments/mms.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/instruments/qpi.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/instruments/qpi.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/instruments/qpi.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/instruments/qpi.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/instruments/qpi.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/instruments/wfm.html</loc><lastmod>2026-12-11</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/instruments/wfm.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/instruments/wfm.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/instruments/wfm.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/instruments/wfm.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/en/instruments/</loc><lastmod>2026-12-13</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/en/instruments/</loc><lastmod>2026-12-13</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/instruments/\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/instruments/\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/instruments/\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/en/instruments/apc.html</loc><lastmod>2026-12-13</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/en/instruments/apc.html</loc><lastmod>2026-12-13</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/instruments/apc.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/instruments/apc.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/instruments/apc.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/en/instruments/gsr.html</loc><lastmod>2026-12-13</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/en/instruments/gsr.html</loc><lastmod>2026-12-13</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/instruments/gsr.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/instruments/gsr.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/instruments/gsr.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/en/instruments/ipc.html</loc><lastmod>2026-12-13</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/en/instruments/ipc.html</loc><lastmod>2026-12-13</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/instruments/ipc.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/instruments/ipc.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/instruments/ipc.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/en/instruments/mms.html</loc><lastmod>2026-12-13</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/en/instruments/mms.html</loc><lastmod>2026-12-13</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/instruments/mms.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/instruments/mms.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/instruments/mms.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/en/instruments/qpi.html</loc><lastmod>2026-12-13</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/en/instruments/qpi.html</loc><lastmod>2026-12-13</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/instruments/qpi.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/instruments/qpi.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/instruments/qpi.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/en/instruments/wfm.html</loc><lastmod>2026-12-13</lastmod></url>",
-   "new": "<url><loc>https://tasleemly.github.io/en/instruments/wfm.html</loc><lastmod>2026-12-13</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/instruments/wfm.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/instruments/wfm.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/instruments/wfm.html\"/></url>",
-   "why": "فحص SEO الأسبوعي ٢٨ ديسمبر: بلوك الصفحة في الخريطة بلا xhtml:link والـHTML فيه hreflang كامل — الخريطة ناقصة مش الصفحات.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "الإشارات منقولة حرفيًا من HTML الصفحة على origin/main، بنفس الترتيب ar/en/x-default."
-  },
-  {
-   "file": "sitemap.xml",
-   "old": "<url><loc>https://tasleemly.github.io/en/chapters.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/chapters.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/chapters.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/chapters.html\"/></url>",
-   "new": "<url><loc>https://tasleemly.github.io/en/chapters.html</loc><lastmod>2026-12-11</lastmod><xhtml:link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/library.html\"/><xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/chapters.html\"/><xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/library.html\"/></url>",
-   "why": "en/chapters: الإشارة العربية كانت على chapters.html وهي تحويلة على library.html — الإشارة تروح على صفحة المحتوى نفسها.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "chapters.html تحويلة مؤكدة (meta refresh) على library.html؛ library.html ٢٠٠ فيها المحتوى."
-  },
-  {
-   "file": "en/chapters.html",
-   "old": "<link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/chapters.html\">",
-   "new": "<link rel=\"alternate\" hreflang=\"ar\" href=\"https://tasleemly.github.io/library.html\">\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://tasleemly.github.io/en/chapters.html\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://tasleemly.github.io/library.html\">",
-   "why": "الفحص الأسبوعي: الصفحة فيها hreflang=en بس، ومفيش ar ولا x-default. والنسخة العربية الحقيقية library.html مش chapters.html (تحويلة).",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T10:20:00+02:00",
-   "tested": "library.html ٢٠٠ وفيها محتوى المكتبة؛ chapters.html تحويلة عليها."
+   "at": "2026-12-28T11:35:00+02:00",
+   "tested": "بلوك واحد بس، والإشارات بنفس نمط باقي البلوكات."
   }
  ],
  "files": [
   {
    "path": "ARCHITECTURE.md",
    "sha256": "a949289f1cfe0be02bd802567742f7f539e4cb3976636c6356a7c4218d05ade8"
+  },
+  {
+   "path": "library.html",
+   "sha256": "a26d8e44aa7e70b9cacf5c904f67a7fe439c3bf6b63d3a492c79331d8c669294"
+  },
+  {
+   "path": "sitemap.xml",
+   "sha256": "380c71016f3b4773d1e9651884777ef349e1878ca5d679afd8c0881ae2181950"
   }
  ],
  "files_rule": "مدخل files: بصمة sha256 واحدة كاملة، ملف واحد بمسار كامل. ممنوع glob، ممنوع امتداد (*.md)، ممنوع مجلد، وممنوع أكتر من بصمة للملف الواحد. أول ما المدخل ده يتوسّع، البوابة بتبقى زينة.",
  "new": [
-  "assets/footer.css"
+  "assets/footer.css",
+  "pages/three-gaps.html",
+  "assets/three-gaps-v2-preview.png"
  ]
 }
