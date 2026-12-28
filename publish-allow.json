@@ -1,16 +1,6 @@
 {
  "changes": [
   {
-   "file": "hosp-ipc.html",
-   "old": "<section aria-label=\"فيديو الفصل\" class=\"vidblock\" style=\"margin:20px 0 8px\"><div style=\"width:100%;max-width:400px;margin:0 auto\"><div style=\"position:relative;width:100%;padding-top:177.78%;border-radius:16px;overflow:hidden;background:#0b1a1f;border:1px solid var(--line)\"><iframe src=\"https://www.youtube-nocookie.com/embed/ps8h5CJW8qA\" title=\"كل مريض قد يكون ناقلًا للعدوى | الاحتياطات القياسية | مكافحة العدوى | تسلملي\" loading=\"lazy\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen style=\"position:absolute;top:0;left:0;width:100%;height:100%;border:0\"></iframe></div><p style=\"margin:8px 0 0;font-size:14px;text-align:center\"><a href=\"https://youtu.be/ps8h5CJW8qA\" style=\"color:var(--primary);font-weight:700\">الفيديو على يوتيوب</a></p></div></section>",
-   "new": ""
-  },
-  {
-   "file": "en/hosp-ipc.html",
-   "old": "<section aria-label=\"Chapter video\" class=\"vidblock\" style=\"margin:20px 0 8px\"><div style=\"width:100%;max-width:400px;margin:0 auto\"><div style=\"position:relative;width:100%;padding-top:177.78%;border-radius:16px;overflow:hidden;background:#0b1a1f;border:1px solid var(--line)\"><iframe src=\"https://www.youtube-nocookie.com/embed/ps8h5CJW8qA\" title=\"Every patient may carry an infection | Standard precautions | Infection prevention | Tasleemly\" loading=\"lazy\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen style=\"position:absolute;top:0;left:0;width:100%;height:100%;border:0\"></iframe></div><p style=\"margin:8px 0 0;font-size:14px;text-align:center\"><a href=\"https://youtu.be/ps8h5CJW8qA\" style=\"color:var(--primary);font-weight:700\">The video on YouTube</a></p></div></section>",
-   "new": ""
-  },
-  {
    "file": "phc-ipc.html",
    "old": "<a href=\"https://youtu.be/e8TNSCqDxq0\" style=\"color:var(--primary);font-weight:700\">الفيديو على يوتيوب</a></p></div></section>",
    "new": "<a href=\"https://youtu.be/e8TNSCqDxq0\" style=\"color:var(--primary);font-weight:700\">الفيديو على يوتيوب</a></p></div></section><section aria-label=\"فيديو الفصل\" class=\"vidblock\" style=\"margin:20px 0 8px\"><div style=\"width:100%;max-width:400px;margin:0 auto\"><div style=\"position:relative;width:100%;padding-top:177.78%;border-radius:16px;overflow:hidden;background:#0b1a1f;border:1px solid var(--line)\"><iframe src=\"https://www.youtube-nocookie.com/embed/ps8h5CJW8qA\" title=\"كل مريض قد يكون ناقلًا للعدوى | الاحتياطات القياسية | مكافحة العدوى | تسلملي\" loading=\"lazy\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen style=\"position:absolute;top:0;left:0;width:100%;height:100%;border:0\"></iframe></div><p style=\"margin:8px 0 0;font-size:14px;text-align:center\"><a href=\"https://youtu.be/ps8h5CJW8qA\" style=\"color:var(--primary);font-weight:700\">الفيديو على يوتيوب</a></p></div></section>"
@@ -21,200 +11,10 @@
    "new": "Primary Healthcare Centers Accreditation Standards guide, second edition 2025</a>.</p><section aria-label=\"Chapter video\" class=\"vidblock\" style=\"margin:20px 0 8px\"><div style=\"width:100%;max-width:400px;margin:0 auto\"><div style=\"position:relative;width:100%;padding-top:177.78%;border-radius:16px;overflow:hidden;background:#0b1a1f;border:1px solid var(--line)\"><iframe src=\"https://www.youtube-nocookie.com/embed/ps8h5CJW8qA\" title=\"Every patient may carry an infection | Standard precautions | Infection prevention | Tasleemly\" loading=\"lazy\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen style=\"position:absolute;top:0;left:0;width:100%;height:100%;border:0\"></iframe></div><p style=\"margin:8px 0 0;font-size:14px;text-align:center\"><a href=\"https://youtu.be/ps8h5CJW8qA\" style=\"color:var(--primary);font-weight:700\">The video on YouTube</a></p></div></section>"
   },
   {
-   "file": "404.html",
-   "old": "</style></head><body>",
-   "new": "</style><script>\n/* استرجاع 404: لينك منشور بكلمة عربية ملزوقة في آخره (من غير مسافة) بيوصل هنا.\n   لو المسار = \"<صفحة موجودة>.html\" + حروف زيادة، الزائر يتحوّل للصفحة الصح. */\n(function(){\n  try{\n    var p = decodeURIComponent(location.pathname);\n    var m = p.match(/^(.*?\\.html)([\\s\\S]+)$/i);\n    if (m && m[1].length > 1 && m[1].indexOf('..') === -1){\n      location.replace(m[1] + location.search + location.hash);\n    }\n  }catch(e){}\n})();\n</script>\n</head><body>",
-   "why": "عطل ظاهر: ٦ زيارات على صفحة 404 من لينك منشور فيه كلمة عربية ملزوقة في آخر المسار (GoatCounter). السكريبت بيحوّل الزائر للصفحة الصح لو المسار = صفحة موجودة + حروف زيادة، وما بيعملش حاجة غير كده.",
-   "by": "مالك الميديا والهوية (agent-01M9JDFPK4SSAMJY3TKNM8455N)",
-   "at": "2026-12-26T07:29:38+02:00",
-   "pr": "https://github.com/tasleemly/tasleemly.github.io/pull/137",
-   "tested": "٧/٧ حالات على المسارات المشفّرة اللي GoatCounter سجّلها (من وصف الـPR)"
-  },
-  {
-   "file": "library.html",
-   "old": "فحة</p><p style=\"margin:0\">الترتيب ولماذا · الإصداران والفرق بينهما · الأدوات · ما لا تفعله المكتبة</p></nav><p style=\"background:#fff;borde",
-   "new": "فحة</p><p style=\"margin:0\">الترتيب ولماذا · الإصداران والفرق بينهما · فصول الرعاية الأولية · الأدوات · ما لا تفعله المكتبة</p></nav><p style=\"background:#fff;borde",
-   "why": "عطل ظاهر: ١٤ فصل رعاية أولية شغّال على الموقع ومش مربوط من صفحة المكتبة. phc.html بيربط الـ١٥ كلهم وكلهم ٢٠٠، وlibrary.html كان بيربط ١٨ (١٧ مستشفيات + phc-ipc وحده). الزائر بيفتح المكتبة فياخد فصل مستشفيات لمحتوى رعاية أولية.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T07:40:00+02:00",
-   "tested": "الجدول ١٥ صفًا، وكل رابط منهم صفحة موجودة. القياس النهائي على الحيّ بعد الدمج: ٣٢ رابط فصل فريد + الـ١٥ كلهم ٢٠٠."
-  },
-  {
-   "file": "library.html",
-   "old": "><td>هل يستطيع ملف العامل أن يثبت أن هذا الشخص اختير وتُهيِّئ وقُيِّم؟</td></tr></tbody></table><h2 id=\"i2\" style=\"font-size:21px;color:var(",
-   "new": "><td>هل يستطيع ملف العامل أن يثبت أن هذا الشخص اختير وتُهيِّئ وقُيِّم؟</td></tr></tbody></table><h2 id=\"i1b\" style=\"font-size:21px;color:var(--dark);margin:28px 0 8px\">فصول دليل مراكز الرعاية الأولية</h2><p>خمسة عشر صفحة في إصدار مراكز الرعاية الأولية: القسم الأول (متطلبات وشروط الاعتماد) وأربعة عشر فصلًا بعده. الأسماء والأكواد مأخوذة من صفحات الفصول نفسها، والترتيب هو ترتيب <a href=\"phc.html\" style=\"font-weight:700\">صفحة الدليل</a>.</p><table><thead><tr><th>#</th><th>الفصل</th><th>عنوان الصفحة</th></tr></thead><tbody><tr><td>١</td><td><a href=\"phc-apc.html\" style=\"font-weight:700\">APC</a></td><td>متطلبات وشروط الاعتماد (القسم الأول)</td></tr><tr><td>٢</td><td><a href=\"phc-nsr.html\" style=\"font-weight:700\">GSR</a></td><td>متطلبات السلامة الخاصة بالهيئة</td></tr><tr><td>٣</td><td><a href=\"phc-pcc.html\" style=\"font-weight:700\">PCC</a></td><td>ثقافة الرعاية المتمركزة حول المريض</td></tr><tr><td>٤</td><td><a href=\"phc-act.html\" style=\"font-weight:700\">ACT</a></td><td>الوصول إلى الرعاية واستمراريتها وانتقالها</td></tr><tr><td>٥</td><td><a href=\"phc-icd.html\" style=\"font-weight:700\">ICD</a></td><td>تقديم الرعاية المتكاملة</td></tr><tr><td>٦</td><td><a href=\"phc-das.html\" style=\"font-weight:700\">DAS</a></td><td>الخدمات التشخيصية والمساعدة</td></tr><tr><td>٧</td><td><a href=\"phc-sip.html\" style=\"font-weight:700\">SIP</a></td><td>الإجراءات الجراحية والتدخلية</td></tr><tr><td>٨</td><td><a href=\"phc-mms.html\" style=\"font-weight:700\">MMS</a></td><td>إدارة وسلامة الدواء</td></tr><tr><td>٩</td><td><a href=\"phc-efs.html\" style=\"font-weight:700\">EFS</a></td><td>سلامة البيئة والمنشآت</td></tr><tr><td>١٠</td><td><a href=\"phc-ipc.html\" style=\"font-weight:700\">IPC</a></td><td>مكافحة ومنع انتشار العدوى</td></tr><tr><td>١١</td><td><a href=\"phc-ogm.html\" style=\"font-weight:700\">OGM</a></td><td>الإدارة والحوكمة المؤسسية</td></tr><tr><td>١٢</td><td><a href=\"phc-cai.html\" style=\"font-weight:700\">CAI</a></td><td>تقييم المجتمع والمشاركة المجتمعية</td></tr><tr><td>١٣</td><td><a href=\"phc-wfm.html\" style=\"font-weight:700\">WFM</a></td><td>إدارة القوى العاملة</td></tr><tr><td>١٤</td><td><a href=\"phc-imt.html\" style=\"font-weight:700\">IMT</a></td><td>إدارة المعلومات والتكنولوجيا</td></tr><tr><td>١٥</td><td><a href=\"phc-qpi.html\" style=\"font-weight:700\">QPI</a></td><td>تحسين الجودة والأداء</td></tr></tbody></table><h2 id=\"i2\" style=\"font-size:21px;color:var(",
-   "why": "عطل ظاهر: ١٤ فصل رعاية أولية شغّال على الموقع ومش مربوط من صفحة المكتبة. phc.html بيربط الـ١٥ كلهم وكلهم ٢٠٠، وlibrary.html كان بيربط ١٨ (١٧ مستشفيات + phc-ipc وحده). الزائر بيفتح المكتبة فياخد فصل مستشفيات لمحتوى رعاية أولية.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T07:40:00+02:00",
-   "tested": "الجدول ١٥ صفًا، وكل رابط منهم صفحة موجودة. القياس النهائي على الحيّ بعد الدمج: ٣٢ رابط فصل فريد + الـ١٥ كلهم ٢٠٠."
-  },
-  {
-   "file": "phc-apc.html",
-   "old": "<h3 class=\"lvl4\">أولًا: معلومات دقيقة وكاملة للهيئة</h3><p style=\"font-weight:800;color:var(--dark);margin:2px 0 8px\">APC.01 — معلومات دقيقة وكاملة للهيئة</p>",
-   "new": "<h3 class=\"lvl4\">APC.01 — معلومات دقيقة وكاملة للهيئة</h3>",
-   "why": "عيب ظاهر: العنوان مكرر — نفس الجملة في الـh3 وفي سطر أسود عريض تحته. الكود بقى في الـh3 زي باقي المكتبة (CAI/OGM/QPI/IMT)، والسطر المكرر اتشال. نص البند نفسه ما اتغيّرش.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:00:00+02:00",
-   "tested": "14/14 بند (APC ٣ + PCC ١١): الـh3 بقى «الكود — العنوان» والسطر العريض اتشال. صفر تكرار، وصفر أكواد في المتن."
-  },
-  {
-   "file": "phc-apc.html",
-   "old": "<h3 class=\"lvl4\">ثانيًا: المعايير المهنية قبل المراجعة وأثناءها</h3><p style=\"font-weight:800;color:var(--dark);margin:2px 0 8px\">APC.02 — المعايير المهنية قبل المراجعة وأثناءها</p>",
-   "new": "<h3 class=\"lvl4\">APC.02 — المعايير المهنية قبل المراجعة وأثناءها</h3>",
-   "why": "عيب ظاهر: العنوان مكرر — نفس الجملة في الـh3 وفي سطر أسود عريض تحته. الكود بقى في الـh3 زي باقي المكتبة (CAI/OGM/QPI/IMT)، والسطر المكرر اتشال. نص البند نفسه ما اتغيّرش.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:00:00+02:00",
-   "tested": "14/14 بند (APC ٣ + PCC ١١): الـh3 بقى «الكود — العنوان» والسطر العريض اتشال. صفر تكرار، وصفر أكواد في المتن."
-  },
-  {
-   "file": "phc-apc.html",
-   "old": "<h3 class=\"lvl4\">ثالثًا: الحفاظ على الالتزام بمعايير الاعتماد</h3><p style=\"font-weight:800;color:var(--dark);margin:2px 0 8px\">APC.03 — الحفاظ على الالتزام بمعايير الاعتماد</p>",
-   "new": "<h3 class=\"lvl4\">APC.03 — الحفاظ على الالتزام بمعايير الاعتماد</h3>",
-   "why": "عيب ظاهر: العنوان مكرر — نفس الجملة في الـh3 وفي سطر أسود عريض تحته. الكود بقى في الـh3 زي باقي المكتبة (CAI/OGM/QPI/IMT)، والسطر المكرر اتشال. نص البند نفسه ما اتغيّرش.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:00:00+02:00",
-   "tested": "14/14 بند (APC ٣ + PCC ١١): الـh3 بقى «الكود — العنوان» والسطر العريض اتشال. صفر تكرار، وصفر أكواد في المتن."
-  },
-  {
-   "file": "phc-pcc.html",
-   "old": "<h3 class=\"lvl4\">أولًا: لجنة ثقافة الرعاية المتمركزة حول المريض</h3><p style=\"font-weight:800;color:var(--dark);margin:2px 0 8px\">PCC.01 — لجنة ثقافة الرعاية المتمركزة حول المريض</p>",
-   "new": "<h3 class=\"lvl4\">PCC.01 — لجنة ثقافة الرعاية المتمركزة حول المريض</h3>",
-   "why": "عيب ظاهر: العنوان مكرر — نفس الجملة في الـh3 وفي سطر أسود عريض تحته. الكود بقى في الـh3 زي باقي المكتبة (CAI/OGM/QPI/IMT)، والسطر المكرر اتشال. نص البند نفسه ما اتغيّرش.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:00:00+02:00",
-   "tested": "14/14 بند (APC ٣ + PCC ١١): الـh3 بقى «الكود — العنوان» والسطر العريض اتشال. صفر تكرار، وصفر أكواد في المتن."
-  },
-  {
-   "file": "phc-pcc.html",
-   "old": "<h3 class=\"lvl4\">ثانيًا: حقوق المريض والأسرة</h3><p style=\"font-weight:800;color:var(--dark);margin:2px 0 8px\">PCC.02 — حقوق المريض والأسرة</p>",
-   "new": "<h3 class=\"lvl4\">PCC.02 — حقوق المريض والأسرة</h3>",
-   "why": "عيب ظاهر: العنوان مكرر — نفس الجملة في الـh3 وفي سطر أسود عريض تحته. الكود بقى في الـh3 زي باقي المكتبة (CAI/OGM/QPI/IMT)، والسطر المكرر اتشال. نص البند نفسه ما اتغيّرش.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:00:00+02:00",
-   "tested": "14/14 بند (APC ٣ + PCC ١١): الـh3 بقى «الكود — العنوان» والسطر العريض اتشال. صفر تكرار، وصفر أكواد في المتن."
-  },
-  {
-   "file": "phc-pcc.html",
-   "old": "<h3 class=\"lvl4\">ثالثًا: مسؤوليات المريض والأسرة</h3><p style=\"font-weight:800;color:var(--dark);margin:2px 0 8px\">PCC.03 — مسؤوليات المريض والأسرة</p>",
-   "new": "<h3 class=\"lvl4\">PCC.03 — مسؤوليات المريض والأسرة</h3>",
-   "why": "عيب ظاهر: العنوان مكرر — نفس الجملة في الـh3 وفي سطر أسود عريض تحته. الكود بقى في الـh3 زي باقي المكتبة (CAI/OGM/QPI/IMT)، والسطر المكرر اتشال. نص البند نفسه ما اتغيّرش.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:00:00+02:00",
-   "tested": "14/14 بند (APC ٣ + PCC ١١): الـh3 بقى «الكود — العنوان» والسطر العريض اتشال. صفر تكرار، وصفر أكواد في المتن."
-  },
-  {
-   "file": "phc-pcc.html",
-   "old": "<h3 class=\"lvl4\">رابعًا: تثقيف المريض والأسرة</h3><p style=\"font-weight:800;color:var(--dark);margin:2px 0 8px\">PCC.04 — تثقيف المريض والأسرة</p>",
-   "new": "<h3 class=\"lvl4\">PCC.04 — تثقيف المريض والأسرة</h3>",
-   "why": "عيب ظاهر: العنوان مكرر — نفس الجملة في الـh3 وفي سطر أسود عريض تحته. الكود بقى في الـh3 زي باقي المكتبة (CAI/OGM/QPI/IMT)، والسطر المكرر اتشال. نص البند نفسه ما اتغيّرش.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:00:00+02:00",
-   "tested": "14/14 بند (APC ٣ + PCC ١١): الـh3 بقى «الكود — العنوان» والسطر العريض اتشال. صفر تكرار، وصفر أكواد في المتن."
-  },
-  {
-   "file": "phc-pcc.html",
-   "old": "<h3 class=\"lvl4\">خامسًا: الموافقة المستنيرة</h3><p style=\"font-weight:800;color:var(--dark);margin:2px 0 8px\">PCC.05 — الموافقة المستنيرة</p>",
-   "new": "<h3 class=\"lvl4\">PCC.05 — الموافقة المستنيرة</h3>",
-   "why": "عيب ظاهر: العنوان مكرر — نفس الجملة في الـh3 وفي سطر أسود عريض تحته. الكود بقى في الـh3 زي باقي المكتبة (CAI/OGM/QPI/IMT)، والسطر المكرر اتشال. نص البند نفسه ما اتغيّرش.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:00:00+02:00",
-   "tested": "14/14 بند (APC ٣ + PCC ١١): الـh3 بقى «الكود — العنوان» والسطر العريض اتشال. صفر تكرار، وصفر أكواد في المتن."
-  },
-  {
-   "file": "phc-pcc.html",
-   "old": "<h3 class=\"lvl4\">سادسًا: أماكن الانتظار</h3><p style=\"font-weight:800;color:var(--dark);margin:2px 0 8px\">PCC.06 — أماكن الانتظار</p>",
-   "new": "<h3 class=\"lvl4\">PCC.06 — أماكن الانتظار</h3>",
-   "why": "عيب ظاهر: العنوان مكرر — نفس الجملة في الـh3 وفي سطر أسود عريض تحته. الكود بقى في الـh3 زي باقي المكتبة (CAI/OGM/QPI/IMT)، والسطر المكرر اتشال. نص البند نفسه ما اتغيّرش.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:00:00+02:00",
-   "tested": "14/14 بند (APC ٣ + PCC ١١): الـh3 بقى «الكود — العنوان» والسطر العريض اتشال. صفر تكرار، وصفر أكواد في المتن."
-  },
-  {
-   "file": "phc-pcc.html",
-   "old": "<h3 class=\"lvl4\">سابعًا: كرامة المريض وخصوصيته</h3><p style=\"font-weight:800;color:var(--dark);margin:2px 0 8px\">PCC.07 — كرامة المريض وخصوصيته</p>",
-   "new": "<h3 class=\"lvl4\">PCC.07 — كرامة المريض وخصوصيته</h3>",
-   "why": "عيب ظاهر: العنوان مكرر — نفس الجملة في الـh3 وفي سطر أسود عريض تحته. الكود بقى في الـh3 زي باقي المكتبة (CAI/OGM/QPI/IMT)، والسطر المكرر اتشال. نص البند نفسه ما اتغيّرش.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:00:00+02:00",
-   "tested": "14/14 بند (APC ٣ + PCC ١١): الـh3 بقى «الكود — العنوان» والسطر العريض اتشال. صفر تكرار، وصفر أكواد في المتن."
-  },
-  {
-   "file": "phc-pcc.html",
-   "old": "<h3 class=\"lvl4\">ثامنًا: متعلقات المريض</h3><p style=\"font-weight:800;color:var(--dark);margin:2px 0 8px\">PCC.08 — متعلقات المريض</p>",
-   "new": "<h3 class=\"lvl4\">PCC.08 — متعلقات المريض</h3>",
-   "why": "عيب ظاهر: العنوان مكرر — نفس الجملة في الـh3 وفي سطر أسود عريض تحته. الكود بقى في الـh3 زي باقي المكتبة (CAI/OGM/QPI/IMT)، والسطر المكرر اتشال. نص البند نفسه ما اتغيّرش.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:00:00+02:00",
-   "tested": "14/14 بند (APC ٣ + PCC ١١): الـh3 بقى «الكود — العنوان» والسطر العريض اتشال. صفر تكرار، وصفر أكواد في المتن."
-  },
-  {
-   "file": "phc-pcc.html",
-   "old": "<h3 class=\"lvl4\">تاسعًا: آراء المريض والأسرة</h3><p style=\"font-weight:800;color:var(--dark);margin:2px 0 8px\">PCC.09 — آراء المريض والأسرة</p>",
-   "new": "<h3 class=\"lvl4\">PCC.09 — آراء المريض والأسرة</h3>",
-   "why": "عيب ظاهر: العنوان مكرر — نفس الجملة في الـh3 وفي سطر أسود عريض تحته. الكود بقى في الـh3 زي باقي المكتبة (CAI/OGM/QPI/IMT)، والسطر المكرر اتشال. نص البند نفسه ما اتغيّرش.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:00:00+02:00",
-   "tested": "14/14 بند (APC ٣ + PCC ١١): الـh3 بقى «الكود — العنوان» والسطر العريض اتشال. صفر تكرار، وصفر أكواد في المتن."
-  },
-  {
-   "file": "phc-pcc.html",
-   "old": "<h3 class=\"lvl4\">عاشرًا: الشكاوى والمقترحات</h3><p style=\"font-weight:800;color:var(--dark);margin:2px 0 8px\">PCC.10 — الشكاوى والمقترحات</p>",
-   "new": "<h3 class=\"lvl4\">PCC.10 — الشكاوى والمقترحات</h3>",
-   "why": "عيب ظاهر: العنوان مكرر — نفس الجملة في الـh3 وفي سطر أسود عريض تحته. الكود بقى في الـh3 زي باقي المكتبة (CAI/OGM/QPI/IMT)، والسطر المكرر اتشال. نص البند نفسه ما اتغيّرش.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:00:00+02:00",
-   "tested": "14/14 بند (APC ٣ + PCC ١١): الـh3 بقى «الكود — العنوان» والسطر العريض اتشال. صفر تكرار، وصفر أكواد في المتن."
-  },
-  {
-   "file": "phc-pcc.html",
-   "old": "<h3 class=\"lvl4\">حادي عشر: احتياجات المريض النفسية والدينية والروحية</h3><p style=\"font-weight:800;color:var(--dark);margin:2px 0 8px\">PCC.11 — احتياجات المريض النفسية والدينية والروحية</p>",
-   "new": "<h3 class=\"lvl4\">PCC.11 — احتياجات المريض النفسية والدينية والروحية</h3>",
-   "why": "عيب ظاهر: العنوان مكرر — نفس الجملة في الـh3 وفي سطر أسود عريض تحته. الكود بقى في الـh3 زي باقي المكتبة (CAI/OGM/QPI/IMT)، والسطر المكرر اتشال. نص البند نفسه ما اتغيّرش.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:00:00+02:00",
-   "tested": "14/14 بند (APC ٣ + PCC ١١): الـh3 بقى «الكود — العنوان» والسطر العريض اتشال. صفر تكرار، وصفر أكواد في المتن."
-  },
-  {
    "file": "assets/chat.css",
    "old": "/* تسلملي — مساعد الموقع (ستايل) */\n#tl-chat{position:fixed;",
    "new": "@import url('footer.css');\n/* تسلملي — مساعد الموقع (ستايل) */\n#tl-chat{position:fixed;",
    "why": "⑥ الفوتر: السطر الأول في chat.css بيستورد footer.css، فكل صفحة بتحمّل chat.css (٨٥/٨٥) بقى عندها شكل فوتر سليم.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:24:00+02:00",
-   "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
-  },
-  {
-   "file": "instruments/ipc.html",
-   "old": "وات إعدادنا، ولا تُقدَّم كبديل عن المعايير ولا كحكم مكان المقيّم.</p><h2 class=\"sec\">الأداة الأولى: خمسة سجلات تُفحص</h2><p>",
-   "new": "وات إعدادنا، ولا تُقدَّم كبديل عن المعايير ولا كحكم مكان المراجع.</p><h2 class=\"sec\">الأداة الأولى: خمسة سجلات تُفحص</h2><p>",
-   "why": "⑤ «المقيّم» ← «المراجع»: «المقيّم» مصطلح ممنوع في العلامة.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:24:00+02:00",
-   "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
-  },
-  {
-   "file": "pages/privacy.html",
-   "old": " طلبت خدمة، وإعداد فحص الجاهزية الأولية إذا قدّمت بيانات التأهيل.</p>\n<h2>الأساس القانوني للمعالجة</h2>\n<p>تنفيذ إجراءات ما ",
-   "new": " طلبت خدمة، وإعداد فحص الجاهزية الأولية إذا قدّمت بيانات التهيئة.</p>\n<h2>الأساس القانوني للمعالجة</h2>\n<p>تنفيذ إجراءات ما ",
-   "why": "④ «بيانات التأهيل» ← «بيانات التهيئة»: «تأهيل» مصطلح ممنوع في العلامة.",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:24:00+02:00",
-   "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
-  },
-  {
-   "file": "phc-cai.html",
-   "old": "li class=\"sub\" data-l=\"أ\"><span class=\"lab\">(أ)</span>تحديد نطاق التغطية ووصفه.</li><li class=\"sub\" data-l=\"ب\"><span class=\"lab\">(ب)</span",
-   "new": "li class=\"sub\" data-l=\"أ\"><span class=\"lab\">(أ)</span>تحديد ووصف المنطقة السكانية.</li><li class=\"sub\" data-l=\"ب\"><span class=\"lab\">(ب)</span",
-   "why": "① CAI.02: نص البندين مطابق لنص الدليل (على البوابة قبل الدمج).",
-   "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
-   "at": "2026-12-28T09:24:00+02:00",
-   "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
-  },
-  {
-   "file": "phc-cai.html",
-   "old": "</li><li class=\"sub\" data-l=\"ز\"><span class=\"lab\">(ز)</span>أدوات التدريب والمعلومات المقدمة لبرنامج تعليم المجتمع.</li></ul><h3 class=\"lvl4\">دليل عملية المراجعة</h3>",
-   "new": "</li><li class=\"sub\" data-l=\"ز\"><span class=\"lab\">(ز)</span>توفير أدوات ومعلومات التدريب لأنشطة المجتمع.</li></ul><h3 class=\"lvl4\">دليل عملية المراجعة</h3>",
-   "why": "① CAI.02: نص البندين مطابق لنص الدليل (على البوابة قبل الدمج).",
    "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
    "at": "2026-12-28T09:24:00+02:00",
    "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
@@ -227,24 +27,6 @@
    "by": "وكيل الموقع (agent-01M8RWS61CMTS94ZY3EYYEVVCF)",
    "at": "2026-12-28T09:24:00+02:00",
    "tested": "مطبّق على شجرة main الحالية ثم مقارن بالملف الجديد بايت ببايت."
-  },
-  {
-   "file": "en/pages/order.html",
-   "old": ", \"value\": 10, \"note\": \"10% early-booking discount — single use only\"}], ENDPOINT=(window.TL_EP||\"https://script.google.com/macros/s/AKfycbw",
-   "new": ", \"value\": 10, \"note\": \"10% early-booking discount — single use only\"},{\"code\": \"TSL-YT-01\", \"type\": \"tag\", \"value\": 0, \"note\": \"Tracking tag — YouTube (no discount)\"},{\"code\": \"TSL-LI-01\", \"type\": \"tag\", \"value\": 0, \"note\": \"Tracking tag — LinkedIn (no discount)\"},{\"code\": \"TSL-FB-01\", \"type\": \"tag\", \"value\": 0, \"note\": \"Tracking tag — Facebook (no discount)\"},{\"code\": \"TSL-EM-01\", \"type\": \"tag\", \"value\": 0, \"note\": \"Tracking tag — email (no discount)\"}], ENDPOINT=(window.TL_EP||\"https://script.google.com/macros/s/AKfycbw",
-   "why": "Fix the English order page: tracking codes as zero-discount tags (no discount promise)",
-   "by": "IT",
-   "at": "2026-12-28 10:03",
-   "tested": "live before/after + control test"
-  },
-  {
-   "file": "en/pages/order.html",
-   "old": ");if(!c||!c.trim()){active=null;pmsg.textContent='';upd();return;}\n    if(p&&p.gulf&&!(cty.value==='sa'||cty.value==='ae'||cty.value==='qa'|",
-   "new": ");if(!c||!c.trim()){active=null;pmsg.textContent='';upd();return;}\n    if(p&&p.type==='tag'){active=p;pmsg.textContent='';}\n    else if(p&&p.gulf&&!(cty.value==='sa'||cty.value==='ae'||cty.value==='qa'|",
-   "why": "Fix the English order page: tracking codes as zero-discount tags (no discount promise)",
-   "by": "IT",
-   "at": "2026-12-28 10:03",
-   "tested": "live before/after + control test"
   }
  ],
  "files": [
