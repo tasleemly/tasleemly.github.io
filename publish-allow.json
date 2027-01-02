@@ -70,6 +70,11 @@
    "by": "IT",
    "at": "2026-12-31 05:25",
    "tested": "قياس في المتصفح على ٣٩٠px: القديم ٣٨٠px (بيتقطع) · الجديد ٢٢٦px (بيدخل) · باقي الخيارات بتدخل (٢٥٤ · ١٥٣ · ١٤١ · ٢٤٩)"
+  },
+  {
+   "file": "library.html",
+   "old": "x 2px;border-top:1px solid var(--line)}.navtog:checked~nav.links{display:flex}}\n</style><style>h4[id]{scroll-margin-top:98px}@media(max-widt",
+   "new": "x 2px;border-top:1px solid var(--line)}.navtog:checked~nav.links{display:flex}}\n\n/* روابط المحتوى: لون الهوية بدل أزرق المتصفح الافتراضي */\nmain a:not(.btn):not(.brand):not(.lang){color:var(--primary)}\nmain a:not(.btn):not(.brand):not(.lang):hover{color:var(--dark)}\n</style><style>h4[id]{scroll-margin-top:98px}@media(max-widt"
   }
  ],
  "files": [
